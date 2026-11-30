@@ -1,6 +1,6 @@
 "use client"
 
-import Link from "next/link"
+import Link from "@/components/SiteLink"
 import { Building2, Calculator, FileCheck, Landmark, ShieldCheck, Users } from "lucide-react"
 import { Button } from "@/components/ui/button"
 

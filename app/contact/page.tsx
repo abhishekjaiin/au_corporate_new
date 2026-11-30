@@ -1,5 +1,5 @@
 import Image from "next/image"
-import Link from "next/link"
+import Link from "@/components/SiteLink"
 import { MESSAGING, OFFICES } from "@/lib/site"
 import { MessagingIcon } from "@/components/MessagingIcon"
 import { Breadcrumb } from "@/components/Breadcrumb"

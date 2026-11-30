@@ -2,11 +2,11 @@
 const jurisdictionSlugs = ["usa","uk","japan","germany","singapore","australia","china","hong-kong","russia","spain"]
 
 const nextConfig = {
-  // Inline the (Tailwind, so small) CSS into each page's <head>: removes the
-  // render-blocking stylesheet request that PageSpeed flagged on mobile.
-  experimental: {
-    inlineCss: true,
-  },
+  // experimental.inlineCss was removed on purpose: it copied the ~80 KB
+  // stylesheet into every page three times (a <style> tag plus twice in the
+  // RSC payload), so each page weighed ~420 KB instead of ~180 KB. Vercel
+  // bills ISR reads per 8 KB, so this alone used most of the monthly quota.
+  // The stylesheet is now one file the browser downloads once and caches.
   images: {
     // No remotePatterns: every image on the public site — including new
     // Insights managed through the Postgres-backed dashboard — is

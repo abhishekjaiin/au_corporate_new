@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/SiteLink"
 
 import { listInsights, listAuthorsActive, listCategoriesAll } from "@/lib/actions/insights"
 import { Button } from "@/components/ui/button"

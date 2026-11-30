@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/SiteLink"
 import { asc } from "drizzle-orm"
 
 import { db } from "@/lib/db/client"

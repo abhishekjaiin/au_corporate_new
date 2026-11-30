@@ -1,4 +1,4 @@
-import Link from 'next/link'
+import Link from "@/components/SiteLink"
 import { InquiryForm } from '@/components/InquiryForm'
 import { HeroBackground } from '@/components/HeroBackground'
 import { Breadcrumb } from '@/components/Breadcrumb'

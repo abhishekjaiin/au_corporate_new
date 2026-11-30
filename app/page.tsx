@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/SiteLink"
 import { OFFICES } from "@/lib/site"
 import type { Metadata } from "next"
 import { Button } from "@/components/ui/button"

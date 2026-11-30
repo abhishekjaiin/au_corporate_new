@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/SiteLink"
 import type { CaseStudy } from "@/lib/case-studies"
 
 /** Summary card linking to a case study; used on the homepage, /case-studies and service pages. */

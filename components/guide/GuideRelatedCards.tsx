@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/SiteLink"
 
 export type GuideCard = { title: string; desc: string; href: string }
 
