@@ -1,5 +1,5 @@
 import { ProjectOfficeDepth } from "@/components/service/depth/ProjectOfficeDepth"
-import Link from "next/link"
+import Link from "@/components/SiteLink"
 import { InquiryTrigger } from "@/components/InquiryTrigger"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { LeadForm } from "@/components/LeadForm"

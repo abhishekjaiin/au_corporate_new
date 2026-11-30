@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/SiteLink"
 import { InquiryTrigger } from "@/components/InquiryTrigger"
 import { Check } from "lucide-react"
 import { Breadcrumb } from "@/components/Breadcrumb"

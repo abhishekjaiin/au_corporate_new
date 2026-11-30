@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import type { JSONContent } from "@tiptap/core"
 import { notFound } from "next/navigation"
 import Image from "next/image"
-import Link from "next/link"
+import Link from "@/components/SiteLink"
 
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { RelatedResources } from "@/components/RelatedResources"

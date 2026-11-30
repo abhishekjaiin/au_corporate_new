@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/SiteLink"
 import { caseStudiesForService } from "@/lib/case-studies"
 
 /** Navy case study band for a service page, using the copy in the case study's `featuredOn` entry for that page. */

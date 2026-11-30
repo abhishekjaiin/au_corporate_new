@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { CaseStudyCard } from "@/components/case-study/CaseStudyCard"
 import { caseStudies } from "@/lib/case-studies"
