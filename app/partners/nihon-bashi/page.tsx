@@ -158,6 +158,25 @@ const indiaChecklist = [
   "Incorporation usually takes 4 to 6 weeks once the apostilled documents reach India.",
 ]
 
+const japanDesk = [
+  {
+    title: "Japanese-language communication",
+    desc: "Where the head office prefers to discuss plans, approvals and documents in Japanese, the Japan Desk can involve Nihon-bashi's team in Tokyo alongside AU Corporate.",
+  },
+  {
+    title: "Documents prepared in Japan",
+    desc: "Coordination on the board resolutions, certificates and translations the Japanese parent prepares in Japan, so they match what Indian incorporation needs.",
+  },
+  {
+    title: "Parent-side accounting and tax",
+    desc: "Where the Japanese parent needs advice on its own accounting or Japanese tax treatment of the Indian investment, that work is handled by Nihon-bashi in Japan.",
+  },
+  {
+    title: "One coordinated timetable",
+    desc: "AU Corporate runs the Indian incorporation and compliance; the Japan Desk keeps the Japan-side steps aligned with it, from first plan to first audit.",
+  },
+]
+
 const nbServices = [
   {
     title: "Company incorporation in Japan",
@@ -264,6 +283,10 @@ const faqs = [
   {
     q: "Can Japanese companies receive assistance when establishing a business in India?",
     a: "Yes. AU Corporate supports Japanese companies entering India with Indian company incorporation and subsidiary setup, Foreign Direct Investment and FEMA/RBI compliance, corporate tax, GST and transfer pricing, accounting, payroll and financial reporting, and ongoing Companies Act compliance. Japanese companies can contact AU Corporate directly or be introduced through Nihon-bashi International Accounting Firm in Tokyo.",
+  },
+  {
+    q: "What is the Japan Desk?",
+    a: "When a Japanese company incorporates in India with AU Corporate, we can bring in a Japan Desk if needed. It works with Nihon-bashi International Accounting Firm in Tokyo on the Japan side of the project, such as Japanese-language communication with the head office, documents prepared in Japan and the parent's Japanese accounting and tax questions. The Indian incorporation and compliance stay with AU Corporate, and any Japan-side work is contracted directly with Nihon-bashi.",
   },
   {
     q: "Can Indian companies receive assistance when expanding into Japan?",
@@ -626,7 +649,9 @@ export default function NihonBashiPartnerPage() {
             owned subsidiary and continues with years of FEMA, tax and company law
             compliance. AU Corporate acts as the Indian finance and compliance team
             for Japanese parents, reporting in the format and timetable the head
-            office uses. For the step-by-step process, see our{" "}
+            office uses, with a{" "}
+            <a href="#japan-desk" className="text-blue-800 font-semibold hover:underline">Japan Desk</a>{" "}
+            available when you need support on the Japan side. For the step-by-step process, see our{" "}
             <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
               guide to setting up a subsidiary in India from Japan
             </Link>
@@ -668,6 +693,53 @@ export default function NihonBashiPartnerPage() {
               ))}
             </ul>
           </Reveal>
+        </div>
+      </section>
+
+      {/* JAPAN DESK */}
+      <section aria-labelledby="japan-desk" className="py-20 bg-white">
+        <div className="max-w-6xl mx-auto px-6 grid lg:grid-cols-[1fr_1.3fr] gap-12 items-start">
+          <Reveal>
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-yellow-600 mb-3">
+              Japan Desk &middot; When You Need It
+            </p>
+            <h2 id="japan-desk" className="text-3xl font-bold text-[#081a42] mb-4">
+              A Japan Desk for Japanese Companies Incorporating in India
+            </h2>
+            <div className="h-1 w-12 bg-yellow-400 rounded-full mb-5" aria-hidden="true" />
+            <p className="text-gray-600 leading-relaxed mb-4">
+              When a Japanese company incorporates in India with AU Corporate, we can
+              bring in a Japan Desk if the client needs it. The Japan Desk works with
+              our alliance partner, Nihon-bashi International Accounting Firm in Tokyo,
+              on the parts of the project that sit in Japan.
+            </p>
+            <p className="text-gray-600 leading-relaxed mb-6">
+              The Japan Desk is optional. Many Japanese groups work with AU Corporate
+              directly in English; others prefer support on the Japan side as well.
+              Any Japan-side work is agreed and contracted directly with Nihon-bashi.
+            </p>
+            <div className="flex flex-wrap gap-3">
+              <InquiryButton />
+              <Button asChild variant="outline">
+                <Link href="/japan-to-india/incorporation-process">
+                  Incorporation process from Japan <ArrowRight className="ml-2 w-4 h-4" />
+                </Link>
+              </Button>
+            </div>
+          </Reveal>
+          <div className="grid sm:grid-cols-2 gap-5">
+            {japanDesk.map((d, i) => (
+              <Reveal key={d.title} delay={i * 0.08} className="h-full">
+                <div className="h-full p-6 rounded-2xl border bg-gradient-to-br from-sky-50/70 to-white">
+                  <div className="flex items-center gap-3 mb-3">
+                    <span className="w-8 h-8 rounded-full bg-[#081a42] text-yellow-400 text-xs font-bold flex items-center justify-center">{`0${i + 1}`}</span>
+                    <h3 className="font-semibold text-[#081a42] leading-snug">{d.title}</h3>
+                  </div>
+                  <p className="text-sm text-gray-600 leading-relaxed">{d.desc}</p>
+                </div>
+              </Reveal>
+            ))}
+          </div>
         </div>
       </section>
 

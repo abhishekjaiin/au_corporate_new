@@ -284,7 +284,7 @@ export default function JapanToIndiaHubPage() {
         <p className="text-gray-600 leading-relaxed mb-4">
           AU Corporate also has a{" "}
           <Link href="/partners/nihon-bashi" className="text-blue-800 font-semibold hover:underline">Japan–India business alliance with Nihon-bashi International Accounting Firm</Link>{" "}
-          in Tokyo. The two firms are independent: AU Corporate handles the India side, and Nihon-bashi supports companies in Japan, including Indian groups setting up there.
+          in Tokyo. The two firms are independent: AU Corporate handles the India side, and Nihon-bashi supports companies in Japan. When a Japanese company incorporating in India needs support on the Japan side, we bring in a Japan Desk coordinated with Nihon-bashi.
         </p>
         <div className="overflow-x-auto mb-8">
           <table className="w-full border-collapse border border-gray-300 text-sm">
