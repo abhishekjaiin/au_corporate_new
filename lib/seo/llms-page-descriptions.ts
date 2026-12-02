@@ -309,6 +309,7 @@ export const pageMeta: Record<string, PageMeta> = {
 
 
   "/partners/uniproasia": { title: "UniproAsia Partnership", description: "Expansion support into Hong Kong, Singapore and Mainland China alongside AU Corporate's India services" },
+  "/partners/nihon-bashi": { title: "Japan–India Business Alliance with Nihon-bashi International Accounting Firm", description: "AU Corporate's business alliance with Nihon-bashi International Accounting Firm (Tokyo): India setup, FEMA, tax and compliance for Japanese companies, and introductions to Nihon-bashi for Indian companies expanding into Japan. Both firms are independent." },
 
   "/blog": { title: "Blog", description: "Index of regulatory explainers and India business guides" },
 

@@ -86,6 +86,7 @@ export const publicPages: PublicPage[] = [
 
   // Partners
   { path: "/partners/uniproasia", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-09-10" },
+  { path: "/partners/nihon-bashi", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-12-02" },
 
   // Blog Hub + Articles
   { path: "/blog", priority: 0.85, changeFrequency: "weekly", lastModified: "2026-10-21" },

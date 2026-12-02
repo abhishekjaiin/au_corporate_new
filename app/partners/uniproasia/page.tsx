@@ -455,6 +455,7 @@ export default function UniproAsiaPartnerPage() {
             { label: "Accounting, Reporting & Audit Support", href: "/accounting-reporting-audit-support", description: "AU Corporate's own monthly accounting, reporting and audit support in India." },
             { label: "India Subsidiary Registration", href: "/india-subsidiary-registration", description: "Setting up the Indian subsidiary as part of a wider Asia expansion." },
             { label: "GCC Setup in India", href: "/gcc-setup-india", description: "Building a Global Capability Center alongside a regional footprint." },
+            { label: "Japan–India Alliance with Nihon-bashi", href: "/partners/nihon-bashi", description: "Our business alliance with Nihon-bashi International Accounting Firm, Tokyo." },
           ]}
         />
       </div>

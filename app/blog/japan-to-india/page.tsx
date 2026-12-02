@@ -281,6 +281,11 @@ export default function JapanToIndiaHubPage() {
         <p className="text-gray-600 leading-relaxed mb-4">
           AU Corporate is a pan-India advisory firm, established in 2016. We act as the Indian finance and compliance team for Japanese parents: one contact for incorporation, FEMA, accounting, tax and payroll, reporting in the format and timetable your head office uses, and working alongside your Japanese auditors and tax advisers.
         </p>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          AU Corporate also has a{" "}
+          <Link href="/partners/nihon-bashi" className="text-blue-800 font-semibold hover:underline">Japan–India business alliance with Nihon-bashi International Accounting Firm</Link>{" "}
+          in Tokyo. The two firms are independent: AU Corporate handles the India side, and Nihon-bashi supports companies in Japan, including Indian groups setting up there.
+        </p>
         <div className="overflow-x-auto mb-8">
           <table className="w-full border-collapse border border-gray-300 text-sm">
             <thead className="bg-[#081a42] text-white">
