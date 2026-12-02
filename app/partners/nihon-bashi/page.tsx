@@ -457,17 +457,6 @@ export default function NihonBashiPartnerPage() {
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#081a42]/90 via-[#081a42]/80 to-[#081a42]/95" />
         <Reveal className="relative z-10 max-w-3xl px-6">
-          <div className="inline-flex items-center gap-4 sm:gap-6 bg-white rounded-2xl px-5 py-3 sm:px-7 sm:py-4 shadow-xl mb-8">
-            <Image src="/logo.png" alt="AU Corporate logo" width={48} height={48} className="w-10 h-10 sm:w-12 sm:h-12 object-contain" />
-            <span className="text-[#081a42] text-xl font-light" aria-hidden="true">&times;</span>
-            <Image
-              src="/images/partners/nihon-bashi-mark.png"
-              alt="Nihon-bashi International Accounting Firm logo"
-              width={48}
-              height={48}
-              className="w-10 h-10 sm:w-12 sm:h-12 object-contain"
-            />
-          </div>
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-yellow-400 mb-4">
             India &middot; Japan Business Alliance
           </p>

@@ -68,7 +68,8 @@ const insightsLinks = [
 
 const aboutLinks = [
   { label: "About AU Corporate", href: "/about" },
-  { label: "Partners", href: "/partners/uniproasia" },
+  { label: "Partner – UniproAsia", href: "/partners/uniproasia" },
+  { label: "Partner – Nihon-bashi", href: "/partners/nihon-bashi" },
   { label: "Careers", href: "/career" },
   { label: "Contact", href: "/contact" },
 ]
