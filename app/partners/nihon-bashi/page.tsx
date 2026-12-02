@@ -18,7 +18,6 @@ import {
   Globe2,
   Handshake,
   Landmark,
-  Languages,
   MapPin,
   Mail,
   Percent,
@@ -32,8 +31,6 @@ import {
 
 const PAGE_URL = "https://www.theaucorp.com/partners/nihon-bashi"
 const NB_SITE = "https://www.n-cpa.com/en/"
-const NB_ANNOUNCEMENT = "https://www.n-cpa.com/en/au-corporate-alliance-en/"
-const NB_ADDRESS = "Urban-net Nihon-bashi Bldg 10F, 2-1-3 Nihon-bashi, Tokyo 103-0027, Japan"
 
 // Facts about Nihon-bashi International Accounting Firm on this page are
 // taken from its official English website (https://www.n-cpa.com/en/) and
@@ -231,9 +228,9 @@ const principles = [
 ]
 
 const steps = [
-  { step: "01", title: "First conversation", desc: "You contact either firm and describe the plan: entering India from Japan, entering Japan from India, or operating in both." },
-  { step: "02", title: "Scoping both sides", desc: "The firm you contacted identifies which work falls in India and which falls in Japan, and what needs to happen in what order." },
-  { step: "03", title: "Introduction", desc: "Where your plan needs support in the other country, you are introduced to the partner firm, with your consent, to discuss scope and fees directly." },
+  { step: "01", title: "First conversation", desc: "You contact AU Corporate and describe the plan: entering India from Japan, entering Japan from India, or operating in both." },
+  { step: "02", title: "Scoping both sides", desc: "AU Corporate identifies which work falls in India and which falls in Japan, and what needs to happen in what order." },
+  { step: "03", title: "Introduction", desc: "Where your plan needs support in Japan, AU Corporate introduces you to Nihon-bashi, with your consent, and coordinates the scope with them." },
   { step: "04", title: "Separate engagements", desc: "You engage AU Corporate for the India work and Nihon-bashi for the Japan work, each under its own contract and terms." },
   { step: "05", title: "Coordination", desc: "With your permission, the two teams share the information each needs, so timelines, documents and filings line up across both countries." },
 ]
@@ -266,8 +263,8 @@ const scenarios = [
 ]
 
 const timeline = [
-  { date: "February 2009", title: "Nihon-bashi International Accounting Firm established", desc: "Founded in Tokyo to serve foreign-owned companies in Japan and Japanese companies expanding overseas." },
-  { date: "2016", title: "AU Corporate established", desc: "Founded in New Delhi by Chartered Accountant Abhishek Jaiin to help foreign companies set up and stay compliant in India." },
+  { date: "February 2009", title: "Nihon-bashi International Accounting Firm established", desc: "Founded in Tokyo, Japan to serve foreign-owned companies in Japan and Japanese companies expanding overseas." },
+  { date: "2016", title: "AU Corporate established", desc: "Founded in New Delhi, India by Chartered Accountant Abhishek Jaiin to help foreign companies set up and stay compliant in India." },
   { date: "19 October 2026", title: "Memorandum of Understanding signed", desc: "The two firms sign an MOU to work together on cross-border business support between Japan and India." },
   { date: "November 2026", title: "Alliance announced", desc: "Nihon-bashi publishes the announcement of its business alliance with AU Corporate on its English website." },
 ]
@@ -286,11 +283,11 @@ const faqs = [
   },
   {
     q: "What is the Japan Desk?",
-    a: "When a Japanese company incorporates in India with AU Corporate, we can bring in a Japan Desk if needed. It works with Nihon-bashi International Accounting Firm in Tokyo on the Japan side of the project, such as Japanese-language communication with the head office, documents prepared in Japan and the parent's Japanese accounting and tax questions. The Indian incorporation and compliance stay with AU Corporate, and any Japan-side work is contracted directly with Nihon-bashi.",
+    a: "When a Japanese company incorporates in India with AU Corporate, we can bring in a Japan Desk if needed. It works with Nihon-bashi International Accounting Firm in Tokyo on the Japan side of the project, such as Japanese-language communication with the head office, documents prepared in Japan and the parent's Japanese accounting and tax questions. The Indian incorporation and compliance stay with AU Corporate, and any Japan-side work is contracted with Nihon-bashi, with AU Corporate coordinating.",
   },
   {
     q: "Can Indian companies receive assistance when expanding into Japan?",
-    a: "Yes. Through the business alliance, Indian companies can connect with Nihon-bashi International Accounting Firm in Tokyo for company incorporation and business establishment in Japan, accounting and bookkeeping, Japanese tax filing and advisory, audit and financial advisory, and ongoing accounting support. The Japan engagement is contracted directly with Nihon-bashi.",
+    a: "Yes. Through the business alliance, AU Corporate can introduce Indian companies to Nihon-bashi International Accounting Firm in Tokyo, Japan for company incorporation and business establishment in Japan, accounting and bookkeeping, Japanese tax filing and advisory, audit and financial advisory, and ongoing accounting support. AU Corporate coordinates the introduction, and the Japan engagement itself is contracted with Nihon-bashi.",
   },
   {
     q: "Are AU Corporate and Nihon-bashi International Accounting Firm the same organisation?",
@@ -309,8 +306,8 @@ const faqs = [
     a: "Yes, if you use both. India work is contracted with AU Corporate and Japan work is contracted with Nihon-bashi International Accounting Firm. Each firm quotes and bills its own fees and is responsible for the services it provides.",
   },
   {
-    q: "Which firm should I contact first?",
-    a: "Contact the firm in the country where you are based, or the one handling the country you are entering first. A Japanese company planning India can start with AU Corporate. An Indian company planning Japan can start with AU Corporate for the Indian side and an introduction, or contact Nihon-bashi directly through its website.",
+    q: "How do I get started?",
+    a: "Contact AU Corporate. We handle the India side directly and, where your plans also involve Japan, coordinate the introduction to Nihon-bashi International Accounting Firm and keep both sides aligned.",
   },
   {
     q: "Can we work with the firms in English?",
@@ -401,13 +398,10 @@ export default function NihonBashiPartnerPage() {
         url: NB_SITE,
         logo: "https://www.theaucorp.com/images/partners/nihon-bashi-mark.png",
         image: "https://www.theaucorp.com/images/partners/nihon-bashi-logo.png",
-        telephone: "+81-3-4446-6568",
         foundingDate: "2009-02",
         address: {
           "@type": "PostalAddress",
-          streetAddress: "Urban-net Nihon-bashi Bldg 10F, 2-1-3 Nihon-bashi",
           addressLocality: "Tokyo",
-          postalCode: "103-0027",
           addressCountry: "JP",
         },
         areaServed: { "@type": "Country", name: "Japan" },
@@ -464,16 +458,16 @@ export default function NihonBashiPartnerPage() {
             Japan–India Business Support Through Our Alliance with Nihon-bashi
           </h1>
           <p className="mt-5 text-base sm:text-lg text-white/85">
-            AU Corporate in New Delhi and Nihon-bashi International Accounting
-            Firm in Tokyo have formed a business alliance to support Japanese
+            AU Corporate in New Delhi, India and Nihon-bashi International
+            Accounting Firm in Tokyo, Japan have formed a business alliance to support Japanese
             companies entering India and Indian companies expanding into Japan,
             from incorporation to accounting, tax and compliance.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <InquiryButton />
             <Button asChild variant="outline" className="bg-white/10 text-white border-white/40 hover:bg-white/20 hover:text-white">
-              <a href={NB_ANNOUNCEMENT} target="_blank" rel="noopener noreferrer">
-                Read Nihon-bashi&apos;s alliance announcement <ExternalLink className="ml-2 w-4 h-4" />
+              <a href="#how-it-works">
+                How the alliance works <ArrowRight className="ml-2 w-4 h-4" />
               </a>
             </Button>
           </div>
@@ -497,7 +491,7 @@ export default function NihonBashiPartnerPage() {
         <div className="max-w-6xl mx-auto px-6">
           <SectionIntro eyebrow="The Alliance at a Glance" title="Two Independent Firms, One Business Alliance" id="alliance-firms">
             Each firm advises in its own country. Together they give businesses moving
-            between India and Japan a qualified professional contact on each side.
+            between India and Japan a qualified professional firm on each side.
           </SectionIntro>
 
           <div className="grid md:grid-cols-[1fr_auto_1fr] gap-6 md:gap-8 items-stretch">
@@ -524,8 +518,8 @@ export default function NihonBashiPartnerPage() {
                       ))}
                     </dl>
                     {firm.key === "nb" ? (
-                      <a href={NB_SITE} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#081a42] hover:text-yellow-600">
-                        Visit Nihon-bashi International Accounting Firm&apos;s English website <ExternalLink size={14} />
+                      <a href="#about-partner" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#081a42] hover:text-yellow-600">
+                        About our Japan partner <ArrowRight size={14} />
                       </a>
                     ) : (
                       <Link href="/about" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#081a42] hover:text-yellow-600">
@@ -594,10 +588,8 @@ export default function NihonBashiPartnerPage() {
                 companies planning to enter Japan.&rdquo;
               </blockquote>
               <figcaption className="mt-3 text-sm text-gray-500">
-                From{" "}
-                <a href={NB_ANNOUNCEMENT} target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-800 hover:underline">
-                  Nihon-bashi&apos;s announcement of the business alliance
-                </a>
+                From Nihon-bashi International Accounting Firm&apos;s announcement of the
+                business alliance
               </figcaption>
             </figure>
           </Reveal>
@@ -705,7 +697,8 @@ export default function NihonBashiPartnerPage() {
             <p className="text-gray-600 leading-relaxed mb-6">
               The Japan Desk is optional. Many Japanese groups work with AU Corporate
               directly in English; others prefer support on the Japan side as well.
-              Any Japan-side work is agreed and contracted directly with Nihon-bashi.
+              AU Corporate coordinates the Japan Desk; any Japan-side work is contracted
+              with Nihon-bashi.
             </p>
             <div className="flex flex-wrap gap-3">
               <InquiryButton />
@@ -736,15 +729,12 @@ export default function NihonBashiPartnerPage() {
       <section aria-labelledby="india-to-japan" className="py-20 bg-[#081a42] text-white">
         <div className="max-w-6xl mx-auto px-6">
           <SectionIntro eyebrow="India → Japan · Provided by Nihon-bashi" title="Supporting Indian Companies Entering Japan" id="india-to-japan" dark center={false}>
-            Through this alliance, Indian businesses expanding into Japan can connect
-            with Nihon-bashi International Accounting Firm in Tokyo. The firm serves
+            Through this alliance, AU Corporate introduces Indian businesses expanding
+            into Japan to Nihon-bashi International Accounting Firm in Tokyo, Japan. The firm serves
             foreign-owned companies operating in Japan and Japanese companies
             expanding overseas, and works in English. The service areas below are
-            those listed on its{" "}
-            <a href={NB_SITE} target="_blank" rel="noopener noreferrer" className="text-yellow-400 font-semibold hover:underline">
-              official English website
-            </a>
-            ; scope and fees for any Japan engagement are agreed directly with Nihon-bashi.
+            those listed on its official English website. AU Corporate coordinates the introduction; the Japan engagement itself is
+            contracted with Nihon-bashi.
           </SectionIntro>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {nbServices.map((s, i) => (
@@ -939,16 +929,7 @@ export default function NihonBashiPartnerPage() {
               business alliance on its English website.
             </p>
             <div className="flex flex-wrap gap-3">
-              <Button asChild className="bg-yellow-400 text-black hover:bg-yellow-500">
-                <a href={NB_SITE} target="_blank" rel="noopener noreferrer">
-                  Nihon-bashi official English website <ExternalLink className="ml-2 w-4 h-4" />
-                </a>
-              </Button>
-              <Button asChild variant="outline">
-                <a href={NB_ANNOUNCEMENT} target="_blank" rel="noopener noreferrer">
-                  Announcement of the AU Corporate alliance <ExternalLink className="ml-2 w-4 h-4" />
-                </a>
-              </Button>
+              <InquiryButton />
             </div>
           </Reveal>
           <Reveal delay={0.1} className="rounded-2xl border bg-white shadow-sm overflow-hidden">
@@ -958,8 +939,7 @@ export default function NihonBashiPartnerPage() {
             <dl className="p-6 sm:p-8 space-y-3 text-sm">
               {[
                 ["Firm", "Nihon-bashi International Accounting Firm (日本橋国際会計事務所)"],
-                ["Office", NB_ADDRESS],
-                ["Nearest station", "Nihon-bashi Station (Tokyo Metro), 1 minute on foot; JR Tokyo Station, 5 minutes"],
+                ["Location", "Nihon-bashi, Tokyo, Japan"],
                 ["Established", "February 2009"],
                 ["Managing Partner", "Shunichi Nemoto: JICPA, USCPA (Washington State), Certified Tax Accountant (Japan)"],
                 ["Memberships", "Japanese Institute of Certified Public Accountants; Japan Federation of Certified Public Tax Accountants' Associations"],
@@ -986,7 +966,7 @@ export default function NihonBashiPartnerPage() {
             <div className="h-1 w-12 bg-yellow-400 rounded-full mb-5" aria-hidden="true" />
             <p className="text-gray-600 leading-relaxed mb-4">
               AU Corporate Private Limited is a Chartered Accountant-led firm
-              headquartered in New Delhi, established in 2016 and led by Chartered
+              headquartered in New Delhi, India, established in 2016 and led by Chartered
               Accountant Abhishek Jaiin. We help foreign companies set up in India and
               then handle the accounting, FEMA/RBI, tax, secretarial and payroll
               compliance that follows.
@@ -1017,8 +997,8 @@ export default function NihonBashiPartnerPage() {
       <section aria-labelledby="what-to-prepare" className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-6">
           <SectionIntro eyebrow="Getting Started" title="What to Have Ready for the First Conversation" id="what-to-prepare">
-            You don&apos;t need everything decided. These four points let either firm
-            give you a useful first answer.
+            You don&apos;t need everything decided. These four points let us give you a
+            useful first answer on both the India and the Japan side.
           </SectionIntro>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {prepareItems.map((p, i) => (
@@ -1039,17 +1019,17 @@ export default function NihonBashiPartnerPage() {
       <section aria-labelledby="alliance-contact" className="py-20 bg-gray-100">
         <div className="max-w-6xl mx-auto px-6">
           <SectionIntro eyebrow="Contact" title="Start the Conversation" id="alliance-contact">
-            Contact AU Corporate about India, or about an introduction to Nihon-bashi
-            for Japan. You can also contact Nihon-bashi directly.
+            Contact AU Corporate for both sides of your plans. We handle the India work
+            directly and, where you also need support in Japan, coordinate the
+            introduction to Nihon-bashi International Accounting Firm.
           </SectionIntro>
-          <div className="grid sm:grid-cols-2 gap-8 max-w-4xl mx-auto">
-            <Reveal className="rounded-2xl bg-white border overflow-hidden">
-              <div className="h-1.5 bg-yellow-400" aria-hidden="true" />
-              <div className="p-6">
-                <div className="flex items-center gap-3 mb-4">
-                  <Image src="/logo.png" alt="AU Corporate logo" width={36} height={36} className="w-9 h-9 object-contain" />
-                  <h3 className="font-semibold text-lg text-[#081a42]">India: AU Corporate</h3>
-                </div>
+          <Reveal className="max-w-2xl mx-auto rounded-2xl bg-white border overflow-hidden">
+            <div className="h-1.5 bg-yellow-400" aria-hidden="true" />
+            <div className="p-6 sm:p-8 grid sm:grid-cols-[auto_1fr] gap-6 items-start">
+              <Image src="/logo.png" alt="AU Corporate logo" width={56} height={56} className="w-14 h-14 object-contain" />
+              <div>
+                <h3 className="font-semibold text-lg text-[#081a42] mb-1">AU Corporate Private Limited</h3>
+                <p className="text-sm text-gray-500 mb-4">Your single point of contact for India and the Japan alliance</p>
                 <p className="text-sm text-gray-600 flex items-start gap-2 mb-3">
                   <MapPin className="shrink-0 mt-0.5 text-yellow-600" size={16} />
                   {OFFICES.newDelhi.lines}
@@ -1062,30 +1042,12 @@ export default function NihonBashiPartnerPage() {
                     <Phone size={16} className="text-yellow-600 shrink-0" /> +91-9999010513
                   </a>
                 </div>
-              </div>
-            </Reveal>
-            <Reveal delay={0.1} className="rounded-2xl bg-white border overflow-hidden">
-              <div className="h-1.5 bg-sky-500" aria-hidden="true" />
-              <div className="p-6">
-                <div className="flex items-center gap-3 mb-4">
-                  <Image src="/images/partners/nihon-bashi-mark.png" alt="Nihon-bashi International Accounting Firm logo" width={36} height={36} className="w-9 h-9 object-contain" />
-                  <h3 className="font-semibold text-lg text-[#081a42]">Japan: Nihon-bashi</h3>
-                </div>
-                <p className="text-sm text-gray-600 flex items-start gap-2 mb-3">
-                  <MapPin className="shrink-0 mt-0.5 text-yellow-600" size={16} />
-                  {NB_ADDRESS}
-                </p>
-                <div className="space-y-2">
-                  <a href="tel:+81344466568" className="text-sm text-gray-600 flex items-center gap-2 hover:text-yellow-600">
-                    <Phone size={16} className="text-yellow-600 shrink-0" /> +81-3-4446-6568
-                  </a>
-                  <a href={NB_SITE} target="_blank" rel="noopener noreferrer" className="text-sm text-gray-600 flex items-center gap-2 hover:text-yellow-600">
-                    <Languages size={16} className="text-yellow-600 shrink-0" /> www.n-cpa.com/en (English)
-                  </a>
+                <div className="mt-6">
+                  <InquiryButton />
                 </div>
               </div>
-            </Reveal>
-          </div>
+            </div>
+          </Reveal>
         </div>
       </section>
 
@@ -1125,8 +1087,9 @@ export default function NihonBashiPartnerPage() {
           </h2>
           <p className="text-white/75 mb-8">
             Tell us whether you are entering India from Japan or expanding into Japan
-            from India. We&apos;ll explain the India side and, where you need support in
-            Japan, introduce you to Nihon-bashi International Accounting Firm.
+            from India. We&apos;ll handle the India side and, where you need support in
+            Japan, coordinate it through our alliance with Nihon-bashi International
+            Accounting Firm.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Button asChild className="bg-yellow-400 text-black hover:bg-yellow-500">
