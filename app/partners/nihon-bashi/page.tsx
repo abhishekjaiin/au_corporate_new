@@ -1038,13 +1038,18 @@ export default function NihonBashiPartnerPage() {
             sides. Indian companies considering Japan can also contact Nihon-bashi
             International Accounting Firm directly for Japan-side enquiries.
           </SectionIntro>
-          <Reveal className="max-w-2xl mx-auto rounded-2xl bg-white border overflow-hidden">
-            <div className="h-1.5 bg-yellow-400" aria-hidden="true" />
-            <div className="p-6 sm:p-8 grid sm:grid-cols-[auto_1fr] gap-6 items-start">
-              <Image src="/logo.png" alt="AU Corporate logo" width={56} height={56} className="w-14 h-14 object-contain" />
-              <div>
-                <h3 className="font-semibold text-lg text-[#081a42] mb-1">AU Corporate Private Limited</h3>
-                <p className="text-sm text-gray-500 mb-4">Your contact for India, and for coordinated India–Japan support</p>
+          <div className="grid gap-6 md:grid-cols-2 max-w-5xl mx-auto">
+            <Reveal className="rounded-2xl bg-white border overflow-hidden flex flex-col">
+              <div className="h-1.5 bg-yellow-400" aria-hidden="true" />
+              <div className="p-6 sm:p-8 flex flex-col flex-1">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#7a5c00] mb-4">India side</p>
+                <div className="flex items-center gap-4 mb-4">
+                  <Image src="/logo.png" alt="AU Corporate logo" width={56} height={56} className="w-14 h-14 object-contain" />
+                  <h3 className="font-semibold text-lg text-[#081a42]">AU Corporate Private Limited</h3>
+                </div>
+                <p className="text-sm text-gray-500 mb-4">
+                  Your contact for India, and for coordinated India–Japan support.
+                </p>
                 <p className="text-sm text-gray-600 flex items-start gap-2 mb-3">
                   <MapPin className="shrink-0 mt-0.5 text-yellow-600" size={16} />
                   <span>
@@ -1061,22 +1066,43 @@ export default function NihonBashiPartnerPage() {
                     <Phone size={16} className="text-yellow-600 shrink-0" /> +91-9999010513
                   </a>
                 </div>
-                <div className="mt-6">
+                <div className="mt-auto pt-6">
                   <InquiryButton />
                 </div>
               </div>
-            </div>
-            <div className="border-t border-gray-200 bg-gray-50 px-6 sm:px-8 py-5">
-              <h3 className="font-semibold text-[#081a42] mb-1">Japan-side enquiries</h3>
-              <p className="text-sm text-gray-600 mb-3">
-                Indian companies considering Japan can contact Nihon-bashi International
-                Accounting Firm directly in Tokyo.
-              </p>
-              <a href={NB_CONTACT} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-sm font-semibold text-blue-800 hover:underline">
-                Contact Nihon-bashi International Accounting Firm <ExternalLink size={14} aria-hidden="true" />
-              </a>
-            </div>
-          </Reveal>
+            </Reveal>
+            <Reveal delay={0.1} className="rounded-2xl bg-white border overflow-hidden flex flex-col">
+              <div className="h-1.5 bg-[#081a42]" aria-hidden="true" />
+              <div className="p-6 sm:p-8 flex flex-col flex-1">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#081a42]/70 mb-4">Japan side</p>
+                <div className="flex items-center gap-4 mb-4">
+                  <Image src="/images/partners/nihon-bashi-mark.png" alt="Nihon-bashi International Accounting Firm logo" width={56} height={56} className="w-14 h-14 object-contain" />
+                  <h3 className="font-semibold text-lg text-[#081a42]">
+                    Nihon-bashi International Accounting Firm
+                    <span lang="ja" className="block text-sm font-normal text-gray-500">日本橋国際会計事務所</span>
+                  </h3>
+                </div>
+                <p className="text-sm text-gray-500 mb-4">
+                  Your contact in Japan. Indian companies considering Japan can contact the firm directly for
+                  Japan-side enquiries.
+                </p>
+                <p className="text-sm text-gray-600 flex items-start gap-2 mb-3">
+                  <MapPin className="shrink-0 mt-0.5 text-[#081a42]" size={16} />
+                  <span>Nihon-bashi, Tokyo, Japan</span>
+                </p>
+                <p className="text-sm text-gray-600">
+                  Statutory, IFRS and US GAAP audits are provided by its related firm, J-Bridge International Audit Firm.
+                </p>
+                <div className="mt-auto pt-6">
+                  <Button asChild className="bg-[#081a42] text-white hover:bg-[#0d2a5c]">
+                    <a href={NB_CONTACT} target="_blank" rel="noopener noreferrer">
+                      Contact Nihon-bashi <ExternalLink className="ml-2 w-4 h-4" aria-hidden="true" />
+                    </a>
+                  </Button>
+                </div>
+              </div>
+            </Reveal>
+          </div>
         </div>
       </section>
 
