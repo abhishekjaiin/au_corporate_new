@@ -43,6 +43,9 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "US Privacy Law and India's DPDP Act: HIPAA, CCPA and Offshore Data Teams", desc: "How a US company handles personal data when an Indian subsidiary or vendor processes it.", href: "/usa-to-india/us-privacy-hipaa-ccpa-and-dpdp" },
+  { title: "Who Owns the Work? IP Assignment, Copyright and Patent Filing Rules for Indian Teams of US Companies", desc: "A guide to making sure the US parent owns what the Indian team creates.", href: "/usa-to-india/ip-ownership-and-copyright-assignment-for-indian-teams" },
+  { title: "FCPA, Indian Anti-Bribery Law and US Export Controls for an Indian Subsidiary", desc: "The compliance rules that follow US law into India.", href: "/usa-to-india/fcpa-anti-bribery-and-export-controls-for-indian-subsidiaries" },
   { title: "Transfer Pricing in India: A Guide for US Parents and Their Indian Subsidiaries", desc: "How transfer pricing works for an Indian subsidiary of a US company: arm's length pricing, documentation, Form 48, methods, safe harbour and audits.", href: "/usa-to-india/transfer-pricing" },
   { title: "Tax Notices and Disputes in India: What US Companies Should Do", desc: "What to do on receiving an Indian income tax, GST or transfer pricing notice: first steps, appeal routes, DRP, ITAT, MAP and Advance Pricing Agreements.", href: "/usa-to-india/tax-notices-and-litigation" },
   { title: "Hiring and Payroll in India for US Companies: Contracts, PF, ESI and Gratuity", desc: "How US companies hire in India: employment contracts, provident fund, ESI, gratuity, professional tax, payroll steps and India's labour codes.", href: "/usa-to-india/hiring-and-payroll" },

@@ -49,6 +49,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "Documents and Apostille for an India Subsidiary (Australian Parent)", desc: "Which documents an Australian parent must prepare to incorporate an Indian subsidiary, and how notarisation and DFAT apostille work for…", href: "/australia-to-india/documents-and-apostille" },
   { title: "Incorporation Process from Australia", desc: "Setting up the subsidiary.", href: "/australia-to-india/incorporation-process" },
   { title: "EOR or Subsidiary", desc: "Hiring before the entity.", href: "/australia-to-india/eor-vs-subsidiary" },
   { title: "Repatriating Profits to Australia", desc: "Dividends and fees.", href: "/australia-to-india/repatriating-profits" },

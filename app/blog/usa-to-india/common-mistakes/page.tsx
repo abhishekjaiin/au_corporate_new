@@ -45,6 +45,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "Contracts and Arbitration in India for US Companies", desc: "Intercompany and customer contracts, governing law, arbitration clauses and enforcing awards in India.", href: "/usa-to-india/contracts-and-arbitration" },
   { title: "Incorporation Process for a US-Owned Indian Subsidiary, Step by Step", desc: "The eight steps to incorporate a wholly owned subsidiary in India from the USA: forms, order of steps, typical 4 to 6 week timeline and first 90 days.", href: "/usa-to-india/incorporation-process" },
   { title: "Funding the Indian Subsidiary: FEMA Rules, Share Allotment and Form FC-GPR", desc: "How a US parent invests in an Indian subsidiary: equity, CCPS, ECB, the 60-day allotment rule, pricing, and RBI reporting through Form FC-GPR on FIRMS.", href: "/usa-to-india/funding-fema-fc-gpr" },
   { title: "Compliance Calendar for an Indian Subsidiary: What Is Due and When", desc: "The recurring compliance of an Indian subsidiary: monthly, quarterly, annual and event-based filings under company, tax, GST, FEMA and labour law.", href: "/usa-to-india/compliance-calendar" },

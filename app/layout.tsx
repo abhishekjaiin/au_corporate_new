@@ -6,6 +6,7 @@ import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
 import { PageTransition } from "@/components/PageTransition"
 import { FloatingInquiryCTA } from "@/components/FloatingInquiryCTA"
+import { FaqHashOpener } from "@/components/FaqHashOpener"
 import { StickyInquirySidebar } from "@/components/StickyInquirySidebar"
 
 import { AUTHOR_LINKEDIN, OFFICE_ADDRESSES_SCHEMA } from "@/lib/site"
@@ -309,6 +310,7 @@ export default function RootLayout({
           and sticky bar (mobile) that open the enquiry form in a modal on every page,
           not just the handful of pages that already embed it inline. */}
       <FloatingInquiryCTA />
+      <FaqHashOpener />
 
       {/* SITEWIDE LEAD-GENERATION SIDEBAR — a slim, click-to-open "Quick Enquiry"
           tab docked to the right edge on large desktop viewports (2xl+), replacing

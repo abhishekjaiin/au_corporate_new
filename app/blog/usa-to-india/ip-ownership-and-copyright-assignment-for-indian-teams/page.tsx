@@ -39,6 +39,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "US Privacy Law and India's DPDP Act: HIPAA, CCPA and Offshore Data Teams", desc: "How a US company handles personal data when an Indian subsidiary or vendor processes it.", href: "/usa-to-india/us-privacy-hipaa-ccpa-and-dpdp" },
   { title: "Setting Up a Global Capability Centre in India as a US Company: Captive, Build-Operate-Transfer and Hybrid Models, Cost-Plus Pricing, State Policies and Key Risks", desc: "How a US company builds a captive engineering, finance or operations centre in India: the three delivery models, entity and tax choices, cost-plus transfer pricing and safe harbour questions, permanent establishment, intellectual property, state incentives and a 12-month roadmap.", href: "/usa-to-india/gcc-for-us-companies" },
   { title: "Hiring and payroll in India", desc: "Contracts, statutory benefits and the monthly payroll cycle.", href: "/usa-to-india/hiring-and-payroll" },
   { title: "Transfer pricing for US groups", desc: "Form 3CEB, benchmarking and intercompany agreements.", href: "/usa-to-india/transfer-pricing" },

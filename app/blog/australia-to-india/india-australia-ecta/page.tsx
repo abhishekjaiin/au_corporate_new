@@ -36,6 +36,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "Global VAT and GST for Australian Companies Selling Abroad", desc: "How VAT and GST work for Australian companies selling digital services and goods into Europe, the UK, New Zealand, India and beyond.", href: "/australia-to-india/global-vat" },
   { title: "India-Australia DTAA", desc: "Tax on payments between India and Australia.", href: "/australia-to-india/india-australia-dtaa" },
   { title: "Transfer pricing for Australian groups", desc: "Pricing group supplies and services.", href: "/australia-to-india/transfer-pricing" },
   { title: "Australia to India", desc: "Our India entry services for Australian companies.", href: "/australia-to-india" },

@@ -36,6 +36,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "Global VAT for Japanese Companies Selling Abroad", desc: "How VAT works for Japanese companies selling digital services and goods into Europe, the UK and beyond.", href: "/japan-to-india/global-vat" },
   { title: "India-Japan DTAA guide", desc: "Tax on payments between India and Japan.", href: "/japan-to-india/tax-and-social-security-treaties/india-japan-dtaa-guide" },
   { title: "Transfer pricing for Japanese groups", desc: "Pricing group supplies.", href: "/japan-to-india/transfer-pricing" },
   { title: "Manufacturing setup in India", desc: "Plants, approvals and incentives.", href: "/manufacturing-company-setup-in-india" },

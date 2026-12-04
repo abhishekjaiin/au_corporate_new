@@ -1,4 +1,5 @@
 import Link from "@/components/SiteLink"
+import { FaqAccordion } from "@/components/FaqAccordion"
 import { Breadcrumb } from '@/components/Breadcrumb'
 import { Button } from '@/components/ui/button'
 import { LeadForm } from '@/components/LeadForm'
@@ -431,14 +432,7 @@ export default function GCCSetupIndiaPage() {
       <section className="py-20 bg-secondary/50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-12 text-center text-gray-900">Frequently Asked Questions</h2>
-          <div className="space-y-8">
-            {faqs.map((item) => (
-              <div key={item.q} className="border-b border-gray-200 pb-6">
-                <h3 className="text-lg font-bold mb-2 text-gray-900">{item.q}</h3>
-                <p className="text-gray-600 leading-relaxed">{item.a}</p>
-              </div>
-            ))}
-          </div>
+          <FaqAccordion faqs={faqs} />
         </div>
       </section>
 

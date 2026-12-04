@@ -50,6 +50,8 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "Audit and Internal Controls (ICOFR) for Indian Subsidiaries of Australian Companies", desc: "Statutory audit, tax audit, GST audit and internal controls over financial reporting for an Indian subsidiary of an Australian group.", href: "/australia-to-india/audit-icofr" },
+  { title: "Global VAT and GST for Australian Companies Selling Abroad", desc: "How VAT and GST work for Australian companies selling digital services and goods into Europe, the UK, New Zealand, India and beyond.", href: "/australia-to-india/global-vat" },
   { title: "Tax Notices and Disputes", desc: "Responding to transfer pricing references.", href: "/australia-to-india/tax-notices-and-litigation" },
   { title: "Tax Treaty and PE Risk", desc: "Treaty rules on fees and royalties.", href: "/australia-to-india/dtaa-pe-risk" },
   { title: "Repatriating Profits to Australia", desc: "Fees and royalties in practice.", href: "/australia-to-india/repatriating-profits" },

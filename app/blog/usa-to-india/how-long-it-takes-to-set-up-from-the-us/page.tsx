@@ -39,6 +39,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "Choosing an Indian State and City for a US Company: Talent, Cost, Rules and Incentives", desc: "How to choose the state and city for the registered office and the team.", href: "/usa-to-india/choosing-an-indian-state-and-city-for-us-companies" },
   { title: "What It Costs a US Company to Set Up a Subsidiary in India: One-Time Charges, Annual Running Costs, Capital and the Costs Teams Forget", desc: "A budgeting guide for US companies: what the one-time set-up costs, what the subsidiary costs every year to keep compliant, how to size the capital you invest, and a template and question list for comparing quotes. The AU Corporate set-up fee is stated; other lines are framed so you can build your own estimate.", href: "/usa-to-india/cost-of-setting-up-a-subsidiary-in-india-from-the-us" },
   { title: "Incorporation process", desc: "The online steps from name approval to the certificate.", href: "/usa-to-india/incorporation-process" },
   { title: "Documents and apostille", desc: "Preparing Delaware and other US documents for India.", href: "/usa-to-india/documents-and-apostille" },

@@ -39,6 +39,8 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "Contracts and Arbitration in India for Japanese Companies", desc: "Contracts for a Japanese-owned Indian subsidiary.", href: "/japan-to-india/contracts-and-arbitration" },
+  { title: "India-Japan CEPA: What It Means for Japanese Companies", desc: "How the India-Japan CEPA affects Japanese companies.", href: "/japan-to-india/india-japan-cepa" },
   { title: "Transfer Pricing in India: A Guide for Japanese Parents and Their Indian Subsidiaries", desc: "How transfer pricing works for an Indian subsidiary of a Japanese company: arm's length pricing, documentation, Form 48, methods, safe harbour and audits.", href: "/japan-to-india/transfer-pricing" },
   { title: "The India-Japan Tax Treaty and Permanent Establishment Risk for Japanese Companies", desc: "How the India-Japan tax treaty applies to payments to your Japanese parent: 10% Withholding Tax rates, residence certificate, Form 41 and permanent establishment risk.", href: "/japan-to-india/dtaa-pe-risk" },
   { title: "Audit and Internal Controls for an Indian Subsidiary of a Japanese Group", desc: "Statutory audit, tax audit, GST audit and internal controls over financial reporting for an Indian subsidiary of a Japanese group. What to expect and how to prepare.", href: "/japan-to-india/audit-icofr" },

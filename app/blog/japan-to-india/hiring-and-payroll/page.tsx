@@ -45,6 +45,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "GCC Setup in India for Japanese Companies (2026 Guide)", desc: "How Japanese companies set up a GCC in India.", href: "/japan-to-india/gcc-for-japanese-companies" },
   { title: "EOR or Subsidiary", desc: "Hiring before your entity exists.", href: "/japan-to-india/eor-vs-subsidiary" },
   { title: "ESOPs for Indian Employees", desc: "Equity awards from the Japanese parent.", href: "/japan-to-india/esop" },
   { title: "Sending a Japanese Executive to India", desc: "Payroll for chuzaiin.", href: "/japan-to-india/expat-visa" },

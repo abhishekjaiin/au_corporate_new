@@ -246,3 +246,49 @@
   background: var(--gold);
   color: #111827;
 }
+
+/* FAQ accordion (components/FaqAccordion.tsx). Short class names instead of
+   long utility lists: the country FAQ pages have up to 320 questions, and each
+   class string is repeated in the HTML and the RSC payload (Vercel ISR reads). */
+@layer components {
+  .faq-i {
+    @apply border-b border-gray-200 py-5 scroll-mt-24;
+  }
+  .faq-i.faq-c {
+    @apply py-3.5;
+  }
+  .faq-i > summary {
+    @apply flex w-full cursor-pointer list-none items-center justify-between gap-4 text-left;
+  }
+  .faq-i > summary::-webkit-details-marker {
+    display: none;
+  }
+  .faq-i > summary > b {
+    @apply font-semibold;
+    font-family: var(--font-heading);
+  }
+  .faq-i.faq-c > summary > b {
+    @apply text-sm;
+  }
+  .faq-i > summary > b > i {
+    @apply mr-1.5 font-semibold not-italic text-blue-800;
+  }
+  .faq-i > summary > s {
+    @apply shrink-0 text-2xl leading-none text-gold no-underline;
+  }
+  .faq-i.faq-c > summary > s {
+    @apply text-lg;
+  }
+  .faq-i > summary > s::before {
+    content: "+";
+  }
+  .faq-i[open] > summary > s::before {
+    content: "\2212";
+  }
+  .faq-i > p {
+    @apply mt-3 text-sm leading-relaxed text-gray-600;
+  }
+  .faq-i.faq-c > p {
+    @apply mt-2 text-xs;
+  }
+}

@@ -331,6 +331,15 @@ export default function AboutPage() {
             </Link>
             .
           </p>
+          <p className="mt-4 text-gray-600 leading-relaxed">
+            <strong>Hong Kong, Singapore and Mainland China:</strong> AU Corporate works with UniproAsia, our partner
+            for corporate services in those jurisdictions, so groups with operations across Asia get one coordinated
+            timetable.{" "}
+            <Link href="/partners/uniproasia" className="font-semibold text-blue-800 hover:underline">
+              About the UniproAsia partnership
+            </Link>
+            .
+          </p>
         </div>
       </section>
 

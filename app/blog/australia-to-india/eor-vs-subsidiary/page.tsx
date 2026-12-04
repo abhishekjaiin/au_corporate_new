@@ -47,6 +47,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "GCC Setup in India for Australian Companies (2026 Guide)", desc: "How Australian companies set up a GCC in India.", href: "/australia-to-india/gcc-for-australian-companies" },
   { title: "Subsidiary, Branch or Liaison Office", desc: "Choosing the entity.", href: "/australia-to-india/subsidiary-vs-branch-vs-liaison-office-vs-llp" },
   { title: "Hiring and Payroll from Australia", desc: "Payroll in your own entity.", href: "/australia-to-india/hiring-and-payroll" },
   { title: "Tax Treaty and PE Risk", desc: "The 183-day service PE.", href: "/australia-to-india/dtaa-pe-risk" },

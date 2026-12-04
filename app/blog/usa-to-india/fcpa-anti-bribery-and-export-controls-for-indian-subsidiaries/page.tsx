@@ -41,6 +41,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "Contracts and Arbitration in India for US Companies", desc: "Intercompany and customer contracts, governing law, arbitration clauses and enforcing awards in India.", href: "/usa-to-india/contracts-and-arbitration" },
   { title: "Audit and ICOFR", desc: "Statutory audit and internal financial controls.", href: "/usa-to-india/audit-icofr" },
   { title: "Common mistakes", desc: "Errors US companies make in India.", href: "/usa-to-india/common-mistakes" },
   { title: "US parent obligations", desc: "Form 5471 and the other US filings that follow an Indian subsidiary.", href: "/usa-to-india/us-parent-obligations" },

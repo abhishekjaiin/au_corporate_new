@@ -40,6 +40,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "FCPA, Indian Anti-Bribery Law and US Export Controls for an Indian Subsidiary", desc: "The compliance rules that follow US law into India.", href: "/usa-to-india/fcpa-anti-bribery-and-export-controls-for-indian-subsidiaries" },
   { title: "Transfer Pricing in India: A Guide for US Parents and Their Indian Subsidiaries", desc: "How transfer pricing works for an Indian subsidiary of a US company: arm's length pricing, documentation, Form 48, methods, safe harbour and audits.", href: "/usa-to-india/transfer-pricing" },
   { title: "The India-US Tax Treaty and Permanent Establishment Risk for US Companies", desc: "How the India-US tax treaty applies to payments to your US parent: Withholding Tax rates, Tax Residency Certificate, Form 41 and permanent establishment risk.", href: "/usa-to-india/dtaa-pe-risk" },
   { title: "Audit and Internal Controls for an Indian Subsidiary of a US Group", desc: "Statutory audit, tax audit, GST audit and internal controls over financial reporting for an Indian subsidiary of a US group. What to expect and how to prepare.", href: "/usa-to-india/audit-icofr" },

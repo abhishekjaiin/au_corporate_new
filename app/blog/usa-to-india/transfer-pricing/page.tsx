@@ -43,6 +43,8 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "Global VAT for US Companies Selling Abroad", desc: "VAT registration, B2B and B2C rules and compliance for US companies selling into Europe, the UK and beyond.", href: "/usa-to-india/global-vat" },
+  { title: "US SaaS and Digital Sales into India: GST on Online Services, Withholding and Treaty Issues", desc: "How a US software or digital business is taxed when it sells to India without a local entity.", href: "/usa-to-india/us-saas-and-digital-sales-into-india" },
   { title: "The India-US Tax Treaty and Permanent Establishment Risk for US Companies", desc: "How the India-US tax treaty applies to payments to your US parent: Withholding Tax rates, Tax Residency Certificate, Form 41 and permanent establishment risk.", href: "/usa-to-india/dtaa-pe-risk" },
   { title: "Tax Notices and Disputes in India: What US Companies Should Do", desc: "What to do on receiving an Indian income tax, GST or transfer pricing notice: first steps, appeal routes, DRP, ITAT, MAP and Advance Pricing Agreements.", href: "/usa-to-india/tax-notices-and-litigation" },
   { title: "Contracts and Arbitration in India: A Guide for US Companies", desc: "Intercompany and customer contracts for an Indian subsidiary, governing law, arbitration clauses, the New York Convention and enforcing awards in India.", href: "/usa-to-india/contracts-and-arbitration" },

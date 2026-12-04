@@ -1,4 +1,5 @@
 import Link from "@/components/SiteLink"
+import { FaqAccordion } from "@/components/FaqAccordion"
 import { OFFICES } from "@/lib/site"
 import Image from "next/image"
 import { Breadcrumb } from "@/components/Breadcrumb"
@@ -939,6 +940,8 @@ export default function NihonBashiPartnerPage() {
               <a href={NB_ANNOUNCE_EN} target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-800 hover:underline">English</a>
               {" "}&middot;{" "}
               <a href={NB_ANNOUNCE_JA} target="_blank" rel="noopener noreferrer" lang="ja" className="font-semibold text-blue-800 hover:underline">日本語</a>
+              . AU Corporate&apos;s notice in Japanese:{" "}
+              <Link href="/ja/japan-alliance" lang="ja" className="font-semibold text-blue-800 hover:underline">日本橋国際会計事務所との業務提携に関するお知らせ</Link>
             </p>
             <div className="flex flex-wrap gap-3">
               <InquiryButton />
@@ -1081,14 +1084,7 @@ export default function NihonBashiPartnerPage() {
       <section aria-labelledby="alliance-faq" className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-6">
           <SectionIntro eyebrow="FAQ" title="Frequently Asked Questions" id="alliance-faq" />
-          <div className="space-y-4">
-            {faqs.map((item) => (
-              <div key={item.q} className="rounded-xl border bg-white p-5 sm:p-6">
-                <h3 className="text-lg font-bold mb-2 text-[#081a42]">{item.q}</h3>
-                <p className="text-gray-600 leading-relaxed">{item.a}</p>
-              </div>
-            ))}
-          </div>
+          <FaqAccordion faqs={faqs} />
 
           <div className="mt-10 flex gap-3 p-5 rounded-xl border border-gray-200 bg-gray-50 text-sm text-gray-600">
             <ShieldCheck className="shrink-0 text-[#081a42] mt-0.5" size={18} aria-hidden="true" />

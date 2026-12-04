@@ -50,6 +50,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "Global VAT for Japanese Companies Selling Abroad", desc: "How VAT works for Japanese companies selling digital services and goods into Europe, the UK and beyond.", href: "/japan-to-india/global-vat" },
   { title: "Tax Notices and Disputes", desc: "Answering transfer pricing references.", href: "/japan-to-india/tax-notices-and-litigation" },
   { title: "Tax Treaty and PE Risk", desc: "How the treaty affects payments to Japan.", href: "/japan-to-india/dtaa-pe-risk" },
   { title: "Repatriating Profits to Japan", desc: "Royalties and fees under the treaty.", href: "/japan-to-india/repatriating-profits" },

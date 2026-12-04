@@ -47,6 +47,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "GCC Setup in India for Japanese Companies (2026 Guide)", desc: "How Japanese companies set up a GCC in India.", href: "/japan-to-india/gcc-for-japanese-companies" },
   { title: "Subsidiary, Branch or Liaison Office", desc: "Choosing the entity for a Japanese company.", href: "/japan-to-india/subsidiary-vs-branch-vs-liaison-office-vs-llp" },
   { title: "Hiring and Payroll from Japan", desc: "Running payroll in your own entity.", href: "/japan-to-india/hiring-and-payroll" },
   { title: "Tax Treaty and PE Risk", desc: "When the Japanese company becomes taxable in India.", href: "/japan-to-india/dtaa-pe-risk" },

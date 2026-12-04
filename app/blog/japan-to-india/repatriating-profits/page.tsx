@@ -45,6 +45,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "Restructuring or Exiting an Indian Subsidiary of a Japanese Group", desc: "How a Japanese parent can restructure, sell, merge or close its Indian subsidiary.", href: "/japan-to-india/restructuring-and-exit" },
   { title: "India-Japan DTAA Guide", desc: "The treaty articles behind the 10% rate.", href: "/japan-to-india/tax-and-social-security-treaties/india-japan-dtaa-guide" },
   { title: "Treaty Benefits Documents", desc: "Certificate of Residence and Form 41.", href: "/japan-to-india/tax-and-social-security-treaties/treaty-benefits-documents" },
   { title: "Transfer Pricing", desc: "Pricing fees and royalties.", href: "/japan-to-india/transfer-pricing" },

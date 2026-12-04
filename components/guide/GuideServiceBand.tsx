@@ -47,6 +47,57 @@ const STEPS = [
   { title: "Ongoing compliance", desc: "We run accounting, tax, payroll and filings every month, on one calendar." },
 ]
 
+
+// Planning pages linked from the country hubs ("Plan Your Setup") and, by
+// service, from the strip on posts. These are the in-depth pages most foreign
+// companies need before committing; linking them here gives every one of them
+// contextual links from all country pages.
+const PLAN: Record<string, { label: string; href: string }> = {
+  cost: { label: "Cost of setting up a subsidiary", href: "/cost-of-setting-up-a-subsidiary-in-india" },
+  time: { label: "How long setup takes", href: "/how-long-to-set-up-a-subsidiary-in-india" },
+  own: { label: "100% foreign ownership", href: "/can-a-foreign-company-own-100-percent-of-an-indian-company" },
+  director: { label: "Resident director services", href: "/resident-director-services-india" },
+  hiring: { label: "Cost of hiring employees", href: "/cost-of-hiring-employees-in-india" },
+  benefits: { label: "Employee benefits in India", href: "/employee-benefits-in-india-for-foreign-companies" },
+  labour: { label: "New labour codes", href: "/new-labour-codes-india-50-percent-wage-rule-gratuity" },
+  valuation: { label: "Share valuation (FEMA)", href: "/share-valuation-india-registered-valuer-fema" },
+  esop: { label: "ESOPs for foreign-owned companies", href: "/esop-india-foreign-owned-companies" },
+  funding: { label: "Funding instruments: CCDs, CCPS and notes", href: "/funding-instruments-india-ccd-ccps-convertible-notes" },
+  pn3: { label: "Press Note 3 approval", href: "/press-note-3-approval-india" },
+  manufacturing: { label: "Manufacturing company setup", href: "/manufacturing-company-setup-in-india" },
+  nri: { label: "Company registration for NRIs", href: "/company-registration-in-india-for-nri" },
+  europe: { label: "Europe to India", href: "/europe-to-india" },
+  uae: { label: "UAE to India", href: "/uae-to-india" },
+  uniproasia: { label: "Partner for Hong Kong, Singapore and China: UniproAsia", href: "/partners/uniproasia" },
+}
+const CITIES = [
+  { label: "Bengaluru", href: "/company-registration-in-bengaluru" },
+  { label: "Gurugram", href: "/company-registration-in-gurugram" },
+  { label: "Mumbai", href: "/company-registration-in-mumbai" },
+  { label: "Pune", href: "/company-registration-in-pune" },
+]
+const HUB_EXTRA: Record<string, string[]> = {
+  "/china-to-india": ["pn3", "uniproasia"],
+  "/hong-kong-to-india": ["pn3", "uniproasia"],
+  "/singapore-to-india": ["uniproasia"],
+  "/germany-to-india": ["europe", "manufacturing"],
+  "/spain-to-india": ["europe"],
+  "/japan-to-india": ["manufacturing"],
+  "/uae-to-india": ["nri"],
+  "/europe-to-india": ["manufacturing"],
+  "/usa-to-india": ["nri"],
+  "/uk-to-india": ["europe"],
+}
+const BY_SERVICE: Record<string, string[]> = {
+  subsidiary: ["cost", "time", "director"],
+  fema: ["valuation", "funding", "own"],
+  tax: ["esop", "valuation", "cost"],
+  payroll: ["hiring", "benefits", "labour"],
+  accounting: ["cost", "esop", "time"],
+  secretarial: ["director", "esop", "funding"],
+  gcc: ["hiring", "benefits", "labour"],
+}
+
 const tick = (
   <span className="mt-0.5 flex h-[18px] w-[18px] flex-shrink-0 items-center justify-center rounded-full bg-gold">
     <Check size={11} strokeWidth={3} className="text-[#081a42]" />
@@ -80,6 +131,23 @@ export function GuideServiceBand() {
                 </div>
               ))}
             </div>
+            <div className="mt-8 rounded-xl border border-gray-200 bg-gray-50 p-5">
+              <h3 className="font-bold text-gray-900 mb-3">Plan Your Setup</h3>
+              <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+                {["cost", "time", "own", "director", "hiring", "benefits", "labour", ...(HUB_EXTRA[path] || [])].map((k) => (
+                  <li key={k}><Link href={PLAN[k].href} className="font-semibold text-blue-800 hover:underline">{PLAN[k].label}</Link></li>
+                ))}
+              </ul>
+              <p className="mt-3 text-sm text-gray-700">
+                Where to set up:{" "}
+                {CITIES.map((c, i) => (
+                  <span key={c.href}>
+                    {i > 0 && " · "}
+                    <Link href={c.href} className="font-semibold text-blue-800 hover:underline">{c.label}</Link>
+                  </span>
+                ))}
+              </p>
+            </div>
           </div>
         </section>
         <section className="py-16 bg-secondary/30" aria-labelledby="how-we-work">
@@ -99,6 +167,11 @@ export function GuideServiceBand() {
               <a href="https://cal.com/abhishek-jaiin-ybbklq/30min" target="_blank" rel="noopener noreferrer" className="inline-block px-5 py-3 rounded-lg font-bold text-sm bg-gold text-[#081a42] hover:bg-gold-dark transition">Book a Free Consultation</a>
               <InquiryTrigger className="inline-block px-5 py-3 rounded-lg font-bold text-sm border-2 border-[#081a42] text-[#081a42] hover:bg-[#081a42]/5 transition">Get a Fixed Quote</InquiryTrigger>
             </div>
+            <p className="mt-5 text-sm text-gray-700">
+              See the results: <Link href="/case-studies" className="font-semibold text-blue-800 hover:underline">client case studies</Link>
+              {" "}&middot;{" "}
+              <Link href="/about" className="font-semibold text-blue-800 hover:underline">about AU Corporate</Link>
+            </p>
           </div>
         </section>
       </>
@@ -106,6 +179,10 @@ export function GuideServiceBand() {
   }
 
   const service = guideServiceFor(path)
+  const landBorder = /^\/(china|hong-kong)-to-india\//.test(path)
+  const relatedPlan = (BY_SERVICE[service.key] || BY_SERVICE.subsidiary)
+    .map((k) => (k === "own" && landBorder ? "pn3" : k))
+    .filter((k) => PLAN[k].href !== path)
   return (
     <section className="bg-[#fffbe6] border-b border-gold/60" aria-label="How AU Corporate helps">
       <div className="max-w-6xl mx-auto px-4 py-6 flex flex-col lg:flex-row lg:items-center gap-5">
@@ -119,6 +196,15 @@ export function GuideServiceBand() {
             <li className="flex gap-2">{tick}Fixed written quote</li>
             <li className="flex gap-2">{tick}Chartered Accountant-led since 2016</li>
           </ul>
+          <p className="mt-3 text-sm text-gray-700">
+            Planning:{" "}
+            {relatedPlan.map((k, i) => (
+              <span key={k}>
+                {i > 0 && " · "}
+                <Link href={PLAN[k].href} className="font-semibold text-blue-800 hover:underline">{PLAN[k].label}</Link>
+              </span>
+            ))}
+          </p>
         </div>
         <div className="flex flex-wrap gap-3 shrink-0">
           <Link href={service.path} className="inline-block px-5 py-3 rounded-lg font-bold text-sm bg-[#081a42] text-white hover:bg-[#0d2a5c] transition">View Service</Link>

@@ -36,6 +36,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "Documents for an Indian Subsidiary: ACRA Records, Notary and Apostille from Singapore", desc: "The document checklist for a Singapore parent forming an Indian subsidiary.", href: "/singapore-to-india/documents-acra-apostille" },
   { title: "Incorporating a Subsidiary in India from Singapore: Who Does What, in What Order", desc: "A split plan for a Singapore parent forming an Indian private limited company: what the Singapore team does, what the Indian team does, SPICe+, bank account, FC-GPR and the first 180 days.", href: "/singapore-to-india/incorporation-steps" },
   { title: "Using a Singapore Holding Company for Indian Investments: What the Treaty Gives, and What Substance Is Needed to Keep It", desc: "How a Singapore holdco is used to own Indian subsidiaries: treaty positions on dividends and gains, grandfathering, Article 24A limitation of benefits, principal purpose test, POEM, GAAR and indirect transfer risk.", href: "/singapore-to-india/singapore-holdco-for-india" },
   { title: "Setting Up a Global Capability Centre in India for a Singapore Group: Models, Pricing, Tax and Risk", desc: "How Singapore headquartered groups build captive centres in India: build-operate-transfer, captive subsidiary and hybrid models, cost-plus pricing, GST on exports, PE risk, MAS third-party rules and talent.", href: "/singapore-to-india/gcc-for-singapore-companies" },

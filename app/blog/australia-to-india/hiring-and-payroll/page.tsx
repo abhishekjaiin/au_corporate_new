@@ -47,6 +47,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "GCC Setup in India for Australian Companies (2026 Guide)", desc: "How Australian companies set up a GCC in India.", href: "/australia-to-india/gcc-for-australian-companies" },
   { title: "EOR or Subsidiary", desc: "Hiring before your entity.", href: "/australia-to-india/eor-vs-subsidiary" },
   { title: "ESOPs for Indian Employees", desc: "Australian plan awards.", href: "/australia-to-india/esop" },
   { title: "Sending Australian Staff to India", desc: "Payroll for secondees.", href: "/australia-to-india/expat-visa" },

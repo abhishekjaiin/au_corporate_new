@@ -39,6 +39,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "Relocating UK Staff to India: Visas, FRRO Registration, Housing and Day-Count Control", desc: "How to move a UK employee to India.", href: "/uk-to-india/relocate-uk-staff" },
   { title: "UK Employees Working in India: Treaty Relief, Indian Residence and the Double Contributions Convention", desc: "How the India-UK tax treaty (Articles 15 and 16), Indian tax residence, provident fund and the 2026 India-UK Double Contributions Convention apply to UK employees working in India.", href: "/uk-to-india/uk-employees-in-india-dcc" },
   { title: "Data Protection for a UK Group with an Indian Subsidiary: UK GDPR Transfers and India's DPDP Act", desc: "How a UK company moves personal data to and from an Indian subsidiary: UK GDPR transfer rules, India's Digital Personal Data Protection Act and Rules, timelines, and practical contract terms.", href: "/uk-to-india/data-protection-uk-gdpr-dpdp" },
   { title: "Choosing an Indian Structure as a UK Company: Subsidiary, Branch, Liaison Office, LLP or Employer of Record", desc: "How a UK company should choose between an Indian subsidiary, branch, liaison office, LLP or Employer of Record, and whether to hold it directly or through an intermediate company.", href: "/uk-to-india/structure-options" },

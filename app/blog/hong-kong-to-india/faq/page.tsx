@@ -1,4 +1,5 @@
 import Link from "@/components/SiteLink"
+import { FaqItem } from "@/components/FaqAccordion"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
 import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
@@ -405,15 +406,9 @@ export default function HongKongToIndiaFaqPage() {
             <h2 id={group.id} className="text-2xl font-bold text-gray-900 mt-12 mb-4">
               {group.label}
             </h2>
-            <div className="divide-y divide-gray-200">
+            <div>
               {group.items.map((item) => (
-                <div key={item.id} id={item.id} className="py-4">
-                  <h3 className="font-bold text-gray-900 mb-1.5">
-                    <span className="text-blue-800 font-semibold mr-1.5">{item.n}.</span>
-                    {item.q}
-                  </h3>
-                  <p className="text-gray-600 leading-relaxed">{item.a}</p>
-                </div>
+                <FaqItem key={item.id} id={item.id} n={item.n} q={item.q} a={item.a} />
               ))}
             </div>
             {group.readMore && (

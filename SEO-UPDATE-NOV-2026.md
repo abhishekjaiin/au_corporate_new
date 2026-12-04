@@ -167,6 +167,18 @@ Changes made at the request of Nihon-bashi International Accounting Firm (Shoji,
 - **Checks:** 0 hydration errors, every page complete without JavaScript, words 251 of 252, LSI 326 of 330,
   density 193 rows in band, maximum similarity 44%, 0 duplicate H1s, titles or descriptions.
 
+## Interlinking and FAQs (4 December 2026)
+
+- **Internal links:** every country hub has a "Plan Your Setup" row (cost, timeline, 100% ownership,
+  resident director, hiring cost, benefits, labour codes, city pages, and Press Note 3 / Europe / NRI /
+  UniproAsia where relevant) and links to case studies and About. Every country post's service strip
+  links 2–3 matching planning pages. Weak country posts get related cards from two sibling posts (48 cards).
+- **Results:** cost page 13 → 152 in-content links, resident director 11 → 125, labour codes 2 → 60,
+  funding instruments 2 → 76, city pages 2 → 13–14, case studies 3 → 15, About 2 → 14.
+- **FAQs:** every FAQ list (country hubs, posts, the 12 FAQ pages, the GCC and partner pages) now uses the
+  same collapsible style as the service pages. Answers stay in the HTML, and links to a specific question
+  open it. The markup uses short CSS classes, so pages are lighter than before (US FAQ 587 → 542 KB).
+
 ## To run locally
 
 ```bash

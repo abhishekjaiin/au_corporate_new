@@ -37,6 +37,8 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "Restructuring or Exiting an Indian Subsidiary of a Japanese Group", desc: "How a Japanese parent can restructure, sell, merge or close its Indian subsidiary.", href: "/japan-to-india/restructuring-and-exit" },
+  { title: "Contracts and Arbitration in India for Japanese Companies", desc: "Contracts for a Japanese-owned Indian subsidiary.", href: "/japan-to-india/contracts-and-arbitration" },
   { title: "Incorporation Process from Japan", desc: "The steps and documents in order.", href: "/japan-to-india/incorporation-process" },
   { title: "Resident Director Rules", desc: "Who can meet the 182-day test.", href: "/japan-to-india/resident-director" },
   { title: "Funding and FC-GPR", desc: "The 60-day and 30-day FEMA clocks.", href: "/japan-to-india/funding-fema-fc-gpr" },

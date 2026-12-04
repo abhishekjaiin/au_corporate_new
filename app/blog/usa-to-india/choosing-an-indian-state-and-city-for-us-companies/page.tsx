@@ -39,6 +39,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "US Manufacturers in India: PLI, Special Economic Zones, Customs Duty and Product Standards", desc: "What a US manufacturer should check before building or contracting a plant in India.", href: "/usa-to-india/us-manufacturers-pli-sez-and-incentives" },
   { title: "Setting Up a Global Capability Centre in India as a US Company: Captive, Build-Operate-Transfer and Hybrid Models, Cost-Plus Pricing, State Policies and Key Risks", desc: "How a US company builds a captive engineering, finance or operations centre in India: the three delivery models, entity and tax choices, cost-plus transfer pricing and safe harbour questions, permanent establishment, intellectual property, state incentives and a 12-month roadmap.", href: "/usa-to-india/gcc-for-us-companies" },
   { title: "Incorporation process", desc: "The online steps from name approval to the certificate.", href: "/usa-to-india/incorporation-process" },
   { title: "Subsidiary, branch, liaison office or LLP", desc: "Choosing the right Indian entity.", href: "/usa-to-india/subsidiary-vs-branch-vs-liaison-office-vs-llp" },

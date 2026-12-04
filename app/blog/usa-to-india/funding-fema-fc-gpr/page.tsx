@@ -44,6 +44,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "NRI and OCI Founders of US Companies: FEMA Status, Investment Routes and Tax Residency", desc: "How the status of the founder changes the plan.", href: "/usa-to-india/nri-and-oci-founders-of-us-companies-investing-in-india" },
   { title: "Share Valuation for Foreign Investment: Pricing Rules and Certificates", desc: "Why shares issued to a US parent need a valuation, who can certify it, the pricing floor under FEMA, and when you need a fresh valuation.", href: "/usa-to-india/share-valuation" },
   { title: "Repatriating Profits to the US: Dividends, Fees, Royalties, Loans and the Paperwork", desc: "How a US parent receives money from its Indian subsidiary: dividends, service fees, royalties, loans. Forms 145 and 146, Withholding Tax and DTAA relief.", href: "/usa-to-india/repatriating-profits" },
   { title: "Incorporation Process for a US-Owned Indian Subsidiary, Step by Step", desc: "The eight steps to incorporate a wholly owned subsidiary in India from the USA: forms, order of steps, typical 4 to 6 week timeline and first 90 days.", href: "/usa-to-india/incorporation-process" },

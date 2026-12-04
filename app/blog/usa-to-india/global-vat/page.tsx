@@ -42,6 +42,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "US SaaS and Digital Sales into India: GST on Online Services, Withholding and Treaty Issues", desc: "How a US software or digital business is taxed when it sells to India without a local entity.", href: "/usa-to-india/us-saas-and-digital-sales-into-india" },
   { title: "Incorporation Process for a US-Owned Indian Subsidiary, Step by Step", desc: "The eight steps to incorporate a wholly owned subsidiary in India from the USA: forms, order of steps, typical 4 to 6 week timeline and first 90 days.", href: "/usa-to-india/incorporation-process" },
   { title: "Compliance Calendar for an Indian Subsidiary: What Is Due and When", desc: "The recurring compliance of an Indian subsidiary: monthly, quarterly, annual and event-based filings under company, tax, GST, FEMA and labour law.", href: "/usa-to-india/compliance-calendar" },
   { title: "Ten Mistakes US Companies Make When Setting Up in India, and How to Avoid Them", desc: "The ten most common and costly mistakes US companies make when setting up an Indian subsidiary, and how to avoid each. Includes a pre-filing checklist.", href: "/usa-to-india/common-mistakes" },

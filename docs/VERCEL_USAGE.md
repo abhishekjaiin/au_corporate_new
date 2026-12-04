@@ -43,3 +43,10 @@ Check usage at https://vercel.com/abhishek-57ba/~/usage.
 Measured on the production build (4 Dec 2026): 311 pages, average HTML 184 KB,
 median 169 KB, average RSC payload 90 KB. All links use SiteLink (prefetch off),
 and `inlineCss` is off.
+6. **FAQ accordions use the short `.faq-i` classes** in `app/globals.css`
+   (components/FaqAccordion.tsx). Long utility-class strings on 300+ FAQ items
+   added about 280 KB to the US FAQ page; the short classes keep it at about 540 KB.
+   Keep FAQ markup short when adding questions.
+
+Measured 4 Dec 2026 after the FAQ change: average HTML 183 KB, median 170 KB,
+average RSC 88 KB; one full pass of all 311 pages is about 7,300 ISR reads.

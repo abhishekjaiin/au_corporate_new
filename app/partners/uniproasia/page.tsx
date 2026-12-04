@@ -1,4 +1,5 @@
 import Link from "@/components/SiteLink"
+import { FaqAccordion } from "@/components/FaqAccordion"
 import { OFFICES } from "@/lib/site"
 import Image from "next/image"
 import { Breadcrumb } from "@/components/Breadcrumb"
@@ -414,14 +415,7 @@ export default function UniproAsiaPartnerPage() {
           <h2 id="uniproasia-faq" className="text-3xl font-bold mb-12 text-center text-[#081a42]">
             Frequently Asked Questions
           </h2>
-          <div className="space-y-8">
-            {faqs.map((item) => (
-              <div key={item.q} className="border-b border-gray-200 pb-6">
-                <h3 className="text-lg font-bold mb-2 text-[#081a42]">{item.q}</h3>
-                <p className="text-gray-600 leading-relaxed">{item.a}</p>
-              </div>
-            ))}
-          </div>
+          <FaqAccordion faqs={faqs} />
         </div>
       </section>
 

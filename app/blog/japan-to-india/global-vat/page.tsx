@@ -39,6 +39,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "India-Japan CEPA: What It Means for Japanese Companies", desc: "How the India-Japan CEPA affects Japanese companies.", href: "/japan-to-india/india-japan-cepa" },
   { title: "Transfer Pricing", desc: "Pricing services between the subsidiary and Japan.", href: "/japan-to-india/transfer-pricing" },
   { title: "Tax Treaty and PE Risk", desc: "When sales into India create Indian tax.", href: "/japan-to-india/dtaa-pe-risk" },
   { title: "Repatriating Profits to Japan", desc: "Royalties and fees under the treaty.", href: "/japan-to-india/repatriating-profits" },

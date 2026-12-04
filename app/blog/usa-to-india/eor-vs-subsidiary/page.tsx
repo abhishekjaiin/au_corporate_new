@@ -41,6 +41,8 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "Who Owns the Work? IP Assignment, Copyright and Patent Filing Rules for Indian Teams of US Companies", desc: "A guide to making sure the US parent owns what the Indian team creates.", href: "/usa-to-india/ip-ownership-and-copyright-assignment-for-indian-teams" },
+  { title: "India's Labour Codes for US Employers: Wages, Notice, Termination and Working Hours", desc: "What a US company used to at-will employment needs to know about India's consolidated labour codes.", href: "/usa-to-india/indian-labour-codes-for-us-employers" },
   { title: "Hiring and Payroll in India for US Companies: Contracts, PF, ESI and Gratuity", desc: "How US companies hire in India: employment contracts, provident fund, ESI, gratuity, professional tax, payroll steps and India's labour codes.", href: "/usa-to-india/hiring-and-payroll" },
   { title: "Incorporation Process for a US-Owned Indian Subsidiary, Step by Step", desc: "The eight steps to incorporate a wholly owned subsidiary in India from the USA: forms, order of steps, typical 4 to 6 week timeline and first 90 days.", href: "/usa-to-india/incorporation-process" },
   { title: "Subsidiary vs. Branch vs. Liaison Office vs. LLP: Which Is Right for a US Company in India?", desc: "Compare the four ways a US company can enter India: wholly owned subsidiary, branch office, liaison office and LLP. Activities, approvals, tax and control.", href: "/usa-to-india/subsidiary-vs-branch-vs-liaison-office-vs-llp" },

@@ -40,6 +40,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "US Manufacturers in India: PLI, Special Economic Zones, Customs Duty and Product Standards", desc: "What a US manufacturer should check before building or contracting a plant in India.", href: "/usa-to-india/us-manufacturers-pli-sez-and-incentives" },
   { title: "How Long Does a US Company Take to Set Up in India? A Realistic Timeline from Decision to First Invoice, with Delaware Documents and US Time Zones", desc: "A schedule for a US parent: US documents and apostille, Indian incorporation, bank onboarding across a 9.5 to 12.5 hour time difference, remittance and the 60-day and 30-day deadlines, plus what to do when a customer deadline forces speed.", href: "/usa-to-india/how-long-it-takes-to-set-up-from-the-us" },
   { title: "Incorporation process", desc: "The online steps from name approval to the certificate.", href: "/usa-to-india/incorporation-process" },
   { title: "Funding and FC-GPR", desc: "How to bring in capital and report it to the Reserve Bank.", href: "/usa-to-india/funding-fema-fc-gpr" },

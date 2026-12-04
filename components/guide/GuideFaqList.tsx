@@ -1,8 +1,10 @@
+import { FaqAccordion } from "@/components/FaqAccordion"
+
 export type GuideFaqItem = { q: string; a: string }
 
 /**
- * Plain Q/A list (not an accordion) for the long-form guide format, matching
- * the uploaded source design. Renders the visible list and the matching
+ * Collapsible FAQ list in the same style as the service pages (native
+ * <details>, so every answer is still in the HTML). Renders the visible list and the matching
  * FAQPage JSON-LD together so they can't drift out of sync.
  */
 export function GuideFaqList({
@@ -31,14 +33,7 @@ export function GuideFaqList({
 
   return (
     <div>
-      <div className="divide-y divide-gray-200">
-        {faqs.map((item) => (
-          <div key={item.q} className="py-4">
-            <h3 className="font-bold text-gray-900 mb-1.5">{item.q}</h3>
-            <p className="text-gray-600 leading-relaxed">{item.a}</p>
-          </div>
-        ))}
-      </div>
+      <FaqAccordion faqs={faqs} />
       {seeAllHref && (
         <a
           href={seeAllHref}

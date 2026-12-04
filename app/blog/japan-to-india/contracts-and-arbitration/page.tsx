@@ -40,6 +40,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "Data Protection for Japanese Companies in India: APPI and DPDP", desc: "How Japan's APPI and India's DPDP Act apply when a Japanese company runs an Indian subsidiary.", href: "/japan-to-india/data-protection-appi-dpdp" },
   { title: "Transfer Pricing for Japanese Parents", desc: "Pricing and documenting the flows your intercompany agreement covers.", href: "/japan-to-india/transfer-pricing" },
   { title: "Tax Notices and Disputes", desc: "What to do when an Indian tax or transfer pricing notice arrives.", href: "/japan-to-india/tax-notices-and-litigation" },
   { title: "Hiring and Payroll from Japan", desc: "Employment contracts and Indian labour law for your team.", href: "/japan-to-india/hiring-and-payroll" },

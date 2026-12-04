@@ -38,6 +38,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "Contracts and Arbitration in India for Australian Companies", desc: "Contracts between an Australian parent and its Indian subsidiary.", href: "/australia-to-india/contracts-and-arbitration" },
   { title: "Incorporation Process from Australia", desc: "The setup steps in order.", href: "/australia-to-india/incorporation-process" },
   { title: "Compliance Calendar", desc: "Indian dates against a 30 June group year.", href: "/australia-to-india/compliance-calendar" },
   { title: "Sending Australian Staff to India", desc: "Certificate of coverage and visas.", href: "/australia-to-india/expat-visa" },

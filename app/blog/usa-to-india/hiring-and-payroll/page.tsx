@@ -43,6 +43,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "India's Labour Codes for US Employers: Wages, Notice, Termination and Working Hours", desc: "What a US company used to at-will employment needs to know about India's consolidated labour codes.", href: "/usa-to-india/indian-labour-codes-for-us-employers" },
   { title: "Employer of Record vs. Subsidiary in India: When to Use Each", desc: "Compare an Employer of Record with your own Indian subsidiary: speed, control, compliance, tax presence and when to convert. A guide for US companies.", href: "/usa-to-india/eor-vs-subsidiary" },
   { title: "Sending a US Executive to India: Visa, Housing, Banking and Tax", desc: "How to relocate a US executive to India: employment visa, FRRO registration, housing, banking, tax residency and permanent establishment risk for the parent.", href: "/usa-to-india/expat-visa" },
   { title: "Compliance Calendar for an Indian Subsidiary: What Is Due and When", desc: "The recurring compliance of an Indian subsidiary: monthly, quarterly, annual and event-based filings under company, tax, GST, FEMA and labour law.", href: "/usa-to-india/compliance-calendar" },

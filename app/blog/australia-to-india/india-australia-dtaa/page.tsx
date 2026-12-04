@@ -62,6 +62,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "India-Australia ECTA: What It Means for Australian Companies", desc: "How the India-Australia ECTA affects Australian companies.", href: "/australia-to-india/india-australia-ecta" },
   { title: "The India-Australia Tax Treaty (DTAA) and Permanent Establishment Risk for Australian Companies", desc: "How the India-Australia tax treaty (DTAA) applies to payments to your Australian parent: Withholding Tax rates, Tax Residency Certificate, Form 41 and permanent establishment risk.", href: "/australia-to-india/dtaa-pe-risk" },
   { title: "Repatriating Profits to Australia: Dividends, Fees, Royalties, Loans and the Paperwork", desc: "How an Australian parent receives money from its Indian subsidiary: dividends, service fees, royalties, loans. Forms 145 and 146, Withholding Tax and DTAA relief.", href: "/australia-to-india/repatriating-profits" },
   { title: "Treaty and Social Security for Australian Employees in India: Article 15 and the Social Security Agreement", desc: "How the India-Australia DTAA (Article 15) and the India-Australia Social Security Agreement apply to Australian employees working in India: the 183-day rule, Indian tax residency, certificates of coverage, provident fund and superannuation.", href: "/australia-to-india/foreign-employee-treaty-ssa" },

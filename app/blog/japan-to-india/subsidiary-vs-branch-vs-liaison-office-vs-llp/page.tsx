@@ -48,6 +48,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "Documents and Apostille for a Japanese Parent Company", desc: "Which documents a Japanese parent must prepare to incorporate an Indian subsidiary, and how notarization, translation and apostille work…", href: "/japan-to-india/documents-and-apostille" },
   { title: "Incorporation Process from Japan", desc: "Setting up the subsidiary step by step.", href: "/japan-to-india/incorporation-process" },
   { title: "EOR or Subsidiary", desc: "Hiring before the entity exists.", href: "/japan-to-india/eor-vs-subsidiary" },
   { title: "Repatriating Profits to Japan", desc: "Dividends, fees and the foreign dividend exemption.", href: "/japan-to-india/repatriating-profits" },

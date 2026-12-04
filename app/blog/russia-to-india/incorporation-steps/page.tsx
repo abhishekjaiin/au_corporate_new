@@ -47,6 +47,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "Structure Options in India for a Russian Company: Subsidiary, LLP, Branch, Liaison, Project Office or JV", desc: "Compare Indian structures for a Russian company.", href: "/russia-to-india/structure-options" },
   { title: "India FDI Rules for Russian Companies", desc: "Why the Automatic Route applies.", href: "/russia-to-india/india-fdi-rules-for-russian-companies" },
   { title: "Documents, Apostille and Translation", desc: "Russian documents in detail.", href: "/russia-to-india/documents-apostille-and-translation" },
   { title: "Sanctions and Payments", desc: "Banking checks.", href: "/russia-to-india/sanctions-and-payments-for-russian-companies" },

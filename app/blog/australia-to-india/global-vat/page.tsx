@@ -40,6 +40,7 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "India-Australia ECTA: What It Means for Australian Companies", desc: "How the India-Australia ECTA affects Australian companies.", href: "/australia-to-india/india-australia-ecta" },
   { title: "Incorporation Process for an Australian-Owned Indian Subsidiary, Step by Step", desc: "The eight steps to incorporate a wholly owned subsidiary in India from Australia: forms, order of steps, typical 4 to 6 week timeline and first 90 days.", href: "/australia-to-india/incorporation-process" },
   { title: "Compliance Calendar for an Indian Subsidiary: What Is Due and When", desc: "The recurring compliance of an Indian subsidiary: monthly, quarterly, annual and event-based filings under company, tax, GST, FEMA and labour law.", href: "/australia-to-india/compliance-calendar" },
   { title: "Thirteen Mistakes Australian Companies Make When Setting Up in India, and How to Avoid Them", desc: "The 13 most common and costly mistakes Australian companies make when setting up an Indian subsidiary, and how to avoid each. Includes a pre-filing checklist.", href: "/australia-to-india/common-mistakes" },

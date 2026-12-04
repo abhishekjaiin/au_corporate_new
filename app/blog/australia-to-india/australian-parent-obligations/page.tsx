@@ -37,6 +37,8 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "Audit and Internal Controls (ICOFR) for Indian Subsidiaries of Australian Companies", desc: "Statutory audit, tax audit, GST audit and internal controls over financial reporting for an Indian subsidiary of an Australian group.", href: "/australia-to-india/audit-icofr" },
+  { title: "Contracts and Arbitration in India for Australian Companies", desc: "Contracts between an Australian parent and its Indian subsidiary.", href: "/australia-to-india/contracts-and-arbitration" },
   { title: "The India-Australia Tax Treaty (DTAA) and Permanent Establishment Risk for Australian Companies", desc: "How the India-Australia tax treaty (DTAA) applies to payments to your Australian parent: Withholding Tax rates, Tax Residency Certificate, Form 41 and permanent establishment risk.", href: "/australia-to-india/dtaa-pe-risk" },
   { title: "The India-Australia DTAA: Article-by-Article Guide for Australian Companies", desc: "The India-Australia double taxation avoidance agreement (DTAA) explained article by article, with India as the source state and Australia as the residence state: tax rates table, permanent establishment, business profits, dividends, interest, royalties, capital gains, employees, relief, MAP and how to claim treaty benefits.", href: "/australia-to-india/india-australia-dtaa" },
   { title: "Transfer Pricing in India: A Guide for Australian Parents and Their Indian Subsidiaries", desc: "How transfer pricing works for an Indian subsidiary of an Australian company: arm's length pricing, documentation, Form 48, methods, safe harbour and audits.", href: "/australia-to-india/transfer-pricing" },

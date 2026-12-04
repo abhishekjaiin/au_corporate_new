@@ -42,6 +42,9 @@ const faqs = [
 ]
 
 const relatedCards = [
+  { title: "Cost of Setting Up a Subsidiary in India from the US: Budget Framework and Fee Questions", desc: "A budgeting guide for US companies.", href: "/usa-to-india/cost-of-setting-up-a-subsidiary-in-india-from-the-us" },
+  { title: "Choosing an Indian State and City for a US Company: Talent, Cost, Rules and Incentives", desc: "How to choose the state and city for the registered office and the team.", href: "/usa-to-india/choosing-an-indian-state-and-city-for-us-companies" },
+  { title: "NRI and OCI Founders of US Companies: FEMA Status, Investment Routes and Tax Residency", desc: "How the status of the founder changes the plan.", href: "/usa-to-india/nri-and-oci-founders-of-us-companies-investing-in-india" },
   { title: "Documents Required from the US Parent, and How to Get Them Apostilled", desc: "Which documents a US parent must prepare to incorporate an Indian subsidiary, and how notarization and apostille work for US state and federal documents.", href: "/usa-to-india/documents-and-apostille" },
   { title: "Resident Director Rules for an Indian Subsidiary: Who Can Be One and How to Plan", desc: "Every Indian company needs a Resident Director who has stayed in India 182 days in the financial year. Who qualifies, options for US parents, and duties.", href: "/usa-to-india/resident-director" },
   { title: "Funding the Indian Subsidiary: FEMA Rules, Share Allotment and Form FC-GPR", desc: "How a US parent invests in an Indian subsidiary: equity, CCPS, ECB, the 60-day allotment rule, pricing, and RBI reporting through Form FC-GPR on FIRMS.", href: "/usa-to-india/funding-fema-fc-gpr" },
