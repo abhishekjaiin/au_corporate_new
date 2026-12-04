@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FDI Funding and FEMA Compliance for Chinese Companies",
+    absolute: "Funding an Indian Subsidiary from China",
   },
   description:
-    "FDI funding and FEMA compliance for Chinese companies. It covers share-capital reporting, parent loans and the clock that starts on allotment. We map the steps.",
-  keywords: ["FDI funding and FEMA compliance for Chinese companies", "FC-GPR filing", "ECB from parent", "FIRMS portal", "pricing guidelines", "share capital", "RBI"],
+    "How a Chinese parent funds an Indian subsidiary: equity pricing and valuation, compulsorily convertible instruments, external commercial borrowing.",
   alternates: guideAlternates("china", "funding-fema-fc-gpr"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=FDI%20Funding%20and%20FEMA%20Compliance%20for%20Chinese%20Companies", width: 1200, height: 630, alt: "FDI Funding and FEMA Compliance for Chinese Companies" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Funding%20an%20Indian%20Subsidiary%20from%20China", width: 1200, height: 630, alt: "Funding an Indian Subsidiary from China" }],
     siteName: "AU Corporate",
-    title: "FDI Funding and FEMA Compliance for Chinese Companies",
+    title: "Funding an Indian Subsidiary from China",
     description:
-      "FDI funding and FEMA compliance for Chinese companies. It covers share-capital reporting, parent loans and the clock that starts on allotment. We map the steps.",
+      "How a Chinese parent funds an Indian subsidiary: equity pricing and valuation, compulsorily convertible instruments, external commercial borrowing.",
     url: "https://www.theaucorp.com/china-to-india/funding-and-fema",
     locale: "en_CN",
   },
-  twitter: {
-    title: "FDI Funding and FEMA Compliance for Chinese Companies",
+  twitter: { card: "summary_large_image",
+    title: "Funding an Indian Subsidiary from China",
     description:
-      "FDI funding and FEMA compliance for Chinese companies. It covers share-capital reporting, parent loans and the clock that starts on allotment. We map the steps.",
+      "How a Chinese parent funds an Indian subsidiary: equity pricing and valuation, compulsorily convertible instruments, external commercial borrowing.",
   },
 }
 

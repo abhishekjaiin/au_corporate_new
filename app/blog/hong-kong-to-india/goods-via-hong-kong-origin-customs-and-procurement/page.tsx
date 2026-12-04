@@ -48,7 +48,7 @@ export default function GoodsViaHongKongOriginCustomsAndProcurementPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Shipping Goods Through Hong Kong to India: Country of Origin, Customs Valuation, Anti-Dumping and Government Procurement Rules"
-        description="Rules of origin for goods via Hong Kong to India. It covers the structure, the papers your parent signs and the filings that follow this year. We map the steps."
+        description="What Hong Kong traders must know when goods go to India: origin versus port of shipment, no India-Hong Kong trade agreement, customs value on related-party sales, anti-dumping duty on Chinese-origin goods, BIS standards and public procurement limits."
         datePublished="2026-10-26"
         dateModified="2026-10-26"
         isPartOfUrl={PARENT_URL}
@@ -58,7 +58,7 @@ export default function GoodsViaHongKongOriginCustomsAndProcurementPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Hong Kong", href: "/hong-kong-to-india" },
+          { label: "India Entry Services for Hong Kong Companies", href: "/hong-kong-to-india" },
           { label: "Goods via Hong Kong: Rules of Origin, Customs Value and Procurement Restrictions for India" },
         ]}
       />
@@ -84,7 +84,7 @@ export default function GoodsViaHongKongOriginCustomsAndProcurementPage() {
 
         <p className="mb-8">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Hong Kong
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
@@ -170,6 +170,8 @@ export default function GoodsViaHongKongOriginCustomsAndProcurementPage() {
           port and take customs advice before using Hong Kong as a transit or trading point.
         </p>
 
+        <p className="text-gray-600 leading-relaxed mb-10">Indian customs enforce origin claims under CAROTAR, the Customs (Administration of Rules of Origin under Trade Agreements) Rules 2020. Goods shipped through Hong Kong do not acquire Hong Kong origin by transit alone, and the importer must be able to prove origin on request.</p>
+
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Check the rules at the primary sources:{" "}
@@ -212,7 +214,7 @@ export default function GoodsViaHongKongOriginCustomsAndProcurementPage() {
 
         <p className="mt-6">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
@@ -220,27 +222,6 @@ export default function GoodsViaHongKongOriginCustomsAndProcurementPage() {
           Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Hong Kong team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for rules of origin for goods via Hong Kong to India, start with the decision a Hong Kong company has to make. The form name is the second conversation, not the first. If the parent team asks about India customs Hong Kong, answer it from this same file. It is not a separate project. Put CAROTAR on the checklist before the first filing, not after someone asks where it went.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Hong Kong is often the regional signer. The Indian entity still files in its own name, and the Companies Registry extract still needs an apostille. Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep. Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true. Start the home-country notarisation while the Indian name is in process. That pack is usually the long pole.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Waiting until India asks for it is how timelines slip.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

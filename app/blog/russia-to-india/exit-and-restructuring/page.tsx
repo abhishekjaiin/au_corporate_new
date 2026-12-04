@@ -22,6 +22,11 @@ const toc = [
   { id: "buyers", label: "What buyers will check" },
   { id: "tax", label: "Tax on the exit" },
   { id: "close", label: "Closing instead of selling" },
+  { id: "share-transfer", label: "Selling the shares: the share transfer steps" },
+  { id: "strike-off", label: "Strike-off under Section 248 and voluntary liquidation" },
+  { id: "exit-checklist", label: "Exit checklist for a Russian parent" },
+  { id: "exit-timeline", label: "How long each exit takes" },
+  { id: "ru-exit-proceeds", label: "Getting the exit proceeds home" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -35,6 +40,8 @@ const faqs = [
   { q: "Can the subsidiary be merged into another Indian company?", a: "Yes, through a tribunal scheme or the fast-track route." },
   { q: "How is a dormant company closed?", a: "By strike-off under Section 248." },
   { q: "How does the surplus reach Russia on closure?", a: "Through an accepted bank route with Forms 145 and 146." },
+  { q: "What is a strike-off under Section 248?", a: "Removal of a dormant company from the register, on application in Form STK-2, once its liabilities are cleared." },
+  { q: "Who files FC-TRS on a share transfer?", a: "The Indian resident party, within 60 days of receiving or paying the price." },
 ]
 
 const relatedCards = [
@@ -50,9 +57,9 @@ export default function ExitAndRestructuringPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Exiting an Indian Subsidiary from Russia: Share Sale, Buy-Back, Merger, Voluntary Liquidation and Tax on the Exit"
-        description="How to close a subsidiary in India. It covers the structure, the papers your parent signs and the filings that follow before money moves. Start with the papers."
+        description="How a Russian parent exits or restructures an Indian business: sale of shares, buyer sanctions checks, FEMA pricing, FC-TRS, capital gains tax, buy-back, merger, voluntary liquidation, strike-off, the treaty position and bringing proceeds home."
         datePublished="2026-10-26"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -60,7 +67,7 @@ export default function ExitAndRestructuringPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Russia", href: "/russia-to-india" },
+          { label: "India Entry Services for Russian Companies", href: "/russia-to-india" },
           { label: "Exit and Restructuring in India for a Russian Parent: Share Sale, Buy-Back, Liquidation and Strike-Off" },
         ]}
       />
@@ -68,7 +75,7 @@ export default function ExitAndRestructuringPage() {
       <GuideHero
         eyebrow="Exit: sale and closure"
         title="Exiting an Indian Subsidiary from Russia: Share Sale, Buy-Back, Merger, Voluntary Liquidation and Tax on the Exit"
-        updated="2 November 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -80,7 +87,7 @@ export default function ExitAndRestructuringPage() {
 
         <p className="mb-8">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Russia
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
@@ -169,6 +176,60 @@ export default function ExitAndRestructuringPage() {
           <li>Remit the surplus through an accepted route with Forms 145 and 146.</li>
           <li>Report to the RBI and close accounts.</li>
         </ol>
+        <h2 id="share-transfer" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Selling the shares: the share transfer steps</h2>
+        <ol className="list-decimal pl-6 space-y-2 text-gray-700 mb-4">
+          <li><strong>Valuation.</strong> A fair value certificate dated close to the transfer; under FEMA, a sale by the Russian parent to an Indian resident cannot be above fair value.</li>
+          <li><strong>Agreement and deed.</strong> A share purchase agreement and the share transfer deed, stamped under Indian stamp law, or a demat transfer where the shares are in demat form.</li>
+          <li><strong>Board approval and register.</strong> The company approves the share transfer and updates its register of members.</li>
+          <li><strong>Tax.</strong> The buyer withholds Indian tax on the gain before paying the Russian seller, using the seller&apos;s PAN and the treaty documents.</li>
+          <li><strong>Reporting.</strong> Form FC-TRS is filed by the Indian resident party within 60 days of receiving or paying the price.</li>
+        </ol>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A sale to another non-resident is not reported in FC-TRS, but Indian capital gains tax still applies.
+        </p>
+
+        <h2 id="strike-off" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Strike-off under Section 248 and voluntary liquidation</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A dormant company can be removed from the register under Section 248 of the Companies Act. It qualifies if it has not carried on business for the two preceding financial years, or if the subscribers never paid for their shares. The company files Form STK-2 with an indemnity bond, director affidavits and a statement of accounts certified by a Chartered Accountant, after clearing its liabilities and closing its bank account.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A company that has traded, holds assets or has open tax years usually needs a voluntary liquidation instead. The directors make a declaration of solvency, the shareholders appoint a liquidator, the liquidator sells assets, pays creditors and distributes the surplus, and the tribunal finally dissolves the company. Expect a year or more. For a Russian shareholder, the final distribution needs the same accepted payment route as any dividend.
+        </p>
+
+        <h2 id="exit-checklist" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Exit checklist for a Russian parent</h2>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>Agree the payment route and currency in the term sheet.</li>
+          <li>Obtain a fresh valuation and confirm the FEMA price limit.</li>
+          <li>Collect the treaty documents so the buyer withholds tax correctly.</li>
+          <li>Close or transfer employees under Indian labour law, including gratuity.</li>
+          <li>Obtain tax and GST clearances before the final remittance.</li>
+          <li>Report the transaction under Russian currency control rules.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          See <Link href="/russia-to-india/repatriating-profits" className="text-blue-800 font-semibold hover:underline">repatriating profits</Link> for the payment paperwork that also applies to sale proceeds.
+        </p>
+        <h2 id="exit-timeline" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How long each exit takes</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Exit route</th><th scope="col" className="border border-gray-300 p-3 text-left">Typical time</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share sale to an Indian buyer</th><td className="border border-gray-300 p-3">Two to four months from signing, mainly for valuation, tax and payment</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Strike-off of a dormant company</th><td className="border border-gray-300 p-3">Several months after filing, once the Registrar publishes notice</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Voluntary liquidation</th><td className="border border-gray-300 p-3">A year or more</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Merger into an Indian group company</th><td className="border border-gray-300 p-3">Six to twelve months through the tribunal</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          For a Russian seller, add time for the payment route at every stage of the exit, because each transfer of money is reviewed by both banks.
+        </p>
+
+
+
+        <h2 id="ru-exit-proceeds" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Getting the exit proceeds home</h2>
+        <p className="text-gray-700 mb-4">For a Russian parent, the practical difficulty in an exit is often not the Indian process but moving the proceeds to Russia. Before signing a share sale or starting a liquidation, confirm with the Indian bank how the proceeds will be remitted, in which currency and through which correspondent arrangements. Check the FEMA pricing rules for the transfer, because a sale by a non-resident to a resident must not be at a price above fair value, and obtain the valuation certificate before the price is agreed.</p>
+        <p className="text-gray-700 mb-4">Plan the tax as well: capital gains tax is withheld by an Indian buyer, and the Russian parent may be able to claim treaty relief only with a current tax residency certificate and Form 41 on file. Build these steps into the exit timetable so that the proceeds are not stuck in India after the shares have changed hands.</p>
+        <p className="text-gray-700 mb-4">Agreeing these points with the bank and the buyer before signing usually saves months in the exit timetable.</p>
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -208,41 +269,14 @@ export default function ExitAndRestructuringPage() {
 
         <p className="mt-6">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Russian team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for how to close a subsidiary in India, start with the decision a Russian company has to make. The form name is the second conversation, not the first. If the parent team asks about strike off company India, answer it from this same file. It is not a separate project. Keep sale of Indian subsidiary in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put Section 248 on the checklist before the first filing, not after someone asks where it went. share transfer sits on the critical path more often than people expect. Leave a line for it in the working paper. The apostille and the English translation are the document work. The longer conversation is the bank, and whether the payment route is one the bank will actually process. Decide the structure before you collect passports.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route. Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true. Start the home-country notarisation while the Indian name is in process. That pack is usually the long pole. Waiting until India asks for it is how timelines slip. Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment. The certificate of incorporation does not pay anyone. Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment. Write the owner's name next to every filing. If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Keep the signed PDF, not a photo of the signed PDF. Banks and the Registrar both send those back, and the week you lose is never the week you had spare. Do not translate the Indian sequence into the sequence you use at home. The words look familiar. The order is not, and the home order will get a form rejected.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

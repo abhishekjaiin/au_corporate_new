@@ -21,6 +21,7 @@ const toc = [
   { id: "flows", label: "Typical data flows in a Hong Kong-India group" },
   { id: "steps", label: "Practical steps" },
   { id: "sector", label: "Sector rules" },
+  { id: "dpdp-rules", label: "The DPDP Rules 2025 timeline" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -47,9 +48,9 @@ export default function DataProtectionPdpoDpdpPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Data Protection for Hong Kong Groups in India: PDPO Principles, the DPDP Act and Rules, Cross-Border Transfers and Penalties"
-        description="DPDP Act compliance for Hong Kong companies. It covers the structure, the papers your parent signs and the filings that follow this year. Start with the papers."
+        description="How Hong Kong's Personal Data (Privacy) Ordinance and India's Digital Personal Data Protection Act apply to a group with staff and customers in both: consent, notice, cross-border transfer, processors, breach notification and penalties of up to INR 250 crore."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -57,7 +58,7 @@ export default function DataProtectionPdpoDpdpPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Hong Kong", href: "/hong-kong-to-india" },
+          { label: "India Entry Services for Hong Kong Companies", href: "/hong-kong-to-india" },
           { label: "Data Protection: Hong Kong PDPO and India DPDP Act for Cross-Border Groups" },
         ]}
       />
@@ -65,7 +66,7 @@ export default function DataProtectionPdpoDpdpPage() {
       <GuideHero
         eyebrow="Compliance: data protection"
         title="Data Protection for Hong Kong Groups in India: PDPO Principles, the DPDP Act and Rules, Cross-Border Transfers and Penalties"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -84,7 +85,7 @@ export default function DataProtectionPdpoDpdpPage() {
 
         <p className="mb-8">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Hong Kong
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
@@ -165,6 +166,19 @@ export default function DataProtectionPdpoDpdpPage() {
           localisation requirements in some regulated sectors. Check your sector regulator&apos;s directions
           before moving data abroad.
         </p>
+        <h2 id="dpdp-rules" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The DPDP Rules 2025 timeline</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          India&apos;s Digital Personal Data Protection Act, 2023 (the DPDP Act) is coming into force in stages under the DPDP Rules 2025, notified on 13 November 2025. The Data Protection Board provisions came first; the main duties of a Data Fiduciary, including notice, consent, security safeguards and breach reporting, start on 13 May 2027.
+        </p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>Map personal data held by the Indian company and every flow abroad before May 2027.</li>
+          <li>Prepare DPDP notices and consent records for Indian customers and staff.</li>
+          <li>Set up DPDP security safeguards and a breach response plan.</li>
+          <li>Watch for any government notification restricting transfers to particular countries; the DPDP Act otherwise allows transfers abroad, including to the Hong Kong group.</li>
+        </ul>
+
+
+        <p className="text-gray-600 leading-relaxed mb-10">Hong Kong&apos;s PDPO, the EU GDPR and India&apos;s DPDP Act share notice and purpose-limitation principles, but India&apos;s law relies more on consent and creates a Data Protection Board with power to impose large penalties.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -208,38 +222,14 @@ export default function DataProtectionPdpoDpdpPage() {
 
         <p className="mt-6">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Hong Kong team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for DPDP Act compliance for Hong Kong companies, start with the decision a Hong Kong company has to make. The form name is the second conversation, not the first. If the parent team asks about data protection India, answer it from this same file. It is not a separate project. Keep cross-border data transfer in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put Data Fiduciary on the checklist before the first filing, not after someone asks where it went. DPDP Rules 2025 sits on the critical path more often than people expect. Leave a line for it in the working paper. Hong Kong is often the regional signer. The Indian entity still files in its own name, and the Companies Registry extract still needs an apostille. Start the home-country notarisation while the Indian name is in process.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            That pack is usually the long pole. Waiting until India asks for it is how timelines slip. Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back. Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment. The certificate of incorporation does not pay anyone.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment. Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep. Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

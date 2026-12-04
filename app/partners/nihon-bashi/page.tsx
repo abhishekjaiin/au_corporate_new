@@ -31,6 +31,9 @@ import {
 
 const PAGE_URL = "https://www.theaucorp.com/partners/nihon-bashi"
 const NB_SITE = "https://www.n-cpa.com/en/"
+const NB_ANNOUNCE_EN = "https://www.n-cpa.com/en/au-corporate-alliance-en/"
+const NB_ANNOUNCE_JA = "https://www.n-cpa.com/au-corporate-alliance/"
+const NB_CONTACT = "https://www.n-cpa.com/en/contact-us/"
 
 // Facts about Nihon-bashi International Accounting Firm on this page are
 // taken from its official English website (https://www.n-cpa.com/en/) and
@@ -51,7 +54,7 @@ const firms = [
     legalName: "AU Corporate Private Limited",
     logo: { src: "/logo.png", alt: "AU Corporate logo" },
     facts: [
-      { label: "Headquarters", value: "New Delhi, India" },
+      { label: "Offices", value: "New Delhi (head office) and Gurugram, India" },
       { label: "Established", value: "2016" },
       { label: "Led by", value: "Chartered Accountant Abhishek Jaiin" },
       { label: "Role in the alliance", value: "Professional services in India" },
@@ -189,7 +192,7 @@ const nbServices = [
   },
   {
     title: "Audit services",
-    desc: "Statutory audits and IFRS or US GAAP audits, including audits of Japanese subsidiaries of overseas groups (Indian-owned companies among them), as listed by the firm and its related audit firm.",
+    desc: "Statutory, IFRS and US GAAP audits, including audits of Japanese subsidiaries of overseas groups (Indian-owned companies among them), are provided by J-Bridge International Audit Firm, a related firm of Nihon-bashi International Accounting Firm.",
   },
   {
     title: "Financial advisory",
@@ -239,7 +242,7 @@ const responsibilities = [
   { area: "Setting up the local entity", india: "Indian company, branch, liaison or project office", japan: "Incorporation and establishment of the business in Japan" },
   { area: "Accounting and reporting", india: "Indian books, Ind AS / Indian GAAP reporting and group reporting packs", japan: "Japanese bookkeeping, reporting support and GAAP conversion" },
   { area: "Tax", india: "Indian corporate tax, GST, TDS and transfer pricing", japan: "Japanese tax filing and advisory" },
-  { area: "Audit", india: "Audit coordination and support for the Indian statutory audit", japan: "Audit services in Japan, as listed by the firm" },
+  { area: "Audit", india: "Audit coordination and support for the Indian statutory audit", japan: "Statutory, IFRS and US GAAP audits by J-Bridge International Audit Firm, a related firm of Nihon-bashi" },
   { area: "Regulatory filings", india: "FEMA/RBI reporting and Companies Act / ROC compliance", japan: "Accounting and regulatory support for the Japanese entity" },
   { area: "Client contract and fees", india: "Contracted and billed by AU Corporate", japan: "Contracted and billed by Nihon-bashi" },
 ]
@@ -287,7 +290,7 @@ const faqs = [
   },
   {
     q: "Can Indian companies receive assistance when expanding into Japan?",
-    a: "Yes. Through the business alliance, AU Corporate can introduce Indian companies to Nihon-bashi International Accounting Firm in Tokyo, Japan for company incorporation and business establishment in Japan, accounting and bookkeeping, Japanese tax filing and advisory, audit and financial advisory, and ongoing accounting support. AU Corporate coordinates the introduction, and the Japan engagement itself is contracted with Nihon-bashi.",
+    a: "Yes. Through the business alliance, AU Corporate can introduce Indian companies to Nihon-bashi International Accounting Firm in Tokyo, Japan for company incorporation and business establishment in Japan, accounting and bookkeeping, Japanese tax filing and advisory, financial advisory and ongoing accounting support. Statutory, IFRS and US GAAP audits are provided by J-Bridge International Audit Firm, a related firm of Nihon-bashi. AU Corporate can coordinate the introduction, or you can contact Nihon-bashi directly; the Japan engagement itself is contracted with Nihon-bashi (or with J-Bridge for audits).",
   },
   {
     q: "Are AU Corporate and Nihon-bashi International Accounting Firm the same organisation?",
@@ -307,7 +310,7 @@ const faqs = [
   },
   {
     q: "How do I get started?",
-    a: "Contact AU Corporate. We handle the India side directly and, where your plans also involve Japan, coordinate the introduction to Nihon-bashi International Accounting Firm and keep both sides aligned.",
+    a: "Contact AU Corporate. We handle the India side directly and, where your plans also involve Japan, coordinate the introduction to Nihon-bashi International Accounting Firm and keep both sides aligned. Indian companies considering Japan can also contact Nihon-bashi directly through its contact page at n-cpa.com/en/contact-us/.",
   },
   {
     q: "Can we work with the firms in English?",
@@ -327,7 +330,7 @@ const faqs = [
   },
   {
     q: "Where can I verify the alliance?",
-    a: "Nihon-bashi International Accounting Firm's announcement of the business alliance with AU Corporate is published on its official English website at n-cpa.com.",
+    a: "Nihon-bashi International Accounting Firm has published its announcement of the business alliance in English (n-cpa.com/en/au-corporate-alliance-en/) and in Japanese (n-cpa.com/au-corporate-alliance/). Both are linked in the partner profile on this page.",
   },
 ]
 
@@ -907,7 +910,7 @@ export default function NihonBashiPartnerPage() {
             <p className="text-gray-600 leading-relaxed mb-4">
               Nihon-bashi International Accounting Firm is an independent accounting
               firm in the Nihon-bashi district of Tokyo, established in February 2009.
-              It provides accounting, tax, audit and financial advisory services, and
+              It provides accounting, tax and financial advisory services, and
               supports both foreign-owned companies doing business in Japan and
               Japanese companies expanding overseas, drawing on English-language
               communication and international accounting expertise.
@@ -917,16 +920,25 @@ export default function NihonBashiPartnerPage() {
               Audit Firm and Nihon-bashi International Tax Advisory Firm, and is a
               member of the Japanese Institute of Certified Public Accountants and the
               Japan Federation of Certified Public Tax Accountants&apos; Associations.
-              Its listed services include audits of Japanese subsidiaries of overseas
-              groups (including Indian-owned companies), IFRS and US GAAP work,
-              incorporation in Japan, tax filing, valuation and due diligence.
+              Its services include IFRS and US GAAP reporting work, incorporation in
+              Japan, tax filing, valuation and due diligence. Statutory, IFRS and US GAAP
+              audits, including audits of Japanese subsidiaries of overseas groups
+              (Indian-owned companies among them), are provided by J-Bridge
+              International Audit Firm, a related firm of Nihon-bashi International
+              Accounting Firm.
             </p>
             <p className="text-gray-600 leading-relaxed mb-6">
               The firm is led by Managing Partner Shunichi Nemoto, a Certified Public
               Accountant (JICPA), US CPA (Washington State) and Certified Tax
               Accountant in Japan. On 19 October 2026 the firm signed a Memorandum of
               Understanding with AU Corporate Private Limited and announced the
-              business alliance on its English website.
+              business alliance on its website.
+            </p>
+            <p className="text-gray-600 leading-relaxed mb-6">
+              Read Nihon-bashi&apos;s announcement:{" "}
+              <a href={NB_ANNOUNCE_EN} target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-800 hover:underline">English</a>
+              {" "}&middot;{" "}
+              <a href={NB_ANNOUNCE_JA} target="_blank" rel="noopener noreferrer" lang="ja" className="font-semibold text-blue-800 hover:underline">日本語</a>
             </p>
             <div className="flex flex-wrap gap-3">
               <InquiryButton />
@@ -944,7 +956,7 @@ export default function NihonBashiPartnerPage() {
                 ["Managing Partner", "Shunichi Nemoto: JICPA, USCPA (Washington State), Certified Tax Accountant (Japan)"],
                 ["Memberships", "Japanese Institute of Certified Public Accountants; Japan Federation of Certified Public Tax Accountants' Associations"],
                 ["Related firms", "J-Bridge International Audit Firm; Nihon-bashi International Tax Advisory Firm"],
-                ["Expertise", "Accounting, taxation, audit, financial advisory and cross-border business support"],
+                ["Expertise", "Accounting, taxation, financial advisory and cross-border business support. Audits are provided by J-Bridge International Audit Firm"],
                 ["Relationship with AU Corporate", "Business alliance (MOU signed 19 October 2026)"],
               ].map(([label, value]) => (
                 <div key={label} className="grid grid-cols-1 sm:grid-cols-[10rem_1fr] gap-1 sm:gap-3 border-b border-gray-100 pb-3 last:border-0">
@@ -1019,9 +1031,9 @@ export default function NihonBashiPartnerPage() {
       <section aria-labelledby="alliance-contact" className="py-20 bg-gray-100">
         <div className="max-w-6xl mx-auto px-6">
           <SectionIntro eyebrow="Contact" title="Start the Conversation" id="alliance-contact">
-            Contact AU Corporate for both sides of your plans. We handle the India work
-            directly and, where you also need support in Japan, coordinate the
-            introduction to Nihon-bashi International Accounting Firm.
+            Contact AU Corporate for the India side and for coordinated support on both
+            sides. Indian companies considering Japan can also contact Nihon-bashi
+            International Accounting Firm directly for Japan-side enquiries.
           </SectionIntro>
           <Reveal className="max-w-2xl mx-auto rounded-2xl bg-white border overflow-hidden">
             <div className="h-1.5 bg-yellow-400" aria-hidden="true" />
@@ -1029,10 +1041,14 @@ export default function NihonBashiPartnerPage() {
               <Image src="/logo.png" alt="AU Corporate logo" width={56} height={56} className="w-14 h-14 object-contain" />
               <div>
                 <h3 className="font-semibold text-lg text-[#081a42] mb-1">AU Corporate Private Limited</h3>
-                <p className="text-sm text-gray-500 mb-4">Your single point of contact for India and the Japan alliance</p>
+                <p className="text-sm text-gray-500 mb-4">Your contact for India, and for coordinated India–Japan support</p>
                 <p className="text-sm text-gray-600 flex items-start gap-2 mb-3">
                   <MapPin className="shrink-0 mt-0.5 text-yellow-600" size={16} />
-                  {OFFICES.newDelhi.lines}
+                  <span>
+                    New Delhi: {OFFICES.newDelhi.lines}
+                    <br />
+                    Gurugram: {OFFICES.gurugram.lines}
+                  </span>
                 </p>
                 <div className="space-y-2">
                   <a href="mailto:partner@theaucorp.com" className="text-sm text-gray-600 flex items-center gap-2 hover:text-yellow-600">
@@ -1046,6 +1062,16 @@ export default function NihonBashiPartnerPage() {
                   <InquiryButton />
                 </div>
               </div>
+            </div>
+            <div className="border-t border-gray-200 bg-gray-50 px-6 sm:px-8 py-5">
+              <h3 className="font-semibold text-[#081a42] mb-1">Japan-side enquiries</h3>
+              <p className="text-sm text-gray-600 mb-3">
+                Indian companies considering Japan can contact Nihon-bashi International
+                Accounting Firm directly in Tokyo.
+              </p>
+              <a href={NB_CONTACT} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-sm font-semibold text-blue-800 hover:underline">
+                Contact Nihon-bashi International Accounting Firm <ExternalLink size={14} aria-hidden="true" />
+              </a>
             </div>
           </Reveal>
         </div>
@@ -1098,8 +1124,8 @@ export default function NihonBashiPartnerPage() {
               </Link>
             </Button>
             <Button asChild variant="outline" className="bg-white/10 text-white border-white/40 hover:bg-white/20 hover:text-white">
-              <a href={NB_SITE} target="_blank" rel="noopener noreferrer">
-                Visit Nihon-bashi <ExternalLink className="ml-2 w-4 h-4" />
+              <a href={NB_CONTACT} target="_blank" rel="noopener noreferrer">
+                Contact Nihon-bashi (Japan side) <ExternalLink className="ml-2 w-4 h-4" />
               </a>
             </Button>
           </div>

@@ -342,7 +342,10 @@ export default function RussiaToIndiaFaqPage() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: allFaqs.map((item) => ({
+    // Structured data lists the first 40 questions only. Every question stays
+    // visible on the page; repeating all of them in JSON-LD doubled page weight
+    // (it is also copied into the RSC payload), which drives Vercel ISR reads.
+    mainEntity: allFaqs.slice(0, 40).map((item) => ({
       "@type": "Question",
       name: item.q,
       acceptedAnswer: { "@type": "Answer", text: item.a },
@@ -353,8 +356,8 @@ export default function RussiaToIndiaFaqPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="157 Questions About Setting Up and Running a Subsidiary in India"
-        description="Russia to India company setup FAQ. It covers the structure, the papers your parent signs and the filings that follow so the dates stay honest. We map the steps."
+        headline="157 Questions About Setting Up and Running a Subsidiary in India from Russia"
+        description="157 plain answers for Russian companies: FDI route, sanctions, incorporation, FEMA, the India-Russia tax treaty, documents, staff, data protection, compliance, repatriation and exit."
         datePublished="2026-10-26"
         dateModified="2026-10-26"
         isPartOfUrl={PARENT_URL}
@@ -364,28 +367,28 @@ export default function RussiaToIndiaFaqPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Russia", href: "/russia-to-india" },
+          { label: "India Entry Services for Russian Companies", href: "/russia-to-india" },
           { label: "157 FAQs" },
         ]}
       />
 
       <GuideHero
         eyebrow="FAQ for Russian companies"
-        title="157 Questions About Setting Up and Running a Subsidiary in India"
+        title="157 Questions About Setting Up and Running a Subsidiary in India from Russia"
         updated="26 October 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
         <p className="mb-8">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Russia
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
         <GuideAnswerBox title="How to use this page">
           The questions are grouped by topic, starting with the decisions before you commit and then following
           each guide in the series. Answers are short; the{" "}
-          <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">complete guide</Link>{" "}
+          <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">India entry services for Russian companies</Link>{" "}
           and the linked pages go deeper.
         </GuideAnswerBox>
 
@@ -431,7 +434,7 @@ export default function RussiaToIndiaFaqPage() {
 
         <p className="mb-10">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Russia
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
@@ -439,17 +442,6 @@ export default function RussiaToIndiaFaqPage() {
           Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Russian
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Russian team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for Russia to India company setup FAQ, start with the decision a Russian company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

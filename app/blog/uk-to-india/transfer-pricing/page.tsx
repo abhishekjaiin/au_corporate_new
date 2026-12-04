@@ -22,6 +22,8 @@ const toc = [
   { id: "process", label: "The annual process, in order" },
   { id: "uk-india", label: "Where the UK and Indian regimes differ" },
   { id: "audits", label: "Audits, safe harbours and advance agreements" },
+  { id: "arm-length-range", label: "How India tests the arm's length price" },
+  { id: "apa-master-file", label: "APAs, master file and country-by-country reporting" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -47,9 +49,9 @@ export default function TransferPricingPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Transfer Pricing in India for UK-Owned Subsidiaries: What the Indian Rules Require and How They Differ from the UK"
-        description="Transfer pricing India for UK parent companies. It covers corporate tax, GST, intercompany charges and the calendar to track in practice. Start with the papers."
+        description="How Indian transfer pricing applies to an Indian subsidiary of a UK group: arm's length pricing, Form 48, documentation, methods, safe harbours, audits and how it differs from the UK regime."
         datePublished="2026-10-19"
-        dateModified="2026-10-19"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-GB"
       />
@@ -57,7 +59,7 @@ export default function TransferPricingPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the UK", href: "/uk-to-india" },
+          { label: "India Entry Services for UK Companies", href: "/uk-to-india" },
           { label: "Transfer Pricing for UK-Owned Indian Subsidiaries: Documentation, Methods and Audits" },
         ]}
       />
@@ -65,7 +67,7 @@ export default function TransferPricingPage() {
       <GuideHero
         eyebrow="Tax: transfer pricing"
         title="Transfer Pricing in India for UK-Owned Subsidiaries: What the Indian Rules Require and How They Differ from the UK"
-        updated="19 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -81,7 +83,7 @@ export default function TransferPricingPage() {
 
         <p className="mb-8">
           <Link href="/uk-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the UK
+            &larr; Back to India Entry Services for UK Companies
           </Link>
         </p>
 
@@ -178,6 +180,29 @@ export default function TransferPricingPage() {
           We prepare Form 48 and the local file in India. Country-by-country reports are prepared by the UK
           ultimate parent; we help with the Indian notification and filing when the group report exists.
         </div>
+        <h2 id="arm-length-range" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How India tests the arm&apos;s length price</h2>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>Six or more comparables: the 35th to 65th percentile range; a result outside it is moved to the median.</li>
+          <li>Fewer than six: the arithmetic mean with a 3% tolerance (1% for wholesale traders).</li>
+          <li>Indian comparables from Indian databases, which can differ from the sets in the UK documentation; explain the difference in both files.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          <strong>Example.</strong> An Indian service company with costs of ₹10 crore charges the UK parent cost plus 10%. If the Indian range is 13% to 18% with a median of 15%, the officer would lift the mark-up to 15%, adding ₹50 lakh to Indian income. A year-end true-up invoice before the books close avoids the adjustment.
+        </p>
+
+        <h2 id="apa-master-file" className="text-2xl font-bold text-gray-900 mt-12 mb-4">APAs, master file and country-by-country reporting</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          An advance pricing agreement (APA) fixes the method, and sometimes the margin, for up to five future years, with a rollback of up to four earlier years. A unilateral APA is agreed with the Indian authority alone; a bilateral APA also involves the other country&apos;s tax authority under the treaty and gives certainty on both sides.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The Indian company files a master file where group revenue exceeds ₹500 crore and its international transactions exceed ₹50 crore. Country-by-country reporting applies at consolidated group revenue of ₹6,400 crore or more; the parent&apos;s report usually reaches India through exchange, with an Indian notification naming the reporting entity.
+        </p>
+
+
+        <h2 id="uk-documentation-mapping" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Reusing UK documentation in India</h2>
+        <p className="text-gray-700 mb-4">UK groups that already prepare a master file and a UK local file can reuse a large part of that work in India, but not all of it. The functional analysis, the intercompany agreements and the group&apos;s transfer pricing policy carry across. The Indian study needs its own benchmarking, built on comparable companies and data that Indian officers accept, and its own analysis of the Indian entity&apos;s results against the arm&apos;s length range. Indian officers also look closely at the cost base, the treatment of pass-through costs and whether the markup was applied to the actual costs for the year.</p>
+        <p className="text-gray-700 mb-4">Build the Indian file at the same time as the UK local file, using the same descriptions of functions and risks. It reduces the chance that the two countries see different versions of the same arrangement.</p>
+        <p className="text-gray-700 mb-4">Agree as well who signs off the Indian study in the UK. A named reviewer in the group tax team, who also owns the UK local file, keeps the two documents aligned from year to year.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -221,55 +246,15 @@ export default function TransferPricingPage() {
 
         <p className="mt-6">
           <Link href="/uk-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for UK Companies
           </Link>
         </p>
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 19 October 2026. General information only, not legal or tax advice. Indian and UK rules
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and UK rules
           change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a UK team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for transfer pricing India for UK parent companies, start with the decision a UK company has to make. The form name is the second conversation, not the first. If the parent team asks about intercompany pricing India, answer it from this same file. It is not a separate project. Keep Form 3CEB in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put APA on the checklist before the first filing, not after someone asks where it went. Companies House papers still need a notary and an apostille before India will rely on them. HMRC questions can wait until the Indian facts are finished. Once a year, read the intercompany agreements against the invoices. Contracts and billing drift apart, and the drift is what gets questioned. Corporate tax, GST and transfer pricing are three calendars.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A team that watches only the income-tax return will miss a GST date, and the GST date is monthly. Give every intercompany charge a basis before the invoice goes out. A year-end true-up with no working paper is how a transfer-pricing file gets thin. Compute withholding on the Indian rule, then check the treaty. Doing it the other way round is how a rate gets applied to the wrong payment.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Write invoice descriptions that a tax officer can understand without a call. 'Management support' with no hours and no names will not do. Keep the advance-tax dates in the same diary as the group forecast. A missed instalment is a quiet interest cost the parent will ask about later. GST registration should follow the activity, not a guess in the first week. Registering too early creates returns with nothing on them.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Registering late creates a different problem. Store the treaty residency certificate with the withholding working paper. The rate is only as good as the paper that supports it. Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted. Write the owner's name next to every filing. If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Keep the signed PDF, not a photo of the signed PDF. Banks and the Registrar both send those back, and the week you lose is never the week you had spare. Do not translate the Indian sequence into the sequence you use at home. The words look familiar. The order is not, and the home order will get a form rejected. When a date moves, tell the parent the same day.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A quiet slip becomes a quarter-end surprise, and the person who has to explain it is rarely the person who moved the date. Save the acknowledgement. The form, on its own, does not prove you filed. The acknowledgement is what you produce when the group auditor asks. Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">What we ask on the first call</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If a step needs a wet-ink signature, book it before the signatory travels. Chasing a director through an airport lounge is how a simple filing takes a month. One folder for the year, with a dull name, beats a trail of attachments. The next finance manager should be able to open it and see what was filed without calling anyone. Read the activity you registered against the work you actually do.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Drift is quiet. It shows up when a bank, a customer or an auditor asks a question you did not expect. A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Keep the signed pack in one shared folder before the week ends.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/corporate-tax-gst-transfer-pricing" className="font-semibold text-blue-800 underline">tax and transfer pricing</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

@@ -23,6 +23,7 @@ const toc = [
   { id: "sanctions", label: "Sanctions and institutions" },
   { id: "practical", label: "Practical points" },
   { id: "investment", label: "Investment protection" },
+  { id: "seat-choice", label: "Choosing an arbitration seat: SIAC, LCIA or India" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -49,9 +50,9 @@ export default function ContractsCourtsArbitrationPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Contracts and Dispute Resolution for Russian Companies in India: Governing Law, Arbitration Seats, Enforcing Awards and Court Judgments"
-        description="Dispute resolution and arbitration in India for Russian companies. It covers share-capital reporting, parent loans and the clock that starts on allotment today."
+        description="How to draft and enforce contracts between a Russian company and Indian counterparties: governing law, arbitration seat and institution, enforcing awards under the New York Convention, the position on court judgments, Russian courts' jurisdiction over sanctions disputes, stamp duty and interim relief."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -59,7 +60,7 @@ export default function ContractsCourtsArbitrationPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Russia", href: "/russia-to-india" },
+          { label: "India Entry Services for Russian Companies", href: "/russia-to-india" },
           { label: "Contracts, Courts and Arbitration between India and Russia: Seats, Awards and Judgments" },
         ]}
       />
@@ -67,7 +68,7 @@ export default function ContractsCourtsArbitrationPage() {
       <GuideHero
         eyebrow="Disputes: contracts and enforcement"
         title="Contracts and Dispute Resolution for Russian Companies in India: Governing Law, Arbitration Seats, Enforcing Awards and Court Judgments"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -86,7 +87,7 @@ export default function ContractsCourtsArbitrationPage() {
 
         <p className="mb-8">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Russia
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
@@ -181,6 +182,21 @@ export default function ContractsCourtsArbitrationPage() {
           Whether any treaty protects a particular investment must be checked on the facts and the current
           status.
         </p>
+        <h2 id="seat-choice" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Choosing an arbitration seat: SIAC, LCIA or India</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Seat and rules</th><th scope="col" className="border border-gray-300 p-3 text-left">Strength</th><th scope="col" className="border border-gray-300 p-3 text-left">Point to check for a Russian party</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Singapore, SIAC rules</th><td className="border border-gray-300 p-3">Neutral, experienced, enforceable in India under the New York Convention</td><td className="border border-gray-300 p-3">Fees in Singapore dollars; payment routes for deposits and awards</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">London, LCIA rules</th><td className="border border-gray-300 p-3">Established for commercial arbitration and English law contracts</td><td className="border border-gray-300 p-3">UK restrictions may affect Russian parties and payments; take advice</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">India, institutional rules such as MCIA or DIAC</th><td className="border border-gray-300 p-3">Award enforced in India as a domestic award</td><td className="border border-gray-300 p-3">Indian courts&apos; supervisory role; suits contracts with Indian counterparties</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Whichever seat is chosen, the arbitration clause should name the institution, the seat, the language and the number of arbitrators, and say how fees and awards will be paid if the usual banking route is unavailable.
+        </p>
+
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -224,31 +240,14 @@ export default function ContractsCourtsArbitrationPage() {
 
         <p className="mt-6">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Russian
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Russian
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Russian team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for dispute resolution and arbitration in India for Russian companies, start with the decision a Russian company has to make. The form name is the second conversation, not the first. If the parent team asks about enforcing contracts in India, answer it from this same file. It is not a separate project. Keep arbitration clause in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put SIAC on the checklist before the first filing, not after someone asks where it went. LCIA sits on the critical path more often than people expect. Leave a line for it in the working paper. The apostille and the English translation are the document work. The longer conversation is the bank, and whether the payment route is one the bank will actually process. Price the shares in a way you can explain.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A round number chosen on a Thursday afternoon is not a valuation, and it will be the number someone asks about. File the annual foreign-liability return even in a quiet year. The year you skip is the year it stops feeling optional.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/fema-rbi-compliance" className="font-semibold text-blue-800 underline">FEMA and RBI compliance</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

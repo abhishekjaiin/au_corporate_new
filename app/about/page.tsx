@@ -317,6 +317,23 @@ export default function AboutPage() {
         </section>
       )}
 
+      {/* ALLIANCES */}
+      <section className="py-14 bg-gray-50">
+        <div className="mx-auto max-w-5xl px-4">
+          <h2 className="mb-4 text-2xl font-bold text-[#081a42] sm:text-3xl">International Alliances</h2>
+          <p className="text-gray-600 leading-relaxed">
+            <strong>Japan:</strong> On 19 October 2026, AU Corporate signed an MOU with Nihon-bashi International Accounting
+            Firm (日本橋国際会計事務所), a Tokyo firm of Japanese CPAs and tax accountants, for market-entry support between
+            Japan and India. AU Corporate handles incorporation, tax and compliance in India, and an optional Japan Desk
+            coordinated with Nihon-bashi supports the Japan side when needed. The firms are independent.{" "}
+            <Link href="/partners/nihon-bashi" className="font-semibold text-blue-800 hover:underline">
+              About the Japan–India alliance
+            </Link>
+            .
+          </p>
+        </div>
+      </section>
+
       {/* OFFICES */}
       <section className="py-14">
         <div className="mx-auto max-w-5xl px-4">

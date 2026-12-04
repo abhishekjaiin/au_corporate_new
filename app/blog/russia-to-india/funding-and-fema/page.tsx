@@ -22,6 +22,11 @@ const toc = [
   { id: "instruments", label: "Equity, convertibles or a loan" },
   { id: "evidence", label: "Evidence the Indian bank will ask for" },
   { id: "russia", label: "Russian approvals and currency control" },
+  { id: "share-capital", label: "Share capital: how much and in what form" },
+  { id: "pricing", label: "FEMA pricing guidelines for shares issued to Russia" },
+  { id: "after-allotment", label: "Company-law filings after each allotment" },
+  { id: "later-rounds", label: "Later funding rounds: rights issue or private placement" },
+  { id: "ru-funding-evidence", label: "Preparing the evidence before the money moves" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -35,6 +40,10 @@ const faqs = [
   { q: "What is the Indian tax on interest paid to Russia?", a: "Up to 10% under the India-Russia treaty." },
   { q: "Is Russian approval needed?", a: "Reportedly above RUB 30 million per counterparty, from the Bank of Russia." },
   { q: "What evidence will the Indian bank want?", a: "Ownership chart, source of funds, screening confirmation and business rationale." },
+  { q: "Is there a minimum share capital for a Russian-owned Indian company?", a: "No. Indian law sets no minimum; plan enough capital for the first 12 to 18 months." },
+  { q: "What are the FEMA pricing guidelines?", a: "Shares issued to a non-resident must be priced at no less than fair value, certified by a Chartered Accountant, a SEBI-registered merchant banker or a practising cost accountant." },
+  { q: "Can the Russian parent fund the Indian company through a loan instead of shares?", a: "Yes, as an external commercial borrowing under the RBI's framework, through the AD bank, with a loan registration number obtained before drawdown and monthly reporting afterwards. Interest is taxed at up to 10% under the treaty. For a Russian lender, repayments must later cross the same banking route, which is why equity is usually simpler." },
+  { q: "What happens if shares are not allotted within 60 days?", a: "The money must be refunded to the Russian parent within the following 15 days. If it is neither allotted nor refunded in time, the delay is a FEMA contravention that usually needs compounding, so we fix the allotment date before the remittance is sent." },
 ]
 
 const relatedCards = [
@@ -50,9 +59,9 @@ export default function FundingAndFemaPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Funding Your Indian Subsidiary from Russia: Equity, Preference Shares, External Borrowing, FEMA Reporting and the Remittance Route"
-        description="FDI funding and FEMA compliance for Russian companies. It covers share-capital reporting, parent loans and the clock that starts on allotment. We map the steps."
+        description="How a Russian parent can fund an Indian company: equity and preference share pricing, 60-day allotment and FC-GPR rules, ECB, loans, FLA return, the remittance route through banks acceptable to India and Russian clearance."
         datePublished="2026-10-26"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -60,7 +69,7 @@ export default function FundingAndFemaPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Russia", href: "/russia-to-india" },
+          { label: "India Entry Services for Russian Companies", href: "/russia-to-india" },
           { label: "Funding an Indian Subsidiary from Russia: FEMA, FC-GPR, Pricing Rules and Payment Routes" },
         ]}
       />
@@ -68,7 +77,7 @@ export default function FundingAndFemaPage() {
       <GuideHero
         eyebrow="Money: funding and FEMA"
         title="Funding Your Indian Subsidiary from Russia: Equity, Preference Shares, External Borrowing, FEMA Reporting and the Remittance Route"
-        updated="2 November 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -80,7 +89,7 @@ export default function FundingAndFemaPage() {
 
         <p className="mb-8">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Russia
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
@@ -157,6 +166,55 @@ export default function FundingAndFemaPage() {
         <p className="text-gray-600 leading-relaxed mb-10">
           Under Russian currency control, share investments abroad above the reported threshold of RUB 30 million per counterparty need Bank of Russia approval, counted with earlier transactions with the same counterparty. The parent also notifies the Russian tax authority of foreign participations and accounts. Confirm the current rules with a Russian adviser before remitting.
         </p>
+        <h2 id="share-capital" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Share capital: how much and in what form</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Indian company law sets no minimum share capital, so the amount is a business decision: enough to fund the first 12 to 18 months of rent, salaries and set-up costs, because further rounds from Russia take time to clear the banking route. The Indian company first fixes its authorised capital, the ceiling up to which shares can be issued, in its articles at incorporation; stamp duty and filing fees depend on that figure and the state.
+        </p>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Instrument</th><th scope="col" className="border border-gray-300 p-3 text-left">Treated as</th><th scope="col" className="border border-gray-300 p-3 text-left">Point for a Russian parent</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Equity shares</th><td className="border border-gray-300 p-3">Foreign direct investment</td><td className="border border-gray-300 p-3">Simplest; no repayment flow to Russia</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Compulsorily convertible preference shares or debentures</th><td className="border border-gray-300 p-3">Foreign direct investment</td><td className="border border-gray-300 p-3">Conversion terms must be fixed at issue under the pricing rules</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Optionally convertible or non-convertible instruments</th><td className="border border-gray-300 p-3">External commercial borrowing</td><td className="border border-gray-300 p-3">Interest and principal must later cross the same banking route</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          For most Russian groups, a single larger equity round is better than several small ones, because each remittance needs its own bank approval, FIRMS reporting and FC-GPR filing.
+        </p>
+
+        <h2 id="pricing" className="text-2xl font-bold text-gray-900 mt-12 mb-4">FEMA pricing guidelines for shares issued to Russia</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Under the FEMA pricing guidelines, shares of an unlisted Indian company issued to a non-resident must be priced at no less than their fair value. Fair value is worked out using an internationally accepted pricing method and certified by a Chartered Accountant, a SEBI-registered merchant banker or a practising cost accountant. At incorporation, shares are usually issued at face value, because a new company&apos;s fair value equals its capital.
+        </p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li><strong>Later rounds</strong> need a fresh valuation dated close to the issue.</li>
+          <li><strong>Convertibles</strong> must state the conversion formula at the time of issue, and the price on conversion cannot be lower than the fair value at issue.</li>
+          <li><strong>Russian valuation</strong> of the investment for Bank of Russia or currency control purposes is a separate exercise; keep the two consistent.</li>
+        </ul>
+
+        <h2 id="after-allotment" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Company-law filings after each allotment</h2>
+        <ol className="list-decimal pl-6 space-y-2 text-gray-700 mb-4">
+          <li>The board passes a resolution allotting the shares to the Russian parent and any nominee.</li>
+          <li>The return of allotment is filed with the Registrar of Companies within 30 days.</li>
+          <li>Share certificates, or demat credits where the company must issue shares in demat form, are issued to the shareholders.</li>
+          <li>Form FC-GPR is filed on the RBI&apos;s FIRMS portal within 30 days of allotment, with the valuation certificate and the bank&apos;s foreign inward remittance certificate.</li>
+          <li>The FLA return reports the investment each year by 15 July.</li>
+        </ol>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Missing any of these is a FEMA contravention that may need compounding. See <Link href="/russia-to-india/incorporation-steps" className="text-blue-800 font-semibold hover:underline">the incorporation steps</Link> for the first capital and our <Link href="/fema-rbi-compliance" className="text-blue-800 font-semibold hover:underline">FEMA and RBI compliance</Link> service.
+        </p>
+        <h2 id="later-rounds" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Later funding rounds: rights issue or private placement</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          After the first capital, a Russian parent usually adds funds through a rights issue, offering new shares to existing shareholders in proportion to their holdings. It is simpler than a private placement, which needs an offer letter, a separate bank account for the money and extra filings. Either way, each round needs a fresh valuation under the FEMA pricing guidelines, an allotment within 60 days and its own FC-GPR. Planning one larger round instead of several small ones saves both FEMA filings and bank reviews.
+        </p>
+
+
+
+        <h2 id="ru-funding-evidence" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Preparing the evidence before the money moves</h2>
+        <p className="text-gray-700 mb-4">Indian banks review inward remittances from Russia carefully. Before the funds are sent, prepare the board resolution, the valuation certificate, the ownership chart up to the individual owners and a short explanation of the source of funds. Agree the remittance route, the currency and the correspondent bank with the Indian bank in advance. Funds that arrive without this preparation may be held while the bank asks questions, and the FEMA clocks for allotment and reporting continue to run in the meantime.</p>
+        <p className="text-gray-700 mb-4">Keep all of these documents with the FEMA filing acknowledgement in one file for each round. The Indian bank, the auditor and any future buyer will ask for exactly this set, and it also helps when the Russian parent&apos;s own auditors review the investment.</p>
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -196,51 +254,14 @@ export default function FundingAndFemaPage() {
 
         <p className="mt-6">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Russian team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for FDI funding and FEMA compliance for Russian companies, start with the decision a Russian company has to make. The form name is the second conversation, not the first. If the parent team asks about FC-GPR filing, answer it from this same file. It is not a separate project. Keep ECB from parent in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put pricing guidelines on the checklist before the first filing, not after someone asks where it went. share capital sits on the critical path more often than people expect. Leave a line for it in the working paper. The apostille and the English translation are the document work. The longer conversation is the bank, and whether the payment route is one the bank will actually process. The reporting clock for a share issue starts when the shares are allotted, not when the money hits the account.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Keep those two dates on the memo. Price the shares in a way you can explain. A round number chosen on a Thursday afternoon is not a valuation, and it will be the number someone asks about. File the annual foreign-liability return even in a quiet year. The year you skip is the year it stops feeling optional. Tell the bank the purpose in the same words you will use on the form.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A cheerful payment reference and a formal purpose that disagree will stall the credit. If the parent is itself owned by another foreign company, draw the chain before you file. The form asks about that chain, and guessing is visible. Keep SWIFT copies, the valuation and the board minute together. The reporting is a pack, not a single upload. A delay is cheaper to explain early. Compounding later is a process, and it is not a favour you want to need.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Share capital and a loan from the parent are different products. Do not put both stories in one transfer and expect the bank to sort the label out. Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team. If a step needs a wet-ink signature, book it before the signatory travels.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Chasing a director through an airport lounge is how a simple filing takes a month. One folder for the year, with a dull name, beats a trail of attachments. The next finance manager should be able to open it and see what was filed without calling anyone. Read the activity you registered against the work you actually do. Drift is quiet. It shows up when a bank, a customer or an auditor asks a question you did not expect.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before. Ask the bank what it wants before the money leaves.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">What we ask on the first call</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted. Write the owner's name next to every filing. If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed. Keep the signed PDF, not a photo of the signed PDF. Banks and the Registrar both send those back, and the week you lose is never the week you had spare.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Do not translate the Indian sequence into the sequence you use at home. The words look familiar. The order is not, and the home order will get a form rejected. Keep the signed pack in one folder.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/fema-rbi-compliance" className="font-semibold text-blue-800 underline">FEMA and RBI compliance</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "German Parent Company Obligations for Indian Subsidiary",
+    absolute: "German Parent Obligations for an Indian Subsidiary",
   },
   description:
-    "German parent company obligations for Indian subsidiary. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent.",
-  keywords: ["German parent company obligations for Indian subsidiary", "parent company reporting India", "consolidation", "CbCR", "Form 3CEAA", "FLA return", "ultimate beneficial owner"],
+    "German-side duties for a parent with an Indian subsidiary: corporation and trade tax, the 95% participation exemption, notification of foreign holdings.",
   alternates: guideAlternates("germany", "parent-obligations"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=German%20Parent%20Company%20Obligations%20for%20Indian%20Subsidiary", width: 1200, height: 630, alt: "German Parent Company Obligations for Indian Subsidiary" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=German%20Parent%20Obligations%20for%20an%20Indian%20Subsidiary", width: 1200, height: 630, alt: "German Parent Obligations for an Indian Subsidiary" }],
     siteName: "AU Corporate",
-    title: "German Parent Company Obligations for Indian Subsidiary",
+    title: "German Parent Obligations for an Indian Subsidiary",
     description:
-      "German parent company obligations for Indian subsidiary. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent.",
+      "German-side duties for a parent with an Indian subsidiary: corporation and trade tax, the 95% participation exemption, notification of foreign holdings.",
     url: "https://www.theaucorp.com/germany-to-india/german-parent-obligations",
     locale: "en_DE",
   },
-  twitter: {
-    title: "German Parent Company Obligations for Indian Subsidiary",
+  twitter: { card: "summary_large_image",
+    title: "German Parent Obligations for an Indian Subsidiary",
     description:
-      "German parent company obligations for Indian subsidiary. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent.",
+      "German-side duties for a parent with an Indian subsidiary: corporation and trade tax, the 95% participation exemption, notification of foreign holdings.",
   },
 }
 

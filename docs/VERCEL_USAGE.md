@@ -24,3 +24,22 @@ Other things that raise ISR reads:
   Vercel Firewall for heavy crawlers.
 
 Check usage at https://vercel.com/abhishek-57ba/~/usage.
+
+## December 2026 additions
+
+3. **FAQ structured data is capped at 40 questions** on the country FAQ pages and
+   `/oidar-gst-registration-india`. Every question is still visible on the page;
+   only the JSON-LD copy (which Next.js also repeats in the RSC payload) is
+   shorter. This cut the heaviest pages by 100–180 KB each (for example, the US FAQ
+   went from 765 KB to 587 KB, and OIDAR from 761 KB to 664 KB). Keep the `.slice(0, 40)`.
+4. **Low-value crawlers are blocked in `app/robots.ts`:** MJ12bot, DotBot, Bytespider,
+   PetalBot, BLEXBot, DataForSeoBot, Barkrowler and SeekportBot. Search engines,
+   AI search crawlers, AhrefsBot and SemrushBot stay allowed. If a bot ignores
+   robots.txt, block it with a Vercel Firewall rule.
+5. **Deploy in batches.** Each production deploy clears the CDN cache, so the next
+   visit to every page reads from ISR storage again. Combine changes into one
+   deploy rather than many small ones.
+
+Measured on the production build (4 Dec 2026): 311 pages, average HTML 184 KB,
+median 169 KB, average RSC payload 90 KB. All links use SiteLink (prefetch off),
+and `inlineCss` is off.

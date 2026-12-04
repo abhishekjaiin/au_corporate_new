@@ -1064,7 +1064,8 @@ export default function OidarGstRegistrationPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            mainEntity: faqs.map((item) => ({
+            // First 40 questions only in JSON-LD; all stay visible on the page (keeps page weight and ISR reads down).
+            mainEntity: faqs.slice(0, 40).map((item) => ({
               "@type": "Question",
               name: item.q,
               acceptedAnswer: { "@type": "Answer", text: item.a },

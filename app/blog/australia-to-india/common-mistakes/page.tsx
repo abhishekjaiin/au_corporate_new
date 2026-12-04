@@ -20,6 +20,8 @@ const toc = [
   { id: "thirteen", label: "The thirteen mistakes" },
   { id: "habits", label: "Australian habits that do not transfer" },
   { id: "prevention", label: "A short prevention plan" },
+  { id: "fema-penalties", label: "What a FEMA mistake costs" },
+  { id: "au-mistake-review", label: "A six-monthly review that catches most of them" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -48,9 +50,9 @@ export default function CommonMistakesPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Thirteen Mistakes Australian Companies Make When Setting Up in India, and How to Avoid Them"
-        description="Mistakes when setting up a company in India from Australia. It covers the structure, the papers your parent signs and the filings that follow. We map the steps."
+        description="The 13 most common and costly mistakes Australian companies make when setting up an Indian subsidiary, and how to avoid each. Includes a pre-filing checklist."
         datePublished="2026-10-15"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-AU"
       />
@@ -58,7 +60,7 @@ export default function CommonMistakesPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Australia", href: "/australia-to-india" },
+          { label: "India Entry Services for Australian Companies", href: "/australia-to-india" },
           { label: "13 Common Mistakes Australian Companies Make Setting Up in India" },
         ]}
       />
@@ -66,7 +68,7 @@ export default function CommonMistakesPage() {
       <GuideHero
         eyebrow="Avoid the pitfalls"
         title="Thirteen Mistakes Australian Companies Make When Setting Up in India, and How to Avoid Them"
-        updated="2 November 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -78,7 +80,7 @@ export default function CommonMistakesPage() {
 
         <p className="mb-8">
           <Link href="/australia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Australia
+            &larr; Back to India Entry Services for Australian Companies
           </Link>
         </p>
 
@@ -196,6 +198,16 @@ export default function CommonMistakesPage() {
           <li>Sign intercompany agreements before the first invoice.</li>
           <li>Set a group calendar that maps the Indian 31 March year to the Australian 30 June year.</li>
         </ol>
+        <h2 id="fema-penalties" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What a FEMA mistake costs</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Several mistakes on this list are FEMA contraventions. Penalties can reach three times the amount involved, so most are settled by compounding with the RBI, or by a late submission fee where only a report was late. The cheapest mistake is the one prevented at incorporation.
+        </p>
+
+
+        <h2 id="au-mistake-review" className="text-2xl font-bold text-gray-900 mt-12 mb-4">A six-monthly review that catches most of them</h2>
+        <p className="text-gray-700 mb-4">Most mistakes on this list are found late because nobody looks for them. A short review every six months, covering the FEMA filings, the transfer pricing position, director compliance and the payroll registrations, finds the problem while it is still cheap to fix. Schedule one review just before the Indian 31 March year end and one before the Australian 30 June close.</p>
+        <p className="text-gray-700 mb-4">Record what each review found and what was done about it. Over time the record shows which mistakes keep recurring and where the Indian team needs more support or clearer procedures from Australia.</p>
+        <p className="text-gray-700 mb-4">A shared checklist makes each review faster than the last.</p>
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -235,25 +247,14 @@ export default function CommonMistakesPage() {
 
         <p className="mt-6">
           <Link href="/australia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Australian Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Australian team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for mistakes when setting up a company in India from Australia, start with the decision an Australian company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

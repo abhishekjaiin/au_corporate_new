@@ -47,7 +47,7 @@ export default function RelocateSingaporeStaffPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Relocating Singapore Staff to India: Visa Routes, OCI, Registration and Day-Count Controls"
-        description="Relocate Singapore staff to India. It covers the right visa, the employer on the contract and the papers to carry, including the usual timing. We map the steps."
+        description="How to move employees from Singapore to India: e-Business and employment visas, the USD 25,000 salary floor, dependants, OCI for people of Indian origin, FRRO registration, residence tests and housing."
         datePublished="2026-10-21"
         dateModified="2026-10-21"
         isPartOfUrl={PARENT_URL}
@@ -57,7 +57,7 @@ export default function RelocateSingaporeStaffPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Singapore", href: "/singapore-to-india" },
+          { label: "India Entry Services for Singapore Companies", href: "/singapore-to-india" },
           { label: "Relocating Singapore Staff to India: Visas, OCI, FRRO and Day-Count Controls" },
         ]}
       />
@@ -82,7 +82,7 @@ export default function RelocateSingaporeStaffPage() {
 
         <p className="mb-8">
           <Link href="/singapore-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Singapore
+            &larr; Back to India Entry Services for Singapore Companies
           </Link>
         </p>
 
@@ -184,6 +184,8 @@ export default function RelocateSingaporeStaffPage() {
           <li>Agree a travel policy for home leave and for the first six months, when the person will make many trips.</li>
         </ul>
 
+        <p className="text-gray-600 leading-relaxed mb-10">Whether a Singapore employee becomes resident in India for tax depends mainly on days spent in India: 182 days or more in the tax year means tax residency in India, and the treaty tie-breaker applies if Singapore also treats the person as resident.</p>
+
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Check the rules at the primary sources:{" "}
@@ -227,7 +229,7 @@ export default function RelocateSingaporeStaffPage() {
 
         <p className="mt-6">
           <Link href="/singapore-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Singapore Companies
           </Link>
         </p>
 
@@ -236,20 +238,6 @@ export default function RelocateSingaporeStaffPage() {
           Last updated 21 October 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Singapore team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for relocate Singapore staff to India, start with the decision a Singapore company has to make. The form name is the second conversation, not the first. If the parent team asks about employment visa India, answer it from this same file. It is not a separate project. Keep expat tax India in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put e-visa on the checklist before the first filing, not after someone asks where it went. tax residency sits on the critical path more often than people expect. Leave a line for it in the working paper. A Singapore holding company does not skip Indian reporting. It only changes who signs the parent set. ACRA papers still need an apostille.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/payroll-expat-services" className="font-semibold text-blue-800 underline">payroll and expat support</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

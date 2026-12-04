@@ -22,6 +22,7 @@ const toc = [
   { id: "screening", label: "A basic compliance programme" },
   { id: "indian", label: "Indian law and sanctions" },
   { id: "tips", label: "Practical tips" },
+  { id: "payment-ops", label: "Running regular payments in practice" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -32,7 +33,7 @@ const faqs = [
   { q: "Are Indian banks refusing Russian payments?", a: "Some have, after new US sanctions, particularly on oil-related payments. The position changes, so ask your bank." },
   { q: "What is the 50% rule?", a: "Under US sanctions, entities owned 50% or more in aggregate by blocked persons are also blocked. EU and UK rules use ownership and control tests." },
   { q: "Who is responsible for sanctions screening?", a: "The Indian subsidiary and its directors, with support from advisers. The parent should also screen its own side." },
-  { q: "Does the treaty or FDI route help with sanctions?", a: "No. Tax treaties and the FDI route do not remove sanctions or banking restrictions." },
+  { q: "Does the treaty or FDI route help with sanctions?", a: "No. Tax treaties and the FDI route do not remove these restrictions or bank refusals." },
 ]
 
 const relatedCards = [
@@ -48,9 +49,9 @@ export default function SanctionsAndPaymentsForRussianCompaniesPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Sanctions, Banking and Payment Channels for a Russian Parent and Its Indian Subsidiary: Screening, Special Rupee Accounts and Bank Due Diligence"
-        description="India Russia payments and sanctions. It covers the structure, the papers your parent signs and the filings that follow in plain English and with one owner here."
+        description="The practical gate for Russian investors in India: US, EU and UK sanctions screening, the 50% ownership rule, Indian bank due diligence, settlement channels including rupee vostro accounts, why non-dollar payments are not a safe harbour and a compliance checklist."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -58,7 +59,7 @@ export default function SanctionsAndPaymentsForRussianCompaniesPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Russia", href: "/russia-to-india" },
+          { label: "India Entry Services for Russian Companies", href: "/russia-to-india" },
           { label: "Sanctions and Payments for Russian Companies in India: Banking, Screening and Settlement Channels" },
         ]}
       />
@@ -66,7 +67,7 @@ export default function SanctionsAndPaymentsForRussianCompaniesPage() {
       <GuideHero
         eyebrow="Banking: sanctions and payments"
         title="Sanctions, Banking and Payment Channels for a Russian Parent and Its Indian Subsidiary: Screening, Special Rupee Accounts and Bank Due Diligence"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -84,7 +85,7 @@ export default function SanctionsAndPaymentsForRussianCompaniesPage() {
 
         <p className="mb-8">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Russia
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
@@ -175,6 +176,19 @@ export default function SanctionsAndPaymentsForRussianCompaniesPage() {
           <li>Do not use intermediaries or conduits whose only purpose is to hide the Russian origin of funds; it raises more red flags.</li>
           <li>Brief the Indian auditor early.</li>
         </ul>
+        <h2 id="payment-ops" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Running regular payments in practice</h2>
+        <ol className="list-decimal pl-6 space-y-2 text-gray-700 mb-4">
+          <li>Keep one approved route per payment type, agreed in writing with the Indian bank.</li>
+          <li>Give the bank a standing file: ownership chart, contracts, invoices and the purpose of each recurring flow.</li>
+          <li>Invoice in the currency the route supports, and state it in the contract.</li>
+          <li>Allow extra days in payment terms for bank review, and say so to suppliers and customers.</li>
+          <li>Re-check counterparties and banks every quarter, and whenever lists change.</li>
+          <li>Record every refused or returned payment and the reason, for audit and for the next request.</li>
+        </ol>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A stable, well-documented routine is what Indian banks look for. It also supports the transfer pricing file and the FEMA filings when routes or currencies change during the year.
+        </p>
+
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -218,31 +232,14 @@ export default function SanctionsAndPaymentsForRussianCompaniesPage() {
 
         <p className="mt-6">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Russian
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Russian
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Russian team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for India Russia payments and sanctions, start with the decision a Russian company has to make. The form name is the second conversation, not the first. If the parent team asks about rupee trade settlement, answer it from this same file. It is not a separate project. Keep SRVA account in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put OFAC on the checklist before the first filing, not after someone asks where it went. EU sanctions sits on the critical path more often than people expect. Leave a line for it in the working paper. The apostille and the English translation are the document work. The longer conversation is the bank, and whether the payment route is one the bank will actually process. Pick two company names you would actually answer the phone as.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The first name is often taken. The second name should not be a joke you would hate to keep. Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

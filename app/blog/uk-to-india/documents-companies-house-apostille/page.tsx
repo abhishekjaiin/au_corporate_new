@@ -47,7 +47,7 @@ export default function DocumentsCompaniesHouseApostillePage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Documents a UK Parent Needs for an Indian Subsidiary: Companies House Papers, Notarisation and the Apostille"
-        description="Documents required for subsidiary registration in India. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent."
+        description="The documents a UK company needs to incorporate an Indian subsidiary, how Companies House papers, notarisation and the UK apostille work, and the mistakes that cost weeks."
         datePublished="2026-10-19"
         dateModified="2026-10-19"
         isPartOfUrl={PARENT_URL}
@@ -57,7 +57,7 @@ export default function DocumentsCompaniesHouseApostillePage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the UK", href: "/uk-to-india" },
+          { label: "India Entry Services for UK Companies", href: "/uk-to-india" },
           { label: "Documents for an Indian Subsidiary from the UK: Companies House, Notary and Apostille" },
         ]}
       />
@@ -81,7 +81,7 @@ export default function DocumentsCompaniesHouseApostillePage() {
 
         <p className="mb-8">
           <Link href="/uk-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the UK
+            &larr; Back to India Entry Services for UK Companies
           </Link>
         </p>
 
@@ -184,6 +184,8 @@ export default function DocumentsCompaniesHouseApostillePage() {
           <li>Ordering paper apostilles when the Indian authority would have accepted an electronic one, or the reverse.</li>
         </ul>
 
+        <p className="text-gray-600 leading-relaxed mb-10">The UK and India are both Hague Apostille Convention members, so an apostille from the UK Foreign, Commonwealth and Development Office replaces consularisation at the Indian High Commission.</p>
+
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Check the rules at the primary sources:{" "}
@@ -226,7 +228,7 @@ export default function DocumentsCompaniesHouseApostillePage() {
 
         <p className="mt-6">
           <Link href="/uk-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for UK Companies
           </Link>
         </p>
 
@@ -235,20 +237,6 @@ export default function DocumentsCompaniesHouseApostillePage() {
           Last updated 19 October 2026. General information only, not legal or tax advice. Indian and UK rules
           change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a UK team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for documents required for subsidiary registration in India, start with the decision a UK company has to make. The form name is the second conversation, not the first. If the parent team asks about apostille documents for India, answer it from this same file. It is not a separate project. Keep UK parent company documents in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put consularisation on the checklist before the first filing, not after someone asks where it went.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

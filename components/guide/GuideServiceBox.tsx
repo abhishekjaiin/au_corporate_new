@@ -27,6 +27,17 @@ export function GuideServiceBox({ path }: { path: string }) {
         </Link>
         . Chartered Accountants serving foreign companies across India since 2016.
       </p>
+      {path.startsWith("/japan-to-india") && (
+        <p className="text-sm text-gray-700 mt-3 pt-3 border-t border-gold/60">
+          <strong>Japan–India alliance:</strong> AU Corporate works with{" "}
+          <Link href="/partners/nihon-bashi" className="font-semibold text-blue-800 hover:underline">
+            Nihon-bashi International Accounting Firm (日本橋国際会計事務所)
+          </Link>
+          , an independent Tokyo CPA and tax firm, under an MOU signed on 19 October 2026. Contact AU Corporate:
+          we handle incorporation, tax and compliance in India, and an optional Japan Desk coordinated with
+          Nihon-bashi supports the Japan side when needed.
+        </p>
+      )}
     </aside>
   )
 }

@@ -27,13 +27,13 @@ const toc = [
 ]
 
 const faqs = [
-  { q: "What is the withholding rate on dividends from India to Germany?", a: "Under the treaty, 10% of the gross amount, with no shareholding tiers. The Indian payer applies it under Section 393 on receipt of the German certificate of residence and Form 41." },
+  { q: "What is the withholding rate on dividends from India to Germany?", a: "Under the DTAA, 10% of the gross amount, with no shareholding tiers. The Indian payer applies it under Section 393 on receipt of the German certificate of residence and Form 41." },
   { q: "Does the India-Germany treaty have a services permanent establishment clause?", a: "The summaries we checked say it does not. Fixed-place and dependent-agent PE risk still applies, so track days and authority anyway." },
   { q: "How long can a German construction project run in India before a PE arises?", a: "More than six months, counting connected supervisory activity, as summarised in the sources we checked." },
   { q: "What documents does a German company need to claim treaty benefits?", a: "A certificate of residence from the German tax office, Form 41 (previously Form 10F), a no-PE declaration and a beneficial-ownership declaration, given to the Indian payer before payment." },
   { q: "Can India tax a German company on the sale of Indian shares?", a: "That depends on Article 13, where the sources we checked disagree. Confirm against the consolidated text before planning an exit." },
-  { q: "Does the MLI change the India-Germany treaty?", a: "It was reported not to, because the treaty was not listed as a covered agreement, so the principal purpose test does not apply. India's domestic GAAR can still apply, and Germany's 2026 amendment of its MLI consent act should be watched." },
-  { q: "Are royalties and technical fees taxed at the same rate?", a: "Yes, at 10% each under the treaty. Whether a payment is a technical fee depends on the treaty definition." },
+  { q: "Does the MLI change the India-Germany treaty?", a: "It was reported not to, because the DTAA was not listed as a covered agreement, so the principal purpose test does not apply. India's domestic GAAR can still apply, and Germany's 2026 amendment of its MLI consent act should be watched." },
+  { q: "Are royalties and technical fees taxed at the same rate?", a: "Yes, at 10% each under the DTAA. Whether a payment is a technical fee depends on the DTAA definition." },
   { q: "How is Indian tax relieved in Germany?", a: "Under Article 23 by credit or exemption depending on the income, and domestic law exempts 95% of qualifying dividends and share gains of corporations. Your German adviser should confirm the result for your structure." },
   { q: "Is there a mutual agreement procedure?", a: "Yes. A case can be presented within three years of the first notification of the action. The EU Arbitration Convention does not apply to India." },
 ]
@@ -51,9 +51,9 @@ export default function IndiaGermanyDtaaPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="The India-Germany Tax Treaty (DTAA), Article by Article: India as Source State, Germany as Residence State"
-        description="India Germany DTAA. It covers corporate tax, GST, intercompany charges and the calendar to track in plain English with the dates named and with one owner today."
+        description="The India-Germany double taxation agreement explained article by article from the German parent's point of view: the flat 10% rates table, permanent establishment, share gains, relief and how to claim."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -61,7 +61,7 @@ export default function IndiaGermanyDtaaPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Germany", href: "/germany-to-india" },
+          { label: "India Entry Services for German Companies", href: "/germany-to-india" },
           { label: "India-Germany DTAA: Article-by-Article Guide to the Tax Treaty for German Companies" },
         ]}
       />
@@ -69,7 +69,7 @@ export default function IndiaGermanyDtaaPage() {
       <GuideHero
         eyebrow="Tax: the India-Germany DTAA"
         title="The India-Germany Tax Treaty (DTAA), Article by Article: India as Source State, Germany as Residence State"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -87,7 +87,7 @@ export default function IndiaGermanyDtaaPage() {
 
         <p className="mb-8">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Germany
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
@@ -117,7 +117,7 @@ export default function IndiaGermanyDtaaPage() {
           </table>
         </div>
 
-        <h2 id="how-it-works" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How the treaty works, and who can use it</h2>
+        <h2 id="how-it-works" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How the DTAA works, and who can use it</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           A treaty limits the tax a country can charge and allocates taxing rights between the{" "}
           <em>source state</em>, where the income arises (India, for Indian dividends, fees and gains), and the{" "}
@@ -129,8 +129,8 @@ export default function IndiaGermanyDtaaPage() {
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
           <li><strong>Resident:</strong> the German company must be a German tax resident and hold a certificate of residence from its tax office (Finanzamt).</li>
           <li><strong>Beneficial owner:</strong> the recipient must own the income, not pass it on as a conduit.</li>
-          <li><strong>Flat rate:</strong> because the treaty gives 10% on dividends, interest, royalties and technical fees, an intermediate holding company in a third country rarely improves the withholding position.</li>
-          <li><strong>Domestic comparison:</strong> Indian domestic Withholding Tax on these payments to a non-resident is typically about 20% plus surcharge and cess, so the treaty rate is normally a saving.</li>
+          <li><strong>Flat rate:</strong> because the DTAA gives 10% on dividends, interest, royalties and technical fees, an intermediate holding company in a third country rarely improves the withholding position.</li>
+          <li><strong>Domestic comparison:</strong> Indian domestic Withholding Tax on these payments to a non-resident is typically about 20% plus surcharge and cess, so the DTAA rate is normally a saving.</li>
           <li><strong>Anti-avoidance:</strong> India&apos;s domestic GAAR applies from 1 April 2017 where the tax benefit exceeds INR 3 crore.</li>
         </ul>
 
@@ -150,7 +150,7 @@ export default function IndiaGermanyDtaaPage() {
                 ["10", "Dividends", "10% of the gross amount", "No shareholding tiers"],
                 ["11", "Interest", "10%", "Exempt in India for interest paid to the German Government, Bundesbank, KfW or DEG and on Hermes-guaranteed loans, as reported"],
                 ["12", "Royalties", "10%", "Equipment rentals, know-how and intellectual property; check the definition in the text"],
-                ["12", "Fees for technical services", "10%", "Check how the treaty defines the services; Indian authorities argue for a knowledge-transfer reading"],
+                ["12", "Fees for technical services", "10%", "Check how the DTAA defines the services; Indian authorities argue for a knowledge-transfer reading"],
                 ["5 and 7", "Business profits", "Nil, unless there is a PE", "If a PE exists, profits attributable to it are taxed at the foreign-company rate (35% plus surcharge and cess)"],
                 ["13", "Gains on Indian shares", "Unconfirmed: nil or domestic rates", "Sources conflict; see the gains section"],
                 ["13", "Gains on immovable property", "Domestic rates", "Taxed where the property is"],
@@ -169,7 +169,7 @@ export default function IndiaGermanyDtaaPage() {
 
         <div className="bg-secondary/40 border-l-4 border-blue-800 rounded-lg p-4 mb-10 text-sm text-gray-700">
           <strong>Surcharge and cess.</strong> Domestic rates carry surcharge and cess. Whether payers add them
-          on top of a treaty rate differs in practice, so agree the computation with your Indian adviser before
+          on top of a DTAA rate differs in practice, so agree the computation with your Indian adviser before
           the first payment.
         </div>
 
@@ -183,7 +183,7 @@ export default function IndiaGermanyDtaaPage() {
           <li><strong>Taxes covered:</strong> in India, income tax with any surcharge; in Germany, income tax, corporation tax, trade tax and the solidarity surcharge.</li>
           <li><strong>Residence:</strong> a company is resident where it is liable to tax by reason of domicile, residence, management or similar criteria; dual residents are placed by agreement.</li>
           <li><strong>Article 5, permanent establishment:</strong> a fixed place of business such as a branch, office, factory or workshop; a building site, construction or installation project lasting more than six months, including connected supervision; and a dependent agent who habitually concludes contracts. A purchasing office or a stock held only for delivery does not create one.</li>
-          <li><strong>No services PE clause:</strong> the summaries we checked say the treaty has no day-count services PE test. That does not make German staff safe: a fixed place at their disposal in India, or a dependent agent, can still create a PE. A blog we read suggested a seven-month risk and a 183-day guide; those figures are not in any treaty text we saw.</li>
+          <li><strong>No services PE clause:</strong> the summaries we checked say the DTAA has no day-count services PE test. That does not make German staff safe: a fixed place at their disposal in India, or a dependent agent, can still create a PE. A blog we read suggested a seven-month risk and a 183-day guide; those figures are not in any treaty text we saw.</li>
           <li><strong>Article 7, business profits:</strong> taxable only in Germany unless the parent carries on business in India through a PE, and then only the profit attributable to that PE.</li>
           <li><strong>Associated enterprises:</strong> where parent and subsidiary deal on non-arm&apos;s-length terms, either state may adjust profits. See <Link href="/germany-to-india/transfer-pricing" className="text-blue-800 font-semibold hover:underline">transfer pricing</Link>.</li>
           <li><strong>Article 10, dividends:</strong> 10%, see the table.</li>
@@ -195,7 +195,7 @@ export default function IndiaGermanyDtaaPage() {
           <li><strong>Directors&apos; fees:</strong> taxable in the state where the paying company is resident, so India for an Indian subsidiary.</li>
           <li><strong>Article 23, relief from double tax:</strong> Germany relieves Indian tax by credit or exemption depending on the income, and domestic law adds a 95% exemption for qualifying dividends and share gains of corporations. India relieves under its domestic law.</li>
           <li><strong>Article 25, mutual agreement procedure:</strong> a case may be presented within three years of the first notification of the action. The EU Arbitration Convention does not apply to India.</li>
-          <li><strong>Exchange of information:</strong> both countries exchange information under the treaty and under their wider agreements.</li>
+          <li><strong>Exchange of information:</strong> both countries exchange information under the DTAA and under their wider agreements.</li>
         </ul>
 
         <h2 id="gains" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Gains on shares: an open point to confirm</h2>
@@ -221,12 +221,12 @@ export default function IndiaGermanyDtaaPage() {
           for the exit steps.
         </p>
 
-        <h2 id="claim" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How to claim treaty rates: the paperwork</h2>
+        <h2 id="claim" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How to claim DTAA rates: the paperwork</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-4">
           <li>Obtain a certificate of residence for the German company from its tax office, for each relevant year.</li>
           <li>Prepare Form 41 (previously Form 10F) with identity, residence, period and tax identification details.</li>
           <li>Prepare a no-PE declaration and a beneficial-ownership declaration signed by a Geschäftsführer.</li>
-          <li>Send the set to the Indian payer before the first payment. The payer withholds at the treaty rate under Section 393.</li>
+          <li>Send the set to the Indian payer before the first payment. The payer withholds at the DTAA rate under Section 393.</li>
           <li>The payer files Form 145 (previously Form 15CA) and, where required, a Chartered Accountant&apos;s Form 146 (previously Form 15CB).</li>
           <li>The German parent keeps the Indian TDS certificate for its German return and any credit.</li>
         </ol>
@@ -249,6 +249,14 @@ export default function IndiaGermanyDtaaPage() {
           If a PE arises, India taxes its profits as those of a foreign company (35% plus surcharge and cess)
           and the German parent files an Indian return.
         </p>
+
+        <h2 id="de-treaty-routine" className="text-2xl font-bold text-gray-900 mt-12 mb-4">A routine for every payment to Germany</h2>
+        <p className="text-gray-700 mb-4">The DTAA only helps if the Indian company applies it correctly each time it pays the German parent. Before booking each invoice, classify the payment as a dividend, interest, royalty, fee for technical services or business profits. Confirm that a current German tax residence certificate from the Finanzamt and Form 41 are on file. Withhold at the treaty rate only when they are, and deposit the tax by the due date even if payment to Germany is delayed.</p>
+        <p className="text-gray-700 mb-4">Keep the invoices, the remittance forms, the withholding certificates and the residence documents in one folder for each financial year. The German parent needs the certificates to claim credit for Indian tax in Germany, and Indian officers ask for the same folder during an assessment. A short review of the folder before the Indian return is filed catches most gaps.</p>
+        <p className="text-gray-700 mb-4">Review the classification of recurring payments each year as well. A support arrangement that began as routine assistance can develop into technical services or a licence of know-how, and the DTAA treatment changes with it. A short annual note in the tax file describing what the German parent actually provided keeps the Indian withholding position defensible if officers ask.</p>
+        <p className="text-gray-700 mb-4">Keep the notes for at least eight years.</p>
+
+        <p className="text-gray-700 mb-4">The German certificate of residence from the Finanzamt serves as the tax residency certificate (TRC) the Indian payer needs before applying the treaty rate.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -294,49 +302,15 @@ export default function IndiaGermanyDtaaPage() {
 
         <p className="mt-6">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and German
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and German
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a German team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for India Germany DTAA, start with the decision a German company has to make. The form name is the second conversation, not the first. If the parent team asks about India Germany tax treaty, answer it from this same file. It is not a separate project. Keep DTAA rates in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put royalty on the checklist before the first filing, not after someone asks where it went. TRC sits on the critical path more often than people expect. Leave a line for it in the working paper. The Handelsregister extract has to be notarised and apostilled. GDPR and works-council questions travel with the people plan. They do not replace the Indian forms. Corporate tax, GST and transfer pricing are three calendars.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A team that watches only the income-tax return will miss a GST date, and the GST date is monthly. Give every intercompany charge a basis before the invoice goes out. A year-end true-up with no working paper is how a transfer-pricing file gets thin. Compute withholding on the Indian rule, then check the treaty. Doing it the other way round is how a rate gets applied to the wrong payment.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Write invoice descriptions that a tax officer can understand without a call. 'Management support' with no hours and no names will not do. Keep the advance-tax dates in the same diary as the group forecast. A missed instalment is a quiet interest cost the parent will ask about later. GST registration should follow the activity, not a guess in the first week. Registering too early creates returns with nothing on them.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Registering late creates a different problem. Store the treaty residency certificate with the withholding working paper. The rate is only as good as the paper that supports it. Once a year, read the intercompany agreements against the invoices. Contracts and billing drift apart, and the drift is what gets questioned. Save the acknowledgement. The form, on its own, does not prove you filed. The acknowledgement is what you produce when the group auditor asks.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team. If a step needs a wet-ink signature, book it before the signatory travels. Chasing a director through an airport lounge is how a simple filing takes a month. One folder for the year, with a dull name, beats a trail of attachments.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The next finance manager should be able to open it and see what was filed without calling anyone. Read the activity you registered against the work you actually do. Drift is quiet. It shows up when a bank, a customer or an auditor asks a question you did not expect. A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">What we ask on the first call</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            People can plan around a list.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/corporate-tax-gst-transfer-pricing" className="font-semibold text-blue-800 underline">tax and transfer pricing</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

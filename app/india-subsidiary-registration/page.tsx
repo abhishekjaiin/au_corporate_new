@@ -61,6 +61,10 @@ const countryGuides = [
   { label: "Germany", href: "/germany-to-india" },
   { label: "China", href: "/china-to-india" },
   { label: "Hong Kong", href: "/hong-kong-to-india" },
+  { label: "Russia", href: "/russia-to-india" },
+  { label: "Spain", href: "/spain-to-india" },
+  { label: "UAE", href: "/uae-to-india" },
+  { label: "Europe", href: "/europe-to-india" },
 ]
 
 const afterLinks = [
@@ -72,31 +76,31 @@ const afterLinks = [
 ]
 
 const faqs = [
-  { q: "How much does it cost to register a subsidiary in India?", a: "Registering a subsidiary in India with AU Corporate costs USD 750–1,000, all-inclusive. The fee covers government fees and our professional fees for a subsidiary with INR 10 lakh share capital. Larger share capital or some states cost more, and we confirm a fixed quote before we start." },
-  { q: "How long does it take to register a subsidiary in India?", a: "Registering a subsidiary in India typically takes 4–6 weeks from the day we receive your signed and authenticated documents. Notarising and apostilling documents in your own country is usually the longest step, so we prepare the Indian filings in parallel." },
-  { q: "What is included in AU Corporate's subsidiary registration fee?", a: "AU Corporate's subsidiary registration fee includes structure and FDI advice, digital signatures and director IDs, name approval, incorporation with PAN and TAN, bank account opening support, share issue to the parent, share certificates and the FC-GPR filing with the RBI." },
-  { q: "What is not included in the price?", a: "The subsidiary registration price does not include notary and apostille fees in your country, courier costs, or compliance after incorporation. Ongoing compliance is available from AU Corporate as a separate fixed monthly or annual package." },
+  { q: "How much does it cost to register a subsidiary in India?", a: "With AU Corporate, registration costs USD 750–1,000, all-inclusive. The fee covers government fees and our professional fees for a company with INR 10 lakh share capital. Larger share capital or some states cost more, and we confirm a fixed quote before we start." },
+  { q: "How long does it take to register a subsidiary in India?", a: "Registration typically takes 4–6 weeks from the day we receive your signed and authenticated documents. Notarising and apostilling documents in your own country is usually the longest step, so we prepare the Indian filings in parallel." },
+  { q: "What is included in AU Corporate's subsidiary registration fee?", a: "Our fee includes structure and FDI advice, digital signatures and director IDs, name approval, incorporation with PAN and TAN, bank account opening support, share issue to the parent, share certificates and the FC-GPR filing with the RBI." },
+  { q: "What is not included in the price?", a: "The price does not include notary and apostille fees in your country, courier costs, or compliance after incorporation. Ongoing compliance is available from AU Corporate as a separate fixed monthly or annual package." },
   { q: "Which company in India can help a foreign company set up a subsidiary?", a: "AU Corporate is a CA-led firm, serving clients pan India since 2016, that helps foreign companies from the USA, the UK, Japan, Singapore, Germany, Australia and other countries with company registration in India, from incorporating the Indian subsidiary to running its compliance. We handle name approval, the parent's documents, SPICe+ incorporation, PAN and TAN, the bank account, the share issue and the FC-GPR filing, typically in 4–6 weeks for USD 750–1,000 all-inclusive. For one US client, we incorporated the subsidiary in 14 days." },
   { q: "How does a foreign company register a company in India?", a: "A foreign company registers a company in India by incorporating an Indian subsidiary, usually a private limited company. The parent passes a board resolution and has its documents notarised and apostilled (or legalised, where its country is outside the Apostille Convention), the directors get digital signatures, and a resident director is appointed. We then reserve the name and file SPICe+ with the Registrar of Companies. Once incorporated, the subsidiary opens a bank account, receives the share capital and files FC-GPR within 30 days of allotting shares. Most parents complete the setup in 4–6 weeks without travelling to India." },
   { q: "Is company registration in India different for a foreign company?", a: "Company registration in India works the same way for a foreign-owned company: it is incorporated as a private limited (Pvt Ltd) company under the Companies Act, 2013. A foreign parent has extra steps in the company formation: authenticating its documents, checking that its sector allows foreign investment under the Automatic Route, appointing a resident director, and filing FC-GPR with the RBI within 30 days of allotting shares to the parent." },
   { q: "What should we look for in a firm to register our Indian subsidiary?", a: "When comparing company incorporation services in India, look for a firm led by Chartered Accountants and Company Secretaries that handles the FEMA filings (FC-GPR and the FLA return), not just incorporation. It should be able to provide a resident director if you need one, quote a fixed fee, and run the subsidiary's accounting, tax and ROC compliance afterwards, so one team is accountable from day one." },
-  { q: "Can a foreign company own 100% of an Indian subsidiary?", a: "A foreign company can own 100% of an Indian subsidiary in most sectors, under the automatic route with no prior government approval. A few sectors cap foreign ownership or need approval, so AU Corporate checks your business activity against India's FDI rules before you commit." },
-  { q: "How many shareholders does an Indian subsidiary need?", a: "An Indian subsidiary needs at least two shareholders. In a wholly owned subsidiary, the foreign parent holds almost all the shares and a nominee, usually a group company or an individual, holds one share on the parent's behalf." },
-  { q: "Can we set up a joint venture instead of a wholly owned subsidiary?", a: "A foreign company can set up a joint venture with an Indian or foreign partner instead of a wholly owned subsidiary. Both are private limited companies, so the registration process, timeline and fee are the same; the difference is the ownership split and the shareholders' agreement." },
-  { q: "How much share capital should an Indian subsidiary start with?", a: "An Indian subsidiary has no legal minimum share capital. The amount should cover set-up and running costs until the Indian subsidiary earns revenue, and AU Corporate's standard package is priced for INR 10 lakh share capital." },
+  { q: "Can a foreign company own 100% of an Indian subsidiary?", a: "A foreign company can own 100% of an Indian company in most sectors, under the automatic route with no prior government approval. A few sectors cap foreign ownership or need approval, so AU Corporate checks your business activity against India's FDI rules before you commit." },
+  { q: "How many shareholders does an Indian subsidiary need?", a: "It needs at least two shareholders. In a wholly owned subsidiary, the foreign parent holds almost all the shares and a nominee, usually a group company or an individual, holds one share on the parent's behalf." },
+  { q: "Can we set up a joint venture instead of a wholly owned subsidiary?", a: "A foreign company can set up a joint venture with an Indian or foreign partner instead. Both are private limited companies, so the registration process, timeline and fee are the same; the difference is the ownership split and the shareholders' agreement." },
+  { q: "How much share capital should an Indian subsidiary start with?", a: "There is no legal minimum share capital. The amount should cover set-up and running costs until the company earns revenue, and AU Corporate's standard package is priced for INR 10 lakh share capital." },
   { q: "Do our directors need to travel to India to register the subsidiary?", a: "Directors do not need to travel to India to register a subsidiary. Documents are signed and authenticated in their own country and couriered to AU Corporate, although some banks ask for a short video verification of an authorised signatory." },
-  { q: "What do you need from us to get started?", a: "To start registering your Indian subsidiary, AU Corporate needs your company details, the proposed directors and shareholders, the planned share capital and an Indian office address if you have one. We then send a fixed quote and a document checklist for your country." },
+  { q: "What do you need from us to get started?", a: "To get started, AU Corporate needs your company details, the proposed directors and shareholders, the planned share capital and an Indian office address if you have one. We then send a fixed quote and a document checklist for your country." },
   { q: "Who authenticates the parent company's documents for India?", a: "The parent's documents are notarised and then apostilled by the competent authority in its home country, for example a Secretary of State in the US. Countries outside the Apostille Convention, such as China, use notarisation, home-country authentication and attestation by the Indian embassy or consulate instead. AU Corporate sends a checklist for your country showing exactly which documents need it." },
-  { q: "Does an Indian subsidiary need a resident director?", a: "An Indian subsidiary must have at least one resident director, meaning a director who has stayed in India for 182 days or more in the financial year. The other directors can live abroad." },
-  { q: "What if we don't have a resident director?", a: "If you don't have a resident director, AU Corporate can provide a professional resident director at a reasonable cost, so you can register your Indian subsidiary without having someone in India yet." },
+  { q: "Does an Indian subsidiary need a resident director?", a: "Every Indian company must have at least one resident director, meaning a director who has stayed in India for 182 days or more in the financial year. The other directors can live abroad." },
+  { q: "What if we don't have a resident director?", a: "If you don't have a resident director, AU Corporate can provide a professional resident director at a reasonable cost, so you can incorporate without having someone in India yet." },
   { q: "Can we make our Indian employee a resident director?", a: "An Indian employee can be appointed as the resident director if the employee agrees. In practice many employees prefer not to become directors, because a directorship comes with legal responsibilities under Indian company law." },
-  { q: "What does a professional resident director provided by AU Corporate do?", a: "A professional resident director provided by AU Corporate signs the secretarial and statutory documents the subsidiary needs. The resident director has no authority over bank operations or vendor and customer contracts, and does not interfere in running the Indian subsidiary in any way." },
-  { q: "What if we don't have an office in India yet?", a: "If you don't have an office in India yet, AU Corporate can provide a registered office address, so you can register the subsidiary before you lease premises." },
-  { q: "In which Indian state can we register the subsidiary?", a: "An Indian subsidiary can be registered in any state; the state is decided by the registered office address. Government fees and stamp duty vary by state, so AU Corporate confirms the exact cost once the location is known." },
-  { q: "Does AU Corporate help open the subsidiary's bank account?", a: "AU Corporate coordinates the subsidiary's bank account opening with the bank and prepares the paperwork. The parent then remits the share capital from abroad into that account." },
-  { q: "When can the subsidiary hire employees?", a: "An Indian subsidiary can start hiring once it is incorporated and its bank account is open. Payroll, provident fund and employee insurance registrations are added as needed, and AU Corporate can run payroll from the first month." },
-  { q: "Can AU Corporate run the subsidiary after incorporation?", a: "AU Corporate can run your Indian subsidiary after incorporation, including accounting, payroll, GST, TDS, FEMA filings, transfer pricing, audit support and annual returns. Most of our clients stay with us, so they have one team from setup onwards." },
-  { q: "Can AU Corporate take over compliance for an existing Indian subsidiary?", a: "AU Corporate can take over compliance for a foreign company's existing Indian subsidiary. We start by reviewing past filings, fix any gaps, and then manage the monthly and annual compliance going forward." },
+  { q: "What does a professional resident director provided by AU Corporate do?", a: "A professional resident director provided by AU Corporate signs the secretarial and statutory documents the company needs. The resident director has no authority over bank operations or vendor and customer contracts, and does not interfere in running the Indian subsidiary in any way." },
+  { q: "What if we don't have an office in India yet?", a: "If you don't have an office in India yet, AU Corporate can provide a registered office address, so you can incorporate before you lease premises." },
+  { q: "In which Indian state can we register the subsidiary?", a: "The company can be registered in any state; the state is decided by the registered office address. Government fees and stamp duty vary by state, so AU Corporate confirms the exact cost once the location is known." },
+  { q: "Does AU Corporate help open the subsidiary's bank account?", a: "AU Corporate coordinates the bank account opening with the bank and prepares the paperwork. The parent then remits the share capital from abroad into that account." },
+  { q: "When can the subsidiary hire employees?", a: "The company can start hiring once it is incorporated and its bank account is open. Payroll, provident fund and employee insurance registrations are added as needed, and AU Corporate can run payroll from the first month." },
+  { q: "Can AU Corporate run the subsidiary after incorporation?", a: "AU Corporate can run the company after incorporation, including accounting, payroll, GST, TDS, FEMA filings, transfer pricing, audit support and annual returns. Most of our clients stay with us, so they have one team from setup onwards." },
+  { q: "Can AU Corporate take over compliance for an existing Indian subsidiary?", a: "AU Corporate can take over compliance for a foreign company's existing Indian company. We start by reviewing past filings, fix any gaps, and then manage the monthly and annual compliance going forward." },
   { q: "Does the parent company have to report the Indian subsidiary in its home country?", a: "Usually yes, under its home country's tax and company rules; for example, a US parent generally reports its Indian subsidiary to the IRS on Form 5471. The parent's home-country adviser prepares these filings, and AU Corporate provides the Indian financial statements and figures they need. Our country guides cover the home-country side for each parent country." },
 ]
 const faqsLeft = faqs.slice(0, Math.ceil(faqs.length / 2))
@@ -234,6 +238,36 @@ export default function IndiaSubsidiaryRegistrationPage() {
         </div>
       </section>
 
+      {/* COMPANY FORMATION OPTIONS */}
+      <section className="py-20 bg-white">
+        <div className="max-w-4xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-gray-900 mb-4">Company Formation in India: Choosing How to Establish Your Entity</h2>
+          <p className="text-gray-600 leading-relaxed mb-6">
+            Foreign businesses searching for company formation in India, business setup in India or how to establish an entity in India usually have four options. The right one depends on whether the Indian business will earn revenue, how long it will operate and how much control and liability separation the parent wants.
+          </p>
+          <div className="overflow-x-auto mb-6">
+            <table className="w-full border-collapse border border-gray-300 bg-white text-sm">
+              <thead className="bg-[#081a42] text-white">
+                <tr>
+                  <th className="border border-gray-300 p-3 text-left font-bold">Entity</th>
+                  <th className="border border-gray-300 p-3 text-left font-bold">Best for</th>
+                  <th className="border border-gray-300 p-3 text-left font-bold">Approval</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td className="border border-gray-300 p-3 font-semibold">Private limited company (subsidiary)</td><td className="border border-gray-300 p-3">Any operating business: sales, services, development centres, manufacturing</td><td className="border border-gray-300 p-3">Automatic Route in most sectors; FC-GPR after allotment</td></tr>
+                <tr className="bg-gray-50"><td className="border border-gray-300 p-3 font-semibold">Branch office</td><td className="border border-gray-300 p-3">The parent&apos;s own permitted activities in its name</td><td className="border border-gray-300 p-3">AD bank or RBI approval</td></tr>
+                <tr><td className="border border-gray-300 p-3 font-semibold">Liaison office</td><td className="border border-gray-300 p-3">Market research and representation, with no income</td><td className="border border-gray-300 p-3">AD bank or RBI approval</td></tr>
+                <tr className="bg-gray-50"><td className="border border-gray-300 p-3 font-semibold">Project office</td><td className="border border-gray-300 p-3">A single contract with an Indian company</td><td className="border border-gray-300 p-3">AD bank approval where a funding condition is met</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-gray-600 leading-relaxed">
+            Most foreign companies choose the private limited company for their company setup in India, because it pays the domestic tax rate, limits liability and can later be sold or merged. See <Link href="/branch-office-registration" className="text-gold-dark font-semibold hover:underline">branch office registration</Link>, <Link href="/liaison-office-registration" className="text-gold-dark font-semibold hover:underline">liaison office registration</Link>, <Link href="/project-office-registration" className="text-gold-dark font-semibold hover:underline">project office registration</Link> and <Link href="/can-a-foreign-company-own-100-percent-of-an-indian-company" className="text-gold-dark font-semibold hover:underline">100% foreign ownership</Link>.
+          </p>
+        </div>
+      </section>
+
       <SubsidiaryDepth />
 
       {/* SETTING UP FROM YOUR COUNTRY */}
@@ -255,6 +289,20 @@ export default function IndiaSubsidiaryRegistrationPage() {
               </Link>
             ))}
           </div>
+          <p className="mt-6 text-sm text-gray-600">
+            Planning guides:{" "}
+            <Link href="/cost-of-setting-up-a-subsidiary-in-india" className="font-semibold text-[#081a42] underline">cost of setting up a subsidiary</Link>,{" "}
+            <Link href="/how-long-to-set-up-a-subsidiary-in-india" className="font-semibold text-[#081a42] underline">how long it takes</Link>,{" "}
+            <Link href="/resident-director-services-india" className="font-semibold text-[#081a42] underline">resident director services</Link>,{" "}
+            <Link href="/company-registration-in-india-for-nri" className="font-semibold text-[#081a42] underline">registration for NRIs</Link>,{" "}
+            <Link href="/manufacturing-company-setup-in-india" className="font-semibold text-[#081a42] underline">manufacturing setup</Link>,{" "}
+            <Link href="/cost-of-hiring-employees-in-india" className="font-semibold text-[#081a42] underline">cost of hiring</Link>,{" "}
+            <Link href="/employee-benefits-in-india-for-foreign-companies" className="font-semibold text-[#081a42] underline">employee benefits</Link> and{" "}
+            <Link href="/can-a-foreign-company-own-100-percent-of-an-indian-company" className="font-semibold text-[#081a42] underline">100% foreign ownership</Link>.
+          </p>
+          <p className="mt-3 text-sm text-gray-600">
+            City guides: <Link href="/company-registration-in-bengaluru" className="font-semibold text-[#081a42] underline">Bengaluru</Link>,{" "}<Link href="/company-registration-in-gurugram" className="font-semibold text-[#081a42] underline">Gurugram</Link>,{" "}<Link href="/company-registration-in-mumbai" className="font-semibold text-[#081a42] underline">Mumbai</Link> and{" "}<Link href="/company-registration-in-pune" className="font-semibold text-[#081a42] underline">Pune</Link>. Funding and equity: <Link href="/share-valuation-india-registered-valuer-fema" className="font-semibold text-[#081a42] underline">share valuation</Link>,{" "}<Link href="/funding-instruments-india-ccd-ccps-convertible-notes" className="font-semibold text-[#081a42] underline">CCDs, CCPS and convertible notes</Link> and{" "}<Link href="/esop-india-foreign-owned-companies" className="font-semibold text-[#081a42] underline">ESOPs</Link>.
+          </p>
         </div>
       </section>
 
@@ -360,8 +408,8 @@ export default function IndiaSubsidiaryRegistrationPage() {
                 description: "The full SPICe+ incorporation process and FDI eligibility rules behind this registration service.",
               },
               {
-                label: "FDI Automatic vs Government Route",
-                href: "/india-business-setup/fdi-channels",
+                label: "100% Foreign Ownership and the FDI Routes",
+                href: "/can-a-foreign-company-own-100-percent-of-an-indian-company",
                 description: "Which sectors clear under the automatic route versus needing prior government approval before shares are issued.",
               },
             ]}
@@ -386,82 +434,6 @@ export default function IndiaSubsidiaryRegistrationPage() {
           }),
         }}
       />
-            {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What to do with this in practice</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for Indian subsidiary registration, start with the decision a foreign company has to make. The form name is the second conversation, not the first. If the parent team asks about wholly owned subsidiary in India, answer it from this same file. It is not a separate project. Keep foreign subsidiary company registration in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put FDI automatic route on the checklist before the first filing, not after someone asks where it went. SPICe+ sits on the critical path more often than people expect. Leave a line for it in the working paper. Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment. The certificate of incorporation does not pay anyone. Allot the shares, then report the investment.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment. Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep. Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true. Start the home-country notarisation while the Indian name is in process. That pack is usually the long pole.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Waiting until India asks for it is how timelines slip. Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back. If a step needs a wet-ink signature, book it before the signatory travels. Chasing a director through an airport lounge is how a simple filing takes a month. One folder for the year, with a dull name, beats a trail of attachments.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The next finance manager should be able to open it and see what was filed without calling anyone. Read the activity you registered against the work you actually do. Drift is quiet. It shows up when a bank, a customer or an auditor asks a question you did not expect. A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before. Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted. Write the owner's name next to every filing.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">What we ask on the first call</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed. Keep the signed PDF, not a photo of the signed PDF. Banks and the Registrar both send those back, and the week you lose is never the week you had spare. Do not translate the Indian sequence into the sequence you use at home. The words look familiar.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The order is not, and the home order will get a form rejected. When a date moves, tell the parent the same day. A quiet slip becomes a quarter-end surprise, and the person who has to explain it is rarely the person who moved the date. Save the acknowledgement. The form, on its own, does not prove you filed. The acknowledgement is what you produce when the group auditor asks.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team. Give the work a single name that both offices recognise. If India calls it onboarding and the parent calls it legal, the status email will talk about two projects that are one project. Decide what 'done' means before you start.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Done is not 'we sent the documents'. Done is the acknowledgement in the folder and the parent told, on the same day. Keep a decision log of three columns: the question, the answer, and who may change the answer. Memory is a poor system once a second director joins the thread. Do not collect passport scans in a personal WhatsApp chat. Put them in the folder with a restricted list.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            You will need them again, and you will not want to hunt a phone. When two documents disagree on a date of birth or a spelling, stop. Pick the passport and make everything else match it. Do not file the hopeful version. A weekly fifteen-minute call beats a monthly essay. The call has three questions: what moved, what is stuck, and what you need from the parent before Friday. If the parent wants a dashboard, give them five dates and a red or a green.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A dashboard with forty rows is where real blockers go to hide. Budget a week for the thing you have not thought of. In the first India setup it is usually a document in the wrong language, or a signatory who is on leave. Write the fee and the out-of-pocket items in the same note as the timeline. A timeline without a cost is how a finance controller loses trust in week six.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Do not promise a customer, or a new hire, a date you do not control. Promise the date you control, and describe the date that depends on a government or a bank as a range. After each filing, write one sentence on what it unlocked. The next person should see why the paper mattered, not only that it was uploaded. If you already have an Indian contractor or a consultant on the ground, list what they have signed and in whose name.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Old arrangements are the usual surprise. Keep the group's chart of accounts in mind when you open the Indian books. Rebuilding the mapping at the first close is miserable, and it is avoidable. Say no to a step that belongs to a different structure. Helpful extras are how a liaison office starts selling, or a project office starts hiring for a second client. Leave a note for the person who will do this next year.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            What felt obvious in month one is not obvious in month fourteen, and you may be that person. Check the registered email and the mobile number on the government portals. OTPs go there. If they go to someone who has left, the filing stops for a reason that takes a day to explain. When a PDF is password protected, put the password in the same folder in a plain text file with a dull name.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Auditors do not enjoy treasure hunts, and neither will you. If the parent has a travel freeze or a hiring freeze, say so. The India plan changes when nobody can visit and nobody can be added to payroll. Pretending otherwise wastes a month. Number the documents the way the bank will number them. A covering index with ten lines saves a reviewer from opening every PDF to find the board resolution.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If a translation is required, translate the document you will actually file, not an earlier draft. Version mix-ups are a quiet way to submit the wrong share capital. Put the registered office address on the invoice template before the first invoice goes out. Changing it later means a trail of documents with two addresses, and someone will pick the old one. Agree who may speak to the bank. If three people call with three versions of the purpose, the account opening slows down for a reason that has nothing to do with the paperwork.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Keep a copy of what you told the parent last week. When the date moves, the explanation should start from that note, not from a reconstructed memory of the call. Do the name check, the director check and the activity check as three separate lines. Bundling them into 'KYC done' is how a mismatch survives until the filing is rejected. If the group already has an Indian entity, say whether this work is for that entity or for a new one.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Teams have incorporated a second company because nobody checked the first. Write the escalation in one line: who gets told if a filing is two days from late. A policy that says 'inform management' is not an escalation. After the bank account is open, send a test description of the first inward remittance to the bank before the parent sends the money. The purpose line is easier to fix in a draft than in a live transfer.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            When you close the year, archive the folder and start a new one. Mixing two financial years in one directory is how an acknowledgement from last March gets attached to this March. Before you call the work finished, read the whole pack as if you were the person who has to defend it six months later. Check the legal name, the dates, the signatory and the activity against each other.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If two pages disagree, fix them now. Then send the parent a short note with the acknowledgement, the next date on the calendar and the name of the person who owns that date. That note is the handover. Without it, the knowledge stays in one inbox, and the next filing starts from zero.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/contact" className="font-semibold text-blue-800 underline">contact AU Corporate</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
     </main>
   )
 }

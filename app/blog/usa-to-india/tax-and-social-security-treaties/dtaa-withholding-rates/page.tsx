@@ -51,7 +51,7 @@ export default function DtaaWithholdingRatesPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="India-US DTAA Withholding Tax Rates: Dividends, Interest, Royalties and Fees for Included Services"
-        description="DTAA withholding tax rates India USA. It covers corporate tax, GST, intercompany charges and the calendar to track, written for finance leads. We map the steps."
+        description="Treaty rates for payments from India to the US: dividends 15% or 25%, interest 10% or 15%, royalties and fees 10% or 15%. Conditions and how to apply them."
         datePublished="2026-10-14"
         dateModified="2026-10-14"
         isPartOfUrl={PARENT_URL}
@@ -60,7 +60,7 @@ export default function DtaaWithholdingRatesPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the USA", href: "/usa-to-india" },
+          { label: "India Entry Services for US Companies", href: "/usa-to-india" },
           { label: "Tax and Social Security Treaties", href: "/usa-to-india/tax-and-social-security-treaties" },
           { label: "India-US DTAA Withholding Tax Rates for Payments to the US" },
         ]}
@@ -84,7 +84,7 @@ export default function DtaaWithholdingRatesPage() {
 
         <p className="mb-8">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the USA
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -257,7 +257,7 @@ export default function DtaaWithholdingRatesPage() {
 
         <p className="mt-6">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -266,17 +266,6 @@ export default function DtaaWithholdingRatesPage() {
           Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a US team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for DTAA withholding tax rates India USA, start with the decision a US company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/corporate-tax-gst-transfer-pricing" className="font-semibold text-blue-800 underline">tax and transfer pricing</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

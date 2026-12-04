@@ -22,6 +22,10 @@ const toc = [
   { id: "branch", label: "Branch, liaison and project offices" },
   { id: "jv", label: "Joint venture" },
   { id: "choose", label: "How to choose" },
+  { id: "tax-rate-table", label: "Indian tax rate by structure" },
+  { id: "pn3-hk", label: "Press Note 3 and Hong Kong ownership" },
+  { id: "hk-tax", label: "Trading groups: company or office?" },
+  { id: "hk-next", label: "Next step" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -33,6 +37,8 @@ const faqs = [
   { q: "Can a liaison office sell products?", a: "No. It can only represent the parent, promote exports and imports and communicate." },
   { q: "Is a joint venture easier?", a: "It can open access to a partner and market, but it needs strong governance terms and pricing compliance." },
   { q: "How are branches taxed?", a: "As foreign companies on Indian profits at the higher foreign company rate, with surcharge and cess; check the current rates." },
+  { q: "Does a Hong Kong company need approval to open a branch in India?", a: "Yes. It goes through the RBI route with security review." },
+  { q: "Can a Hong Kong group use an LLP in India?", a: "Only in sectors open to 100% automatic foreign investment, and Press Note 3 approval is still needed where it applies." },
 ]
 
 const relatedCards = [
@@ -48,9 +54,9 @@ export default function StructureOptionsPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Choosing an Indian Structure for a Hong Kong Parent: Private Limited, LLP, Branch, Liaison Office, Project Office and Joint Venture"
-        description="Subsidiary vs branch vs liaison office in India. It covers what the office may do, how expenses are funded and when you renew in writing. Start with the papers."
+        description="Compare Indian structures for a Hong Kong company: wholly owned private limited company, LLP, branch, liaison and project office, and joint venture, with tax, approval, liability and exit points."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -58,7 +64,7 @@ export default function StructureOptionsPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Hong Kong", href: "/hong-kong-to-india" },
+          { label: "India Entry Services for Hong Kong Companies", href: "/hong-kong-to-india" },
           { label: "Structure Options in India for a Hong Kong Company: Subsidiary, LLP, Branch, Liaison, Project Office or JV" },
         ]}
       />
@@ -66,7 +72,7 @@ export default function StructureOptionsPage() {
       <GuideHero
         eyebrow="Setup: structure"
         title="Choosing an Indian Structure for a Hong Kong Parent: Private Limited, LLP, Branch, Liaison Office, Project Office and Joint Venture"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -83,7 +89,7 @@ export default function StructureOptionsPage() {
 
         <p className="mb-8">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Hong Kong
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
@@ -175,6 +181,43 @@ export default function StructureOptionsPage() {
           <li>Compare liability: a branch exposes the Hong Kong parent.</li>
           <li>Plan the exit and the repatriation route from day one.</li>
         </ol>
+        <h2 id="tax-rate-table" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Indian tax rate by structure</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Structure</th><th scope="col" className="border border-gray-300 p-3 text-left">Indian tax on profits</th><th scope="col" className="border border-gray-300 p-3 text-left">When profits go home</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Private limited company</th><td className="border border-gray-300 p-3">About 25.17% under the concessional regime</td><td className="border border-gray-300 p-3">Dividend withholding of 5% under the DTAA</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">LLP</th><td className="border border-gray-300 p-3">30% plus surcharge and cess, up to about 34.94%</td><td className="border border-gray-300 p-3">No further Indian tax on the profit share</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Branch or project office</th><td className="border border-gray-300 p-3">35% plus surcharge and cess, about 36.4% to 38.22%</td><td className="border border-gray-300 p-3">No Indian tax on remitting net profit</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Liaison office</th><td className="border border-gray-300 p-3">No income allowed</td><td className="border border-gray-300 p-3">Not applicable</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          On ₹1 crore of profit the company route saves roughly ₹11 to 13 lakh a year in Indian corporate tax compared with a branch, which is why most Hong Kong groups choose an Indian company for any revenue-earning business. A branch or liaison office also needs AD bank approval of the Hong Kong parent itself, which takes longer than incorporating a company.
+        </p>
+        <h2 id="pn3-hk" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Press Note 3 and Hong Kong ownership</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Indian authorities treat Hong Kong as part of China for Press Note 3, so a Hong Kong investor, or any investor whose beneficial owner is in China or Hong Kong, needs government approval before investing in an Indian company. A branch or liaison office goes through the RBI with security review. Plan the approval time before choosing the structure, and disclose the full ownership chain, including any Chinese mainland shareholders.
+        </p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>A wholly owned Indian company is still the usual choice once approval is obtained.</li>
+          <li>A joint venture with an Indian majority partner can reduce, but not remove, the approval question if a Hong Kong or Chinese owner holds any beneficial interest.</li>
+          <li>Later capital rounds also need approval.</li>
+        </ul>
+        <h2 id="hk-tax" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Trading groups: company or office?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Hong Kong trading groups sometimes consider a liaison office to support sourcing from India without earning income there. It works while the office only liaises with suppliers; as soon as it negotiates contracts, inspects for customers for a fee or invoices, it needs to become a company. Because the Indian company pays tax at the domestic rate and dividends to Hong Kong are taxed at 5% under the DTAA, a company is usually the better long-term vehicle for any trading business.
+        </p>
+        <h2 id="hk-next" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Next step</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Once the structure is chosen, see the incorporation steps and the funding guide for the approval and capital sequence that applies to Hong Kong investors.
+        </p>
+
+
+        <h2 id="hk-structure-cases" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How Hong Kong groups usually choose</h2>
+        <p className="text-gray-700 mb-4">Hong Kong trading groups often start by selling to Indian importers from Hong Kong and form an Indian subsidiary once local stock, staff or after-sales service are needed. Technology and services groups usually form a subsidiary directly so that they can hire and invoice. Manufacturers may partner with an Indian company through a joint venture, especially where land, approvals and local sourcing matter. Because a Hong Kong shareholder generally needs government approval for an Indian company, the timeline for any structure is longer than for parents in other countries, and some groups use an employer of record or an Indian contractor while approval is pending. Record the triggers for moving to a permanent structure so the decision is revisited at the right time.</p>
+        <p className="text-gray-700 mb-4">Two further points often decide the matter. If Indian staff are to receive share options, a company makes this much simpler than an office. And if the Indian business may later raise outside capital, be sold or be merged into another group company, a subsidiary is the only structure that allows it directly. Hong Kong groups expecting either outcome usually choose a company from the start, accepting the longer approval timeline in exchange for flexibility later.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -218,60 +261,14 @@ export default function StructureOptionsPage() {
 
         <p className="mt-6">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Hong Kong team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for subsidiary vs branch vs liaison office in India, start with the decision a Hong Kong company has to make. The form name is the second conversation, not the first. If the parent team asks about India entry structure for Hong Kong companies, answer it from this same file. It is not a separate project. Keep LLP vs private limited in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put tax rate on the checklist before the first filing, not after someone asks where it went. Hong Kong is often the regional signer. The Indian entity still files in its own name, and the Companies Registry extract still needs an apostille. Track the permission end date on the same calendar as the annual activity certificate. The opening party is not the date that matters. Do not hire a role whose only job is to close Indian revenue.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            That hire is the moment the office stops looking like a liaison office. Keep the parent's approval for the expense budget. Auditors and the RBI both like to see that the money was expected. If the work grows into contracts, stop and restructure. Do not stretch the old permission and hope the wording is wide enough. When you renew, file what you actually did. A renewal that describes a different office from the one you ran is a problem you wrote yourself.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Be honest about the activity. A liaison office cannot invoice Indian customers. If the plan is to sell, you are choosing the wrong structure. Write a one-page note of what the office may do. New hires drift into sales conversations. The note is how you stop that without a speech. Fund the office with expense remittances from the parent, and keep the permission letter in the bank file. The bank will ask why the money arrived.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted. Write the owner's name next to every filing. If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed. Keep the signed PDF, not a photo of the signed PDF.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Banks and the Registrar both send those back, and the week you lose is never the week you had spare. Do not translate the Indian sequence into the sequence you use at home. The words look familiar. The order is not, and the home order will get a form rejected. When a date moves, tell the parent the same day. A quiet slip becomes a quarter-end surprise, and the person who has to explain it is rarely the person who moved the date.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Save the acknowledgement. The form, on its own, does not prove you filed. The acknowledgement is what you produce when the group auditor asks. Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team. If a step needs a wet-ink signature, book it before the signatory travels.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">What we ask on the first call</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Chasing a director through an airport lounge is how a simple filing takes a month. One folder for the year, with a dull name, beats a trail of attachments. The next finance manager should be able to open it and see what was filed without calling anyone. Read the activity you registered against the work you actually do. Drift is quiet. It shows up when a bank, a customer or an auditor asks a question you did not expect.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before. Give the work a single name that both offices recognise.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If India calls it onboarding and the parent calls it legal, the status email will talk about two projects that are one project. Decide what 'done' means before you start. Done is not 'we sent the documents'. Done is the acknowledgement in the folder and the parent told, on the same day. Keep a decision log of three columns: the question, the answer, and who may change the answer. Memory is a poor system once a second director joins the thread.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Do not collect passport scans in a personal WhatsApp chat. Put them in the folder with a restricted list. You will need them again, and you will not want to hunt a phone. When two documents disagree on a date of birth or a spelling, stop. Pick the passport and make everything else match it. Do not file the hopeful version. A weekly fifteen-minute call beats a monthly essay. The call has three questions: what moved, what is stuck, and what you need from the parent before Friday.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If the parent wants a dashboard, give them five dates and a red or a green. A dashboard with forty rows is where real blockers go to hide. Keep the signed pack in one shared folder this week.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/liaison-office-registration" className="font-semibold text-blue-800 underline">liaison office registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

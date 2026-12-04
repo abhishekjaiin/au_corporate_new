@@ -22,6 +22,7 @@ const toc = [
   { id: "how", label: "How to avoid all 13" },
   { id: "us-parent", label: "What this means for a US parent" },
   { id: "mistakes", label: "Mistakes to avoid" },
+  { id: "fema-mistakes", label: "What a FEMA mistake costs" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -57,16 +58,16 @@ export default function CommonMistakesPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Ten Mistakes US Companies Make When Setting Up in India, and How to Avoid Them"
-        description="Mistakes when setting up a company in India from USA. It covers the structure, the papers your parent signs and the filings that follow today. We map the steps."
+        description="The ten most common and costly mistakes US companies make when setting up an Indian subsidiary, and how to avoid each. Includes a pre-filing checklist."
         datePublished="2026-10-07"
-        dateModified="2026-10-14"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
       />
 
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the USA", href: "/usa-to-india" },
+          { label: "India Entry Services for US Companies", href: "/usa-to-india" },
           { label: "10 Common Mistakes US Companies Make Setting Up in India" },
         ]}
       />
@@ -74,7 +75,7 @@ export default function CommonMistakesPage() {
       <GuideHero
         eyebrow="Avoid the pitfalls"
         title="Ten Mistakes US Companies Make When Setting Up in India, and How to Avoid Them"
-        updated="14 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -89,7 +90,7 @@ export default function CommonMistakesPage() {
 
         <p className="mb-8">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the USA
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -171,6 +172,11 @@ export default function CommonMistakesPage() {
           See also: Treaty and expat mistakes:{" "}
           <Link href="/usa-to-india/tax-and-social-security-treaties" className="text-blue-800 font-semibold hover:underline">India-US tax treaty and social security guide</Link>.
         </p>
+        <h2 id="fema-mistakes" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What a FEMA mistake costs</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Several mistakes on this list are FEMA mistakes: capital allotted late, FC-GPR filed after 30 days, a missed FLA return or a share transfer priced outside the rules. FEMA penalties can reach three times the amount involved, so such a mistake is usually settled by compounding with the RBI, or by a late submission fee where only a report was late. Each mistake costs more the longer it goes unnoticed, because compounding needs the full history. We set the FEMA calendar at incorporation so that no mistake of this kind waits for the US parent&apos;s annual review.
+        </p>
+
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -203,7 +209,7 @@ export default function CommonMistakesPage() {
         <GuideFaqList
           faqs={faqs}
           seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 216 FAQs"
+          seeAllLabel="See all 320 FAQs"
           seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
         />
 
@@ -223,26 +229,15 @@ export default function CommonMistakesPage() {
 
         <p className="mt-6">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a US team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for mistakes when setting up a company in India from USA, start with the decision a US company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

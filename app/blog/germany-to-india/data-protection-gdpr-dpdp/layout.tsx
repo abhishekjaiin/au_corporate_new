@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "DPDP Act Compliance for German Companies: A 2026 Guide",
+    absolute: "Data Protection for German Companies in India",
   },
   description:
-    "DPDP Act compliance for German companies. It covers the structure, the papers your parent signs and the filings that follow so the group calendar does not slip.",
-  keywords: ["DPDP Act compliance for German companies", "data protection India", "cross-border data transfer", "Data Fiduciary", "consent", "DPDP Rules 2025", "GDPR"],
+    "How the GDPR and India's Digital Personal Data Protection Act apply when a German company has an Indian subsidiary.",
   alternates: guideAlternates("germany", "data-protection"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=DPDP%20Act%20Compliance%20for%20German%20Companies%3A%20A%202026%20Guide", width: 1200, height: 630, alt: "DPDP Act Compliance for German Companies: A 2026 Guide" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Data%20Protection%20for%20German%20Companies%20in%20India", width: 1200, height: 630, alt: "Data Protection for German Companies in India" }],
     siteName: "AU Corporate",
-    title: "DPDP Act Compliance for German Companies: A 2026 Guide",
+    title: "Data Protection for German Companies in India",
     description:
-      "DPDP Act compliance for German companies. It covers the structure, the papers your parent signs and the filings that follow so the group calendar does not slip.",
+      "How the GDPR and India's Digital Personal Data Protection Act apply when a German company has an Indian subsidiary.",
     url: "https://www.theaucorp.com/germany-to-india/data-protection-gdpr-dpdp",
     locale: "en_DE",
   },
-  twitter: {
-    title: "DPDP Act Compliance for German Companies: A 2026 Guide",
+  twitter: { card: "summary_large_image",
+    title: "Data Protection for German Companies in India",
     description:
-      "DPDP Act compliance for German companies. It covers the structure, the papers your parent signs and the filings that follow so the group calendar does not slip.",
+      "How the GDPR and India's Digital Personal Data Protection Act apply when a German company has an Indian subsidiary.",
   },
 }
 

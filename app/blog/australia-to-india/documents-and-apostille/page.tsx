@@ -23,6 +23,8 @@ const toc = [
   { id: "tips", label: "Practical tips" },
   { id: "australian-parent", label: "What this means for an Australian parent" },
   { id: "mistakes", label: "Mistakes to avoid" },
+  { id: "after-incorporation", label: "Documents the Indian bank asks for after incorporation" },
+  { id: "consularisation", label: "Is consularisation ever needed?" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -42,6 +44,7 @@ const faqs = [
   { q: "What does an apostille cost in Australia?", a: "DFAT charges a fee for each document it apostilles, and notaries charge their own fees for the notarisation. Fees change, so check DFAT's current schedule. The cost is small next to the cost of a delayed incorporation." },
   { q: "Does DFAT apostille an ASIC company extract?", a: "It depends on the form of the extract and whether DFAT can verify the issuer's signature. If it cannot, the extract is certified by a notary public and the notary's signature is apostilled. We confirm the route before you order." },
   { q: "Can a notary in any Australian state sign the documents?", a: "Notaries are regulated by each state or territory. Any notary public can notarise, but DFAT must be able to verify the notary's signature and seal, so use a notary on DFAT's records and confirm before the appointment." },
+  { q: "What does the Indian bank need to open the company's account?", a: "The certificate of incorporation, PAN, memorandum and articles, a board resolution, KYC of directors and signatories and a beneficial ownership declaration." },
 ]
 
 const relatedCards = [
@@ -57,9 +60,9 @@ export default function DocumentsAndApostillePage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Documents Required from the Australian Parent, and How to Get Them Apostilled"
-        description="Documents required for subsidiary registration in India. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent."
+        description="Which documents an Australian parent must prepare to incorporate an Indian subsidiary, and how notarisation and DFAT apostille work for Australian company documents."
         datePublished="2026-10-15"
-        dateModified="2026-10-15"
+        dateModified="2026-11-13"
         isPartOfUrl={HUB_URL}
         inLanguage="en-AU"
       />
@@ -67,7 +70,7 @@ export default function DocumentsAndApostillePage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Australia", href: "/australia-to-india" },
+          { label: "India Entry Services for Australian Companies", href: "/australia-to-india" },
           { label: "Documents and Apostille for an India Subsidiary (Australian Parent)" },
         ]}
       />
@@ -75,7 +78,7 @@ export default function DocumentsAndApostillePage() {
       <GuideHero
         eyebrow="Enter: documents"
         title="Documents Required from the Australian Parent, and How to Get Them Apostilled"
-        updated="15 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -91,7 +94,7 @@ export default function DocumentsAndApostillePage() {
 
         <p className="mb-8">
           <Link href="/australia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Australia
+            &larr; Back to India Entry Services for Australian Companies
           </Link>
         </p>
 
@@ -192,6 +195,23 @@ export default function DocumentsAndApostillePage() {
           <li>Mismatches between the parent&apos;s name, ACN or address on different documents.</li>
           <li>Waiting until after incorporation planning to start the Australian documents.</li>
         </ul>
+        <h2 id="after-incorporation" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Documents the Indian bank asks for after incorporation</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Once the certificate of incorporation is issued, the Indian bank opens the company&apos;s account against a second document set. Prepare it while the incorporation is being filed:
+        </p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>The certificate of incorporation, PAN, and the memorandum and articles.</li>
+          <li>A board resolution of the Indian company opening the account and naming the signatories.</li>
+          <li>Identity and address proof for each director and signatory.</li>
+          <li>A beneficial ownership declaration tracing the Australian parent to its ultimate owners.</li>
+          <li>The ASIC extract and constitution of the parent, as authenticated for the incorporation.</li>
+        </ul>
+
+        <h2 id="consularisation" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Is consularisation ever needed?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Not for Australian public documents. Because Australia and India both belong to the Hague Convention, consularisation by the Indian High Commission is not required. It can still arise if a shareholder is a group company registered in a country outside the Convention, so check where each signing entity is registered before ordering documents.
+        </p>
+
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -240,26 +260,15 @@ export default function DocumentsAndApostillePage() {
 
         <p className="mt-6">
           <Link href="/australia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Australian Companies
           </Link>
         </p>
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 15 October 2026. General information only, not legal or tax advice. Indian and Australian
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Australian
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Australian team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for documents required for subsidiary registration in India, start with the decision an Australian company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

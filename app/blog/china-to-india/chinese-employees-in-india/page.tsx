@@ -23,6 +23,7 @@ const toc = [
   { id: "contracts", label: "The secondment letter" },
   { id: "visa", label: "Immigration and registration" },
   { id: "cost", label: "Costing the assignment" },
+  { id: "social-security-summary", label: "Social security in one paragraph" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -48,9 +49,9 @@ export default function ChineseEmployeesInIndiaPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Chinese Employees in India: Tax Under the Treaty, Provident Fund as an International Worker and Cost Planning"
-        description="India China social security for employees. It covers the right visa, the employer on the contract and the papers to carry in plain English with the dates named."
+        description="What a Chinese employer must plan for staff in India: the 183-day treaty test, Section 392 salary tax, residence rules, EPF contributions for international workers, the lack of a social security agreement and secondment contracts."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-CN"
       />
@@ -58,7 +59,7 @@ export default function ChineseEmployeesInIndiaPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from China", href: "/china-to-india" },
+          { label: "India Entry Services for Chinese Companies", href: "/china-to-india" },
           { label: "Chinese Employees in India: Income Tax, Provident Fund and the Missing Social Security Agreement" },
         ]}
       />
@@ -66,7 +67,7 @@ export default function ChineseEmployeesInIndiaPage() {
       <GuideHero
         eyebrow="People: tax and social security"
         title="Chinese Employees in India: Tax Under the Treaty, Provident Fund as an International Worker and Cost Planning"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -84,7 +85,7 @@ export default function ChineseEmployeesInIndiaPage() {
 
         <p className="mb-8">
           <Link href="/china-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from China
+            &larr; Back to India Entry Services for Chinese Companies
           </Link>
         </p>
 
@@ -179,6 +180,11 @@ export default function ChineseEmployeesInIndiaPage() {
           <li>Advisory and immigration fees.</li>
           <li>Transfer pricing mark-up on the recharge.</li>
         </ul>
+        <h2 id="social-security-summary" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Social security in one paragraph</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          India and China have no social security agreement, so a Chinese employee on Indian payroll is an international worker for provident fund, contributing 12% (matched by the employer) on full basic wages with no wage ceiling, and there is no exemption. Chinese social security contributions may also continue under Chinese rules, so budget for both social security systems.
+        </p>
+
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -222,26 +228,15 @@ export default function ChineseEmployeesInIndiaPage() {
 
         <p className="mt-6">
           <Link href="/china-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Chinese Companies
           </Link>
         </p>
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Chinese
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Chinese
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Chinese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for India China social security for employees, start with the decision a Chinese company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/payroll-expat-services" className="font-semibold text-blue-800 underline">payroll and expat support</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

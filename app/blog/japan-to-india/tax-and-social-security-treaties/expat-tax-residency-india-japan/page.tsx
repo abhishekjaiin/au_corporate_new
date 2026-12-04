@@ -50,7 +50,7 @@ export default function ExpatTaxResidencyIndiaJapanPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Tax Residency for Japanese Expats in India: Residency Tests, Treaty Rules and Double Tax Relief"
-        description="Tax residency of Japanese expats in India. It covers the right visa, the employer on the contract and the papers to carry in plain English with the dates named."
+        description="Which country taxes a Japanese expat in India: Indian residency tests, Japanese residency, treaty tie-breaker, the 183-day rule and foreign tax credit."
         datePublished="2026-10-20"
         dateModified="2026-10-20"
         isPartOfUrl={PARENT_URL}
@@ -60,7 +60,7 @@ export default function ExpatTaxResidencyIndiaJapanPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Japan", href: "/japan-to-india" },
+          { label: "India Entry Services for Japanese Companies", href: "/japan-to-india" },
           { label: "Tax and Social Security Treaties", href: "/japan-to-india/tax-and-social-security-treaties" },
           { label: "Tax Residency for Japanese Expats in India: Treaty Rules" },
         ]}
@@ -85,7 +85,7 @@ export default function ExpatTaxResidencyIndiaJapanPage() {
 
         <p className="mb-8">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Japan
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
@@ -189,6 +189,8 @@ export default function ExpatTaxResidencyIndiaJapanPage() {
           <li>Not checking Japanese residency status after the assignment starts.</li>
         </ul>
 
+        <p className="text-gray-600 leading-relaxed mb-10">In their first years in India many chuzaiin are Resident but Not Ordinarily Resident (RNOR), so income from Japan generally stays outside Indian tax. If both countries treat the person as resident, the DTAA tie-breaker applies, starting with where the person has a permanent home.</p>
+
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           We handle expat payroll, Indian tax returns and residency analysis in India, and coordinate with your
@@ -240,7 +242,7 @@ export default function ExpatTaxResidencyIndiaJapanPage() {
 
         <p className="mt-6">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
@@ -249,20 +251,6 @@ export default function ExpatTaxResidencyIndiaJapanPage() {
           Last updated 20 October 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Japanese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for tax residency of Japanese expats in India, start with the decision a Japanese company has to make. The form name is the second conversation, not the first. If the parent team asks about expat tax India, answer it from this same file. It is not a separate project. Put RNOR on the checklist before the first filing, not after someone asks where it went. DTAA tie-breaker sits on the critical path more often than people expect.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Leave a line for it in the working paper.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/payroll-expat-services" className="font-semibold text-blue-800 underline">payroll and expat support</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

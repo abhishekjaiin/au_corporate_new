@@ -23,6 +23,8 @@ const toc = [
   { id: "recharge", label: "Recharging the cost from Japan" },
   { id: "employee-filings", label: "What employees file" },
   { id: "indian-plan", label: "If the Indian company runs its own plan" },
+  { id: "esop-tax", label: "ESOP tax for the Indian employee, stage by stage" },
+  { id: "esop-fema", label: "FEMA: Indian employees holding Japanese shares" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -36,6 +38,8 @@ const faqs = [
   { q: "Do employees need to report Japanese shares in India?", a: "Yes, in Schedule FA of the Indian income tax return, along with any dividends." },
   { q: "What is the long-term capital gains rate on the shares?", a: "12.5% for shares held more than 24 months, plus surcharge and cess." },
   { q: "What does an Indian ESOP need under company law?", a: "A shareholders' special resolution filed in Form MGT-14 and a minimum one-year gap between grant and vesting." },
+  { q: "When is an ESOP taxed in India?", a: "At exercise, as a perquisite on fair value minus the price paid; later gains are capital gains." },
+  { q: "Can an Indian company run its own ESOP instead of the parent's plan?", a: "Yes, but most Japanese groups prefer the parent's ESOP or RSU plan, because Indian company shares are illiquid and an Indian ESOP needs shareholder approval and valuation each year." },
 ]
 
 const relatedCards = [
@@ -51,9 +55,9 @@ export default function EsopPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="ESOPs for Indian Employees of a Japanese Parent: FEMA, Tax and Cost Recharge"
-        description="ESOP for Indian subsidiary employees of Japanese parent. It covers the right visa, the employer on the contract and the papers to carry today. We map the steps."
+        description="How ESOPs and RSUs work for employees of an Indian subsidiary: FEMA reporting, employee tax, valuation, cost recharge and transfer pricing for a Japanese parent."
         datePublished="2026-10-20"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -61,7 +65,7 @@ export default function EsopPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Japan", href: "/japan-to-india" },
+          { label: "India Entry Services for Japanese Companies", href: "/japan-to-india" },
           { label: "ESOPs for Indian Employees of a Japanese Parent Company" },
         ]}
       />
@@ -69,7 +73,7 @@ export default function EsopPage() {
       <GuideHero
         eyebrow="Scale: equity for employees"
         title="ESOPs for Indian Employees of a Japanese Parent: FEMA, Tax and Cost Recharge"
-        updated="2 November 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -81,7 +85,7 @@ export default function EsopPage() {
 
         <p className="mb-8">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Japan
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
@@ -170,6 +174,27 @@ export default function EsopPage() {
         <p className="text-gray-600 leading-relaxed mb-10">
           An Indian ESOP needs a shareholders&apos; special resolution, filed in Form MGT-14 within 30 days, and at least one year between grant and vesting. Shares issued to resident employees are not foreign investment, but a later transfer to the Japanese parent is, and follows FEMA pricing.
         </p>
+        <h2 id="esop-tax" className="text-2xl font-bold text-gray-900 mt-12 mb-4">ESOP tax for the Indian employee, stage by stage</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Stage</th><th scope="col" className="border border-gray-300 p-3 text-left">Indian tax</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Grant of the ESOP</th><td className="border border-gray-300 p-3">None</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Exercise, or delivery of RSU shares</th><td className="border border-gray-300 p-3">Perquisite tax as salary on fair value minus the amount paid, withheld by the Indian employer</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Sale</th><td className="border border-gray-300 p-3">Capital gains on the increase after exercise</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share appreciation right (SAR) settled in cash</th><td className="border border-gray-300 p-3">Salary when paid</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Because the perquisite tax falls before any sale, Indian employees often sell part of the shares at once to cover it. Explain this in the ESOP communication pack.
+        </p>
+
+        <h2 id="esop-fema" className="text-2xl font-bold text-gray-900 mt-12 mb-4">FEMA: Indian employees holding Japanese shares</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          An Indian resident employee may acquire shares of the Japanese parent under a group ESOP. The overseas investment (ODI) rules permit this for employees of the Indian company, with reporting through its AD bank. The employee declares the foreign shares in the Indian return each year, and dividends and sale proceeds follow the overseas investment rules.
+        </p>
+
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -209,25 +234,14 @@ export default function EsopPage() {
 
         <p className="mt-6">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Japanese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for ESOP for Indian subsidiary employees of Japanese parent, start with the decision a Japanese company has to make. The form name is the second conversation, not the first. If the parent team asks about cross-border ESOP India, answer it from this same file. It is not a separate project.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/payroll-expat-services" className="font-semibold text-blue-800 underline">payroll and expat support</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

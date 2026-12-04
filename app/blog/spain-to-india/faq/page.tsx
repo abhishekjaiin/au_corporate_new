@@ -364,7 +364,10 @@ export default function SpainToIndiaFaqPage() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: allFaqs.map((item) => ({
+    // Structured data lists the first 40 questions only. Every question stays
+    // visible on the page; repeating all of them in JSON-LD doubled page weight
+    // (it is also copied into the RSC payload), which drives Vercel ISR reads.
+    mainEntity: allFaqs.slice(0, 40).map((item) => ({
       "@type": "Question",
       name: item.q,
       acceptedAnswer: { "@type": "Answer", text: item.a },
@@ -386,7 +389,7 @@ export default function SpainToIndiaFaqPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Spain", href: "/spain-to-india" },
+          { label: "India Entry Services for Spanish Companies", href: "/spain-to-india" },
           { label: "179 FAQs" },
         ]}
       />
@@ -400,14 +403,14 @@ export default function SpainToIndiaFaqPage() {
       <article className="max-w-4xl mx-auto px-4 py-14">
         <p className="mb-8">
           <Link href="/spain-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Spain
+            &larr; Back to India Entry Services for Spanish Companies
           </Link>
         </p>
 
         <GuideAnswerBox title="How to use this page">
           The questions are grouped by topic, starting with the decisions before you commit and then following
           each guide in the series. Answers are short; the{" "}
-          <Link href="/spain-to-india" className="text-blue-800 font-semibold hover:underline">complete guide</Link>{" "}
+          <Link href="/spain-to-india" className="text-blue-800 font-semibold hover:underline">India entry services for Spanish companies</Link>{" "}
           and the linked pages go deeper.
         </GuideAnswerBox>
 
@@ -453,7 +456,7 @@ export default function SpainToIndiaFaqPage() {
 
         <p className="mb-10">
           <Link href="/spain-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Spain
+            &larr; Back to India Entry Services for Spanish Companies
           </Link>
         </p>
 

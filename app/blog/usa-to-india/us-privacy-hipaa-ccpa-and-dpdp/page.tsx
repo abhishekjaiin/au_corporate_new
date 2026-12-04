@@ -62,7 +62,7 @@ export default function UsPrivacyHipaaCcpaAndDpdpPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the USA", href: "/usa-to-india" },
+          { label: "India Entry Services for US Companies", href: "/usa-to-india" },
           { label: "US Privacy Law and India's DPDP Act: HIPAA, CCPA and Offshore Data Teams" },
         ]}
       />
@@ -92,8 +92,7 @@ export default function UsPrivacyHipaaCcpaAndDpdpPage() {
 
         <p className="mb-8">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the US
-          </Link>
+            &larr; Back to India Entry Services for US Companies</Link>
         </p>
 
         <GuideCountryContext country="usa" topic="data-protection" />
@@ -272,7 +271,7 @@ export default function UsPrivacyHipaaCcpaAndDpdpPage() {
 
         <p className="mt-6">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 

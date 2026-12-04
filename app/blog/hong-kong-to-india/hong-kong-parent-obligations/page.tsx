@@ -22,6 +22,7 @@ const toc = [
   { id: "tax", label: "Profits tax on income from India" },
   { id: "mpf", label: "Employees and officers" },
   { id: "sequence", label: "Order of work" },
+  { id: "group-reporting", label: "Group reporting the parent provides" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -33,6 +34,7 @@ const faqs = [
   { q: "What is the Hong Kong profits tax rate?", a: "For corporations, 8.25% on the first HK$2 million of assessable profits and 16.5% on the rest, with one company in a connected group able to use the lower tier." },
   { q: "What is a significant controllers register?", a: "A register kept by a Hong Kong company of individuals or entities with more than 25% of shares or votes or with control. It aligns with the beneficial owner information India asks for." },
   { q: "Do I need an audit for a Hong Kong company?", a: "Yes. Hong Kong companies generally prepare audited financial statements by a certified public accountant, which also support Indian banking and net worth evidence." },
+  { q: "What information does the Hong Kong parent need to send India each year?", a: "Ownership details for beneficial ownership records, group revenue for master file and CbCR thresholds, and the parent's figures for the FLA return; the parent should name one contact for these requests." },
 ]
 
 const relatedCards = [
@@ -48,9 +50,9 @@ export default function HongKongParentObligationsPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="What a Hong Kong Parent Must Do at Home: Registers, Annual Filings, Profits Tax Position and Foreign-Sourced Income Rules"
-        description="Hong Kong parent company obligations for Indian subsidiary. It covers the structure, the papers your parent signs and the filings that follow. We map the steps."
+        description="The Hong Kong-side steps for a parent investing in India: no outbound approval or exchange controls, company secretary and registers, significant controllers register, annual return and audit, profits tax on Indian dividends and the FSIE regime."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -58,7 +60,7 @@ export default function HongKongParentObligationsPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Hong Kong", href: "/hong-kong-to-india" },
+          { label: "India Entry Services for Hong Kong Companies", href: "/hong-kong-to-india" },
           { label: "Hong Kong Parent Obligations: Companies Ordinance, Profits Tax, FSIE and Reporting" },
         ]}
       />
@@ -66,7 +68,7 @@ export default function HongKongParentObligationsPage() {
       <GuideHero
         eyebrow="Hong Kong side: parent duties"
         title="What a Hong Kong Parent Must Do at Home: Registers, Annual Filings, Profits Tax Position and Foreign-Sourced Income Rules"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -84,7 +86,7 @@ export default function HongKongParentObligationsPage() {
 
         <p className="mb-8">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Hong Kong
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
@@ -171,6 +173,17 @@ export default function HongKongParentObligationsPage() {
           Start the Indian approval and Hong Kong board work together, because both use the same ownership chart
           and business plan. Do not incorporate the Indian company or send money until the approval is in hand.
         </p>
+        <h2 id="group-reporting" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Group reporting the parent provides</h2>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li><strong>Ultimate beneficial owner:</strong> the Indian company records its significant beneficial owners, and the bank keeps its own declaration; the parent must provide the full chain.</li>
+          <li><strong>Master file (Form 3CEAA under the old numbering):</strong> where group revenue exceeds ₹500 crore and Indian international transactions exceed ₹50 crore.</li>
+          <li><strong>CbCR:</strong> country-by-country reporting at consolidated group revenue of ₹6,400 crore or more.</li>
+          <li><strong>FLA return:</strong> filed by the Indian company by 15 July, using figures the parent confirms.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          These parent-driven filings cannot be completed without information from the Hong Kong parent, so agree a yearly information request with the group&apos;s finance team.
+        </p>
+
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -214,25 +227,14 @@ export default function HongKongParentObligationsPage() {
 
         <p className="mt-6">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Hong Kong team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for Hong Kong parent company obligations for Indian subsidiary, start with the decision a Hong Kong company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

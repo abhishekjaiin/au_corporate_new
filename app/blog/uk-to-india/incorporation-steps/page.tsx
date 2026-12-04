@@ -46,7 +46,7 @@ export default function IncorporationStepsPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Incorporating an Indian Subsidiary from the UK: A Week-by-Week Plan"
-        description="How to register a company in India from UK. It covers the structure, the papers your parent signs and the filings that follow in writing. Start with the papers."
+        description="A week-by-week plan for a UK company to incorporate a wholly owned Indian subsidiary: documents, DSC and DIN, SPICe+, bank account, FC-GPR, first board meeting and the first 90 days."
         datePublished="2026-10-19"
         dateModified="2026-10-19"
         isPartOfUrl={PARENT_URL}
@@ -56,7 +56,7 @@ export default function IncorporationStepsPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the UK", href: "/uk-to-india" },
+          { label: "India Entry Services for UK Companies", href: "/uk-to-india" },
           { label: "Incorporating an Indian Subsidiary from the UK: A 12-Week Plan" },
         ]}
       />
@@ -80,7 +80,7 @@ export default function IncorporationStepsPage() {
 
         <p className="mb-8">
           <Link href="/uk-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the UK
+            &larr; Back to India Entry Services for UK Companies
           </Link>
         </p>
 
@@ -176,6 +176,10 @@ export default function IncorporationStepsPage() {
           Rates and the indicative setup fee change; confirm the current costing with us before you commit.
         </div>
 
+        <h2 id="uk-documents-tips" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Getting the UK documents right first time</h2>
+        <p className="text-gray-700 mb-4">Most delays for UK parents happen before anything is filed in India. Ask Companies House for a certified copy of the certificate of incorporation and the articles, prepare the board resolution on the parent&apos;s letterhead and have a UK notary notarise each document before the Foreign, Commonwealth and Development Office adds the apostille. Check that every director&apos;s name appears exactly as it does in the passport, including middle names, and that the address on the proof of address document is less than two months old when it is notarised. If the UK parent is itself owned by another company, prepare a short ownership chart up to the individuals, because the bank will ask for the beneficial owners when the Indian account is opened.</p>
+        <p className="text-gray-700 mb-4">Once the documents are ready, scan them and send the copies to India for checking before the originals are couriered. A second pair of eyes on spellings, dates and signatures at this stage avoids the most common delay, which is a rejected filing that sends the parent back to the notary.</p>
+
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Check the rules at the primary sources:{" "}
@@ -218,7 +222,7 @@ export default function IncorporationStepsPage() {
 
         <p className="mt-6">
           <Link href="/uk-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for UK Companies
           </Link>
         </p>
 
@@ -227,33 +231,6 @@ export default function IncorporationStepsPage() {
           Last updated 19 October 2026. General information only, not legal or tax advice. Indian and UK rules
           change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a UK team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for how to register a company in India from UK, start with the decision a UK company has to make. The form name is the second conversation, not the first. If the parent team asks about UK company incorporation in India, answer it from this same file. It is not a separate project. Keep SPICe+ incorporation in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put MOA AOA on the checklist before the first filing, not after someone asks where it went. PAN TAN sits on the critical path more often than people expect. Leave a line for it in the working paper. Companies House papers still need a notary and an apostille before India will rely on them. HMRC questions can wait until the Indian facts are finished. Start the home-country notarisation while the Indian name is in process.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            That pack is usually the long pole. Waiting until India asks for it is how timelines slip. Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back. Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment. The certificate of incorporation does not pay anyone.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment. Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep. Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true. Read the activity you registered against the work you actually do. Drift is quiet.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            It shows up when a bank, a customer or an auditor asks a question you did not expect. A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

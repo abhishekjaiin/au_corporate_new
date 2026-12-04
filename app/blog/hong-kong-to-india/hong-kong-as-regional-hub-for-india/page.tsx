@@ -48,7 +48,7 @@ export default function HongKongAsRegionalHubForIndiaPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Hong Kong as a Regional Headquarters for India: Holding Company, Trading Hub, Treasury and the Principal Purpose Test"
-        description="Hong Kong holding company for India. It covers the structure, the papers your parent signs and the filings that follow in plain English and with one owner here."
+        description="How groups use a Hong Kong company as a regional holding, trading or treasury hub for India, the substance Indian and Hong Kong tax authorities expect, the treaty principal purpose test, Press Note 3 limits and alternatives."
         datePublished="2026-10-26"
         dateModified="2026-10-26"
         isPartOfUrl={PARENT_URL}
@@ -58,7 +58,7 @@ export default function HongKongAsRegionalHubForIndiaPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Hong Kong", href: "/hong-kong-to-india" },
+          { label: "India Entry Services for Hong Kong Companies", href: "/hong-kong-to-india" },
           { label: "Using Hong Kong as a Regional Hub for India: Holding, Trading and Treasury Structures" },
         ]}
       />
@@ -84,7 +84,7 @@ export default function HongKongAsRegionalHubForIndiaPage() {
 
         <p className="mb-8">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Hong Kong
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
@@ -178,6 +178,8 @@ export default function HongKongAsRegionalHubForIndiaPage() {
           <li>Review annually as rules change.</li>
         </ol>
 
+        <p className="text-gray-600 leading-relaxed mb-10">Indian banks and regulators look through a Hong Kong holding company to its beneficial owner. If the ultimate owners are in mainland China, Press Note 3 can apply even though the investor is incorporated in Hong Kong.</p>
+
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Check the rules at the primary sources:{" "}
@@ -220,7 +222,7 @@ export default function HongKongAsRegionalHubForIndiaPage() {
 
         <p className="mt-6">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
@@ -228,20 +230,6 @@ export default function HongKongAsRegionalHubForIndiaPage() {
           Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Hong Kong team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for Hong Kong holding company for India, start with the decision a Hong Kong company has to make. The form name is the second conversation, not the first. If the parent team asks about regional hub, answer it from this same file. It is not a separate project. Put holding structure on the checklist before the first filing, not after someone asks where it went. beneficial owner sits on the critical path more often than people expect.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Leave a line for it in the working paper. Hong Kong is often the regional signer. The Indian entity still files in its own name, and the Companies Registry extract still needs an apostille. Keep the signed pack in one shared folder.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

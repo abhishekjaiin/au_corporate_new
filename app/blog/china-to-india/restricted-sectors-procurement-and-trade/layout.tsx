@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Restrictions on Chinese Companies in India: A 2026 Guide",
+    absolute: "Restricted Sectors and Trade Rules for Chinese Companies",
   },
   description:
-    "Restrictions on Chinese companies in India. It covers the structure, the papers your parent signs and the filings that follow in writing. Start with the papers.",
-  keywords: ["restrictions on Chinese companies in India", "public procurement restrictions China", "GFR 144(xi)", "Press Note 3", "registration"],
+    "Beyond Press Note 3: sector limits, the registration rule for land-border-country bidders in government procurement, blocked apps and security reviews.",
   alternates: guideAlternates("china", "restricted-sectors"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Restrictions%20on%20Chinese%20Companies%20in%20India%3A%20A%202026%20Guide", width: 1200, height: 630, alt: "Restrictions on Chinese Companies in India: A 2026 Guide" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Restricted%20Sectors%20and%20Trade%20Rules%20for%20Chinese%20Companies", width: 1200, height: 630, alt: "Restricted Sectors and Trade Rules for Chinese Companies" }],
     siteName: "AU Corporate",
-    title: "Restrictions on Chinese Companies in India: A 2026 Guide",
+    title: "Restricted Sectors and Trade Rules for Chinese Companies",
     description:
-      "Restrictions on Chinese companies in India. It covers the structure, the papers your parent signs and the filings that follow in writing. Start with the papers.",
+      "Beyond Press Note 3: sector limits, the registration rule for land-border-country bidders in government procurement, blocked apps and security reviews.",
     url: "https://www.theaucorp.com/china-to-india/restricted-sectors-procurement-and-trade",
     locale: "en_CN",
   },
-  twitter: {
-    title: "Restrictions on Chinese Companies in India: A 2026 Guide",
+  twitter: { card: "summary_large_image",
+    title: "Restricted Sectors and Trade Rules for Chinese Companies",
     description:
-      "Restrictions on Chinese companies in India. It covers the structure, the papers your parent signs and the filings that follow in writing. Start with the papers.",
+      "Beyond Press Note 3: sector limits, the registration rule for land-border-country bidders in government procurement, blocked apps and security reviews.",
   },
 }
 

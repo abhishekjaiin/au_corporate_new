@@ -21,6 +21,7 @@ const toc = [
   { id: "sg", label: "The Singapore parent's calendar" },
   { id: "align", label: "Aligning two year ends" },
   { id: "quarters", label: "A working year for a 31 December parent" },
+  { id: "gst-compliance", label: "GST returns and other recurring compliance dates" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -31,6 +32,8 @@ const faqs = [
   { q: "When is Form FC-GPR due?", a: "Within 30 days of allotment of shares." },
   { q: "When is director KYC due?", a: "By 30 September each year for directors holding a DIN." },
   { q: "Do dates change under the new Income-tax Act?", a: "Some forms and sections have changed from 1 April 2026. Confirm the current due dates every year." },
+  { q: "What happens if a compliance date is missed?", a: "Usually a late fee and interest, and for some filings a penalty; repeated compliance failures can lead to notices and difficulties with banks. A shared compliance calendar avoids most of them." },
+  { q: "Can the Singapore parent outsource Indian compliance?", a: "Yes. Most groups outsource accounting, tax, GST, payroll and secretarial compliance to an Indian firm, with a monthly compliance report to the parent." },
 ]
 
 const relatedCards = [
@@ -46,9 +49,9 @@ export default function ComplianceCalendarPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Compliance Calendar: Indian Dates for the Subsidiary, Beside the Singapore Parent's Dates"
-        description="Indian subsidiary compliance calendar. It covers the structure, the papers your parent signs and the filings that follow before you file. Start with the papers."
+        description="A calendar of Indian monthly, quarterly and annual filings for a subsidiary of a Singapore company, with the Singapore parent's ACRA and IRAS dates alongside and a note on year-end alignment."
         datePublished="2026-10-21"
-        dateModified="2026-10-21"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-SG"
       />
@@ -56,7 +59,7 @@ export default function ComplianceCalendarPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Singapore", href: "/singapore-to-india" },
+          { label: "India Entry Services for Singapore Companies", href: "/singapore-to-india" },
           { label: "Compliance Calendar for an Indian Subsidiary with a Singapore Parent" },
         ]}
       />
@@ -64,7 +67,7 @@ export default function ComplianceCalendarPage() {
       <GuideHero
         eyebrow="Compliance: the annual calendar"
         title="Compliance Calendar: Indian Dates for the Subsidiary, Beside the Singapore Parent's Dates"
-        updated="21 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -80,7 +83,7 @@ export default function ComplianceCalendarPage() {
 
         <p className="mb-8">
           <Link href="/singapore-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Singapore
+            &larr; Back to India Entry Services for Singapore Companies
           </Link>
         </p>
 
@@ -213,6 +216,25 @@ export default function ComplianceCalendarPage() {
             </tbody>
           </table>
         </div>
+        <h2 id="gst-compliance" className="text-2xl font-bold text-gray-900 mt-12 mb-4">GST returns and other recurring compliance dates</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Filing</th><th scope="col" className="border border-gray-300 p-3 text-left">Due</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">GSTR-1</th><td className="border border-gray-300 p-3">11th of the next month, or 13th after the quarter under QRMP</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">GSTR-3B and tax payment</th><td className="border border-gray-300 p-3">20th of the next month, or 22nd or 24th after the quarter under QRMP</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">GSTR-9 annual return (and GSTR-9C above the threshold)</th><td className="border border-gray-300 p-3">31 December after the year end</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">TDS returns</th><td className="border border-gray-300 p-3">31 July, 31 October, 31 January and 31 May</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Advance tax</th><td className="border border-gray-300 p-3">15 June, 15 September, 15 December and 15 March</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Return of deposits (DPT-3)</th><td className="border border-gray-300 p-3">30 June</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">MSME payments return</th><td className="border border-gray-300 p-3">31 October and 30 April, where dues to small suppliers are overdue</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Services bought from the Singapore parent are usually taxed under reverse charge in GSTR-3B, with the credit claimed in the same return; this is the GST compliance point foreign-owned companies most often miss. Keep one compliance owner in India and send the Singapore parent a monthly compliance summary that maps each Indian date to its own 31 December or 31 March year.
+        </p>
+
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -257,36 +279,15 @@ export default function ComplianceCalendarPage() {
 
         <p className="mt-6">
           <Link href="/singapore-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Singapore Companies
           </Link>
         </p>
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 21 October 2026. General information only, not legal or tax advice. Indian and Singapore
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Singapore team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for Indian subsidiary compliance calendar, start with the decision a Singapore company has to make. The form name is the second conversation, not the first. If the parent team asks about ROC due dates, answer it from this same file. It is not a separate project. Keep TDS due dates for subsidiaries in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put AOC-4 on the checklist before the first filing, not after someone asks where it went. MGT-7 sits on the critical path more often than people expect. Leave a line for it in the working paper. A Singapore holding company does not skip Indian reporting. It only changes who signs the parent set. ACRA papers still need an apostille. Appoint a resident director who really spends the required time in India.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A name on a slide is not a director, and the declaration has to be true. Start the home-country notarisation while the Indian name is in process. That pack is usually the long pole. Waiting until India asks for it is how timelines slip. Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment. The certificate of incorporation does not pay anyone.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

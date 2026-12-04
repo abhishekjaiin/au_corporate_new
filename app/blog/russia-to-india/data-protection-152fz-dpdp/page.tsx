@@ -21,6 +21,7 @@ const toc = [
   { id: "flows", label: "Typical data flows in a Russia-India group" },
   { id: "steps", label: "Practical steps" },
   { id: "sector", label: "Sector rules" },
+  { id: "dpdp-rules", label: "The DPDP Rules 2025 timeline" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -47,9 +48,9 @@ export default function DataProtection152fzDpdpPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Data Protection for Russian Groups in India: Localisation, Cross-Border Transfer Notification, the DPDP Act and Penalties of up to INR 250 crore"
-        description="DPDP Act compliance for Russian companies. It covers the structure, the papers your parent signs and the filings that follow in practice. Start with the papers."
+        description="How Russia's personal data law (152-FZ), with its localisation rule and cross-border transfer notification, and India's Digital Personal Data Protection Act apply to a group with staff and customers in both: consent, notice, transfers, processors, breach notification and penalties."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -57,7 +58,7 @@ export default function DataProtection152fzDpdpPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Russia", href: "/russia-to-india" },
+          { label: "India Entry Services for Russian Companies", href: "/russia-to-india" },
           { label: "Data Protection: Russia's Federal Law 152-FZ and India's DPDP Act for Cross-Border Groups" },
         ]}
       />
@@ -65,7 +66,7 @@ export default function DataProtection152fzDpdpPage() {
       <GuideHero
         eyebrow="Compliance: data protection"
         title="Data Protection for Russian Groups in India: Localisation, Cross-Border Transfer Notification, the DPDP Act and Penalties of up to INR 250 crore"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -85,7 +86,7 @@ export default function DataProtection152fzDpdpPage() {
 
         <p className="mb-8">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Russia
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
@@ -167,6 +168,20 @@ export default function DataProtection152fzDpdpPage() {
           localisation requirements in some regulated sectors in both countries. Check your sector
           regulator&apos;s directions before moving data.
         </p>
+        <h2 id="dpdp-rules" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The DPDP Rules 2025 timeline</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          India&apos;s Digital Personal Data Protection Act, 2023 (the DPDP Act) is being brought into force in stages by the DPDP Rules 2025, notified on 13 November 2025. The Data Protection Board provisions came first; the main duties for data fiduciaries, such as notice, consent, security safeguards and breach reporting, start on 13 May 2027.
+        </p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li><strong>Before May 2027:</strong> map what personal data the Indian company holds and where it goes, including transfers to Russia.</li>
+          <li><strong>Notices and consent:</strong> prepare DPDP notices in English and, where needed, other Indian languages.</li>
+          <li><strong>Security and breaches:</strong> set up the DPDP security safeguards and a breach reporting process.</li>
+          <li><strong>Cross-border transfers:</strong> the DPDP Act allows transfers abroad unless the government restricts a country, so watch for any notification.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Unlike the GDPR, the DPDP Act has no adequacy system; and unlike Russia&apos;s 152-FZ, it does not generally require personal data to be stored locally. A Russian group that complies with 152-FZ for data on Russian citizens still needs a separate DPDP programme for the Indian company&apos;s own data.
+        </p>
+
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -210,41 +225,14 @@ export default function DataProtection152fzDpdpPage() {
 
         <p className="mt-6">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Russian
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Russian
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Russian team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for DPDP Act compliance for Russian companies, start with the decision a Russian company has to make. The form name is the second conversation, not the first. If the parent team asks about data protection India, answer it from this same file. It is not a separate project. Keep cross-border data transfer in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put DPDP Rules 2025 on the checklist before the first filing, not after someone asks where it went. GDPR sits on the critical path more often than people expect. Leave a line for it in the working paper. The apostille and the English translation are the document work. The longer conversation is the bank, and whether the payment route is one the bank will actually process. Decide the structure before you collect passports.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route. Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true. Start the home-country notarisation while the Indian name is in process. That pack is usually the long pole. Waiting until India asks for it is how timelines slip. Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment. The certificate of incorporation does not pay anyone. Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment. Save the acknowledgement. The form, on its own, does not prove you filed.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The acknowledgement is what you produce when the group auditor asks.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

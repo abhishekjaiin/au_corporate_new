@@ -22,6 +22,7 @@ const toc = [
   { id: "contents", label: "What to prepare" },
   { id: "translation", label: "Translation and names" },
   { id: "timing", label: "Timing and risk" },
+  { id: "apostille-china", label: "The apostille since November 2023" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -48,9 +49,9 @@ export default function DocumentsNotarisationLegalisationPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Preparing Chinese Documents for India: Why There Is No Apostille Between China and India and What to Do Instead"
-        description="Documents required for subsidiary registration in India. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent."
+        description="How to prepare Chinese company documents for an Indian subsidiary: notarisation in China, authentication by the Chinese foreign affairs authority, attestation by the Indian Embassy or Consulate, certified translations and why the Apostille Convention does not apply between China and India."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-CN"
       />
@@ -58,7 +59,7 @@ export default function DocumentsNotarisationLegalisationPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from China", href: "/china-to-india" },
+          { label: "India Entry Services for Chinese Companies", href: "/china-to-india" },
           { label: "Documents for an Indian Subsidiary from China: Notary, Chinese Authentication and Indian Embassy Attestation" },
         ]}
       />
@@ -66,7 +67,7 @@ export default function DocumentsNotarisationLegalisationPage() {
       <GuideHero
         eyebrow="Documents: legalisation"
         title="Preparing Chinese Documents for India: Why There Is No Apostille Between China and India and What to Do Instead"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -84,7 +85,7 @@ export default function DocumentsNotarisationLegalisationPage() {
 
         <p className="mb-8">
           <Link href="/china-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from China
+            &larr; Back to India Entry Services for Chinese Companies
           </Link>
         </p>
 
@@ -178,6 +179,13 @@ export default function DocumentsNotarisationLegalisationPage() {
           <li>If an office asks for an additional step, follow the office&apos;s current guidance and do not assume the chain you used last year still applies.</li>
           <li>Your Indian adviser can usually accept scans for the filing but the bank will want originals.</li>
         </ul>
+        <h2 id="apostille-china" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The apostille since November 2023</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          China joined the Hague Apostille Convention with effect from 7 November 2023, and India is also a party. Chinese public documents and notarised documents for India are therefore authenticated by an apostille issued by the Chinese foreign affairs authorities, instead of consular legalisation by the Indian embassy. Documents legalised under the old process before that date remain valid if they are still current. The apostille does not replace the certified English translation, which must also be covered.
+        </p>
+
+
+        <p className="text-gray-600 leading-relaxed mb-10">China joined the Hague Apostille Convention in November 2023, so Chinese documents for India now need notarisation and an apostille instead of consularisation at the Indian embassy.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -221,29 +229,15 @@ export default function DocumentsNotarisationLegalisationPage() {
 
         <p className="mt-6">
           <Link href="/china-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Chinese Companies
           </Link>
         </p>
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Chinese
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Chinese
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Chinese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for documents required for subsidiary registration in India, start with the decision a Chinese company has to make. The form name is the second conversation, not the first. If the parent team asks about apostille documents for India, answer it from this same file. It is not a separate project. Keep Chinese parent company documents in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put board resolution on the checklist before the first filing, not after someone asks where it went. certificate of incorporation sits on the critical path more often than people expect. Leave a line for it in the working paper. Check the shareholder chain for Press Note 3 before anyone drafts an Indian form. Legalised documents and a certified English translation are the usual long pole.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

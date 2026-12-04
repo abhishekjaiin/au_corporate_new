@@ -48,7 +48,7 @@ export default function ContractsCourtsArbitrationPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Contracts, Courts and Arbitration: Choosing Law and Seat, and Enforcing in India and Germany"
-        description="Dispute resolution and arbitration in India for German companies. See the papers, the order and the timing before anyone promises a date. Start with the papers."
+        description="How a German parent protects its Indian subsidiary contracts: choice of law, DIS and other arbitration, why German court judgments need a fresh suit in India, enforcing awards, stamping and the investment protection gap."
         datePublished="2026-10-26"
         dateModified="2026-10-26"
         isPartOfUrl={PARENT_URL}
@@ -58,7 +58,7 @@ export default function ContractsCourtsArbitrationPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Germany", href: "/germany-to-india" },
+          { label: "India Entry Services for German Companies", href: "/germany-to-india" },
           { label: "Contracts, Courts and Arbitration: Protecting a German Parent and Enforcing in India" },
         ]}
       />
@@ -84,7 +84,7 @@ export default function ContractsCourtsArbitrationPage() {
 
         <p className="mb-8">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Germany
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
@@ -186,6 +186,8 @@ export default function ContractsCourtsArbitrationPage() {
           <li>Avoid copying a German limited-liability company agreement into an Indian shareholder agreement without checking FEMA and Indian company law.</li>
         </ul>
 
+        <p className="text-gray-600 leading-relaxed mb-10">German groups that prefer a seat outside Germany and India often look at SIAC in Singapore or LCIA in London, as well as DIS or ICC rules. Indian courts enforce awards from any of these seats as foreign awards under the New York Convention.</p>
+
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Check the rules at the primary sources:{" "}
@@ -228,7 +230,7 @@ export default function ContractsCourtsArbitrationPage() {
 
         <p className="mt-6">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
@@ -237,17 +239,6 @@ export default function ContractsCourtsArbitrationPage() {
           Last updated 26 October 2026. General information only, not legal or tax advice. Indian and German
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a German team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for dispute resolution and arbitration in India for German companies, start with the decision a German company has to make. The form name is the second conversation, not the first. If the parent team asks about enforcing contracts in India, answer it from this same file. It is not a separate project. Keep arbitration clause in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/fema-rbi-compliance" className="font-semibold text-blue-800 underline">FEMA and RBI compliance</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

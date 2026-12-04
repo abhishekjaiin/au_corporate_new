@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "USA to India Company Setup FAQ: Documents and Deadlines",
+    absolute: "320 FAQs: Setting Up an India Subsidiary from the USA",
   },
   description:
-    "USA to India company setup FAQ. It covers the structure, the papers your parent signs and the filings that follow, including the usual timing. We map the steps.",
-  keywords: ["USA to India company setup FAQ", "India subsidiary FAQ", "FDI", "resident director", "tax"],
+    "320 plain answers for US companies: incorporation, FEMA, tax, hiring, compliance, repatriation, ESOPs, M&A and closing an Indian subsidiary.",
   alternates: guideAlternates("usa", "faq"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=USA%20to%20India%20Company%20Setup%20FAQ%3A%20Documents%20and%20Deadlines", width: 1200, height: 630, alt: "USA to India Company Setup FAQ: Documents and Deadlines" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=320%20FAQs%3A%20Setting%20Up%20an%20India%20Subsidiary%20from%20the%20USA", width: 1200, height: 630, alt: "320 FAQs: Setting Up an India Subsidiary from the USA" }],
     locale: "en_US",
     siteName: "AU Corporate",
-    title: "USA to India Company Setup FAQ: Documents and Deadlines",
+    title: "320 FAQs: Setting Up an India Subsidiary from the USA",
     description:
-      "USA to India company setup FAQ. It covers the structure, the papers your parent signs and the filings that follow, including the usual timing. We map the steps.",
+      "320 plain answers for US companies: incorporation, FEMA, tax, hiring, compliance, repatriation, ESOPs, M&A and closing an Indian subsidiary.",
     url: "https://www.theaucorp.com/usa-to-india/faq",
   },
-  twitter: {
-    title: "USA to India Company Setup FAQ: Documents and Deadlines",
+  twitter: { card: "summary_large_image",
+    title: "320 FAQs: Setting Up an India Subsidiary from the USA",
     description:
-      "USA to India company setup FAQ. It covers the structure, the papers your parent signs and the filings that follow, including the usual timing. We map the steps.",
+      "320 plain answers for US companies: incorporation, FEMA, tax, hiring, compliance, repatriation, ESOPs, M&A and closing an Indian subsidiary.",
   },
 }
 

@@ -47,7 +47,7 @@ export default function DocumentsAcraApostillePage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Documents a Singapore Company Must Prepare to Set Up an Indian Subsidiary: ACRA, Notary and Apostille"
-        description="Documents required for subsidiary registration in India. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent."
+        description="The document checklist for a Singapore parent forming an Indian subsidiary: ACRA business profile, constitution, board resolution, director identity papers, notarisation and the Singapore Academy of Law apostille."
         datePublished="2026-10-21"
         dateModified="2026-10-21"
         isPartOfUrl={PARENT_URL}
@@ -57,7 +57,7 @@ export default function DocumentsAcraApostillePage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Singapore", href: "/singapore-to-india" },
+          { label: "India Entry Services for Singapore Companies", href: "/singapore-to-india" },
           { label: "Documents for an Indian Subsidiary: ACRA Records, Notary and Apostille from Singapore" },
         ]}
       />
@@ -82,7 +82,7 @@ export default function DocumentsAcraApostillePage() {
 
         <p className="mb-8">
           <Link href="/singapore-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Singapore
+            &larr; Back to India Entry Services for Singapore Companies
           </Link>
         </p>
 
@@ -186,6 +186,8 @@ export default function DocumentsAcraApostillePage() {
           <li><strong>Rework:</strong> the most common delay is an address proof older than two months or a name on the passport that differs from the ACRA record. Fix names before notarising.</li>
         </ul>
 
+        <p className="text-gray-600 leading-relaxed mb-10">Singapore joined the Hague Apostille Convention in 2021, so ACRA documents now need an apostille from the Singapore Academy of Law instead of consularisation at the Indian High Commission.</p>
+
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Check the rules at the primary sources:{" "}
@@ -229,7 +231,7 @@ export default function DocumentsAcraApostillePage() {
 
         <p className="mt-6">
           <Link href="/singapore-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Singapore Companies
           </Link>
         </p>
 
@@ -238,17 +240,6 @@ export default function DocumentsAcraApostillePage() {
           Last updated 21 October 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Singapore team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for documents required for subsidiary registration in India, start with the decision a Singapore company has to make. The form name is the second conversation, not the first. If the parent team asks about apostille documents for India, answer it from this same file. It is not a separate project.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

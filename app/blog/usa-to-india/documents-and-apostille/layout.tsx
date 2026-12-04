@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Documents Required for Subsidiary Registration in India",
+    absolute: "Documents and Apostille for an India Subsidiary (US Parent)",
   },
   description:
-    "Documents required for subsidiary registration in India. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent.",
-  keywords: ["documents required for subsidiary registration in India", "apostille documents for India", "US parent company documents", "notarisation", "board resolution", "certificate of incorporation", "KYC", "consularisation"],
+    "Which documents a US parent must prepare to incorporate an Indian subsidiary, and how notarization and apostille work for US state and federal documents.",
   alternates: guideAlternates("usa", "documents-and-apostille"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Documents%20and%20Apostille%20for%20an%20India%20Subsidiary%20(US%20Parent)", width: 1200, height: 630, alt: "Documents Required for Subsidiary Registration in India" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Documents%20and%20Apostille%20for%20an%20India%20Subsidiary%20(US%20Parent)", width: 1200, height: 630, alt: "Documents and Apostille for an India Subsidiary (US Parent)" }],
     locale: "en_US",
     siteName: "AU Corporate",
-    title: "Documents Required for Subsidiary Registration in India",
+    title: "Documents and Apostille for an India Subsidiary (US Parent)",
     description:
-      "Documents required for subsidiary registration in India. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent.",
+      "Which documents a US parent must prepare to incorporate an Indian subsidiary, and how notarization and apostille work for US state and federal documents.",
     url: "https://www.theaucorp.com/usa-to-india/documents-and-apostille",
   },
-  twitter: {
-    title: "Documents Required for Subsidiary Registration in India",
+  twitter: { card: "summary_large_image",
+    title: "Documents and Apostille for an India Subsidiary (US Parent)",
     description:
-      "Documents required for subsidiary registration in India. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent.",
+      "Which documents a US parent must prepare to incorporate an Indian subsidiary, and how notarization and apostille work for US state and federal documents.",
   },
 }
 

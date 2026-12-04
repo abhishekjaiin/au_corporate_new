@@ -61,7 +61,7 @@ export default function ResidentDirectorServiceForSpanishCompaniesPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Spain", href: "/spain-to-india" },
+          { label: "India Entry Services for Spanish Companies", href: "/spain-to-india" },
           { label: "Resident Director in India for Spanish Companies: Rules, Options and Liability" },
         ]}
       />
@@ -89,7 +89,7 @@ export default function ResidentDirectorServiceForSpanishCompaniesPage() {
 
         <p className="mb-8">
           <Link href="/spain-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Spain
+            &larr; Back to India Entry Services for Spanish Companies
           </Link>
         </p>
 
@@ -275,7 +275,7 @@ export default function ResidentDirectorServiceForSpanishCompaniesPage() {
 
         <p className="mt-6">
           <Link href="/spain-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Spanish Companies
           </Link>
         </p>
 

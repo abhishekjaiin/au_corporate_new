@@ -22,6 +22,7 @@ const toc = [
   { id: "guides", label: "The guides in this series" },
   { id: "japanese-parent", label: "What this means for a Japanese parent" },
   { id: "mistakes", label: "Mistakes to avoid" },
+  { id: "how-to-use", label: "How to use these guides" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -61,10 +62,10 @@ export default function TaxAndSocialSecurityTreatiesPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="India-Japan Tax Treaty and Social Security Agreement: The Complete Guide for Japanese Companies and Expats"
-        description="India Japan tax and social security treaties. It covers corporate tax, GST, intercompany charges and the calendar to track for your team. Start with the papers."
+        headline="India-Japan Tax Treaty and Social Security Agreement for Japanese Companies and Expats"
+        description="The India-Japan tax treaty (DTAA) and Social Security Agreement for Japanese companies and expats: 10% treaty rates, residency, EPF and pensions."
         datePublished="2026-10-20"
-        dateModified="2026-10-20"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -72,15 +73,15 @@ export default function TaxAndSocialSecurityTreatiesPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Japan", href: "/japan-to-india" },
+          { label: "India Entry Services for Japanese Companies", href: "/japan-to-india" },
           { label: "Tax and Social Security Treaties" },
         ]}
       />
 
       <GuideHero
         eyebrow="Treaties: tax and social security"
-        title="India-Japan Tax Treaty and Social Security Agreement: The Complete Guide for Japanese Companies and Expats"
-        updated="20 October 2026"
+        title="India-Japan Tax Treaty and Social Security Agreement for Japanese Companies and Expats"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -96,7 +97,7 @@ export default function TaxAndSocialSecurityTreatiesPage() {
 
         <p className="mb-8">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Japan
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
@@ -215,6 +216,11 @@ export default function TaxAndSocialSecurityTreatiesPage() {
           <li>Assuming the agreement covers health insurance.</li>
           <li>Moving the employee onto the Indian subsidiary&apos;s payroll and losing the detached worker position.</li>
         </ul>
+        <h2 id="how-to-use" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How to use these guides</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Start with the agreement that matches your question. For tax on payments from India, read the DTAA guide and the documents guide. For employees moving between Japan and India, read the social security agreement guide, then the provident fund and Japanese social insurance guides, then the residency guide. Each page has a worked example and the forms you will need.
+        </p>
+
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -272,36 +278,15 @@ export default function TaxAndSocialSecurityTreatiesPage() {
 
         <p className="mt-6">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 20 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Japanese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for India Japan tax and social security treaties, start with the decision a Japanese company has to make. The form name is the second conversation, not the first. If the parent team asks about India Japan DTAA, answer it from this same file. It is not a separate project. Keep social security agreement in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put treaty on the checklist before the first filing, not after someone asks where it went. totalization sits on the critical path more often than people expect. Leave a line for it in the working paper. Tokyo will want a short Japanese recap of what India just filed. Write that recap when you file, or it becomes a second project. Write invoice descriptions that a tax officer can understand without a call.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            'Management support' with no hours and no names will not do. Keep the advance-tax dates in the same diary as the group forecast. A missed instalment is a quiet interest cost the parent will ask about later. GST registration should follow the activity, not a guess in the first week. Registering too early creates returns with nothing on them. Registering late creates a different problem. Store the treaty residency certificate with the withholding working paper.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The rate is only as good as the paper that supports it. Once a year, read the intercompany agreements against the invoices. Contracts and billing drift apart, and the drift is what gets questioned. Corporate tax, GST and transfer pricing are three calendars. A team that watches only the income-tax return will miss a GST date, and the GST date is monthly.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/corporate-tax-gst-transfer-pricing" className="font-semibold text-blue-800 underline">tax and transfer pricing</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

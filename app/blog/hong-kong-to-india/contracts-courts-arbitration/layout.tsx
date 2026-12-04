@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Dispute Resolution and Arbitration in India: 2026 Guide",
+    absolute: "India-Hong Kong Contracts, Courts and Arbitration",
   },
   description:
-    "Dispute resolution and arbitration in India for Hong Kong companies. See the papers, the order and the timing, including who signs each paper. We map the steps.",
-  keywords: ["dispute resolution and arbitration in India for Hong Kong companies", "enforcing contracts in India", "arbitration clause", "Arbitration and Conciliation Act", "SIAC", "LCIA", "enforcement", "jurisdiction"],
+    "How to draft and enforce contracts between a Hong Kong company and Indian counterparties: governing law, HKIAC or SIAC seats.",
   alternates: guideAlternates("hongkong", "contracts-and-arbitration"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Dispute%20Resolution%20and%20Arbitration%20in%20India%3A%202026%20Guide", width: 1200, height: 630, alt: "Dispute Resolution and Arbitration in India: 2026 Guide" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=India-Hong%20Kong%20Contracts%2C%20Courts%20and%20Arbitration", width: 1200, height: 630, alt: "India-Hong Kong Contracts, Courts and Arbitration" }],
     siteName: "AU Corporate",
-    title: "Dispute Resolution and Arbitration in India: 2026 Guide",
+    title: "India-Hong Kong Contracts, Courts and Arbitration",
     description:
-      "Dispute resolution and arbitration in India for Hong Kong companies. See the papers, the order and the timing, including who signs each paper. We map the steps.",
+      "How to draft and enforce contracts between a Hong Kong company and Indian counterparties: governing law, HKIAC or SIAC seats.",
     url: "https://www.theaucorp.com/hong-kong-to-india/contracts-courts-arbitration",
     locale: "en_HK",
   },
-  twitter: {
-    title: "Dispute Resolution and Arbitration in India: 2026 Guide",
+  twitter: { card: "summary_large_image",
+    title: "India-Hong Kong Contracts, Courts and Arbitration",
     description:
-      "Dispute resolution and arbitration in India for Hong Kong companies. See the papers, the order and the timing, including who signs each paper. We map the steps.",
+      "How to draft and enforce contracts between a Hong Kong company and Indian counterparties: governing law, HKIAC or SIAC seats.",
   },
 }
 

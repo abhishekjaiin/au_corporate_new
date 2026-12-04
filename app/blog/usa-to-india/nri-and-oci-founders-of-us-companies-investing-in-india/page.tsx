@@ -62,7 +62,7 @@ export default function NriAndOciFoundersOfUsCompaniesInvestingInIndiaPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the USA", href: "/usa-to-india" },
+          { label: "India Entry Services for US Companies", href: "/usa-to-india" },
           { label: "NRI and OCI Founders of US Companies: FEMA Status, Investment Routes and Tax Residency" },
         ]}
       />
@@ -92,8 +92,7 @@ export default function NriAndOciFoundersOfUsCompaniesInvestingInIndiaPage() {
 
         <p className="mb-8">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the US
-          </Link>
+            &larr; Back to India Entry Services for US Companies</Link>
         </p>
 
         <GuideCountryContext country="usa" topic="nri-oci-founders" />
@@ -275,7 +274,7 @@ export default function NriAndOciFoundersOfUsCompaniesInvestingInIndiaPage() {
 
         <p className="mt-6">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 

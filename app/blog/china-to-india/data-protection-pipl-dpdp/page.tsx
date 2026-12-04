@@ -22,6 +22,7 @@ const toc = [
   { id: "compare", label: "A comparison" },
   { id: "security", label: "Security and trust issues specific to this corridor" },
   { id: "plan", label: "A build plan for one privacy programme" },
+  { id: "dpdp-rules", label: "The DPDP Rules 2025 timeline" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -48,9 +49,9 @@ export default function DataProtectionPiplDpdpPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Moving Personal Data Between China and India: PIPL Cross-Border Routes, Important Data and the DPDP Act"
-        description="DPDP Act compliance for Chinese companies. It covers the structure, the papers your parent signs and the filings that follow in practice. Start with the papers."
+        description="How China's PIPL, Data Security Law and cross-border data rules apply to a Chinese company with an Indian subsidiary, and how India's Digital Personal Data Protection Act and data restrictions affect the Indian side."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-CN"
       />
@@ -58,7 +59,7 @@ export default function DataProtectionPiplDpdpPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from China", href: "/china-to-india" },
+          { label: "India Entry Services for Chinese Companies", href: "/china-to-india" },
           { label: "Data Protection for Chinese Companies in India: PIPL Export Rules and India's DPDP Act" },
         ]}
       />
@@ -66,7 +67,7 @@ export default function DataProtectionPiplDpdpPage() {
       <GuideHero
         eyebrow="Data: PIPL and DPDP"
         title="Moving Personal Data Between China and India: PIPL Cross-Border Routes, Important Data and the DPDP Act"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -84,7 +85,7 @@ export default function DataProtectionPiplDpdpPage() {
 
         <p className="mb-8">
           <Link href="/china-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from China
+            &larr; Back to India Entry Services for Chinese Companies
           </Link>
         </p>
 
@@ -179,6 +180,19 @@ export default function DataProtectionPiplDpdpPage() {
           <li>Update notices and consent flows for Indian individuals before 13 May 2027.</li>
           <li>Train both teams and test the process.</li>
         </ol>
+        <h2 id="dpdp-rules" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The DPDP Rules 2025 timeline</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          India&apos;s Digital Personal Data Protection Act, 2023 (the DPDP Act) is coming into force in stages under the DPDP Rules 2025, notified on 13 November 2025. The Data Protection Board provisions came first; the main duties of a Data Fiduciary, including notice, consent, security safeguards and breach reporting, start on 13 May 2027.
+        </p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>Map personal data held by the Indian company and every flow abroad before May 2027.</li>
+          <li>Prepare DPDP notices and consent records for Indian customers and staff.</li>
+          <li>Set up DPDP security safeguards and a breach response plan.</li>
+          <li>Watch for any government notification restricting transfers to particular countries; the DPDP Act otherwise allows transfers abroad, including to the Chinese group.</li>
+        </ul>
+
+
+        <p className="mb-8">Compared with China&apos;s PIPL and the EU GDPR, India&apos;s DPDP Act is lighter on cross-border transfer formalities: transfers are allowed except to countries the government restricts, without a security assessment or standard contract filing.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -222,26 +236,15 @@ export default function DataProtectionPiplDpdpPage() {
 
         <p className="mt-6">
           <Link href="/china-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Chinese Companies
           </Link>
         </p>
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Chinese
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Chinese
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Chinese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for DPDP Act compliance for Chinese companies, start with the decision a Chinese company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

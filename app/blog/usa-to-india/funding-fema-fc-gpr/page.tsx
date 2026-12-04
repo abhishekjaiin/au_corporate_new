@@ -23,6 +23,7 @@ const toc = [
   { id: "sizing", label: "How much to invest" },
   { id: "us-parent", label: "What this means for a US parent" },
   { id: "mistakes", label: "Mistakes to avoid" },
+  { id: "firms-before-first-filing", label: "Before the first FC-GPR: setting up on the FIRMS portal" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -54,8 +55,8 @@ export default function FundingFemaFcGprPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Funding the Indian Subsidiary: FEMA Rules, Share Allotment and Form FC-GPR"
-        description="FC-GPR filing for US investors. It covers share-capital reporting, parent loans and the clock that starts on allotment in plain English and with one owner here."
+        headline="Funding the Indian Subsidiary of a US Company: FEMA Rules, Share Allotment and Form FC-GPR"
+        description="How a US parent invests in an Indian subsidiary: equity, CCPS, ECB, the 60-day allotment rule, pricing, and RBI reporting through Form FC-GPR on FIRMS."
         datePublished="2026-10-07"
         dateModified="2026-10-14"
         isPartOfUrl={PARENT_URL}
@@ -64,14 +65,14 @@ export default function FundingFemaFcGprPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the USA", href: "/usa-to-india" },
+          { label: "India Entry Services for US Companies", href: "/usa-to-india" },
           { label: "Funding an Indian Subsidiary: FEMA and Form FC-GPR" },
         ]}
       />
 
       <GuideHero
         eyebrow="Fund: capital infusion"
-        title="Funding the Indian Subsidiary: FEMA Rules, Share Allotment and Form FC-GPR"
+        title="Funding the Indian Subsidiary of a US Company: FEMA Rules, Share Allotment and Form FC-GPR"
         updated="14 October 2026"
       />
 
@@ -87,7 +88,7 @@ export default function FundingFemaFcGprPage() {
 
         <p className="mb-8">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the USA
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -181,6 +182,9 @@ export default function FundingFemaFcGprPage() {
           <li>Sending money before the company exists or the account is open.</li>
         </ul>
 
+        <h2 id="firms-before-first-filing" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Before the first FC-GPR: setting up on the FIRMS portal</h2>
+        <p className="text-gray-700 mb-4">The FC-GPR form is filed on the Reserve Bank&apos;s FIRMS portal, and two registrations must be in place first: the Entity Master record for the Indian company and a business user login for the person who will file. Complete both as soon as the company is incorporated, not when the 30-day clock is already running. Keep the inward remittance certificate, the bank&apos;s KYC report on the US parent, the valuation certificate and the board resolution for allotment together, because the authorised dealer bank checks each one before the form is approved.</p>
+
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           We handle the valuation, the allotment documents and the FC-GPR filing.
@@ -211,7 +215,7 @@ export default function FundingFemaFcGprPage() {
         <GuideFaqList
           faqs={faqs}
           seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 216 FAQs"
+          seeAllLabel="See all 320 FAQs"
           seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
         />
 
@@ -231,7 +235,7 @@ export default function FundingFemaFcGprPage() {
 
         <p className="mt-6">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -240,30 +244,6 @@ export default function FundingFemaFcGprPage() {
           Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a US team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for FC-GPR filing for US investors, start with the decision a US company has to make. The form name is the second conversation, not the first. If the parent team asks about FEMA compliance, answer it from this same file. It is not a separate project. Keep FDI reporting in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put KYC on the checklist before the first filing, not after someone asks where it went. The slow piece for a US parent is the state apostille on the board resolution, not the Indian portal. Form 5471 and the group audit pack come after the Indian entity exists. A delay is cheaper to explain early. Compounding later is a process, and it is not a favour you want to need.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Share capital and a loan from the parent are different products. Do not put both stories in one transfer and expect the bank to sort the label out. The reporting clock for a share issue starts when the shares are allotted, not when the money hits the account. Keep those two dates on the memo. Price the shares in a way you can explain. A round number chosen on a Thursday afternoon is not a valuation, and it will be the number someone asks about.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            File the annual foreign-liability return even in a quiet year. The year you skip is the year it stops feeling optional. Tell the bank the purpose in the same words you will use on the form. A cheerful payment reference and a formal purpose that disagree will stall the credit. If the parent is itself owned by another foreign company, draw the chain before you file. The form asks about that chain, and guessing is visible.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Keep SWIFT copies, the valuation and the board minute together. The reporting is a pack, not a single upload. Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/fema-rbi-compliance" className="font-semibold text-blue-800 underline">FEMA and RBI compliance</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

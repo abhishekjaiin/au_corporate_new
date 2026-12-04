@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "How to Register a Company in India from Hong Kong: Guide",
+    absolute: "Incorporating an Indian Subsidiary from Hong Kong",
   },
   description:
-    "How to register a company in India from Hong Kong. It covers the structure, the papers your parent signs and the filings that follow, written for finance leads.",
-  keywords: ["how to register a company in India from Hong Kong", "Hong Kong company incorporation in India", "SPICe+ incorporation", "incorporation timeline", "DIN", "DSC", "name approval", "MOA AOA", "PAN TAN"],
+    "Step-by-step route for a Hong Kong parent to set up an Indian private limited company: Press Note 3 approval, name, SPICe+, DIN and DSC, resident director.",
   alternates: guideAlternates("hongkong", "incorporation-process"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=How%20to%20Register%20a%20Company%20in%20India%20from%20Hong%20Kong%3A%20Guide", width: 1200, height: 630, alt: "How to Register a Company in India from Hong Kong: Guide" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Incorporating%20an%20Indian%20Subsidiary%20from%20Hong%20Kong", width: 1200, height: 630, alt: "Incorporating an Indian Subsidiary from Hong Kong" }],
     siteName: "AU Corporate",
-    title: "How to Register a Company in India from Hong Kong: Guide",
+    title: "Incorporating an Indian Subsidiary from Hong Kong",
     description:
-      "How to register a company in India from Hong Kong. It covers the structure, the papers your parent signs and the filings that follow, written for finance leads.",
+      "Step-by-step route for a Hong Kong parent to set up an Indian private limited company: Press Note 3 approval, name, SPICe+, DIN and DSC, resident director.",
     url: "https://www.theaucorp.com/hong-kong-to-india/incorporation-steps",
     locale: "en_HK",
   },
-  twitter: {
-    title: "How to Register a Company in India from Hong Kong: Guide",
+  twitter: { card: "summary_large_image",
+    title: "Incorporating an Indian Subsidiary from Hong Kong",
     description:
-      "How to register a company in India from Hong Kong. It covers the structure, the papers your parent signs and the filings that follow, written for finance leads.",
+      "Step-by-step route for a Hong Kong parent to set up an Indian private limited company: Press Note 3 approval, name, SPICe+, DIN and DSC, resident director.",
   },
 }
 

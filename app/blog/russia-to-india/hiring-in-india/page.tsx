@@ -22,19 +22,26 @@ const toc = [
   { id: "costs", label: "Statutory costs on top of salary" },
   { id: "banking", label: "Payroll and banking for a Russian-owned employer" },
   { id: "reporting", label: "Reporting to Moscow" },
+  { id: "ctc", label: "How Indian salaries are quoted: cost to company (CTC)" },
+  { id: "leaving", label: "Notice, termination and gratuity" },
+  { id: "leave", label: "Leave and holidays" },
+  { id: "ru-hr-setup", label: "Setting up HR for a small Russian-owned team" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
 const faqs = [
   { q: "Do Russian labour rules apply to staff in India?", a: "No. Indian contracts, the labour codes and state rules apply." },
-  { q: "Is there a labour book in India?", a: "No. Employment is recorded through appointment letters and payroll records." },
+  { q: "Is there a labour book in India?", a: "No. Employment is recorded through appointment letters and statutory registers." },
   { q: "When does provident fund become compulsory?", a: "From 20 employees, though many companies register earlier." },
   { q: "When is gratuity payable?", a: "After five years of continuous service, or one year for fixed-term staff." },
   { q: "Why does banking matter for payroll?", a: "Indian banks screen Russian-owned companies closely, so salary funding needs a steady, evidenced channel." },
   { q: "When is tax on salaries deposited?", a: "By the 7th of the following month." },
   { q: "Do the labour codes change pay structures?", a: "Yes. Wages must be at least half of total pay for provident fund and gratuity." },
   { q: "Can Russian staff be on the Indian payroll?", a: "Yes, as international workers for provident fund purposes, with Indian tax on Indian salary." },
+  { q: "What does CTC mean in an Indian offer?", a: "Cost to company: the employer's total annual cost for the employee, including employer provident fund, gratuity provision and benefits." },
+  { q: "How is gratuity calculated?", a: "15 days' wages for each year of service, on 26 working days a month, capped at ₹20 lakh." },
+  { q: "Can a Russian-owned company hire through an Employer of Record first?", a: "Yes. An Employer of Record employs the staff on its own Indian contracts while the company is set up, and the team can transfer later. It is a common bridge when bank onboarding for the new company is slow." },
 ]
 
 const relatedCards = [
@@ -50,9 +57,9 @@ export default function HiringInIndiaPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Hiring Staff in India as a Russian-Owned Company: Employment Contracts, Provident Fund, ESI, Gratuity and Labour Codes"
-        description="Hiring employees in India for Russian companies. It covers the right visa, the employer on the contract and the papers to carry for your team. We map the steps."
+        description="How a Russian-owned Indian subsidiary hires locally: offer and employment contracts, payroll taxes, provident fund, ESI, gratuity, labour codes, shops and establishments law, notice periods, POSH and differences from Russian labour practice."
         datePublished="2026-10-26"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -60,7 +67,7 @@ export default function HiringInIndiaPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Russia", href: "/russia-to-india" },
+          { label: "India Entry Services for Russian Companies", href: "/russia-to-india" },
           { label: "Hiring in India for a Russian-Owned Company: Contracts, Payroll and Labour Codes" },
         ]}
       />
@@ -68,7 +75,7 @@ export default function HiringInIndiaPage() {
       <GuideHero
         eyebrow="People: hiring"
         title="Hiring Staff in India as a Russian-Owned Company: Employment Contracts, Provident Fund, ESI, Gratuity and Labour Codes"
-        updated="2 November 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -80,7 +87,7 @@ export default function HiringInIndiaPage() {
 
         <p className="mb-8">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Russia
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
@@ -165,6 +172,55 @@ export default function HiringInIndiaPage() {
         <p className="text-gray-600 leading-relaxed mb-10">
           Russian parents usually want headcount, cost and payroll reports in their own format. Prepare them from the Indian payroll, in rupees and roubles, and remember that the Indian figures follow the 1 April to 31 March year while the Russian parent reports on a calendar year.
         </p>
+        <h2 id="ctc" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How Indian salaries are quoted: cost to company (CTC)</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Indian offers are quoted as an annual cost to company (CTC), not a monthly net salary as Russian candidates may expect. CTC is everything the employer spends on the person in a year. A typical structure:
+        </p>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Component</th><th scope="col" className="border border-gray-300 p-3 text-left">What it is</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Basic salary</th><td className="border border-gray-300 p-3">The core of the package; under the labour codes, wages including basic must be at least 50% of total remuneration</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">House rent allowance</th><td className="border border-gray-300 p-3">Partly tax-exempt for employees who pay rent</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Other allowances</th><td className="border border-gray-300 p-3">Special allowance, meal or travel components</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Employer provident fund</th><td className="border border-gray-300 p-3">12% of basic wages, unless capped by policy</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Gratuity provision</th><td className="border border-gray-300 p-3">Accrued each year; paid after five years of service</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Insurance and benefits</th><td className="border border-gray-300 p-3">Group health and accident cover, common in Indian offers</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Variable pay</th><td className="border border-gray-300 p-3">Bonus or incentive, usually annual</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The take-home pay is lower than CTC/12 because employee provident fund, professional tax and income tax are deducted. Candidates compare offers on CTC, so quote yours the same way.
+        </p>
+
+        <h2 id="leaving" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Notice, termination and gratuity</h2>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li><strong>Notice period</strong> is set in the contract, usually one to three months, and both sides usually follow it.</li>
+          <li><strong>Gratuity</strong> is 15 days&apos; wages for each completed year of service, calculated on 26 working days a month, capped at ₹20 lakh, and paid after five years (one year for fixed-term staff under the codes).</li>
+          <li><strong>Termination</strong> needs a valid reason and the contractual notice or pay in lieu; larger establishments have extra rules for retrenchment.</li>
+          <li><strong>Full and final settlement</strong> covers salary, leave encashment where applicable and gratuity, usually within a short period of leaving.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Russian HR teams used to the labour book should note that records are kept electronically through appointment letters and statutory registers. See <Link href="/russia-to-india/russian-employees-in-india" className="text-blue-800 font-semibold hover:underline">Russian employees in India</Link> for staff sent from Moscow.
+        </p>
+        <h2 id="leave" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Leave and holidays</h2>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li><strong>Public holidays.</strong> Three national holidays (Republic Day, Independence Day and Gandhi Jayanti) plus state festival holidays, set by each state.</li>
+          <li><strong>Earned and sick leave.</strong> Minimums come from the state shops and establishments law; most employers give more.</li>
+          <li><strong>Maternity leave.</strong> 26 weeks of paid leave for eligible employees.</li>
+          <li><strong>Working week.</strong> Usually five or six days, within the hours set by the state law.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Publish a holiday calendar for the Indian office at the start of each year, because it differs from the Russian calendar and from other Indian states.
+        </p>
+
+
+
+        <h2 id="ru-hr-setup" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Setting up HR for a small Russian-owned team</h2>
+        <p className="text-gray-700 mb-4">For the first few hires, most Russian-owned subsidiaries use an outsourced salary processing provider and a simple HR policy pack: an offer letter template, a leave policy, a code of conduct and a confidentiality and IP assignment agreement. Register for provident fund and employee state insurance before the first salary is paid, and under the state shops and establishments law for the office. As the team grows, add a written grievance process and a policy on prevention of sexual harassment with an internal committee, which is required once there are ten or more employees.</p>
+        <p className="text-gray-700 mb-4">Send the Russian parent a short monthly salary summary with headcount, gross pay, employer contributions and joiners and leavers, so that staff costs can be reviewed alongside the subsidiary&apos;s results.</p>
+        <p className="text-gray-700 mb-4">Keep the format stable from month to month.</p>
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -204,54 +260,14 @@ export default function HiringInIndiaPage() {
 
         <p className="mt-6">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Russian team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for hiring employees in India for Russian companies, start with the decision a Russian company has to make. The form name is the second conversation, not the first. If the parent team asks about payroll compliance India, answer it from this same file. It is not a separate project. Keep employee benefits India in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put CTC on the checklist before the first filing, not after someone asks where it went. The apostille and the English translation are the document work. The longer conversation is the bank, and whether the payment route is one the bank will actually process. If the assignment is short, say so in the letter. Open-ended expat letters are how a six-month plan becomes an unplanned local hire. Match the visa to the stay.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A business visa is for visits. It is not permission to live in India and run the office. The employment visa follows the employer. If you later move the person to a new entity, the visa conversation starts again. Plan the employer first. Send one PDF that has the contract, the entity name and the role. Immigration and payroll both read it, so it has to be the same story.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Start the visa work before the person gives notice at home. Document legalisation and appointments take longer than the slide says. Local hires need a real Indian employer. The parent company abroad is not that employer, even if it pays the group bonus. Keep passport copies, the visa and the address registration where HR can find them. Do not leave them in the person's own laptop only. Tax residence and social security are a separate note from the visa.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A person can be allowed to work and still create a payroll question you have not modelled. Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted. Write the owner's name next to every filing. If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Keep the signed PDF, not a photo of the signed PDF. Banks and the Registrar both send those back, and the week you lose is never the week you had spare. Do not translate the Indian sequence into the sequence you use at home. The words look familiar. The order is not, and the home order will get a form rejected. When a date moves, tell the parent the same day.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A quiet slip becomes a quarter-end surprise, and the person who has to explain it is rarely the person who moved the date. Save the acknowledgement. The form, on its own, does not prove you filed. The acknowledgement is what you produce when the group auditor asks. Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">What we ask on the first call</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If a step needs a wet-ink signature, book it before the signatory travels. Chasing a director through an airport lounge is how a simple filing takes a month. One folder for the year, with a dull name, beats a trail of attachments. The next finance manager should be able to open it and see what was filed without calling anyone. Read the activity you registered against the work you actually do.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Drift is quiet. It shows up when a bank, a customer or an auditor asks a question you did not expect. A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Keep the signed pack in one folder.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/payroll-expat-services" className="font-semibold text-blue-800 underline">payroll and expat support</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

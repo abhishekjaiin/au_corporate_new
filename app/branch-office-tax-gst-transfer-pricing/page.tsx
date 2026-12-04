@@ -66,21 +66,21 @@ const afterLinks = [
 ]
 
 const faqs = [
-  { q: "What taxes does a branch office of a foreign company pay in India?", a: "A branch office pays income tax as a foreign company on profits attributable to its Indian business, deducts and deposits TDS on its payments, and registers for and files GST. AU Corporate prepares and files all of these." },
-  { q: "What is the income tax rate for a branch office in India?", a: "A foreign company's branch office pays 35 percent tax on its income, plus surcharge of 2 percent above INR 1 crore or 5 percent above INR 10 crore, and 4 percent cess. The effective rate is about 36.4 to 38.22 percent. Rates can change in the Budget." },
-  { q: "Is a branch office a permanent establishment in India?", a: "Generally yes. A branch office is a fixed place of business, so it is a permanent establishment of the foreign company, and profits attributable to it are taxed in India under the income tax law and the tax treaty. AU Corporate computes the attributable profit." },
-  { q: "How are the profits of a branch office decided for tax?", a: "Profits are worked out from the branch office's own audited accounts, with deductions for expenses of the Indian business, and head office expenses allowed only within the limit in the law. AU Corporate computes the income and prepares the return." },
-  { q: "Does a branch office file an income tax return in India?", a: "Yes. A foreign company's branch office files its income tax return every year, with a tax audit report where its turnover exceeds the limit. It also pays advance tax in four instalments. AU Corporate prepares and files the return." },
-  { q: "What is advance tax and when is it paid?", a: "Advance tax is the tax paid in instalments during the year. A branch office pays it by 15 June, 15 September, 15 December and 15 March, based on its estimated income. AU Corporate estimates the tax and tracks each date." },
-  { q: "Does transfer pricing apply to a branch office in India?", a: "It can. Dealings between the branch office and other group companies are tested at arm's length, and a Form 3CEB report is needed above the thresholds. Profit attribution to the branch office from the head office is also reviewed. AU Corporate prepares the report." },
-  { q: "Does a branch office need to register for GST in India?", a: "Generally yes. A branch office registers for GST if its turnover is above the limit or it makes certain supplies, and files returns monthly or quarterly. AU Corporate checks the limit for your services and registers the branch office." },
-  { q: "Can a branch office claim GST export benefits on services to its head office?", a: "Usually not. Under GST, a branch office and its head office abroad are treated as distinct persons, so services between them are generally not zero-rated exports. AU Corporate reviews each arrangement before invoicing." },
-  { q: "Does GST apply on services received from the head office?", a: "Often yes. Under GST, services a branch office receives from its head office abroad can be an import of services, taxed on reverse charge, with input credit where allowed. AU Corporate analyses the position for each type of charge." },
-  { q: "What is TDS and which payments does a branch office deduct it on?", a: "TDS is tax deducted at source. A branch office deducts it on salaries, rent, fees to professionals and vendors and payments abroad, deposits it with the government and files quarterly returns. AU Corporate calculates, deposits and files." },
+  { q: "What taxes does a branch office of a foreign company pay in India?", a: "A branch pays income tax as a foreign company on profits attributable to its Indian business, deducts and deposits TDS on its payments, and registers for and files GST. AU Corporate prepares and files all of these." },
+  { q: "What is the income tax rate for a branch office in India?", a: "A foreign company's branch pays 35 percent tax on its income, plus surcharge of 2 percent above INR 1 crore or 5 percent above INR 10 crore, and 4 percent cess. The effective rate is about 36.4 to 38.22 percent. Rates can change in the Budget." },
+  { q: "Is a branch office a permanent establishment in India?", a: "Generally yes. A branch is a fixed place of business, so it is a permanent establishment of the foreign company, and profits attributable to it are taxed in India under the income tax law and the tax treaty. AU Corporate computes the attributable profit." },
+  { q: "How are the profits of a branch office decided for tax?", a: "Profits are worked out from the branch's own audited accounts, with deductions for expenses of the Indian business, and head office expenses allowed only within the limit in the law. AU Corporate computes the income and prepares the return." },
+  { q: "Does a branch office file an income tax return in India?", a: "Yes. A foreign company's branch files its income tax return every year, with a tax audit report where its turnover exceeds the limit. It also pays advance tax in four instalments. AU Corporate prepares and files the return." },
+  { q: "What is advance tax and when is it paid?", a: "Advance tax is the tax paid in instalments during the year. A branch pays it by 15 June, 15 September, 15 December and 15 March, based on its estimated income. AU Corporate estimates the tax and tracks each date." },
+  { q: "Does transfer pricing apply to a branch office in India?", a: "It can. Dealings between the branch and other group companies are tested at arm's length, and a Form 3CEB report is needed above the thresholds. Profit attribution to the branch from the head office is also reviewed. AU Corporate prepares the report." },
+  { q: "Does a branch office need to register for GST in India?", a: "Generally yes. A branch registers for GST if its turnover is above the limit or it makes certain supplies, and files returns monthly or quarterly. AU Corporate checks the limit for your services and registers the branch." },
+  { q: "Can a branch office claim GST export benefits on services to its head office?", a: "Usually not. Under GST, a branch and its head office abroad are treated as distinct persons, so services between them are generally not zero-rated exports. AU Corporate reviews each arrangement before invoicing." },
+  { q: "Does GST apply on services received from the head office?", a: "Often yes. Under GST, services a branch receives from its head office abroad can be an import of services, taxed on reverse charge, with input credit where allowed. AU Corporate analyses the position for each type of charge." },
+  { q: "What is TDS and which payments does a branch office deduct it on?", a: "TDS is tax deducted at source. A branch deducts it on salaries, rent, fees to professionals and vendors and payments abroad, deposits it with the government and files quarterly returns. AU Corporate calculates, deposits and files." },
   { q: "What tax paperwork is needed to remit money to the head office?", a: "Payments to the head office such as fees, royalties or interest need tax analysis, a withholding rate under the treaty where it applies, and Forms 15CA and 15CB. Profit remittance needs a Chartered Accountant's certificate. AU Corporate prepares them." },
   { q: "How does a tax treaty help a foreign company with a branch office?", a: "India has tax treaties with most countries, including Russia and Sri Lanka, which can reduce tax on certain payments and decide how a permanent establishment is taxed. A tax residency certificate and Form 10F are usually needed. AU Corporate prepares the documents and opinions." },
   { q: "How are expats working in a branch office taxed in India?", a: "An expat's salary for work done here is taxable here, whoever pays it, and the residence status, treaty and social security position matter. AU Corporate reviews each expat, deducts tax where needed and prepares their returns." },
-  { q: "Can AU Corporate represent a branch office in tax and GST disputes?", a: "Yes. AU Corporate replies to notices and represents the branch office before the Assessing Officer, Transfer Pricing Officer, Dispute Resolution Panel, CIT(A) and ITAT, and handles GST notices, appeals and refunds. AU Corporate handles this for foreign companies from more than 10 countries, including the USA, UK, Singapore, Australia, Germany, Japan and China. Fees are agreed in writing." },
+  { q: "Can AU Corporate represent a branch office in tax and GST disputes?", a: "Yes. AU Corporate replies to notices and represents the branch before the Assessing Officer, Transfer Pricing Officer, Dispute Resolution Panel, CIT(A) and ITAT, and handles GST notices, appeals and refunds. AU Corporate handles this for foreign companies from more than 10 countries, including the USA, UK, Singapore, Australia, Germany, Japan and China. Fees are agreed in writing." },
 ]
 
 const faqsCol1 = faqs.slice(0, Math.ceil(faqs.length / 2))
@@ -139,7 +139,7 @@ export default function BranchOfficeTaxGstTransferPricingPage() {
               A branch office in India is taxed as a foreign company, at 35 percent plus surcharge and cess, on profits attributable to its Indian business. It must deduct TDS, pay advance tax, file a return, register for GST, and treat its head office as a distinct person under GST. AU Corporate, a pan-India firm of Chartered Accountants, prepares and files each of these and represents the branch office in disputes.
             </p>
             <p className="mt-3 text-sm text-gray-500">
-              Written and reviewed by <AuthorLink className="font-semibold text-gray-700 hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) · Last reviewed: 9 October 2026
+              Written and reviewed by <AuthorLink className="font-semibold text-gray-700 hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) · Last reviewed: 13 November 2026
             </p>
           </div>
           <div className="grid sm:grid-cols-2 gap-10">
@@ -190,6 +190,7 @@ export default function BranchOfficeTaxGstTransferPricingPage() {
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-gray-900 mb-4">Income Tax Rate for a Branch Office</h2>
+          <p className="text-gray-600 leading-relaxed mb-8">Older guides still quote a 40% tax rate for branch offices. That rate applied to foreign companies until financial year 2023-24; from financial year 2024-25 the base rate is 35%, plus surcharge and health and education cess, as shown below.</p>
           <p className="text-gray-600 leading-relaxed mb-8">A branch office pays tax as a foreign company, at a higher rate than a domestic subsidiary.</p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse border border-gray-300">
@@ -281,7 +282,7 @@ export default function BranchOfficeTaxGstTransferPricingPage() {
           <h2 className="text-3xl font-bold mb-4 text-center text-gray-900">Questions Before You Start</h2>
           <p className="text-gray-600 text-center max-w-2xl mx-auto mb-2">Straight answers to the questions foreign finance teams ask most about a branch office in India.</p>
           <p className="text-sm text-gray-500 text-center">
-            Written and reviewed by <AuthorLink className="font-semibold text-gray-700 hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) · Last reviewed: 9 October 2026
+            Written and reviewed by <AuthorLink className="font-semibold text-gray-700 hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) · Last reviewed: 13 November 2026
           </p>
           <p className="text-sm text-gray-500 text-center mb-10">This is general guidance based on Indian law and practice as at the date above. It is not advice for your specific case, and rules can change.</p>
           <div className="grid sm:grid-cols-2 gap-x-10">
@@ -333,20 +334,6 @@ export default function BranchOfficeTaxGstTransferPricingPage() {
           }),
         }}
       />
-            {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What to do with this in practice</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for branch office tax rate in India, start with the decision a foreign company has to make. The form name is the second conversation, not the first. If the parent team asks about branch office GST, answer it from this same file. It is not a separate project. Keep branch office transfer pricing in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put 40% tax rate on the checklist before the first filing, not after someone asks where it went. Open the bank account only after the permission letter matches the name you will print on invoices. A near-match is a rejection, not a small typo. Keep a copy of the permission with the sales team. If they sell something the letter does not allow, the problem will not show up until a customer contract is already signed.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/branch-office-registration" className="font-semibold text-blue-800 underline">branch office registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
     </main>
   )
 }

@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Documents Required for Subsidiary Registration in India",
+    absolute: "UK Board Resolution and Companies House Apostille for India",
   },
   description:
-    "Documents required for subsidiary registration in India. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent.",
-  keywords: ["documents required for subsidiary registration in India", "apostille documents for India", "UK parent company documents", "notarisation", "board resolution", "certificate of incorporation", "KYC", "consularisation"],
+    "The documents a UK company needs to incorporate an Indian subsidiary, how Companies House papers, notarisation and the UK apostille work.",
   alternates: guideAlternates("uk", "documents-and-apostille"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Documents%20Required%20for%20Subsidiary%20Registration%20in%20India", width: 1200, height: 630, alt: "Documents Required for Subsidiary Registration in India" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Documents%20for%20an%20Indian%20Subsidiary%20from%20the%20UK", width: 1200, height: 630, alt: "UK Board Resolution and Companies House Apostille for India" }],
     siteName: "AU Corporate",
-    title: "Documents Required for Subsidiary Registration in India",
+    title: "UK Board Resolution and Companies House Apostille for India",
     description:
-      "Documents required for subsidiary registration in India. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent.",
+      "The documents a UK company needs to incorporate an Indian subsidiary, how Companies House papers, notarisation and the UK apostille work.",
     url: "https://www.theaucorp.com/uk-to-india/documents-companies-house-apostille",
     locale: "en_GB",
   },
-  twitter: {
-    title: "Documents Required for Subsidiary Registration in India",
+  twitter: { card: "summary_large_image",
+    title: "UK Board Resolution and Companies House Apostille for India",
     description:
-      "Documents required for subsidiary registration in India. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent.",
+      "The documents a UK company needs to incorporate an Indian subsidiary, how Companies House papers, notarisation and the UK apostille work.",
   },
 }
 

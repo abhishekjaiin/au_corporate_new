@@ -55,7 +55,7 @@ export default function DocumentsAndApostillePage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Documents Required from the US Parent, and How to Get Them Apostilled"
-        description="Documents required for subsidiary registration in India. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent."
+        description="Which documents a US parent must prepare to incorporate an Indian subsidiary, and how notarization and apostille work for US state and federal documents."
         datePublished="2026-10-07"
         dateModified="2026-10-14"
         isPartOfUrl={PARENT_URL}
@@ -64,7 +64,7 @@ export default function DocumentsAndApostillePage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the USA", href: "/usa-to-india" },
+          { label: "India Entry Services for US Companies", href: "/usa-to-india" },
           { label: "Documents and Apostille for an India Subsidiary (US Parent)" },
         ]}
       />
@@ -87,7 +87,7 @@ export default function DocumentsAndApostillePage() {
 
         <p className="mb-8">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the USA
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -183,6 +183,8 @@ export default function DocumentsAndApostillePage() {
           <li>Waiting until after incorporation planning to start the US documents.</li>
         </ul>
 
+        <p className="text-gray-600 leading-relaxed mb-10">Because the United States and India both belong to the Hague Apostille Convention, a US document needs notarisation by a US notary and then an apostille from the Secretary of State of the state where it was notarised. Consularisation at an Indian consulate is not needed for US documents.</p>
+
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           We give you a checklist and drafts for your entity type, and advise on the format Indian authorities
@@ -214,7 +216,7 @@ export default function DocumentsAndApostillePage() {
         <GuideFaqList
           faqs={faqs}
           seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 216 FAQs"
+          seeAllLabel="See all 320 FAQs"
           seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
         />
 
@@ -234,7 +236,7 @@ export default function DocumentsAndApostillePage() {
 
         <p className="mt-6">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -243,17 +245,6 @@ export default function DocumentsAndApostillePage() {
           Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a US team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for documents required for subsidiary registration in India, start with the decision a US company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

@@ -22,6 +22,7 @@ const toc = [
   { id: "cbam", label: "CBAM and Indian exporters" },
   { id: "customs", label: "Customs and the free trade agreement" },
   { id: "plan", label: "A light programme" },
+  { id: "csddd", label: "The EU CSDDD and German supply chain law" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -47,9 +48,9 @@ export default function SupplyChainAndEsgDutiesPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Supply Chain Due Diligence, Sustainability Reporting and CBAM: How German and EU Rules Reach Indian Operations"
-        description="German Supply Chain Act India suppliers. It covers the structure, the papers your parent signs and the filings that follow for your team. Start with the papers."
+        description="How German and EU supply chain, sustainability and carbon border rules reach an Indian subsidiary or supplier: the German Supply Chain Act (LkSG), EU reporting, CBAM, and what to prepare."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -57,7 +58,7 @@ export default function SupplyChainAndEsgDutiesPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Germany", href: "/germany-to-india" },
+          { label: "India Entry Services for German Companies", href: "/germany-to-india" },
           { label: "Supply Chain, ESG and Customs: What German Rules Mean for Your Indian Operations" },
         ]}
       />
@@ -65,7 +66,7 @@ export default function SupplyChainAndEsgDutiesPage() {
       <GuideHero
         eyebrow="Compliance: supply chain and ESG"
         title="Supply Chain Due Diligence, Sustainability Reporting and CBAM: How German and EU Rules Reach Indian Operations"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -82,7 +83,7 @@ export default function SupplyChainAndEsgDutiesPage() {
 
         <p className="mb-8">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Germany
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
@@ -170,6 +171,11 @@ export default function SupplyChainAndEsgDutiesPage() {
           <li>Train procurement and HR on the basics.</li>
           <li>Review again when the reform of the German Act is final.</li>
         </ol>
+        <h2 id="csddd" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The EU CSDDD and German supply chain law</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The EU Corporate Sustainability Due Diligence Directive (CSDDD), adopted in 2024, sets supply chain due diligence duties for large EU companies, and the EU&apos;s 2025 simplification proposals delay and narrow it. Together with the German supply chain act, it means Indian suppliers and group companies of German groups will keep receiving supply chain questionnaires. A single evidence file on labour, environment and governance in the Indian supply chain answers most of them.
+        </p>
+
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -213,29 +219,15 @@ export default function SupplyChainAndEsgDutiesPage() {
 
         <p className="mt-6">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and German
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and German
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a German team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for German Supply Chain Act India suppliers, start with the decision a German company has to make. The form name is the second conversation, not the first. If the parent team asks about ESG compliance India, answer it from this same file. It is not a separate project. Put CSDDD on the checklist before the first filing, not after someone asks where it went. The Handelsregister extract has to be notarised and apostilled.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            GDPR and works-council questions travel with the people plan. They do not replace the Indian forms. Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

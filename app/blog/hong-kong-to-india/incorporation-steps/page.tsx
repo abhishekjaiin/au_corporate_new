@@ -22,6 +22,7 @@ const toc = [
   { id: "director", label: "Directors and the resident director" },
   { id: "costs", label: "Cost planning" },
   { id: "after", label: "After incorporation" },
+  { id: "spice-detail", label: "Inside the SPICe+ incorporation filing" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -49,9 +50,9 @@ export default function IncorporationStepsPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="How to Incorporate a Private Limited Company in India as a Hong Kong Parent: Approval, SPICe+, Bank Account and Post-Incorporation Filings"
-        description="How to register a company in India from Hong Kong. It covers the structure, the papers your parent signs and the filings that follow, written for finance leads."
+        description="Step-by-step route for a Hong Kong parent to set up an Indian private limited company: Press Note 3 approval, name, SPICe+, DIN and DSC, resident director, PAN and TAN, bank account, capital inflow, FC-GPR and first filings."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -59,7 +60,7 @@ export default function IncorporationStepsPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Hong Kong", href: "/hong-kong-to-india" },
+          { label: "India Entry Services for Hong Kong Companies", href: "/hong-kong-to-india" },
           { label: "Incorporating an Indian Subsidiary from Hong Kong: Step-by-Step with Timeline" },
         ]}
       />
@@ -67,7 +68,7 @@ export default function IncorporationStepsPage() {
       <GuideHero
         eyebrow="Setup: step by step"
         title="How to Incorporate a Private Limited Company in India as a Hong Kong Parent: Approval, SPICe+, Bank Account and Post-Incorporation Filings"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -84,7 +85,7 @@ export default function IncorporationStepsPage() {
 
         <p className="mb-8">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Hong Kong
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
@@ -177,6 +178,31 @@ export default function IncorporationStepsPage() {
           <li>Register for GST, professional tax and labour laws as needed.</li>
           <li>File FLA return by 15 July each year.</li>
         </ul>
+        <h2 id="spice-detail" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Inside the SPICe+ incorporation filing</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Element</th><th scope="col" className="border border-gray-300 p-3 text-left">What it covers</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Part A: name approval</th><td className="border border-gray-300 p-3">Up to two names; an approved name is reserved for 20 days</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Part B</th><td className="border border-gray-300 p-3">Registered office, share capital, subscribers, directors and DINs for up to three directors</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">e-MOA and e-AOA</th><td className="border border-gray-300 p-3">The memorandum (objects) and articles (internal rules)</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">AGILE-PRO-S</th><td className="border border-gray-300 p-3">GST, provident fund, ESI, professional tax and the bank account</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          PAN and TAN are issued with the certificate of incorporation. After incorporation: first board meeting and auditor within 30 days, shares allotted within 60 days of receiving capital, FC-GPR within 30 days of allotment, the commencement of business declaration within 180 days, and share certificates within two months.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The registered office fixes the state of incorporation. Hong Kong companies most often choose Mumbai, Bengaluru or the National Capital Region; a registered office service is enough to start, with a utility bill not older than two months and the owner&apos;s consent as proof.
+        </p>
+
+
+        <h2 id="hk-incorporation-plan" className="text-2xl font-bold text-gray-900 mt-12 mb-4">A practical plan around the approval</h2>
+        <p className="text-gray-700 mb-4">Because approval comes first, Hong Kong parents get the best result by preparing everything else while the application is pending. Collect the Hong Kong company documents from the Companies Registry, prepare the board resolution, have the documents notarised and apostilled by the High Court, and arrange digital signatures for the directors. Choose the company name, the registered office and the resident director, and draft the memorandum and articles.</p>
+        <p className="text-gray-700 mb-4">When approval arrives, the incorporation filing can then be made within days rather than weeks. Check whether the approval letter imposes any conditions, such as limits on the business activity or reporting requirements, and build them into the company&apos;s compliance calendar from the first day.</p>
+        <p className="text-gray-700 mb-4">Also decide in advance who will hold the subsidiary&apos;s bank mandate and how payments will be approved, because the bank will ask for these details soon after incorporation. Preparing the board resolution for the bank account alongside the incorporation documents saves another round of signatures from Hong Kong.</p>
+        <p className="text-gray-700 mb-4">Keep a second certified set of documents for the bank.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -220,51 +246,14 @@ export default function IncorporationStepsPage() {
 
         <p className="mt-6">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Hong Kong team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for how to register a company in India from Hong Kong, start with the decision a Hong Kong company has to make. The form name is the second conversation, not the first. If the parent team asks about Hong Kong company incorporation in India, answer it from this same file. It is not a separate project. Keep SPICe+ incorporation in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put MOA AOA on the checklist before the first filing, not after someone asks where it went. PAN TAN sits on the critical path more often than people expect. Leave a line for it in the working paper. Hong Kong is often the regional signer. The Indian entity still files in its own name, and the Companies Registry extract still needs an apostille. Start the home-country notarisation while the Indian name is in process.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            That pack is usually the long pole. Waiting until India asks for it is how timelines slip. Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back. Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment. The certificate of incorporation does not pay anyone.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment. Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep. Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true. Save the acknowledgement. The form, on its own, does not prove you filed.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The acknowledgement is what you produce when the group auditor asks. Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team. If a step needs a wet-ink signature, book it before the signatory travels. Chasing a director through an airport lounge is how a simple filing takes a month.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            One folder for the year, with a dull name, beats a trail of attachments. The next finance manager should be able to open it and see what was filed without calling anyone. Read the activity you registered against the work you actually do. Drift is quiet. It shows up when a bank, a customer or an auditor asks a question you did not expect. A fixed scope is kinder than an open promise to 'handle India'.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">What we ask on the first call</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before. Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Keep the signed pack in one folder.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

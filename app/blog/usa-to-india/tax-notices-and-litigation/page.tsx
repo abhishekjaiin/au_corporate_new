@@ -53,7 +53,7 @@ export default function TaxNoticesAndLitigationPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Tax Notices and Disputes in India: What US Companies Should Do"
-        description="Income tax notices for foreign subsidiaries in India. It covers corporate tax, GST, intercompany charges and the calendar to track today. Start with the papers."
+        description="What to do on receiving an Indian income tax, GST or transfer pricing notice: first steps, appeal routes, DRP, ITAT, MAP and Advance Pricing Agreements."
         datePublished="2026-10-07"
         dateModified="2026-10-14"
         isPartOfUrl={PARENT_URL}
@@ -62,7 +62,7 @@ export default function TaxNoticesAndLitigationPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the USA", href: "/usa-to-india" },
+          { label: "India Entry Services for US Companies", href: "/usa-to-india" },
           { label: "Handling Indian Tax Notices for a US-Owned Subsidiary" },
         ]}
       />
@@ -86,7 +86,7 @@ export default function TaxNoticesAndLitigationPage() {
 
         <p className="mb-8">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the USA
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -193,6 +193,8 @@ export default function TaxNoticesAndLitigationPage() {
           including the mutual agreement procedure.
         </p>
 
+        <p className="text-gray-600 leading-relaxed mb-10">Most income tax assessments are now conducted as a faceless assessment, with no in-person hearing unless one is requested and allowed. If the order goes against the subsidiary, the first appeal is to the Commissioner of Income Tax (Appeals), known as CIT(A), and then to the Income Tax Appellate Tribunal.</p>
+
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           We handle notices, assessments and appeals, from first reply to the tribunal, and coordinate with
@@ -224,7 +226,7 @@ export default function TaxNoticesAndLitigationPage() {
         <GuideFaqList
           faqs={faqs}
           seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 216 FAQs"
+          seeAllLabel="See all 320 FAQs"
           seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
         />
 
@@ -244,7 +246,7 @@ export default function TaxNoticesAndLitigationPage() {
 
         <p className="mt-6">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -253,17 +255,6 @@ export default function TaxNoticesAndLitigationPage() {
           Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a US team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for income tax notices for foreign subsidiaries in India, start with the decision a US company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/corporate-tax-gst-transfer-pricing" className="font-semibold text-blue-800 underline">tax and transfer pricing</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

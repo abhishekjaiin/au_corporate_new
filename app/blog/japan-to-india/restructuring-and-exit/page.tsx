@@ -23,6 +23,7 @@ const toc = [
   { id: "selling", label: "Selling to an outside buyer" },
   { id: "closing", label: "Closing the Indian company" },
   { id: "japan-side", label: "The Japanese side of an exit" },
+  { id: "exit-steps", label: "Share transfer and NCLT steps for an exit" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -36,6 +37,7 @@ const faqs = [
   { q: "When is voluntary liquidation used instead of strike-off?", a: "When the company has traded, holds assets or has employees, contracts or tax matters to settle. A liquidator realises the assets, pays creditors and distributes the surplus under the Insolvency and Bankruptcy Code." },
   { q: "How is the final surplus sent to Japan?", a: "After taxes and creditors are paid and the accounts are final, the bank remits the surplus with Forms 145 and 146 (previously 15CA and 15CB), and the change is reported to the RBI." },
   { q: "Does selling the Japanese parent create Indian tax?", a: "It can. India's indirect transfer rules can tax a sale of a foreign company whose value comes substantially from Indian assets, so a group-level transaction needs an Indian review." },
+  { q: "What is the fastest exit for a dormant Indian company?", a: "A strike-off under Section 248, once liabilities are cleared and the bank account is closed; a trading company usually needs voluntary liquidation as its exit route." },
 ]
 
 const relatedCards = [
@@ -50,10 +52,10 @@ export default function RestructuringAndExitPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Restructuring, Mergers and Exit: Your Options for an Indian Subsidiary"
-        description="How to close a subsidiary in India. It covers the structure, the papers your parent signs and the filings that follow before money moves. Start with the papers."
+        headline="Restructuring, Mergers and Exit: Your Options for a Japanese-Owned Indian Subsidiary"
+        description="How a Japanese group restructures, sells, merges or closes its Indian subsidiary: regional holding moves, share sales, slump sales, mergers, strike-off and liquidation."
         datePublished="2026-10-20"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -61,15 +63,15 @@ export default function RestructuringAndExitPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Japan", href: "/japan-to-india" },
+          { label: "India Entry Services for Japanese Companies", href: "/japan-to-india" },
           { label: "Restructuring, Mergers and Exit for an Indian Subsidiary" },
         ]}
       />
 
       <GuideHero
         eyebrow="Scale and exit"
-        title="Restructuring, Mergers and Exit: Your Options for an Indian Subsidiary"
-        updated="2 November 2026"
+        title="Restructuring, Mergers and Exit: Your Options for a Japanese-Owned Indian Subsidiary"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -84,7 +86,7 @@ export default function RestructuringAndExitPage() {
 
         <p className="mb-8">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Japan
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
@@ -163,6 +165,18 @@ export default function RestructuringAndExitPage() {
           <li>Japanese reporting on the disposal of an overseas subsidiary may be required under the Foreign Exchange and Foreign Trade Act.</li>
           <li>For the parent&apos;s wider obligations, see <Link href="/japan-to-india/japan-parent-obligations" className="text-blue-800 font-semibold hover:underline">Japan parent obligations</Link>.</li>
         </ul>
+        <h2 id="exit-steps" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Share transfer and NCLT steps for an exit</h2>
+        <ol className="list-decimal pl-6 space-y-2 text-gray-700 mb-4">
+          <li>Fair value certificate; under FEMA, a sale to an Indian resident cannot exceed fair value.</li>
+          <li>Share purchase agreement and stamped share transfer instrument, or demat transfer.</li>
+          <li>Indian withholding by the buyer on the gain, using the Japanese seller&apos;s treaty documents.</li>
+          <li>Form FC-TRS filed within 60 days by the Indian resident party.</li>
+          <li>For a merger or demerger, a scheme approved by the National Company Law Tribunal (NCLT), or the fast-track route for wholly owned group mergers.</li>
+        </ol>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Plan the exit sequence with the Japanese tax result in mind: a share sale, a merger and a liquidation each give a different Japanese outcome. Most exit timelines run from two months for a simple sale to a year or more for an NCLT scheme or liquidation.
+        </p>
+
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -216,28 +230,14 @@ export default function RestructuringAndExitPage() {
 
         <p className="mt-6">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Japanese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for how to close a subsidiary in India, start with the decision a Japanese company has to make. The form name is the second conversation, not the first. If the parent team asks about strike off company India, answer it from this same file. It is not a separate project. Keep merger and restructuring in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put NCLT on the checklist before the first filing, not after someone asks where it went. share transfer sits on the critical path more often than people expect. Leave a line for it in the working paper.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Australia to India Company Setup FAQ: 2026 Filing Guide",
+    absolute: "266 FAQs: Setting Up an India Subsidiary from Australia",
   },
   description:
-    "Australia to India company setup FAQ. It covers the structure, the papers your parent signs and the filings that follow with clear dates. Start with the papers.",
-  keywords: ["Australia to India company setup FAQ", "India subsidiary FAQ", "FDI", "resident director", "tax"],
+    "266 plain answers for Australian companies: incorporation, FEMA, tax, the India-Australia treaty, hiring, compliance, repatriation, ESOPs.",
   alternates: guideAlternates("australia", "faq"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Australia%20to%20India%20Company%20Setup%20FAQ%3A%202026%20Filing%20Guide", width: 1200, height: 630, alt: "Australia to India Company Setup FAQ: 2026 Filing Guide" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=266%20FAQs%3A%20Setting%20Up%20an%20India%20Subsidiary%20from%20Australia", width: 1200, height: 630, alt: "266 FAQs: Setting Up an India Subsidiary from Australia" }],
     siteName: "AU Corporate",
-    title: "Australia to India Company Setup FAQ: 2026 Filing Guide",
+    title: "266 FAQs: Setting Up an India Subsidiary from Australia",
     description:
-      "Australia to India company setup FAQ. It covers the structure, the papers your parent signs and the filings that follow with clear dates. Start with the papers.",
+      "266 plain answers for Australian companies: incorporation, FEMA, tax, the India-Australia treaty, hiring, compliance, repatriation, ESOPs.",
     url: "https://www.theaucorp.com/australia-to-india/faq",
     locale: "en_AU",
   },
-  twitter: {
-    title: "Australia to India Company Setup FAQ: 2026 Filing Guide",
+  twitter: { card: "summary_large_image",
+    title: "266 FAQs: Setting Up an India Subsidiary from Australia",
     description:
-      "Australia to India company setup FAQ. It covers the structure, the papers your parent signs and the filings that follow with clear dates. Start with the papers.",
+      "266 plain answers for Australian companies: incorporation, FEMA, tax, the India-Australia treaty, hiring, compliance, repatriation, ESOPs.",
   },
 }
 

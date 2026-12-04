@@ -24,6 +24,7 @@ const toc = [
   { id: "adjust", label: "What happens if the price is challenged" },
   { id: "us-parent", label: "What this means for a US parent" },
   { id: "mistakes", label: "Mistakes to avoid" },
+  { id: "us-parent-alignment", label: "Aligning the Indian study with the US documentation" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -54,8 +55,8 @@ export default function TransferPricingPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Transfer Pricing in India: A Guide for US Parents and Their Indian Subsidiaries"
-        description="Transfer pricing India for US parent companies. It covers corporate tax, GST, intercompany charges and the calendar to track in practice. Start with the papers."
+        headline="Transfer Pricing in India for US Parents and Their Indian Subsidiaries"
+        description="How transfer pricing works for an Indian subsidiary of a US company: arm's length pricing, documentation, Form 48, methods, safe harbour and audits."
         datePublished="2026-10-07"
         dateModified="2026-10-14"
         isPartOfUrl={PARENT_URL}
@@ -64,14 +65,14 @@ export default function TransferPricingPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the USA", href: "/usa-to-india" },
+          { label: "India Entry Services for US Companies", href: "/usa-to-india" },
           { label: "Transfer Pricing in India for US-Owned Subsidiaries" },
         ]}
       />
 
       <GuideHero
         eyebrow="Tax: transfer pricing"
-        title="Transfer Pricing in India: A Guide for US Parents and Their Indian Subsidiaries"
+        title="Transfer Pricing in India for US Parents and Their Indian Subsidiaries"
         updated="14 October 2026"
       />
 
@@ -88,7 +89,7 @@ export default function TransferPricingPage() {
 
         <p className="mb-8">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the USA
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -214,6 +215,10 @@ export default function TransferPricingPage() {
           including the mutual agreement procedure.
         </p>
 
+        <h2 id="us-parent-alignment" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Aligning the Indian study with the US documentation</h2>
+        <p className="text-gray-700 mb-4">Many US groups prepare transfer pricing documentation under section 482 for the US side and a separate Indian study for the subsidiary. The two should describe the same functions, assets and risks and use consistent intercompany agreements, even though the benchmarking sets differ. Before the Indian accountant signs Form 48, compare the cost base, the markup and the year-end adjustment with what the US team has recorded, so that a mismatch does not surface later in an Indian audit.</p>
+        <p className="text-gray-700 mb-4">It also helps to share the Indian benchmarking with the US tax team each year. If the Indian range and the US analysis point to different markups, agree a documented position before the Indian return is filed, so the same intercompany charge is not defended on different grounds in each country and the US team is not surprised by an Indian adjustment.</p>
+
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           We prepare benchmarking studies and documentation, certify Form 48 (previously Form 3CEB) and support
@@ -245,7 +250,7 @@ export default function TransferPricingPage() {
         <GuideFaqList
           faqs={faqs}
           seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 216 FAQs"
+          seeAllLabel="See all 320 FAQs"
           seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
         />
 
@@ -265,7 +270,7 @@ export default function TransferPricingPage() {
 
         <p className="mt-6">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -274,33 +279,6 @@ export default function TransferPricingPage() {
           Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a US team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for transfer pricing India for US parent companies, start with the decision a US company has to make. The form name is the second conversation, not the first. If the parent team asks about intercompany pricing India, answer it from this same file. It is not a separate project. Keep Form 3CEB in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put arm's length on the checklist before the first filing, not after someone asks where it went. safe harbour sits on the critical path more often than people expect. Leave a line for it in the working paper. The slow piece for a US parent is the state apostille on the board resolution, not the Indian portal. Form 5471 and the group audit pack come after the Indian entity exists.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Corporate tax, GST and transfer pricing are three calendars. A team that watches only the income-tax return will miss a GST date, and the GST date is monthly. Give every intercompany charge a basis before the invoice goes out. A year-end true-up with no working paper is how a transfer-pricing file gets thin. Compute withholding on the Indian rule, then check the treaty. Doing it the other way round is how a rate gets applied to the wrong payment.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Write invoice descriptions that a tax officer can understand without a call. 'Management support' with no hours and no names will not do. Keep the advance-tax dates in the same diary as the group forecast. A missed instalment is a quiet interest cost the parent will ask about later. GST registration should follow the activity, not a guess in the first week. Registering too early creates returns with nothing on them.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Registering late creates a different problem. Store the treaty residency certificate with the withholding working paper. The rate is only as good as the paper that supports it. Once a year, read the intercompany agreements against the invoices. Contracts and billing drift apart, and the drift is what gets questioned. Read the activity you registered against the work you actually do. Drift is quiet. It shows up when a bank, a customer or an auditor asks a question you did not expect.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/corporate-tax-gst-transfer-pricing" className="font-semibold text-blue-800 underline">tax and transfer pricing</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

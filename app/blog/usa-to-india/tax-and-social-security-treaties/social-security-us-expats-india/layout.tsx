@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Social Security for US Expats in India: Key Filing Steps",
+    absolute: "US-India Totalization Agreement: Social Security for Expats",
   },
   description:
-    "Social security for US expats in India. It covers the right visa, the employer on the contract and the papers to carry in plain English and with one owner here.",
-  keywords: ["social security for US expats in India", "India US social security", "totalization", "EPF", "international worker"],
+    "Is there a US-India social security agreement? What applies to a US expat in India: provident fund, US FICA, double coverage and planning.",
   alternates: guideAlternates("usa", "social-security-agreement"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Social%20Security%20for%20US%20Expats%20in%20India%3A%20Key%20Filing%20Steps", width: 1200, height: 630, alt: "Social Security for US Expats in India: Key Filing Steps" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=US-India%20Totalization%20Agreement%3A%20Social%20Security%20for%20Expats", width: 1200, height: 630, alt: "US-India Totalization Agreement: Social Security for Expats" }],
     locale: "en_US",
     siteName: "AU Corporate",
-    title: "Social Security for US Expats in India: Key Filing Steps",
+    title: "US-India Totalization Agreement: Social Security for Expats",
     description:
-      "Social security for US expats in India. It covers the right visa, the employer on the contract and the papers to carry in plain English and with one owner here.",
+      "Is there a US-India social security agreement? What applies to a US expat in India: provident fund, US FICA, double coverage and planning.",
     url: "https://www.theaucorp.com/usa-to-india/tax-and-social-security-treaties/social-security-us-expats-india",
   },
-  twitter: {
-    title: "Social Security for US Expats in India: Key Filing Steps",
+  twitter: { card: "summary_large_image",
+    title: "US-India Totalization Agreement: Social Security for Expats",
     description:
-      "Social security for US expats in India. It covers the right visa, the employer on the contract and the papers to carry in plain English and with one owner here.",
+      "Is there a US-India social security agreement? What applies to a US expat in India: provident fund, US FICA, double coverage and planning.",
   },
 }
 

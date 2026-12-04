@@ -47,7 +47,7 @@ export default function UkParentReportingPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="What a UK Parent Must Handle on Its Own Side When It Owns an Indian Subsidiary"
-        description="UK parent company reporting obligations for Indian subsidiary. It covers the structure, the papers your parent signs and the filings that follow this year here."
+        description="The UK-side tax and compliance duties of a parent with an Indian subsidiary: dividend exemption, CFC rules, foreign tax credit, UK transfer pricing, Pillar Two, and the UK bribery and failure-to-prevent-fraud laws."
         datePublished="2026-10-19"
         dateModified="2026-10-19"
         isPartOfUrl={PARENT_URL}
@@ -57,7 +57,7 @@ export default function UkParentReportingPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the UK", href: "/uk-to-india" },
+          { label: "India Entry Services for UK Companies", href: "/uk-to-india" },
           { label: "UK Parent Obligations for an Indian Subsidiary: CFC Rules, Dividend Exemption and Transfer Pricing" },
         ]}
       />
@@ -82,7 +82,7 @@ export default function UkParentReportingPage() {
 
         <p className="mb-8">
           <Link href="/uk-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the UK
+            &larr; Back to India Entry Services for UK Companies
           </Link>
         </p>
 
@@ -185,6 +185,8 @@ export default function UkParentReportingPage() {
           sign-off and the UK group reporting timetable.
         </p>
 
+        <p className="text-gray-600 leading-relaxed mb-10">Where the UK group is above the CbCR threshold, the Indian subsidiary notifies the Indian tax authority which group entity files the country-by-country report. On the FEMA side, the subsidiary files the FLA return with the RBI by 15 July each year, reporting the UK parent&apos;s investment.</p>
+
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Check the rules at the primary sources:{" "}
@@ -228,7 +230,7 @@ export default function UkParentReportingPage() {
 
         <p className="mt-6">
           <Link href="/uk-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for UK Companies
           </Link>
         </p>
 
@@ -237,17 +239,6 @@ export default function UkParentReportingPage() {
           Last updated 19 October 2026. General information only, not legal or tax advice. Indian and UK rules
           change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a UK team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for UK parent company reporting obligations for Indian subsidiary, start with the decision a UK company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

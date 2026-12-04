@@ -23,6 +23,14 @@ const toc = [
   { id: "alignment", label: "Aligning with the Japanese local file" },
   { id: "certainty", label: "Safe harbour and advance pricing" },
   { id: "year-end", label: "Year-end true-ups" },
+  { id: "range", label: "How India tests the price: the arm's length range" },
+  { id: "bilateral-apa", label: "Bilateral APAs between India and Japan" },
+  { id: "master-file", label: "Master file and country-by-country reporting" },
+  { id: "agreements", label: "Intercompany agreements Indian officers expect" },
+  { id: "tp-calendar", label: "A transfer pricing calendar for a 31 March year" },
+  { id: "study", label: "What the Indian study contains" },
+  { id: "jp-contract-mfg", label: "Contract manufacturers supplying Japan" },
+  { id: "jp-local-file-link", label: "Linking the Indian study to the Japanese local file" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -36,6 +44,9 @@ const faqs = [
   { q: "Has India signed bilateral APAs with Japan?", a: "India and Japan negotiate bilateral Advance Pricing Agreements for groups that apply, fixing the method for future years." },
   { q: "What is the penalty for missing documentation?", a: "2% of the value of each international transaction, and ₹1 lakh for not filing Form 48." },
   { q: "When should a year-end adjustment be made?", a: "Before the books close on 31 March, so GST, Withholding Tax and customs can follow it." },
+  { q: "Are bilateral APAs common between India and Japan?", a: "Yes. Japanese groups use bilateral APAs with India more than most investors, for large and stable flows." },
+  { q: "Which comparables does India use?", a: "Normally Indian companies from Indian databases, tested within the 35th to 65th percentile range." },
+  { q: "Does India accept the Japanese local file?", a: "No. India requires its own transfer pricing study on Indian comparables, although the facts should match the Japanese local file." },
 ]
 
 const relatedCards = [
@@ -50,10 +61,10 @@ export default function TransferPricingPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Transfer Pricing in India: A Guide for Japanese Parents and Their Indian Subsidiaries"
-        description="Transfer pricing India for Japanese parent companies. It covers corporate tax, GST, intercompany charges and the calendar to track today. Start with the papers."
+        headline="Transfer Pricing in India for Japanese Parents and Their Indian Subsidiaries"
+        description="How transfer pricing works for an Indian subsidiary of a Japanese company: arm's length pricing, documentation, Form 48, methods, safe harbour and audits."
         datePublished="2026-10-20"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -61,15 +72,15 @@ export default function TransferPricingPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Japan", href: "/japan-to-india" },
+          { label: "India Entry Services for Japanese Companies", href: "/japan-to-india" },
           { label: "Transfer Pricing in India for Japanese-Owned Subsidiaries" },
         ]}
       />
 
       <GuideHero
         eyebrow="Tax: transfer pricing"
-        title="Transfer Pricing in India: A Guide for Japanese Parents and Their Indian Subsidiaries"
-        updated="2 November 2026"
+        title="Transfer Pricing in India for Japanese Parents and Their Indian Subsidiaries"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -81,7 +92,7 @@ export default function TransferPricingPage() {
 
         <p className="mb-8">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Japan
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
@@ -170,6 +181,73 @@ export default function TransferPricingPage() {
         <p className="text-gray-600 leading-relaxed mb-10">
           Raise any adjustment to bring the subsidiary&apos;s margin into the agreed range before the books close on 31 March. Late adjustments complicate GST, Withholding Tax and customs, and an adjustment made after the Indian year end can be questioned in both countries.
         </p>
+        <h2 id="range" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How India tests the price: the arm&apos;s length range</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          India does not test a single comparable. It builds a set of independent companies and accepts the Indian result if it falls within a defined range:
+        </p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>Six or more comparables: the 35th to 65th percentile, with an out-of-range result moved to the median.</li>
+          <li>Fewer than six: the arithmetic mean, with a tolerance of 3% (1% for wholesale traders).</li>
+          <li>Indian comparables from Indian databases are normally required, while the Japanese local file may use Asia-Pacific or Japanese sets; explain the difference in both files.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          <strong>Example.</strong> An Indian engineering team costs ₹12 crore a year and charges the Japanese parent cost plus 8%, a mark-up typical of Japanese captive arrangements. If the Indian comparables show a range of 12% to 17% with a median of 14%, the Indian officer would raise the mark-up to 14%, adding ₹72 lakh to Indian income. Japan would relieve the double tax only through the Mutual Agreement Procedure. Many Japanese groups therefore set Indian mark-ups by reference to Indian benchmarks from the start.
+        </p>
+
+        <h2 id="bilateral-apa" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Bilateral APAs between India and Japan</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Japan and India have concluded a number of bilateral advance pricing agreements, and Japanese groups use them more than most investors. A bilateral APA fixes the method and margin for up to five future years, agreed by both tax authorities, and India allows a rollback to up to four earlier years. It is the strongest protection for a large, stable flow such as an engineering centre or a contract manufacturer supplying the Japanese group.
+        </p>
+        <ol className="list-decimal pl-6 space-y-2 text-gray-700 mb-4">
+          <li>Pre-filing meetings with the Indian authority and the National Tax Agency.</li>
+          <li>A formal application with the functional analysis and proposed method.</li>
+          <li>Negotiation between the two authorities, which can take several years.</li>
+          <li>Signature, then annual compliance reports showing the agreed terms were applied.</li>
+        </ol>
+
+        <h2 id="master-file" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Master file and country-by-country reporting</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The Indian company files a master file where the group&apos;s revenue exceeds ₹500 crore and its international transactions exceed ₹50 crore. Country-by-country reporting applies at consolidated group revenue of ₹6,400 crore or more. A Japanese ultimate parent that files the report with the National Tax Agency usually satisfies the Indian requirement through exchange, with an Indian notification naming the reporting entity.
+        </p>
+
+        <h2 id="agreements" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Intercompany agreements Indian officers expect</h2>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>Specific descriptions of services, goods or licensed rights.</li>
+          <li>The pricing method, mark-up or royalty rate, and the true-up mechanism.</li>
+          <li>Invoicing currency, usually yen or US dollars, and who bears exchange differences.</li>
+          <li>Ownership of intellectual property developed in India.</li>
+          <li>Stamping under Indian law before the agreement is relied on in India.</li>
+        </ul>
+        <h2 id="tp-calendar" className="text-2xl font-bold text-gray-900 mt-12 mb-4">A transfer pricing calendar for a 31 March year</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">When</th><th scope="col" className="border border-gray-300 p-3 text-left">Step</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">February</th><td className="border border-gray-300 p-3">Check the year-to-date transfer pricing margin and plan any true-up</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">March</th><td className="border border-gray-300 p-3">Issue true-up invoices before the books close</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">April to August</th><td className="border border-gray-300 p-3">Update the transfer pricing study with current comparables</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">By 31 October</th><td className="border border-gray-300 p-3">File Form 48 with the tax audit</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Ongoing</th><td className="border border-gray-300 p-3">Align the Indian transfer pricing file with the Japanese local file</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 id="study" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What the Indian study contains</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The Indian study describes the group, the Indian company&apos;s functions, assets and risks, each international transaction, the method and the comparables. It is kept on file and produced when the tax department asks, while Form 48 is filed every year with the tax audit.
+        </p>
+        <h2 id="jp-contract-mfg" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Contract manufacturers supplying Japan</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Where the Indian company manufactures for the Japanese group, it is usually tested on its operating margin against independent contract manufacturers, with materials, tooling and quality responsibilities set out in the agreement.
+        </p>
+
+
+
+
+
+        <h2 id="jp-local-file-link" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Linking the Indian study to the Japanese local file</h2>
+        <p className="text-gray-700 mb-4">Japanese groups prepare a local file for the parent under Japanese rules, and the Indian subsidiary prepares its own transfer pricing study. Keep the two consistent: the same description of the Indian company&apos;s functions and risks, the same intercompany agreements and the same treatment of year-end adjustments. Where the Japanese side benchmarks a royalty or a service charge, share the analysis with the Indian team so Indian officers can see how the price was set. If the two countries&apos; positions start to diverge, a bilateral advance pricing agreement between India and Japan is worth considering for large or long-running flows.</p>
+        <p className="text-gray-700 mb-4">Agree as well who in Japan reviews the Indian study before the accountant&apos;s report is filed. A reviewer who also owns the Japanese local file can confirm that the descriptions match and raise any differences before Indian officers do.</p>
+        <p className="text-gray-700 mb-4">Record the review and its outcome in the transfer pricing file each year.</p>
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -209,41 +287,14 @@ export default function TransferPricingPage() {
 
         <p className="mt-6">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Japanese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for transfer pricing India for Japanese parent companies, start with the decision a Japanese company has to make. The form name is the second conversation, not the first. If the parent team asks about intercompany pricing India, answer it from this same file. It is not a separate project. Keep Form 3CEB in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put arm's length on the checklist before the first filing, not after someone asks where it went. safe harbour sits on the critical path more often than people expect. Leave a line for it in the working paper. Tokyo will want a short Japanese recap of what India just filed. Write that recap when you file, or it becomes a second project. Give every intercompany charge a basis before the invoice goes out.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A year-end true-up with no working paper is how a transfer-pricing file gets thin. Compute withholding on the Indian rule, then check the treaty. Doing it the other way round is how a rate gets applied to the wrong payment. Write invoice descriptions that a tax officer can understand without a call. 'Management support' with no hours and no names will not do. Keep the advance-tax dates in the same diary as the group forecast.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A missed instalment is a quiet interest cost the parent will ask about later. GST registration should follow the activity, not a guess in the first week. Registering too early creates returns with nothing on them. Registering late creates a different problem. Store the treaty residency certificate with the withholding working paper. The rate is only as good as the paper that supports it. Once a year, read the intercompany agreements against the invoices.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Contracts and billing drift apart, and the drift is what gets questioned. Corporate tax, GST and transfer pricing are three calendars. A team that watches only the income-tax return will miss a GST date, and the GST date is monthly. A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before. Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted. Write the owner's name next to every filing. If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/corporate-tax-gst-transfer-pricing" className="font-semibold text-blue-800 underline">tax and transfer pricing</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

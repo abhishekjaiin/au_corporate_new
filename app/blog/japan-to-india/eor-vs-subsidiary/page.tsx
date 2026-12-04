@@ -22,6 +22,13 @@ const toc = [
   { id: "subsidiary-fit", label: "When to form the subsidiary" },
   { id: "pe", label: "The permanent establishment question" },
   { id: "switch", label: "Moving staff from the EOR to the subsidiary" },
+  { id: "ip", label: "IP ownership when staff are employed by a provider" },
+  { id: "team-size", label: "Which model at which team size" },
+  { id: "own-company-duties", label: "What your own company must then handle" },
+  { id: "chuzaiin", label: "Chuzaiin and the provider model" },
+  { id: "transition", label: "Planning the move to your own company" },
+  { id: "jp-pe-note", label: "A note on permanent establishment" },
+  { id: "jp-eor-ringi", label: "Presenting the choice in the ringi" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -35,6 +42,8 @@ const faqs = [
   { q: "How long does it take to form a subsidiary instead?", a: "About 4 to 6 weeks from receiving the apostilled Japanese documents." },
   { q: "Can staff move from the EOR to the subsidiary later?", a: "Yes, through new contracts with the subsidiary and an agreed settlement or transfer of benefits." },
   { q: "Who owns IP created by EOR staff?", a: "It depends on the EOR contract, so the agreement should assign IP to the Japanese company or the group entity that needs it." },
+  { q: "Who owns IP created by staff hired through an employer of record?", a: "The provider first; the Japanese company owns it only through a complete chain of assignment in the provider's agreement and the employment contracts." },
+  { q: "Can a provider sponsor a chuzaiin?", a: "Sometimes, but the chuzaiin's role must be a genuine employment with the provider; most Japanese groups form their own company first." },
 ]
 
 const relatedCards = [
@@ -49,10 +58,10 @@ export default function EorVsSubsidiaryPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Employer of Record vs. Subsidiary in India: When to Use Each"
-        description="EOR vs subsidiary in India. It covers the employer, the pay date, provident fund and the expat papers in plain English with the dates named this year carefully."
+        headline="Employer of Record vs. Subsidiary in India for Japanese Companies: When to Use Each"
+        description="Compare an Employer of Record with your own Indian subsidiary: speed, control, compliance, tax presence and when to convert. A guide for Japanese companies."
         datePublished="2026-10-20"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -60,15 +69,15 @@ export default function EorVsSubsidiaryPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Japan", href: "/japan-to-india" },
+          { label: "India Entry Services for Japanese Companies", href: "/japan-to-india" },
           { label: "EOR vs Subsidiary in India: Right for a Japanese Company?" },
         ]}
       />
 
       <GuideHero
         eyebrow="Launch: EOR or entity"
-        title="Employer of Record vs. Subsidiary in India: When to Use Each"
-        updated="2 November 2026"
+        title="Employer of Record vs. Subsidiary in India for Japanese Companies: When to Use Each"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -80,7 +89,7 @@ export default function EorVsSubsidiaryPage() {
 
         <p className="mb-8">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Japan
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
@@ -176,6 +185,66 @@ export default function EorVsSubsidiaryPage() {
           <li>Settle or transfer gratuity and leave balances as agreed with the EOR.</li>
           <li>Move payroll, provident fund and ESI registrations to the subsidiary.</li>
         </ol>
+        <h2 id="ip" className="text-2xl font-bold text-gray-900 mt-12 mb-4">IP ownership when staff are employed by a provider</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          With an employer of record, the employees&apos; contracts are with the Indian provider, so work product first belongs to the provider. The Japanese company owns it only if the chain of assignment is complete:
+        </p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>The provider&apos;s services agreement assigns all work product and intellectual property to the Japanese company.</li>
+          <li>Each employment contract assigns inventions and copyright to the provider.</li>
+          <li>Source code, documents and data are handed over on termination, with audit rights during the arrangement.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          In your own Indian company, employment contracts assign IP to the Indian company, and an intercompany agreement settles ownership between India and Japan. For engineering and R&amp;D work this is often the deciding factor for Japanese groups.
+        </p>
+
+        <h2 id="team-size" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Which model at which team size</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Team size</th><th scope="col" className="border border-gray-300 p-3 text-left">Usual choice</th><th scope="col" className="border border-gray-300 p-3 text-left">Reason</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">1 to 5</th><td className="border border-gray-300 p-3">Employer of record</td><td className="border border-gray-300 p-3">No entity, quick start, per-head fee acceptable</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">5 to 20</th><td className="border border-gray-300 p-3">Either</td><td className="border border-gray-300 p-3">Fees add up, but an entity needs a resident director and annual filings</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">20 or more</th><td className="border border-gray-300 p-3">Own company</td><td className="border border-gray-300 p-3">Fixed costs spread wider; control of hiring, IP and premises</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="own-company-duties" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What your own company must then handle</h2>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>A resident director who meets the 182-day test.</li>
+          <li>Statutory audit, AGM and annual returns.</li>
+          <li>Monthly tax deduction, provident fund, ESI and professional tax.</li>
+          <li>FEMA reports for capital and the yearly FLA return.</li>
+          <li>Transfer pricing documentation for charges to Japan.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          See <Link href="/japan-to-india/incorporation-process" className="text-blue-800 font-semibold hover:underline">incorporation from Japan</Link> and <Link href="/japan-to-india/hiring-and-payroll" className="text-blue-800 font-semibold hover:underline">hiring and payroll for Japanese companies</Link>.
+        </p>
+        <h2 id="chuzaiin" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Chuzaiin and the provider model</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A provider can employ local Indian staff easily, but placing a Japanese chuzaiin with a provider is harder, because the employment category requires a sponsoring Indian employer and a real employment relationship. Most Japanese groups therefore form their own company before sending a chuzaiin, and use a provider only for the first local hires.
+        </p>
+        <h2 id="transition" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Planning the move to your own company</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Plan the move around a month end. Offer each employee equivalent terms in the new company, carry over continuity of service for gratuity, transfer provident fund balances through the universal account number, and agree with the provider the date its contracts end. Tell customers and suppliers in advance if invoices will start coming from the new company.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Keep the provider in place until the new company has its bank account, payroll registrations and resident director, so that salaries are never interrupted.
+        </p>
+        <h2 id="jp-pe-note" className="text-2xl font-bold text-gray-900 mt-12 mb-4">A note on permanent establishment</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          If staff employed by a provider work under the Japanese parent&apos;s direction on its core business, the Indian tax department may argue that the parent has a permanent establishment in India. Structure the provider&apos;s services agreement and the reporting lines carefully.
+        </p>
+
+
+
+
+
+        <h2 id="jp-eor-ringi" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Presenting the choice in the ringi</h2>
+        <p className="text-gray-700 mb-4">Japanese head offices usually decide through a ringi approval, which works best when the options are set out clearly. Present an EOR and a subsidiary side by side on cost for the first three years, time to start, control over employees, permanent establishment risk and how the team would later move into the group&apos;s own company. Include the provider&apos;s notice terms and any transfer fee. Showing the head office both paths together, with the triggers for moving from one to the other, usually leads to a faster decision than proposing one option alone.</p>
+        <p className="text-gray-700 mb-4">Including a realistic timeline for each path, with the approval steps needed in Japan, helps the head office see when the subsidiary option becomes practical.</p>
+        <p className="text-gray-700 mb-4">Revisit the comparison each year.</p>
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -215,41 +284,14 @@ export default function EorVsSubsidiaryPage() {
 
         <p className="mt-6">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Japanese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for EOR vs subsidiary in India, start with the decision a Japanese company has to make. The form name is the second conversation, not the first. If the parent team asks about employer of record India, answer it from this same file. It is not a separate project. Keep when to set up subsidiary in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put IP ownership on the checklist before the first filing, not after someone asks where it went. Tokyo will want a short Japanese recap of what India just filed. Write that recap when you file, or it becomes a second project. Put expat gross-up, Indian provident fund and any home-country social security on one sheet. They do not net off by themselves. Contractors are not a quieter way to hire employees.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If the person works like staff, treat them as staff and take the registrations that go with that. Keep contracts, ID and the monthly pay file for the year in one place. The labour inspection, when it comes, does not accept a search through inboxes. Tell the parent the monthly payroll number in the group format. Do not make a controller in another city rebuild it from Indian payslips. When someone leaves, finish the full and final settlement and the exit letters.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A dangling employee on the register is a small mess that grows. Do not pay an India hire from a parent card or a personal account. It feels practical for a month. It is a payroll and a permanent-establishment problem after that. The offer letter should name the Indian employer. A group brand on the letter and a different company on the PF record will not survive a question. Set the pay date, the tax deposit and the salary register as one routine.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Missing one of them is how a small team meets a notice in month four. Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted. Write the owner's name next to every filing. If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Keep the signed PDF, not a photo of the signed PDF. Banks and the Registrar both send those back, and the week you lose is never the week you had spare.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/payroll-expat-services" className="font-semibold text-blue-800 underline">payroll and expat support</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

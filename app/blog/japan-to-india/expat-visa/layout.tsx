@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Employment Visa India for Japanese Nationals: Key Steps",
+    absolute: "Sending a Japanese Executive to India: Visa, Housing and Tax",
   },
   description:
-    "Employment visa India for Japanese nationals. It covers the right visa, the employer on the contract and the papers to carry in practice. Start with the papers.",
-  keywords: ["employment visa India for Japanese nationals", "FRRO registration", "business visa India", "e-visa", "salary threshold", "tax residency"],
+    "How to relocate a Japanese executive to India: employment visa, FRRO registration, housing, banking, tax residency and permanent establishment risk.",
   alternates: guideAlternates("japan", "expat-visa"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Employment%20Visa%20India%20for%20Japanese%20Nationals%3A%20Key%20Steps", width: 1200, height: 630, alt: "Employment Visa India for Japanese Nationals: Key Steps" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Sending%20a%20Japanese%20Executive%20to%20India%3A%20Visa%2C%20Housing%20and%20Tax", width: 1200, height: 630, alt: "Sending a Japanese Executive to India: Visa, Housing and Tax" }],
     locale: "en_JP",
     siteName: "AU Corporate",
-    title: "Employment Visa India for Japanese Nationals: Key Steps",
+    title: "Sending a Japanese Executive to India: Visa, Housing and Tax",
     description:
-      "Employment visa India for Japanese nationals. It covers the right visa, the employer on the contract and the papers to carry in practice. Start with the papers.",
+      "How to relocate a Japanese executive to India: employment visa, FRRO registration, housing, banking, tax residency and permanent establishment risk.",
     url: "https://www.theaucorp.com/japan-to-india/expat-visa",
   },
-  twitter: {
-    title: "Employment Visa India for Japanese Nationals: Key Steps",
+  twitter: { card: "summary_large_image",
+    title: "Sending a Japanese Executive to India: Visa, Housing and Tax",
     description:
-      "Employment visa India for Japanese nationals. It covers the right visa, the employer on the contract and the papers to carry in practice. Start with the papers.",
+      "How to relocate a Japanese executive to India: employment visa, FRRO registration, housing, banking, tax residency and permanent establishment risk.",
   },
 }
 

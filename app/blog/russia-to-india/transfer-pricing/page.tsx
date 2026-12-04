@@ -22,6 +22,12 @@ const toc = [
   { id: "sanctions-effects", label: "When sanctions change the flow" },
   { id: "files", label: "Indian and Russian documentation" },
   { id: "certainty", label: "Safe harbour and disputes" },
+  { id: "benchmarking", label: "How the arm's length range is tested in India" },
+  { id: "apa", label: "Advance pricing agreements for Russia-India flows" },
+  { id: "master-file", label: "Master file and country-by-country reporting" },
+  { id: "penalties", label: "What happens if the file is missing or late" },
+  { id: "agreements", label: "What the intercompany agreements should say" },
+  { id: "ru-tp-evidence", label: "Evidence when circumstances change" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -35,6 +41,10 @@ const faqs = [
   { q: "What royalty rate applies under the treaty?", a: "Indian tax on royalties paid to Russia is capped at 10%." },
   { q: "How are double tax disputes resolved?", a: "Through the Mutual Agreement Procedure under the treaty." },
   { q: "Do the year ends match?", a: "No. India uses 31 March and Russia the calendar year." },
+  { q: "Can a Russian group get an advance pricing agreement in India?", a: "Yes. A unilateral APA with the Indian tax authority is the practical route today; a bilateral APA needs both tax authorities to negotiate under the treaty." },
+  { q: "How long does an Indian APA last?", a: "Up to five future years, with a rollback of up to four earlier years." },
+  { q: "Which transfer pricing method suits an Indian engineering centre for a Russian group?", a: "Usually the transactional net margin method, rewarding the Indian company at cost plus a mark-up tested against independent service companies." },
+  { q: "What is a year-end true-up?", a: "An adjustment invoice, issued before the accounts close, that brings the year's margin into the arm's length range so the tax officer does not have to make an adjustment." },
 ]
 
 const relatedCards = [
@@ -50,9 +60,9 @@ export default function TransferPricingPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Transfer Pricing between India and Russia: Arm's Length Pricing, Goods and Services Flows, Documentation and Safe Harbours"
-        description="Transfer pricing India for Russian parent companies. It covers corporate tax, GST, intercompany charges and the calendar to track in practice. We map the steps."
+        description="Transfer pricing for a Russian group with an Indian subsidiary: arm's length rules, accountant's report, master file and local file, supply of equipment and components, management fees, royalties, advance pricing agreements and safe harbours."
         datePublished="2026-10-26"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -60,7 +70,7 @@ export default function TransferPricingPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Russia", href: "/russia-to-india" },
+          { label: "India Entry Services for Russian Companies", href: "/russia-to-india" },
           { label: "Transfer Pricing for Russian Groups in India: Services, Supply Chains and Documentation" },
         ]}
       />
@@ -68,7 +78,7 @@ export default function TransferPricingPage() {
       <GuideHero
         eyebrow="Tax: transfer pricing"
         title="Transfer Pricing between India and Russia: Arm's Length Pricing, Goods and Services Flows, Documentation and Safe Harbours"
-        updated="2 November 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -80,7 +90,7 @@ export default function TransferPricingPage() {
 
         <p className="mb-8">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Russia
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
@@ -165,6 +175,72 @@ export default function TransferPricingPage() {
         <p className="text-gray-600 leading-relaxed mb-10">
           India&apos;s safe harbour rules give fixed margins for some services. Where India and Russia both tax the same profit after an adjustment, the treaty&apos;s Mutual Agreement Procedure lets the two authorities resolve it, although practical engagement can be slower in the current environment.
         </p>
+        <h2 id="benchmarking" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How the arm&apos;s length range is tested in India</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Indian transfer pricing does not accept a single comparable figure. The Indian company&apos;s result is compared with a set of independent companies doing similar work, and the rules decide which part of that set counts as arm&apos;s length:
+        </p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li><strong>Six or more comparables:</strong> the arm&apos;s length range runs from the 35th to the 65th percentile of the comparables&apos; results. If the Indian company falls inside the range, no adjustment is made; if it falls outside, the price is moved to the median.</li>
+          <li><strong>Fewer than six comparables:</strong> the arithmetic mean is used, with a tolerance band of 3% (1% for wholesale traders).</li>
+          <li><strong>Multiple-year data:</strong> current-year data is used where available, with up to two earlier years allowed in some cases.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          <strong>Worked example.</strong> An Indian engineering company spends ₹10 crore delivering design work to the Russian group and charges cost plus 12%, so it earns ₹1.2 crore. Its comparables earn a mark-up between 14% and 19% in the 35th to 65th percentile range, with a median of 16%. Because 12% is below the range, the tax officer would move it to the median: ₹1.6 crore, an adjustment of ₹40 lakh, taxed with interest. A year-end true-up invoice to the Russian parent, made before the accounts are closed, avoids this. With payments to Russia often slow, agree the true-up mechanism in the intercompany agreement in advance.
+        </p>
+
+        <h2 id="apa" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Advance pricing agreements for Russia-India flows</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          An advance pricing agreement (APA) fixes the transfer pricing method, and sometimes the margin, in advance with the Indian tax authority. India offers three kinds:
+        </p>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Type</th><th scope="col" className="border border-gray-300 p-3 text-left">Who agrees</th><th scope="col" className="border border-gray-300 p-3 text-left">Practical position for a Russian group</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Unilateral APA</th><td className="border border-gray-300 p-3">The Indian company and the Central Board of Direct Taxes</td><td className="border border-gray-300 p-3">The realistic choice today: certainty in India without waiting for Russian engagement</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Bilateral APA</th><td className="border border-gray-300 p-3">Indian and Russian competent authorities, under the treaty</td><td className="border border-gray-300 p-3">Gives certainty in both countries, but depends on both authorities negotiating, which is slower in the current environment</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Multilateral APA</th><td className="border border-gray-300 p-3">Three or more tax authorities</td><td className="border border-gray-300 p-3">Relevant only where a third-country trading or service company sits in the flow</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          An Indian APA can cover up to five future years and can be rolled back to up to four earlier years, which also settles open audits for those years. It suits a Russian group with a large, stable flow such as an engineering centre or a long-term supply contract. Smaller flows are usually better served by the safe harbour margins or by a strong annual file.
+        </p>
+
+        <h2 id="master-file" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Master file and country-by-country reporting</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Beyond the local documentation and Form 48, larger groups have two more Indian filings. A master file is needed where the group&apos;s revenue exceeds ₹500 crore and the Indian company&apos;s international transactions exceed ₹50 crore. Country-by-country reporting applies where the consolidated group revenue is ₹6,400 crore or more. If India cannot obtain the Russian parent&apos;s report through exchange between the two tax authorities, the Indian company can be required to file it locally, so confirm the position before the first year end.
+        </p>
+
+        <h2 id="penalties" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What happens if the file is missing or late</h2>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>An adjustment is added to taxable income and taxed at the normal rate, with interest.</li>
+          <li>Missing documentation, or not producing it when asked, attracts a penalty linked to the value of the transactions.</li>
+          <li>A late or missing Form 48 attracts a separate fixed penalty.</li>
+          <li>Under-reported income from an adjustment can lead to a further penalty on the tax involved.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Most of these are avoided by preparing the file before the return due date and keeping the intercompany agreements signed. See also <Link href="/russia-to-india/india-russia-dtaa" className="text-blue-800 font-semibold hover:underline">the Russia-India tax treaty guide</Link> for the treaty rates that apply to royalties and fees.
+        </p>
+        <h2 id="agreements" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What the intercompany agreements should say</h2>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>The services, goods or rights supplied, described specifically enough to show the benefit to the Indian company.</li>
+          <li>The pricing method, the mark-up or royalty rate, and how year-end adjustments are made.</li>
+          <li>Invoicing frequency, the currency and the payment route, with a fallback if that route stops working.</li>
+          <li>Who bears the cost of delays, bank charges and exchange differences.</li>
+          <li>Ownership of intellectual property created in India.</li>
+          <li>Termination and what happens to unpaid amounts.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Indian tax officers ask for the agreement first. A signed, stamped agreement that matches the invoices and the transfer pricing study is the strongest evidence that a price is at arm&apos;s length.
+        </p>
+
+
+
+        <h2 id="ru-tp-evidence" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Evidence when circumstances change</h2>
+        <p className="text-gray-700 mb-4">Sanctions, payment routes and currency changes can alter Russia-India flows quickly. When they do, the transfer pricing documentation should explain what changed and why the price still meets the arm&apos;s length standard. Record changes in suppliers, logistics or payment currency in the year they happen, with board approvals where relevant.</p>
+        <p className="text-gray-700 mb-4">Indian officers will compare the Indian subsidiary&apos;s margins with those of independent companies, and an unusual year needs a clear explanation. Keep the intercompany agreements up to date, prepare the transfer pricing study on time and reconcile the cost base and the markup with the Indian books before the accountant&apos;s report is signed. For long-term flows, an advance pricing agreement can give certainty despite changing circumstances.</p>
+        <p className="text-gray-700 mb-4">Russian groups should also consider how the Russian tax authorities view the same transactions, since Russia has its own transfer pricing rules for cross-border dealings with related parties. A single functional analysis used for both sets of documentation, and consistent intercompany agreements, reduce the chance of the two countries taking opposite views. Where they do, the mutual agreement procedure under the DTAA remains available, though it works best when the records on both sides are complete.</p>
+        <p className="text-gray-700 mb-4">Review both sets of documentation together each year.</p>
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -203,63 +279,14 @@ export default function TransferPricingPage() {
 
         <p className="mt-6">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Russian team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for transfer pricing India for Russian parent companies, start with the decision a Russian company has to make. The form name is the second conversation, not the first. If the parent team asks about intercompany pricing India, answer it from this same file. It is not a separate project. Keep Form 3CEB in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put APA on the checklist before the first filing, not after someone asks where it went. The apostille and the English translation are the document work. The longer conversation is the bank, and whether the payment route is one the bank will actually process. Store the treaty residency certificate with the withholding working paper. The rate is only as good as the paper that supports it. Once a year, read the intercompany agreements against the invoices.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Contracts and billing drift apart, and the drift is what gets questioned. Corporate tax, GST and transfer pricing are three calendars. A team that watches only the income-tax return will miss a GST date, and the GST date is monthly. Give every intercompany charge a basis before the invoice goes out. A year-end true-up with no working paper is how a transfer-pricing file gets thin. Compute withholding on the Indian rule, then check the treaty.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Doing it the other way round is how a rate gets applied to the wrong payment. Write invoice descriptions that a tax officer can understand without a call. 'Management support' with no hours and no names will not do. Keep the advance-tax dates in the same diary as the group forecast. A missed instalment is a quiet interest cost the parent will ask about later. GST registration should follow the activity, not a guess in the first week.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Registering too early creates returns with nothing on them. Registering late creates a different problem. If a step needs a wet-ink signature, book it before the signatory travels. Chasing a director through an airport lounge is how a simple filing takes a month. One folder for the year, with a dull name, beats a trail of attachments. The next finance manager should be able to open it and see what was filed without calling anyone.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Read the activity you registered against the work you actually do. Drift is quiet. It shows up when a bank, a customer or an auditor asks a question you did not expect. A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted. Write the owner's name next to every filing. If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed. Keep the signed PDF, not a photo of the signed PDF.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">What we ask on the first call</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Banks and the Registrar both send those back, and the week you lose is never the week you had spare. Do not translate the Indian sequence into the sequence you use at home. The words look familiar. The order is not, and the home order will get a form rejected. When a date moves, tell the parent the same day. A quiet slip becomes a quarter-end surprise, and the person who has to explain it is rarely the person who moved the date.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Save the acknowledgement. The form, on its own, does not prove you filed. The acknowledgement is what you produce when the group auditor asks. Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team. Give the work a single name that both offices recognise. If India calls it onboarding and the parent calls it legal, the status email will talk about two projects that are one project.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Decide what 'done' means before you start. Done is not 'we sent the documents'. Done is the acknowledgement in the folder and the parent told, on the same day. Keep a decision log of three columns: the question, the answer, and who may change the answer. Memory is a poor system once a second director joins the thread. Do not collect passport scans in a personal WhatsApp chat. Put them in the folder with a restricted list.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            You will need them again, and you will not want to hunt a phone. When two documents disagree on a date of birth or a spelling, stop. Pick the passport and make everything else match it. Do not file the hopeful version. A weekly fifteen-minute call beats a monthly essay. The call has three questions: what moved, what is stuck, and what you need from the parent before Friday. If the parent wants a dashboard, give them five dates and a red or a green.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A dashboard with forty rows is where real blockers go to hide. Budget a week for the thing you have not thought of. In the first India setup it is usually a document in the wrong language, or a signatory who is on leave. Write the fee and the out-of-pocket items in the same note as the timeline. A timeline without a cost is how a finance controller loses trust in week six.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Keep the signed pack in one shared folder before the week ends.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/corporate-tax-gst-transfer-pricing" className="font-semibold text-blue-800 underline">tax and transfer pricing</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

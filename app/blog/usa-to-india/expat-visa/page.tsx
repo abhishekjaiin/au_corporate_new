@@ -57,7 +57,7 @@ export default function ExpatVisaPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Sending a US Executive to India: Visa, Housing, Banking and Tax"
-        description="Employment visa India for US nationals. It covers the right visa, the employer on the contract and the papers to carry in plain English and with one owner here."
+        description="How to relocate a US executive to India: employment visa, FRRO registration, housing, banking, tax residency and permanent establishment risk for the parent."
         datePublished="2026-10-07"
         dateModified="2026-10-14"
         isPartOfUrl={PARENT_URL}
@@ -66,7 +66,7 @@ export default function ExpatVisaPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the USA", href: "/usa-to-india" },
+          { label: "India Entry Services for US Companies", href: "/usa-to-india" },
           { label: "Sending a US Executive to India: Visa, Housing and Tax" },
         ]}
       />
@@ -89,7 +89,7 @@ export default function ExpatVisaPage() {
 
         <p className="mb-8">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the USA
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -197,6 +197,8 @@ export default function ExpatVisaPage() {
           <Link href="/usa-to-india/tax-and-social-security-treaties/epf-international-workers" className="text-blue-800 font-semibold hover:underline">EPF for international workers</Link>.
         </p>
 
+        <p className="text-gray-600 leading-relaxed mb-10">The salary threshold for India&apos;s Employment Visa is USD 25,000 a year, with limited exceptions such as certain language teachers and staff of foreign embassies. Most US assignment packages clear it easily, but the visa application should state the salary in the same terms as the offer letter.</p>
+
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           We handle visas, accommodation, bank account operations and tax filings for expats of foreign
@@ -228,7 +230,7 @@ export default function ExpatVisaPage() {
         <GuideFaqList
           faqs={faqs}
           seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 216 FAQs"
+          seeAllLabel="See all 320 FAQs"
           seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
         />
 
@@ -248,7 +250,7 @@ export default function ExpatVisaPage() {
 
         <p className="mt-6">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -257,17 +259,6 @@ export default function ExpatVisaPage() {
           Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a US team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for employment visa India for US nationals, start with the decision a US company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/payroll-expat-services" className="font-semibold text-blue-800 underline">payroll and expat support</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

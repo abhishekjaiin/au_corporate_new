@@ -21,6 +21,8 @@ const toc = [
   { id: "process", label: "Process" },
   { id: "pitfalls", label: "Pitfalls" },
   { id: "india-side", label: "On the Indian side" },
+  { id: "bank-kyc", label: "The bank KYC pack after incorporation" },
+  { id: "consularisation", label: "Do Russian documents need consularisation?" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -32,6 +34,8 @@ const faqs = [
   { q: "How recent must the documents be?", a: "Banks and the Registrar commonly want registry extracts and similar documents within three to six months. Ask each recipient." },
   { q: "Do directors need Indian credentials?", a: "Yes. Each proposed director needs a Director Identification Number and a Digital Signature Certificate." },
   { q: "Why do names matter so much?", a: "Indian systems and banks reject near matches, so the transliteration of names must be identical in every document." },
+  { q: "Which documents does the Indian bank need from a Russian-owned company?", a: "The certificate of incorporation, PAN, memorandum and articles, a board resolution, director and signatory KYC and a beneficial ownership declaration." },
+  { q: "Is consular legalisation needed for Russian documents?", a: "No. An apostille replaces consularisation between India and Russia." },
 ]
 
 const relatedCards = [
@@ -47,9 +51,9 @@ export default function DocumentsApostilleAndTranslationPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Russian Documents for an Indian Subsidiary: Notary, Apostille, Certified English Translation and Delivery to India"
-        description="Documents required for subsidiary registration in India. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent."
+        description="How to prepare Russian company and director documents for Indian filings: both countries are parties to the Apostille Convention, which authority issues the apostille, notarised English translations, validity, checklist and common pitfalls."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -57,7 +61,7 @@ export default function DocumentsApostilleAndTranslationPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Russia", href: "/russia-to-india" },
+          { label: "India Entry Services for Russian Companies", href: "/russia-to-india" },
           { label: "Russian Documents for India: Apostille, Notarised Translation and Checklist" },
         ]}
       />
@@ -65,7 +69,7 @@ export default function DocumentsApostilleAndTranslationPage() {
       <GuideHero
         eyebrow="Documents: apostille and translation"
         title="Russian Documents for an Indian Subsidiary: Notary, Apostille, Certified English Translation and Delivery to India"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -83,7 +87,7 @@ export default function DocumentsApostilleAndTranslationPage() {
 
         <p className="mb-8">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Russia
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
@@ -124,13 +128,13 @@ export default function DocumentsApostilleAndTranslationPage() {
             </thead>
             <tbody>
               {[
-                ["Extract from the register of legal entities", "Federal Tax Service", "Apostille, certified English translation"],
-                ["Charter of the company", "Russian company", "Notarised copy, apostille, translation"],
-                ["Decision of the board or shareholders to invest", "Russian company", "Notarised signatures, apostille, translation"],
+                ["Extract from the register of legal entities", "Federal Tax Service", "Authenticated, with certified English translation"],
+                ["Charter of the company", "Russian company", "Notarised copy, authenticated, translated"],
+                ["Decision of the board or shareholders to invest", "Russian company", "Notarised signatures, authenticated, translated"],
                 ["Passport copies and address proof of directors", "Individuals", "Notarised copies, translation of any Russian parts"],
-                ["Financial statements or net worth certificate", "Russian auditor or accountant", "Notarised, apostille, translation"],
+                ["Financial statements or net worth certificate", "Russian auditor or accountant", "Notarised, authenticated, translated"],
                 ["Ultimate beneficial owner chart and declarations", "Company", "Signed declaration, notarised where requested"],
-                ["Power of attorney for Indian signatories", "Company", "Notarised, apostille, translation, stamped in India"],
+                ["Power of attorney for Indian signatories", "Company", "Notarised, authenticated, translated, stamped in India"],
               ].map((row, i) => (
                 <tr key={row[0]} className={i % 2 === 1 ? "bg-gray-50" : undefined}>
                   <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">{row[0]}</th>
@@ -168,6 +172,24 @@ export default function DocumentsApostilleAndTranslationPage() {
           Banking evidence is in{" "}
           <Link href="/russia-to-india/sanctions-and-payments-for-russian-companies" className="text-blue-800 font-semibold hover:underline">sanctions and payments</Link>.
         </p>
+        <h2 id="bank-kyc" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The bank KYC pack after incorporation</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Once the Indian company exists, the bank asks for a second set of documents to open its account. For a Russian-owned company the bank&apos;s KYC review is usually the slowest step, so prepare this pack while the incorporation is filed:
+        </p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>Certificate of incorporation, PAN and the memorandum and articles.</li>
+          <li>Board resolution of the Indian company opening the account and naming the signatories.</li>
+          <li>Identity and address proof for each director and signatory, with the authenticated copies used for incorporation.</li>
+          <li>Declaration of beneficial ownership showing the chain up to the individuals, with percentages.</li>
+          <li>The Russian parent&apos;s register extract and charter, as authenticated for the incorporation.</li>
+          <li>Details of the remitting bank and route for the first share capital.</li>
+        </ul>
+
+        <h2 id="consularisation" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Do Russian documents need consularisation?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          No. Because both countries belong to the Apostille Convention, consularisation, meaning legalisation by the Indian embassy or consulate, is not needed for public and notarised documents. A document without proper authentication, or a translation that is not covered by it, is the usual reason the Registrar or the bank sends documents back. Documents for a country outside the Convention would still need consular legalisation, which matters if the shareholder is a Russian group company registered elsewhere.
+        </p>
+
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -211,44 +233,14 @@ export default function DocumentsApostilleAndTranslationPage() {
 
         <p className="mt-6">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Russian
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Russian
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Russian team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for documents required for subsidiary registration in India, start with the decision a Russian company has to make. The form name is the second conversation, not the first. If the parent team asks about apostille documents for India, answer it from this same file. It is not a separate project. Keep Russian parent company documents in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put board resolution on the checklist before the first filing, not after someone asks where it went. certificate of incorporation sits on the critical path more often than people expect. Leave a line for it in the working paper. The apostille and the English translation are the document work. The longer conversation is the bank, and whether the payment route is one the bank will actually process. Decide the structure before you collect passports.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route. Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true. Start the home-country notarisation while the Indian name is in process. That pack is usually the long pole. Waiting until India asks for it is how timelines slip. Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment. The certificate of incorporation does not pay anyone. Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment. Save the acknowledgement. The form, on its own, does not prove you filed.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The acknowledgement is what you produce when the group auditor asks. Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team. If a step needs a wet-ink signature, book it before the signatory travels. Chasing a director through an airport lounge is how a simple filing takes a month.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Keep the signed pack in one folder.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

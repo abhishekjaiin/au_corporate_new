@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Transfer Pricing India for US Parent Companies: Filings",
+    absolute: "Transfer Pricing in India for US-Owned Subsidiaries",
   },
   description:
-    "Transfer pricing India for US parent companies. It covers corporate tax, GST, intercompany charges and the calendar to track in practice. Start with the papers.",
-  keywords: ["transfer pricing India for US parent companies", "intercompany pricing India", "Form 3CEB", "arm's length", "safe harbour", "APA", "benchmarking", "master file"],
+    "How transfer pricing works for an Indian subsidiary of a US company: arm's length pricing, documentation, Form 48, methods, safe harbour and audits.",
   alternates: guideAlternates("usa", "transfer-pricing"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Transfer%20Pricing%20India%20for%20US%20Parent%20Companies%3A%20Filings", width: 1200, height: 630, alt: "Transfer Pricing India for US Parent Companies: Filings" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Transfer%20Pricing%20in%20India%20for%20US-Owned%20Subsidiaries", width: 1200, height: 630, alt: "Transfer Pricing in India for US-Owned Subsidiaries" }],
     locale: "en_US",
     siteName: "AU Corporate",
-    title: "Transfer Pricing India for US Parent Companies: Filings",
+    title: "Transfer Pricing in India for US-Owned Subsidiaries",
     description:
-      "Transfer pricing India for US parent companies. It covers corporate tax, GST, intercompany charges and the calendar to track in practice. Start with the papers.",
+      "How transfer pricing works for an Indian subsidiary of a US company: arm's length pricing, documentation, Form 48, methods, safe harbour and audits.",
     url: "https://www.theaucorp.com/usa-to-india/transfer-pricing",
   },
-  twitter: {
-    title: "Transfer Pricing India for US Parent Companies: Filings",
+  twitter: { card: "summary_large_image",
+    title: "Transfer Pricing in India for US-Owned Subsidiaries",
     description:
-      "Transfer pricing India for US parent companies. It covers corporate tax, GST, intercompany charges and the calendar to track in practice. Start with the papers.",
+      "How transfer pricing works for an Indian subsidiary of a US company: arm's length pricing, documentation, Form 48, methods, safe harbour and audits.",
   },
 }
 

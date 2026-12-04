@@ -48,7 +48,7 @@ const seriesCards = [
   { title: "India-US tax treaty and social security", desc: "Treaty rates, expat tax, EPF and FICA.", href: "/usa-to-india/tax-and-social-security-treaties" },
   { title: "US parent obligations", desc: "Form 5471, FBAR and other US-side reporting.", href: "/usa-to-india/us-parent-obligations" },
   { title: "Annual compliance calendar", desc: "Every filing, owner and deadline.", href: "/usa-to-india/compliance-calendar" },
-  { title: "216 FAQs on setting up an India subsidiary", desc: "From pre-incorporation to closure.", href: "/usa-to-india/faq" },
+  { title: "320 FAQs on setting up an India subsidiary", desc: "From pre-incorporation to closure.", href: "/usa-to-india/faq" },
   { title: "Treaty and social security FAQs", desc: "50 answers on the DTAA, expat tax, EPF and FICA.", href: "/usa-to-india/tax-and-social-security-treaties/faq" },
   { title: "Choosing an Indian state and city", desc: "Talent, cost, stamp duty and state rules by city.", href: "/usa-to-india/choosing-an-indian-state-and-city-for-us-companies" },
   { title: "Cost of setting up from the US", desc: "One-time, annual and US-side costs to budget.", href: "/usa-to-india/cost-of-setting-up-a-subsidiary-in-india-from-the-us" },
@@ -65,16 +65,16 @@ const seriesCards = [
 ]
 
 const faqs = [
-  { q: "Can a US company own 100% of an Indian subsidiary?", a: "A US company can own 100% of an Indian subsidiary in most sectors. India permits 100% foreign ownership under the Automatic Route, which needs no prior government approval. A few sectors have ownership caps, conditions or an approval requirement, so the sector position should be checked against the business activity before choosing a structure." },
+  { q: "Can a US company own 100% of an Indian subsidiary?", a: "A US company can own 100% of an Indian company in most sectors. India permits 100% foreign ownership under the Automatic Route, which needs no prior government approval. A few sectors have ownership caps, conditions or an approval requirement, so the sector position should be checked against the business activity before choosing a structure." },
   { q: "What is the best way for a US company to enter India?", a: "For most operating businesses, a wholly owned subsidiary incorporated as a private limited company is the standard route. It is a separate legal entity with limited liability and can carry on full business. Branch and liaison offices have restricted activities, and an Employer of Record works well as a first step before you incorporate." },
-  { q: "Does the Indian subsidiary need a director who lives in India?", a: "An Indian subsidiary needs at least one director who has stayed in India for 182 days or more in the financial year (Section 149(3) of the Companies Act, 2013). A private limited company also needs at least two directors in total (Section 149(1)). Directors can be foreign nationals, but at least one must meet the residency test." },
+  { q: "Does the Indian subsidiary need a director who lives in India?", a: "It needs at least one director who has stayed in India for 182 days or more in the financial year (Section 149(3) of the Companies Act, 2013). A private limited company also needs at least two directors in total (Section 149(1)). Directors can be foreign nationals, but at least one must meet the residency test." },
   { q: "How long does it take to set up a subsidiary in India?", a: "Typically 4 to 6 weeks from receipt of complete documents. The MCA incorporation is usually the shortest step, and the main variable is how quickly the apostilled US documents are ready. No travel to India is required." },
   { q: "How much does it cost to set up an Indian subsidiary?", a: "The cost of incorporating a subsidiary in India has three parts: government fees (MCA filing fees and state stamp duty, which depend on the authorized capital and the state), the cost of notarizing and apostilling US documents, and professional fees. AU Corporate's indicative setup fee is USD 750 to USD 1,000 for share capital up to ₹10 lakh (about USD 10,300). Annual running costs are additional." },
   { q: "What is Form FC-GPR and when is it due?", a: "Form FC-GPR is the report an Indian company files with the RBI after issuing shares to a foreign investor. It must be filed within 30 days of the share allotment through the RBI's FIRMS portal, with supporting valuation and Company Secretary certificates. Late filing attracts a Late Submission Fee or compounding." },
   { q: "How can profits be repatriated from India to the US?", a: "Profits can be repatriated from India to the US through dividends, service fees, royalties and loan repayments. Each involves Indian Withholding Tax (Section 393 of the Income-tax Act, 2025, previously Section 195 of the Income-tax Act, 1961), which the India-US tax treaty can reduce, and fees and royalties must meet transfer pricing rules. Remittances abroad usually need Form 145 and, where required, Form 146 (previously Forms 15CA and 15CB)." },
   { q: "Should we use an Employer of Record or our own subsidiary?", a: "Use an Employer of Record (EOR) if you want to hire quickly or test the market without an entity. Set up a subsidiary if you plan a larger team, need to contract directly in India, or want long-term control. Many companies begin with an EOR and move the team into a subsidiary later." },
   { q: "Does an Indian subsidiary create US tax obligations for the parent?", a: "An Indian subsidiary can create US tax obligations for the parent. A US company that owns a foreign subsidiary may have US reporting such as Form 5471, and its income may be affected by US international tax rules. These depend on the structure, so the position should be confirmed with a US tax adviser." },
-  { q: "Can we sell or close the Indian subsidiary later?", a: "A US parent can sell or close the Indian subsidiary later by selling the shares or the business, merging the subsidiary into another group company, or closing it through strike-off or voluntary liquidation. Each route has its own tax and RBI reporting steps, so the exit should be planned before investing." },
+  { q: "Can we sell or close the Indian subsidiary later?", a: "A US parent can sell or close the Indian subsidiary later by selling the shares or the business, merging it into another group company, or closing it through strike-off or voluntary liquidation. Each route has its own tax and RBI reporting steps, so the exit should be planned before investing." },
   { q: "Can US executives be directors of the Indian subsidiary?", a: "US executives can be directors of the Indian subsidiary. Foreign nationals can be directors once they obtain a digital signature and a Director Identification Number, but at least one director must be a resident of India. Directors carry statutory duties and liabilities, so they should be chosen with that in mind." },
   { q: "Is there a US-India social security (totalization) agreement?", a: "We are not aware of a US-India totalization agreement in force as of October 2026, so a US expat in India can owe both Indian provident fund and US Social Security tax. The India-US tax treaty does not cover social security taxes. See the treaty and social security guide for how to plan." },
 ]
@@ -84,23 +84,23 @@ export default function UsaToIndiaHubPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="How to Set Up a Subsidiary in India from the USA: The 2026 Guide"
-        description="Set up a subsidiary in India from USA. It covers the structure, the papers your parent signs and the filings that follow before you file. Start with the papers."
+        headline="Set Up a Subsidiary in India from the USA"
+        description="How US companies set up a subsidiary in India: structure, FDI rules, incorporation steps, RBI/FEMA filings, tax and compliance. By a Chartered Accountant."
         datePublished="2026-10-07"
-        dateModified="2026-10-14"
+        dateModified="2026-11-13"
       />
 
       <Breadcrumb
         items={[
-          { label: "How to Set Up a Subsidiary in India from the USA" },
+          { label: "India Entry Services for US Companies" },
         ]}
       />
 
       <GuideHero
-        eyebrow="Guide for US companies"
-        title="How to Set Up a Subsidiary in India from the USA: The 2026 Guide"
-        dek="Structure, incorporation, FEMA/RBI filings, tax and compliance for US companies entering India — in plain terms, with the form names your advisers will use."
-        updated="14 October 2026"
+        eyebrow="India Entry Services for US Companies"
+        title="Set Up a Subsidiary in India from the USA"
+        dek="We incorporate the Indian subsidiary of your US company and run its FEMA/RBI filings, tax, transfer pricing and compliance. Structure, documents, timelines and costs are set out below."
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -365,7 +365,7 @@ export default function UsaToIndiaHubPage() {
         <div className="flex flex-wrap gap-4 items-center justify-between bg-[#fffbe6] border border-gold-dark rounded-xl p-5 mb-10">
           <div>
             <strong className="block text-gray-900">Get a costing for your plan</strong>
-            <p className="text-sm text-gray-600 mt-0.5">Tell us what you plan to set up and we will prepare a costing and book a call to walk you through it.</p>
+            <p className="text-sm text-gray-600 mt-0.5">Tell us what you plan to set up: you get the best pricing, better work support and a free first consultation.</p>
           </div>
           <InquiryTrigger className="inline-block rounded-lg bg-gold px-5 py-2.5 text-sm font-bold text-[#081a42] hover:bg-gold-dark transition-colors whitespace-nowrap">
             Discuss your costing with our team
@@ -489,7 +489,7 @@ export default function UsaToIndiaHubPage() {
         <GuideFaqList
           faqs={faqs}
           seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 216 questions"
+          seeAllLabel="See all 320 questions"
           seeAllDescription="Plain-English answers from pre-incorporation to closure, repatriation, ESOPs, capital increases, sale of business and mergers."
         />
 
@@ -507,30 +507,9 @@ export default function UsaToIndiaHubPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a US team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for set up a subsidiary in India from USA, start with the decision a US company has to make. The form name is the second conversation, not the first. If the parent team asks about US company setup in India, answer it from this same file. It is not a separate project. Keep register a company in India from USA in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put FDI on the checklist before the first filing, not after someone asks where it went. wholly owned subsidiary sits on the critical path more often than people expect. Leave a line for it in the working paper. The slow piece for a US parent is the state apostille on the board resolution, not the Indian portal. Form 5471 and the group audit pack come after the Indian entity exists.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true. Start the home-country notarisation while the Indian name is in process. That pack is usually the long pole. Waiting until India asks for it is how timelines slip. Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment. The certificate of incorporation does not pay anyone.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

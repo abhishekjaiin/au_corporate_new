@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Employment Visa India for Australian Nationals: Filings",
+    absolute: "Sending an Australian Executive to India",
   },
   description:
-    "Employment visa India for Australian nationals. It covers the right visa, the employer on the contract and the papers to carry this year. Start with the papers.",
-  keywords: ["employment visa India for Australian nationals", "FRRO registration", "business visa India", "e-visa", "salary threshold", "tax residency"],
+    "How to relocate an Australian executive to India: employment visa, FRRO registration, housing, banking.",
   alternates: guideAlternates("australia", "expat-visa"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Employment%20Visa%20India%20for%20Australian%20Nationals%3A%20Filings", width: 1200, height: 630, alt: "Employment Visa India for Australian Nationals: Filings" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Sending%20an%20Australian%20Executive%20to%20India", width: 1200, height: 630, alt: "Sending an Australian Executive to India" }],
     siteName: "AU Corporate",
-    title: "Employment Visa India for Australian Nationals: Filings",
+    title: "Sending an Australian Executive to India",
     description:
-      "Employment visa India for Australian nationals. It covers the right visa, the employer on the contract and the papers to carry this year. Start with the papers.",
+      "How to relocate an Australian executive to India: employment visa, FRRO registration, housing, banking.",
     url: "https://www.theaucorp.com/australia-to-india/expat-visa",
     locale: "en_AU",
   },
-  twitter: {
-    title: "Employment Visa India for Australian Nationals: Filings",
+  twitter: { card: "summary_large_image",
+    title: "Sending an Australian Executive to India",
     description:
-      "Employment visa India for Australian nationals. It covers the right visa, the employer on the contract and the papers to carry this year. Start with the papers.",
+      "How to relocate an Australian executive to India: employment visa, FRRO registration, housing, banking.",
   },
 }
 

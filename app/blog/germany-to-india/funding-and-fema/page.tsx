@@ -22,6 +22,13 @@ const toc = [
   { id: "convertibles", label: "Convertible instruments" },
   { id: "reporting", label: "RBI reporting" },
   { id: "german-books", label: "In the German books" },
+  { id: "fema-steps", label: "FEMA steps for each capital round" },
+  { id: "de-loans", label: "Funding by loan: KfW, DEG and group loans" },
+  { id: "de-equity-mix", label: "Equity or loan: what German groups usually choose" },
+  { id: "de-bundesbank", label: "Reporting on the German side" },
+  { id: "de-fema-rounds", label: "FEMA checks for later rounds" },
+  { id: "de-fx", label: "Managing the euro-rupee exchange rate" },
+  { id: "de-funding-board-paper", label: "What the Geschäftsführung usually asks for" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -35,6 +42,9 @@ const faqs = [
   { q: "Is there a limit on interest deductions in India?", a: "Yes, 30% of EBITDA for debt from non-resident associated enterprises." },
   { q: "Does Press Note 3 apply to German investors?", a: "No, unless a beneficial owner is from a land-border country." },
   { q: "What is the FLA return?", a: "An annual RBI return due by 15 July." },
+  { q: "Is interest on a KfW or DEG loan taxed in India?", a: "It is reported as exempt in India under the India-Germany DTAA; interest on other parent loans is taxed at up to 10%." },
+  { q: "How much share capital should a German company put into its Indian company?", a: "There is no legal minimum. Most German groups fund 12 to 18 months of costs in the first round, because each further round repeats the FEMA valuation, allotment and FC-GPR steps." },
+  { q: "Can capital be sent before the Indian company exists?", a: "No. The bank account is opened after incorporation, and the capital is remitted to it; money sent earlier cannot be allotted as shares." },
 ]
 
 const relatedCards = [
@@ -50,9 +60,9 @@ export default function FundingAndFemaPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Funding an Indian Subsidiary from Germany: Equity, Convertible Instruments, ECB Loans and RBI Reporting"
-        description="FDI funding and FEMA compliance for German companies. It covers share-capital reporting, parent loans and the clock that starts on allotment before money moves."
+        description="How a German parent funds an Indian subsidiary: equity pricing, compulsorily convertible instruments, external commercial borrowings, euro remittance, public-lender loans, FC-GPR and the annual FLA return."
         datePublished="2026-10-26"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -60,7 +70,7 @@ export default function FundingAndFemaPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Germany", href: "/germany-to-india" },
+          { label: "India Entry Services for German Companies", href: "/germany-to-india" },
           { label: "Funding an Indian Subsidiary from Germany: Equity, ECB, Hermes-Covered Loans and FEMA Reporting" },
         ]}
       />
@@ -68,7 +78,7 @@ export default function FundingAndFemaPage() {
       <GuideHero
         eyebrow="Money in: funding and FEMA"
         title="Funding an Indian Subsidiary from Germany: Equity, Convertible Instruments, ECB Loans and RBI Reporting"
-        updated="2 November 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -80,7 +90,7 @@ export default function FundingAndFemaPage() {
 
         <p className="mb-8">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Germany
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
@@ -163,6 +173,61 @@ export default function FundingAndFemaPage() {
           <li>Interest received on a parent loan is taxable in Germany with credit for Indian tax.</li>
           <li>Germany&apos;s own interest barrier and transfer pricing rules apply to the parent&apos;s side of the loan.</li>
         </ul>
+        <h2 id="fema-steps" className="text-2xl font-bold text-gray-900 mt-12 mb-4">FEMA steps for each capital round</h2>
+        <ol className="list-decimal pl-6 space-y-2 text-gray-700 mb-4">
+          <li>The Indian bank issues the foreign inward remittance certificate and a KYC report on the remitter.</li>
+          <li>The receipt is reported on the RBI&apos;s FIRMS portal, where the company first registers.</li>
+          <li>Shares are allotted within 60 days, at no less than fair value under the FEMA pricing guidelines, certified by a Chartered Accountant, a SEBI-registered merchant banker or a practising cost accountant.</li>
+          <li>The return of allotment is filed with the Registrar within 30 days.</li>
+          <li>Form FC-GPR is filed on FIRMS within 30 days of allotment.</li>
+          <li>The FLA return reports the investment every year by 15 July.</li>
+        </ol>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Share capital has no legal minimum; most German parents fund the first 12 to 18 months in one round, because every round repeats the FEMA steps. Remit from the shareholder named in the documents, in euros, so the bank&apos;s KYC report matches. A late FEMA report is usually regularised by a late submission fee; a missed allotment deadline needs compounding.
+        </p>
+        <h2 id="de-loans" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Funding by loan: KfW, DEG and group loans</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Some German groups fund India partly by loan. A loan from the German parent is an external commercial borrowing, registered through the AD bank with a loan registration number before drawdown and reported monthly. Interest paid to the German parent is taxed in India at up to 10% under the DTAA, while interest on loans from KfW, DEG and Hermes-guaranteed loans is reported as exempt in India. Indian interest deductions are limited to 30% of EBITDA for interest paid to group lenders above the threshold.
+        </p>
+
+        <h2 id="de-equity-mix" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Equity or loan: what German groups usually choose</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Point</th><th scope="col" className="border border-gray-300 p-3 text-left">Equity</th><th scope="col" className="border border-gray-300 p-3 text-left">Parent loan</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Indian approval</th><td className="border border-gray-300 p-3">Automatic Route in most sectors</td><td className="border border-gray-300 p-3">ECB framework through the AD bank</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Cost in India</th><td className="border border-gray-300 p-3">Dividends from after-tax profits</td><td className="border border-gray-300 p-3">Interest deductible within limits</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Indian tax on payments to Germany</th><td className="border border-gray-300 p-3">10% on dividends</td><td className="border border-gray-300 p-3">10% on interest; exempt for KfW and DEG lenders</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">German side</th><td className="border border-gray-300 p-3">Dividends 95% exempt under Section 8b</td><td className="border border-gray-300 p-3">Interest taxable in Germany with credit</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Repayment</th><td className="border border-gray-300 p-3">Only by buy-back, capital reduction or sale</td><td className="border border-gray-300 p-3">Under the loan terms</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Most German parents fund an Indian company mainly with equity, adding a loan where the business has steady cash flows to service it.
+        </p>
+
+        <h2 id="de-bundesbank" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Reporting on the German side</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The German parent may also need to report its Indian investment and related payments to the Bundesbank under German foreign trade reporting rules where the thresholds are met, and notify its tax office of the foreign holding. These are German requirements for German advisers to confirm; we provide the Indian figures so the two sets of reports agree.
+        </p>
+        <h2 id="de-fema-rounds" className="text-2xl font-bold text-gray-900 mt-12 mb-4">FEMA checks for later rounds</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Every later capital round repeats the FEMA steps: a fresh valuation under the FEMA pricing guidelines, allotment within 60 days, the return of allotment, and FC-GPR within 30 days. Convertible instruments must fix the conversion formula at issue under FEMA. A FEMA delay is usually regularised with a late submission fee; a missed allotment needs compounding with the RBI. We keep a FEMA register of every remittance, allotment and filing so that the German parent&apos;s auditors can trace each euro.
+        </p>
+        <h2 id="de-fx" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Managing the euro-rupee exchange rate</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The capital is fixed in rupees at allotment, so the euro amount sent decides how many shares are issued. Agree the rupee amount with the Indian bank before remitting, allow a small buffer for exchange movements and bank charges, and record any excess as share application money to be allotted or refunded within the FEMA deadlines.
+        </p>
+
+
+
+
+
+        <h2 id="de-funding-board-paper" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What the Geschäftsführung usually asks for</h2>
+        <p className="text-gray-700 mb-4">German management boards approving funding for the Indian subsidiary generally want the same information: the amount and instrument, the fair value certificate, the euro-rupee assumption, the Indian deadlines after the money arrives and how the investment will be shown in the German accounts. Including the FEMA reporting steps in the approval paper ensures both sides know who files what. If the funding is a loan, add the external commercial borrowing terms, the all-in cost and the reporting the Indian company must make each month.</p>
+        <p className="text-gray-700 mb-4">Agree as well who in Germany will receive the FEMA filing acknowledgements and keep them in the investment file. German auditors increasingly ask for evidence that foreign investments have been reported correctly in the host country, and a complete file of resolutions, valuations, remittance advices and acknowledgements answers the question quickly. It also helps if the subsidiary later raises further capital or is sold.</p>
+        <p className="text-gray-700 mb-4">Review the file after each capital round.</p>
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -202,44 +267,14 @@ export default function FundingAndFemaPage() {
 
         <p className="mt-6">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a German team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for FDI funding and FEMA compliance for German companies, start with the decision a German company has to make. The form name is the second conversation, not the first. If the parent team asks about FC-GPR filing, answer it from this same file. It is not a separate project. Keep ECB from parent in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put FIRMS portal on the checklist before the first filing, not after someone asks where it went. pricing guidelines sits on the critical path more often than people expect. Leave a line for it in the working paper. The Handelsregister extract has to be notarised and apostilled. GDPR and works-council questions travel with the people plan. They do not replace the Indian forms. If the parent is itself owned by another foreign company, draw the chain before you file.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The form asks about that chain, and guessing is visible. Keep SWIFT copies, the valuation and the board minute together. The reporting is a pack, not a single upload. A delay is cheaper to explain early. Compounding later is a process, and it is not a favour you want to need. Share capital and a loan from the parent are different products. Do not put both stories in one transfer and expect the bank to sort the label out.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The reporting clock for a share issue starts when the shares are allotted, not when the money hits the account. Keep those two dates on the memo. Price the shares in a way you can explain. A round number chosen on a Thursday afternoon is not a valuation, and it will be the number someone asks about. File the annual foreign-liability return even in a quiet year. The year you skip is the year it stops feeling optional.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Tell the bank the purpose in the same words you will use on the form. A cheerful payment reference and a formal purpose that disagree will stall the credit. Keep the signed PDF, not a photo of the signed PDF. Banks and the Registrar both send those back, and the week you lose is never the week you had spare. Do not translate the Indian sequence into the sequence you use at home.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The words look familiar. The order is not, and the home order will get a form rejected. When a date moves, tell the parent the same day. A quiet slip becomes a quarter-end surprise, and the person who has to explain it is rarely the person who moved the date. Save the acknowledgement. The form, on its own, does not prove you filed. The acknowledgement is what you produce when the group auditor asks.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team. If a step needs a wet-ink signature, book it before the signatory travels. Chasing a director through an airport lounge is how a simple filing takes a month.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/fema-rbi-compliance" className="font-semibold text-blue-800 underline">FEMA and RBI compliance</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

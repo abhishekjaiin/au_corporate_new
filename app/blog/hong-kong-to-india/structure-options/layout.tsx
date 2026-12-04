@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Subsidiary vs Branch vs Liaison Office in India in 2026",
+    absolute: "Structure Options in India for a Hong Kong Company",
   },
   description:
-    "Subsidiary vs branch vs liaison office in India. It covers what the office may do, how expenses are funded and when you renew in writing. Start with the papers.",
-  keywords: ["subsidiary vs branch vs liaison office in India", "India entry structure for Hong Kong companies", "LLP vs private limited", "wholly owned subsidiary", "branch office", "liaison office", "tax rate"],
+    "Compare Indian structures for a Hong Kong company: wholly owned private limited company, LLP, branch, liaison and project office, and joint venture.",
   alternates: guideAlternates("hongkong", "subsidiary-vs-branch-vs-liaison-office-vs-llp"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Subsidiary%20vs%20Branch%20vs%20Liaison%20Office%20in%20India%20in%202026", width: 1200, height: 630, alt: "Subsidiary vs Branch vs Liaison Office in India in 2026" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Structure%20Options%20in%20India%20for%20a%20Hong%20Kong%20Company", width: 1200, height: 630, alt: "Structure Options in India for a Hong Kong Company" }],
     siteName: "AU Corporate",
-    title: "Subsidiary vs Branch vs Liaison Office in India in 2026",
+    title: "Structure Options in India for a Hong Kong Company",
     description:
-      "Subsidiary vs branch vs liaison office in India. It covers what the office may do, how expenses are funded and when you renew in writing. Start with the papers.",
+      "Compare Indian structures for a Hong Kong company: wholly owned private limited company, LLP, branch, liaison and project office, and joint venture.",
     url: "https://www.theaucorp.com/hong-kong-to-india/structure-options",
     locale: "en_HK",
   },
-  twitter: {
-    title: "Subsidiary vs Branch vs Liaison Office in India in 2026",
+  twitter: { card: "summary_large_image",
+    title: "Structure Options in India for a Hong Kong Company",
     description:
-      "Subsidiary vs branch vs liaison office in India. It covers what the office may do, how expenses are funded and when you renew in writing. Start with the papers.",
+      "Compare Indian structures for a Hong Kong company: wholly owned private limited company, LLP, branch, liaison and project office, and joint venture.",
   },
 }
 

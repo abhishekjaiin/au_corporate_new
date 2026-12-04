@@ -288,6 +288,7 @@ export default function SecretarialRocCompliancePage() {
       <section className="py-20 bg-secondary/30">
         <div className="max-w-5xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-gray-900 mb-4">The Yearly Secretarial and ROC Calendar</h2>
+          <p className="text-gray-600 leading-relaxed mb-8">The main annual company law filings are the financial statements in Form AOC-4, the annual return in Form MGT-7 (MGT-7A for small companies) and each director&apos;s DIR-3 KYC. Event-based filings, such as director changes or share allotments, are added as they happen.</p>
           <p className="text-gray-600 leading-relaxed mb-8">What is due, and when, for an Indian private company. We track every date for you.</p>
           <div className="overflow-x-auto bg-white border border-gray-200 rounded-lg">
             <table className="w-full text-sm">
@@ -405,9 +406,9 @@ export default function SecretarialRocCompliancePage() {
                 description: "Payroll and employment support for the India team your subsidiary is governed to employ.",
               },
               {
-                label: "Regulatory Compliance Framework",
-                href: "/india-business-setup/regulatory-compliance",
-                description: "The broader six-regime compliance landscape, including corporate governance, that this page details.",
+                label: "Compliance Calendar",
+                href: "/compliance-calendar",
+                description: "Every monthly, quarterly, annual and event-based filing for a foreign-owned Indian company, in date order.",
               },
             ]}
           />
@@ -431,17 +432,6 @@ export default function SecretarialRocCompliancePage() {
           }),
         }}
       />
-            {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What to do with this in practice</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for secretarial compliance services in India, start with the decision a foreign company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
     </main>
   )
 }

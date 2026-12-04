@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Indian Subsidiary Compliance Calendar: Key Filing Steps",
+    absolute: "India Subsidiary Compliance Calendar: Germany",
   },
   description:
-    "Indian subsidiary compliance calendar. It covers the structure, the papers your parent signs and the filings that follow before you file. Start with the papers.",
-  keywords: ["Indian subsidiary compliance calendar", "ROC due dates", "TDS due dates for subsidiaries", "AOC-4", "MGT-7", "FLA", "GST returns", "advance tax"],
+    "A month-by-month compliance calendar for an Indian subsidiary of a German parent: TDS, GST, PF, ESI, advance tax, AGM, AOC-4, MGT-7 and the FLA return.",
   alternates: guideAlternates("germany", "compliance-calendar"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Indian%20Subsidiary%20Compliance%20Calendar%3A%20Key%20Filing%20Steps", width: 1200, height: 630, alt: "Indian Subsidiary Compliance Calendar: Key Filing Steps" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=India%20Subsidiary%20Compliance%20Calendar%3A%20Germany", width: 1200, height: 630, alt: "India Subsidiary Compliance Calendar: Germany" }],
     siteName: "AU Corporate",
-    title: "Indian Subsidiary Compliance Calendar: Key Filing Steps",
+    title: "India Subsidiary Compliance Calendar: Germany",
     description:
-      "Indian subsidiary compliance calendar. It covers the structure, the papers your parent signs and the filings that follow before you file. Start with the papers.",
+      "A month-by-month compliance calendar for an Indian subsidiary of a German parent: TDS, GST, PF, ESI, advance tax, AGM, AOC-4, MGT-7 and the FLA return.",
     url: "https://www.theaucorp.com/germany-to-india/compliance-calendar",
     locale: "en_DE",
   },
-  twitter: {
-    title: "Indian Subsidiary Compliance Calendar: Key Filing Steps",
+  twitter: { card: "summary_large_image",
+    title: "India Subsidiary Compliance Calendar: Germany",
     description:
-      "Indian subsidiary compliance calendar. It covers the structure, the papers your parent signs and the filings that follow before you file. Start with the papers.",
+      "A month-by-month compliance calendar for an Indian subsidiary of a German parent: TDS, GST, PF, ESI, advance tax, AGM, AOC-4, MGT-7 and the FLA return.",
   },
 }
 

@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Dispute Resolution and Arbitration in India: 2026 Guide",
+    absolute: "SIAC Arbitration and Enforcing Awards in India",
   },
   description:
-    "Dispute resolution and arbitration in India for Singapore companies. See the papers, the order and the timing, including who signs each paper. We map the steps.",
-  keywords: ["dispute resolution and arbitration in India for Singapore companies", "enforcing contracts in India", "arbitration clause", "Arbitration and Conciliation Act", "SIAC", "LCIA", "enforcement", "jurisdiction"],
+    "How a Singapore parent protects its Indian subsidiary contracts: choice of law, SIAC arbitration, enforcing Singapore awards and judgments in India.",
   alternates: guideAlternates("singapore", "contracts-and-arbitration"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Dispute%20Resolution%20and%20Arbitration%20in%20India%3A%202026%20Guide", width: 1200, height: 630, alt: "Dispute Resolution and Arbitration in India: 2026 Guide" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=SIAC%20Arbitration%20and%20Enforcing%20Awards%20in%20India", width: 1200, height: 630, alt: "SIAC Arbitration and Enforcing Awards in India" }],
     siteName: "AU Corporate",
-    title: "Dispute Resolution and Arbitration in India: 2026 Guide",
+    title: "SIAC Arbitration and Enforcing Awards in India",
     description:
-      "Dispute resolution and arbitration in India for Singapore companies. See the papers, the order and the timing, including who signs each paper. We map the steps.",
+      "How a Singapore parent protects its Indian subsidiary contracts: choice of law, SIAC arbitration, enforcing Singapore awards and judgments in India.",
     url: "https://www.theaucorp.com/singapore-to-india/contracts-courts-siac",
     locale: "en_SG",
   },
-  twitter: {
-    title: "Dispute Resolution and Arbitration in India: 2026 Guide",
+  twitter: { card: "summary_large_image",
+    title: "SIAC Arbitration and Enforcing Awards in India",
     description:
-      "Dispute resolution and arbitration in India for Singapore companies. See the papers, the order and the timing, including who signs each paper. We map the steps.",
+      "How a Singapore parent protects its Indian subsidiary contracts: choice of law, SIAC arbitration, enforcing Singapore awards and judgments in India.",
   },
 }
 

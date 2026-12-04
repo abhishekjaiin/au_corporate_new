@@ -2,28 +2,27 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Project Office Payroll in India: A Practical 2026 Guide",
+    absolute: "Payroll, PF, Labour Law & FRRO for Project Offices in India",
   },
   description:
-    "Project office payroll in India. It covers the contract, the permission, the bank file and the closing steps, including the usual timing. Start with the papers.",
-  keywords: ["project office payroll in India", "contract labour compliance", "PF", "ESI", "FRRO"],
+    "Payroll, provident fund, professional tax, labour codes and FRRO support for a foreign company's India project office.",
   alternates: {
     canonical: "https://www.theaucorp.com/project-office-payroll-compliance",
   },
   openGraph: {
     type: "website",
-    images: [{ url: "https://www.theaucorp.com/og?title=Project%20Office%20Payroll%20in%20India%3A%20A%20Practical%202026%20Guide", width: 1200, height: 630, alt: "Project Office Payroll in India: A Practical 2026 Guide" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Payroll%2C%20PF%2C%20Labour%20Law%20%26%20FRRO%20for%20Project%20Offices%20in%20India", width: 1200, height: 630, alt: "Payroll, PF, Labour Law & FRRO for Project Offices in India" }],
     locale: "en_IN",
     siteName: "AU Corporate",
-    title: "Project Office Payroll in India: A Practical 2026 Guide",
+    title: "Payroll, PF, Labour Law & FRRO for Project Offices in India",
     description:
-      "Project office payroll in India. It covers the contract, the permission, the bank file and the closing steps, including the usual timing. Start with the papers.",
+      "Payroll, provident fund, professional tax, labour codes and FRRO support for a foreign company's India project office.",
     url: "https://www.theaucorp.com/project-office-payroll-compliance",
   },
-  twitter: {
-    title: "Project Office Payroll in India: A Practical 2026 Guide",
+  twitter: { card: "summary_large_image",
+    title: "Payroll, PF, Labour Law & FRRO for Project Offices in India",
     description:
-      "Project office payroll in India. It covers the contract, the permission, the bank file and the closing steps, including the usual timing. Start with the papers.",
+      "Payroll, provident fund, professional tax, labour codes and FRRO support for a foreign company's India project office.",
   },
 }
 

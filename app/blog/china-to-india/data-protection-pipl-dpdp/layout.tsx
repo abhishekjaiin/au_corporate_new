@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "DPDP Act Compliance for Chinese Companies: A 2026 Guide",
+    absolute: "Data Protection for Chinese Companies in India",
   },
   description:
-    "DPDP Act compliance for Chinese companies. It covers the structure, the papers your parent signs and the filings that follow in practice. Start with the papers.",
-  keywords: ["DPDP Act compliance for Chinese companies", "data protection India", "cross-border data transfer", "Data Fiduciary", "consent", "DPDP Rules 2025", "GDPR"],
+    "How China's PIPL and data export rules and India's DPDP Act apply when a Chinese company runs an Indian subsidiary, and what each side must do.",
   alternates: guideAlternates("china", "data-protection"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=DPDP%20Act%20Compliance%20for%20Chinese%20Companies%3A%20A%202026%20Guide", width: 1200, height: 630, alt: "DPDP Act Compliance for Chinese Companies: A 2026 Guide" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Data%20Protection%20for%20Chinese%20Companies%20in%20India", width: 1200, height: 630, alt: "Data Protection for Chinese Companies in India" }],
     siteName: "AU Corporate",
-    title: "DPDP Act Compliance for Chinese Companies: A 2026 Guide",
+    title: "Data Protection for Chinese Companies in India",
     description:
-      "DPDP Act compliance for Chinese companies. It covers the structure, the papers your parent signs and the filings that follow in practice. Start with the papers.",
+      "How China's PIPL and data export rules and India's DPDP Act apply when a Chinese company runs an Indian subsidiary, and what each side must do.",
     url: "https://www.theaucorp.com/china-to-india/data-protection-pipl-dpdp",
     locale: "en_CN",
   },
-  twitter: {
-    title: "DPDP Act Compliance for Chinese Companies: A 2026 Guide",
+  twitter: { card: "summary_large_image",
+    title: "Data Protection for Chinese Companies in India",
     description:
-      "DPDP Act compliance for Chinese companies. It covers the structure, the papers your parent signs and the filings that follow in practice. Start with the papers.",
+      "How China's PIPL and data export rules and India's DPDP Act apply when a Chinese company runs an Indian subsidiary, and what each side must do.",
   },
 }
 

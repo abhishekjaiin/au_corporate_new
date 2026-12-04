@@ -47,7 +47,7 @@ export default function GermanParentObligationsPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="What a German Parent Company Owes at Home When It Owns an Indian Subsidiary"
-        description="German parent company obligations for Indian subsidiary. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent."
+        description="German-side duties for a parent with an Indian subsidiary: corporation and trade tax, the 95% participation exemption, notification of foreign holdings, Bundesbank reports, CFC rules, HGB consolidation, anti-bribery law and Pillar Two."
         datePublished="2026-10-26"
         dateModified="2026-10-26"
         isPartOfUrl={PARENT_URL}
@@ -57,7 +57,7 @@ export default function GermanParentObligationsPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Germany", href: "/germany-to-india" },
+          { label: "India Entry Services for German Companies", href: "/germany-to-india" },
           { label: "German Parent Obligations: Tax, Reporting and Law for a Company with an Indian Subsidiary" },
         ]}
       />
@@ -83,7 +83,7 @@ export default function GermanParentObligationsPage() {
 
         <p className="mb-8">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Germany
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
@@ -171,6 +171,8 @@ export default function GermanParentObligationsPage() {
           OECD side-by-side package was published in May 2026 and was not yet law when we checked.
         </p>
 
+        <p className="text-gray-600 leading-relaxed mb-10">If the German group files country-by-country reporting (CbCR) in Germany, the Indian subsidiary must notify the Indian tax authority, and the master file (Form 3CEAA under the previous rules) is due where India&apos;s thresholds are met. Company law filings must also identify the ultimate beneficial owner behind the GmbH or AG, which for family-owned groups often means naming the family shareholders.</p>
+
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Check the rules at the primary sources:{" "}
@@ -213,7 +215,7 @@ export default function GermanParentObligationsPage() {
 
         <p className="mt-6">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
@@ -222,17 +224,6 @@ export default function GermanParentObligationsPage() {
           Last updated 26 October 2026. General information only, not legal or tax advice. Indian and German
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a German team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for German parent company obligations for Indian subsidiary, start with the decision a German company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

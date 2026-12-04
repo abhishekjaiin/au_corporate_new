@@ -22,6 +22,7 @@ const toc = [
   { id: "winding", label: "Winding up" },
   { id: "german", label: "The German side" },
   { id: "plan", label: "Planning an exit" },
+  { id: "exit-at-a-glance", label: "Exit routes at a glance" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -47,9 +48,9 @@ export default function ExitAndRestructuringPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Exit and Restructuring: Share Sale, Buyback, Liquidation and Closing a Subsidiary Owned by a German Parent"
-        description="How to close a subsidiary in India. It covers the structure, the papers your parent signs and the filings that follow before money moves. Start with the papers."
+        description="How a German parent exits an Indian subsidiary: share sale and FEMA pricing, capital gains and the treaty, buyback, voluntary liquidation, strike off, German effect and employee rules."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -57,7 +58,7 @@ export default function ExitAndRestructuringPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Germany", href: "/germany-to-india" },
+          { label: "India Entry Services for German Companies", href: "/germany-to-india" },
           { label: "Exit and Restructuring: Selling, Winding Up or Reorganising an Indian Subsidiary" },
         ]}
       />
@@ -65,7 +66,7 @@ export default function ExitAndRestructuringPage() {
       <GuideHero
         eyebrow="Lifecycle: exit"
         title="Exit and Restructuring: Share Sale, Buyback, Liquidation and Closing a Subsidiary Owned by a German Parent"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -82,7 +83,7 @@ export default function ExitAndRestructuringPage() {
 
         <p className="mb-8">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Germany
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
@@ -173,6 +174,26 @@ export default function ExitAndRestructuringPage() {
           <li>Consider tax in both countries before choosing between selling and closing.</li>
           <li>Keep a data room: statutory registers, tax returns, contracts and employment records.</li>
         </ul>
+        <h2 id="exit-at-a-glance" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Exit routes at a glance</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Exit route</th><th scope="col" className="border border-gray-300 p-3 text-left">Main steps</th><th scope="col" className="border border-gray-300 p-3 text-left">Typical time</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share transfer to a buyer</th><td className="border border-gray-300 p-3">Valuation, share purchase agreement, withholding by the buyer, Form FC-TRS within 60 days</td><td className="border border-gray-300 p-3">Two to four months</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Strike-off under Section 248</th><td className="border border-gray-300 p-3">Dormant company; liabilities cleared; Form STK-2 with indemnity and affidavits</td><td className="border border-gray-300 p-3">Several months</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Merger through the NCLT</th><td className="border border-gray-300 p-3">Scheme approved by the National Company Law Tribunal, or the fast-track route for group companies</td><td className="border border-gray-300 p-3">Six to twelve months</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Voluntary liquidation</th><td className="border border-gray-300 p-3">Declaration of solvency, liquidator, sale of assets, final distribution</td><td className="border border-gray-300 p-3">A year or more</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          For a German parent the exit choice usually turns on tax on both sides and on how quickly cash is needed. Plan the exit early, because clean records from the first year make every exit route faster.
+        </p>
+
+
+        <h2 id="de-exit-records" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Records that make any exit faster</h2>
+        <p className="text-gray-700 mb-4">Whatever the exit route, keep the share register, FEMA filings, board minutes and tax assessments complete. Gaps in these records are the most common reason an exit takes longer than planned.</p>
+        <p className="text-gray-700 mb-4">A yearly check of these records, done when the Indian accounts are approved, keeps the subsidiary ready for an exit or restructuring at short notice.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -216,45 +237,15 @@ export default function ExitAndRestructuringPage() {
 
         <p className="mt-6">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and German
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and German
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a German team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for how to close a subsidiary in India, start with the decision a German company has to make. The form name is the second conversation, not the first. If the parent team asks about strike off company India, answer it from this same file. It is not a separate project. Keep sale of Indian subsidiary in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put NCLT on the checklist before the first filing, not after someone asks where it went. Section 248 sits on the critical path more often than people expect. Leave a line for it in the working paper. The Handelsregister extract has to be notarised and apostilled. GDPR and works-council questions travel with the people plan. They do not replace the Indian forms. Start the home-country notarisation while the Indian name is in process.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            That pack is usually the long pole. Waiting until India asks for it is how timelines slip. Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back. Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment. The certificate of incorporation does not pay anyone.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment. Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep. Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true. Read the activity you registered against the work you actually do. Drift is quiet.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            It shows up when a bank, a customer or an auditor asks a question you did not expect. A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

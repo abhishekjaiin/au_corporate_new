@@ -22,6 +22,9 @@ const toc = [
   { id: "docs", label: "Documentation and deadlines" },
   { id: "tools", label: "Safe harbour and advance pricing" },
   { id: "disputes", label: "Disputes" },
+  { id: "arm-length-range", label: "How India tests the arm's length price" },
+  { id: "apa-master-file", label: "APAs, master file and country-by-country reporting" },
+  { id: "hk-hub-tp", label: "Hong Kong trading and treasury companies in the flow" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -33,6 +36,10 @@ const faqs = [
   { q: "Do I need a master file?", a: "Only if the group meets the revenue and transaction thresholds in the rules. Confirm against your numbers." },
   { q: "Can I get certainty in advance?", a: "An advance pricing agreement or a safe harbour for eligible transactions can reduce disputes." },
   { q: "What if both India and Hong Kong tax the same profit?", a: "The treaty's mutual agreement procedure and credit mechanisms can relieve it. Align the documentation on both sides." },
+  { q: "Which transactions with the Hong Kong parent need transfer pricing documentation?", a: "All international transactions with group companies, including services, goods, royalties, loans, guarantees and cost allocations; full transfer pricing documentation is required above ₹1 crore a year." },
+  { q: "When is the transfer pricing report filed?", a: "Form 48 (previously Form 3CEB), the accountant's transfer pricing report, is filed by the tax audit due date; the transfer pricing study is kept on file and produced on request." },
+  { q: "Can a Hong Kong group get an APA in India?", a: "Yes. A unilateral APA is available, and a bilateral APA can be sought under the India-Hong Kong DTAA." },
+  { q: "When is Form 48 filed?", a: "With the tax audit, by 31 October." },
 ]
 
 const relatedCards = [
@@ -48,9 +55,9 @@ export default function TransferPricingPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Transfer Pricing between India and Hong Kong: Arm's Length Pricing, Hub and Re-Invoicing Models, Documentation and Safe Harbours"
-        description="Transfer pricing India for Hong Kong parent companies. It covers corporate tax, GST, intercompany charges and the calendar to track this year. We map the steps."
+        description="Transfer pricing for a Hong Kong group with an Indian subsidiary: arm's length rules, Form 3CEB, master file and local file, Hong Kong trading and re-invoicing hubs, services and management fees, advance pricing agreements and safe harbours."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -58,7 +65,7 @@ export default function TransferPricingPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Hong Kong", href: "/hong-kong-to-india" },
+          { label: "India Entry Services for Hong Kong Companies", href: "/hong-kong-to-india" },
           { label: "Transfer Pricing for Hong Kong Groups in India: Trading Hubs, Re-Invoicing and Services" },
         ]}
       />
@@ -66,7 +73,7 @@ export default function TransferPricingPage() {
       <GuideHero
         eyebrow="Tax: transfer pricing"
         title="Transfer Pricing between India and Hong Kong: Arm's Length Pricing, Hub and Re-Invoicing Models, Documentation and Safe Harbours"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -84,7 +91,7 @@ export default function TransferPricingPage() {
 
         <p className="mb-8">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Hong Kong
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
@@ -172,6 +179,34 @@ export default function TransferPricingPage() {
           Tribunal. The treaty&apos;s mutual agreement procedure may relieve double taxation. See{" "}
           <Link href="/hong-kong-to-india/india-hong-kong-dtaa" className="text-blue-800 font-semibold hover:underline">the DTAA guide</Link>.
         </p>
+        <h2 id="arm-length-range" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How India tests the arm&apos;s length price</h2>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>Six or more comparables: the 35th to 65th percentile range; a result outside it is moved to the median.</li>
+          <li>Fewer than six: the arithmetic mean with a 3% tolerance (1% for wholesale traders).</li>
+          <li>Indian comparables from Indian databases, which can differ from the sets in the Hong Kong documentation; explain the difference in both files.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          <strong>Example.</strong> An Indian service company with costs of ₹10 crore charges the Hong Kong parent cost plus 10%. If the Indian range is 13% to 18% with a median of 15%, the officer would lift the mark-up to 15%, adding ₹50 lakh to Indian income. A year-end true-up invoice before the books close avoids the adjustment.
+        </p>
+
+        <h2 id="apa-master-file" className="text-2xl font-bold text-gray-900 mt-12 mb-4">APAs, master file and country-by-country reporting</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          An advance pricing agreement (APA) fixes the method, and sometimes the margin, for up to five future years, with a rollback of up to four earlier years. A unilateral APA is agreed with the Indian authority alone; a bilateral APA also involves the other country&apos;s tax authority under the treaty and gives certainty on both sides.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The Indian company files a master file where group revenue exceeds ₹500 crore and its international transactions exceed ₹50 crore. Country-by-country reporting applies at consolidated group revenue of ₹6,400 crore or more; the parent&apos;s report usually reaches India through exchange, with an Indian notification naming the reporting entity.
+        </p>
+        <h2 id="hk-hub-tp" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Hong Kong trading and treasury companies in the flow</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Hong Kong groups often route Indian sales or purchases through a Hong Kong trading or treasury company. The Indian transfer pricing file must explain what that company does, its staff and risks, and why its margin is justified; a company with no real functions attracts adjustments. Hong Kong&apos;s own transfer pricing rules apply on the Hong Kong side, so align both files.
+        </p>
+
+
+
+        <h2 id="hk-substance" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Substance in Hong Kong and India</h2>
+        <p className="text-gray-700 mb-4">Where a Hong Kong company buys from or sells to the Indian subsidiary, Indian officers will look at what the Hong Kong company actually does. A Hong Kong entity with staff, inventory risk and customer relationships can justify a larger share of the profit. One that only issues invoices will be treated as a low-value intermediary, and the Indian company may be expected to earn more.</p>
+        <p className="text-gray-700 mb-4">Document the functions performed in each place, with the names and roles of the people involved, and keep the intercompany agreements aligned with how the business actually works. Review the model when staff or responsibilities move between Hong Kong and India, and keep the transfer pricing and customs positions consistent for goods imported into India.</p>
+        <p className="text-gray-700 mb-4">Hong Kong groups should also think about how the Inland Revenue Department views the same flow. Hong Kong&apos;s own transfer pricing rules, introduced in 2018, expect the Hong Kong entity to earn an arm&apos;s length return for its functions. If India expects the Indian subsidiary to earn more and Hong Kong expects the Hong Kong company to keep more, the group can end up taxed twice. Preparing one consistent functional analysis for both sets of documentation, and considering the mutual agreement procedure under the DTAA if a dispute arises, reduces that risk.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -215,63 +250,14 @@ export default function TransferPricingPage() {
 
         <p className="mt-6">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Hong Kong team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for transfer pricing India for Hong Kong parent companies, start with the decision a Hong Kong company has to make. The form name is the second conversation, not the first. If the parent team asks about intercompany pricing India, answer it from this same file. It is not a separate project. Keep Form 3CEB in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put APA on the checklist before the first filing, not after someone asks where it went. Hong Kong is often the regional signer. The Indian entity still files in its own name, and the Companies Registry extract still needs an apostille. Once a year, read the intercompany agreements against the invoices. Contracts and billing drift apart, and the drift is what gets questioned. Corporate tax, GST and transfer pricing are three calendars.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A team that watches only the income-tax return will miss a GST date, and the GST date is monthly. Give every intercompany charge a basis before the invoice goes out. A year-end true-up with no working paper is how a transfer-pricing file gets thin. Compute withholding on the Indian rule, then check the treaty. Doing it the other way round is how a rate gets applied to the wrong payment.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Write invoice descriptions that a tax officer can understand without a call. 'Management support' with no hours and no names will not do. Keep the advance-tax dates in the same diary as the group forecast. A missed instalment is a quiet interest cost the parent will ask about later. GST registration should follow the activity, not a guess in the first week. Registering too early creates returns with nothing on them.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Registering late creates a different problem. Store the treaty residency certificate with the withholding working paper. The rate is only as good as the paper that supports it. One folder for the year, with a dull name, beats a trail of attachments. The next finance manager should be able to open it and see what was filed without calling anyone. Read the activity you registered against the work you actually do.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Drift is quiet. It shows up when a bank, a customer or an auditor asks a question you did not expect. A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted. Write the owner's name next to every filing. If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed. Keep the signed PDF, not a photo of the signed PDF.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">What we ask on the first call</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Banks and the Registrar both send those back, and the week you lose is never the week you had spare. Do not translate the Indian sequence into the sequence you use at home. The words look familiar. The order is not, and the home order will get a form rejected. When a date moves, tell the parent the same day. A quiet slip becomes a quarter-end surprise, and the person who has to explain it is rarely the person who moved the date.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Save the acknowledgement. The form, on its own, does not prove you filed. The acknowledgement is what you produce when the group auditor asks. Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team. If a step needs a wet-ink signature, book it before the signatory travels.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Chasing a director through an airport lounge is how a simple filing takes a month. Give the work a single name that both offices recognise. If India calls it onboarding and the parent calls it legal, the status email will talk about two projects that are one project. Decide what 'done' means before you start. Done is not 'we sent the documents'. Done is the acknowledgement in the folder and the parent told, on the same day.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Keep a decision log of three columns: the question, the answer, and who may change the answer. Memory is a poor system once a second director joins the thread. Do not collect passport scans in a personal WhatsApp chat. Put them in the folder with a restricted list. You will need them again, and you will not want to hunt a phone. When two documents disagree on a date of birth or a spelling, stop.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Pick the passport and make everything else match it. Do not file the hopeful version. A weekly fifteen-minute call beats a monthly essay. The call has three questions: what moved, what is stuck, and what you need from the parent before Friday. If the parent wants a dashboard, give them five dates and a red or a green. A dashboard with forty rows is where real blockers go to hide.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Budget a week for the thing you have not thought of. In the first India setup it is usually a document in the wrong language, or a signatory who is on leave.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/corporate-tax-gst-transfer-pricing" className="font-semibold text-blue-800 underline">tax and transfer pricing</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

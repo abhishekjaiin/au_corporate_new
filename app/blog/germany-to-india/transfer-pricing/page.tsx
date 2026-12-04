@@ -22,6 +22,14 @@ const toc = [
   { id: "india", label: "What India requires" },
   { id: "years", label: "31 December and 31 March" },
   { id: "certainty", label: "APAs and MAP" },
+  { id: "arm-length-range", label: "How India tests the arm's length price" },
+  { id: "apa-master-file", label: "APAs, master file and country-by-country reporting" },
+  { id: "function-transfer", label: "Function transfers from Germany to India" },
+  { id: "german-documentation", label: "German and Indian documentation side by side" },
+  { id: "de-apa", label: "Bilateral APAs between India and Germany" },
+  { id: "de-range", label: "What goes into the cost base" },
+  { id: "de-checklist", label: "A year-end checklist for German groups" },
+  { id: "de-audit-readiness", label: "Preparing for audits in both countries" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -35,6 +43,11 @@ const faqs = [
   { q: "What royalty rate applies to Germany?", a: "10% under the treaty." },
   { q: "Can India and Germany agree methods in advance?", a: "Yes, through a bilateral Advance Pricing Agreement." },
   { q: "How is double tax resolved?", a: "Through the Mutual Agreement Procedure under the treaty." },
+  { q: "What is a function transfer?", a: "A German tax concept: when functions move from a German company to a foreign group company, the profit potential that leaves Germany may be taxed in Germany." },
+  { q: "Can Germany and India agree an APA?", a: "Yes, a bilateral APA under the DTAA, covering up to five future years with an Indian rollback of up to four years." },
+  { q: "Which transfer pricing method suits an Indian engineering centre?", a: "Usually the transactional net margin method, testing a cost-plus mark-up against Indian service comparables." },
+  { q: "When is Form 48 due?", a: "With the tax audit, by 31 October; it is the accountant's transfer pricing report on international transactions." },
+  { q: "Do German and Indian transfer pricing files need to match?", a: "They should describe the same facts and margin; differences in comparables should be explained in both." },
 ]
 
 const relatedCards = [
@@ -50,9 +63,9 @@ export default function TransferPricingPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Transfer Pricing Between a German Parent and an Indian Subsidiary: What India Requires and Where Germany Differs"
-        description="Transfer pricing India for German parent companies. It covers corporate tax, GST, intercompany charges and the calendar to track for you. Start with the papers."
+        description="How transfer pricing works between Germany and India: Indian arm's length rules and Form 48, German documentation duties, the function transfer rules, APAs and the mutual agreement route."
         datePublished="2026-10-26"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -60,7 +73,7 @@ export default function TransferPricingPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Germany", href: "/germany-to-india" },
+          { label: "India Entry Services for German Companies", href: "/germany-to-india" },
           { label: "Transfer Pricing Between Germany and India: Form 48, Documentation and Function Transfers" },
         ]}
       />
@@ -68,7 +81,7 @@ export default function TransferPricingPage() {
       <GuideHero
         eyebrow="Tax: transfer pricing"
         title="Transfer Pricing Between a German Parent and an Indian Subsidiary: What India Requires and Where Germany Differs"
-        updated="2 November 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -80,7 +93,7 @@ export default function TransferPricingPage() {
 
         <p className="mb-8">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Germany
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
@@ -165,6 +178,72 @@ export default function TransferPricingPage() {
         <p className="text-gray-600 leading-relaxed mb-10">
           India&apos;s Advance Pricing Agreement programme, unilateral or bilateral with Germany, fixes methods for future years. Double tax after an adjustment can go to the Mutual Agreement Procedure under the India-Germany treaty.
         </p>
+        <h2 id="arm-length-range" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How India tests the arm&apos;s length price</h2>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>Six or more comparables: the 35th to 65th percentile range; a result outside it is moved to the median.</li>
+          <li>Fewer than six: the arithmetic mean with a 3% tolerance (1% for wholesale traders).</li>
+          <li>Indian comparables from Indian databases, which can differ from the sets in the German documentation; explain the difference in both files.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          <strong>Example.</strong> An Indian service company with costs of ₹10 crore charges the GmbH or AG cost plus 10%. If the Indian range is 13% to 18% with a median of 15%, the officer would lift the mark-up to 15%, adding ₹50 lakh to Indian income. A year-end true-up invoice before the books close avoids the adjustment.
+        </p>
+
+        <h2 id="apa-master-file" className="text-2xl font-bold text-gray-900 mt-12 mb-4">APAs, master file and country-by-country reporting</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          An advance pricing agreement (APA) fixes the method, and sometimes the margin, for up to five future years, with a rollback of up to four earlier years. A unilateral APA is agreed with the Indian authority alone; a bilateral APA also involves the other country&apos;s tax authority under the treaty and gives certainty on both sides.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The Indian company files a master file where group revenue exceeds ₹500 crore and its international transactions exceed ₹50 crore. Country-by-country reporting applies at consolidated group revenue of ₹6,400 crore or more; the parent&apos;s report usually reaches India through exchange, with an Indian notification naming the reporting entity.
+        </p>
+        <h2 id="function-transfer" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Function transfers from Germany to India</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          When a German company moves engineering, IT or back-office work to its Indian company, German tax law may treat it as a function transfer (Funktionsverlagerung). The German side may then tax the profit potential that leaves Germany, valued as a transfer package, even if no asset is sold. The Indian side sees the same move as the start of a routine service, rewarded at cost plus a mark-up.
+        </p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>Document what moved, when and why, with the German board papers.</li>
+          <li>Keep the Indian company&apos;s role as a service provider clear in the intercompany agreement.</li>
+          <li>Agree the German exit valuation with German advisers before the work moves, not afterwards.</li>
+          <li>Make sure the Indian transfer pricing study describes the same facts as the German documentation.</li>
+        </ul>
+
+        <h2 id="german-documentation" className="text-2xl font-bold text-gray-900 mt-12 mb-4">German and Indian documentation side by side</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Point</th><th scope="col" className="border border-gray-300 p-3 text-left">India</th><th scope="col" className="border border-gray-300 p-3 text-left">Germany</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Local documentation</th><td className="border border-gray-300 p-3">Transfer pricing study kept on file; Form 48 filed</td><td className="border border-gray-300 p-3">Local file under German documentation rules, produced on request</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Master file</th><td className="border border-gray-300 p-3">Above the Indian revenue and transaction thresholds</td><td className="border border-gray-300 p-3">Above the German revenue threshold</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Country-by-country report</th><td className="border border-gray-300 p-3">At consolidated group revenue of ₹6,400 crore or more</td><td className="border border-gray-300 p-3">Filed by the German parent with the Federal Central Tax Office for large groups</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Year end</th><td className="border border-gray-300 p-3">31 March</td><td className="border border-gray-300 p-3">Usually 31 December</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Align the margin, the method and the description of functions in both sets, and bridge the different year ends with a quarterly margin check.
+        </p>
+
+        <h2 id="de-apa" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Bilateral APAs between India and Germany</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          India and Germany can agree bilateral advance pricing agreements under the DTAA. For a large engineering or shared service centre serving the German group, a bilateral APA fixes the method for up to five future years, with a rollback of up to four years in India, and removes the risk of both countries taxing the same profit. Smaller centres usually rely on a well-documented cost-plus model and the Indian safe harbour where it fits.
+        </p>
+        <h2 id="de-range" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What goes into the cost base</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A cost-plus model is only as good as its cost base. Indian officers expect the mark-up to apply to all operating costs of the service: salaries and benefits, rent, depreciation, software, travel and the cost of employee share awards recharged by the German parent. Costs passed through without any value added, such as third-party licences bought for the group, can sometimes be charged at cost, but only if the Indian company genuinely adds no value and the agreement says so.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          <strong>Example.</strong> An Indian engineering centre with costs of ₹15 crore charges the GmbH cost plus 8% while Indian comparables support about 14%. The ₹90 lakh gap would be added to Indian income on audit, and Germany would relieve it only through the Mutual Agreement Procedure. Setting the mark-up from Indian benchmarks, on the full cost base, avoids this.
+        </p>
+        <h2 id="de-checklist" className="text-2xl font-bold text-gray-900 mt-12 mb-4">A year-end checklist for German groups</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          In February, test the Indian margin on management accounts. In March, issue any true-up invoice before the Indian books close. Between April and August, update the Indian study with current comparables. By 31 October, file Form 48 with the tax audit. Then share the final Indian figures with the German documentation team for the 31 December year.
+        </p>
+
+
+        <h2 id="de-audit-readiness" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Preparing for audits in both countries</h2>
+        <p className="text-gray-700 mb-4">German groups are reviewed from both directions. The German tax auditor looks at whether functions or profit potential have moved to India without compensation, while the Indian officer asks whether the Indian subsidiary earns enough for what it does. The same intercompany agreements and functional analysis are examined in both reviews.</p>
+        <p className="text-gray-700 mb-4">Prepare the German and Indian transfer pricing documentation from one shared description of the Indian company&apos;s functions, assets and risks. Check before each year end that the cost base, the markup and any adjustment booked after 31 December are reflected consistently in both sets of books. Where the Indian team&apos;s role has grown, for example from coding to product ownership, update the model and the documentation in the same year. For larger flows, a bilateral advance pricing agreement can give certainty in both countries for several years.</p>
+        <p className="text-gray-700 mb-4">Agree a named reviewer in the German tax team who signs off the Indian study each year. A reviewer who also owns the German local file can confirm that the two documents describe the same arrangement and raise any differences before either tax authority does.</p>
+        <p className="text-gray-700 mb-4">Record the sign-off and any open points in the transfer pricing file for the year, with the date and the reviewer&apos;s name.</p>
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -204,51 +283,14 @@ export default function TransferPricingPage() {
 
         <p className="mt-6">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a German team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for transfer pricing India for German parent companies, start with the decision a German company has to make. The form name is the second conversation, not the first. If the parent team asks about intercompany pricing India, answer it from this same file. It is not a separate project. Keep Form 3CEB in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put arm's length on the checklist before the first filing, not after someone asks where it went. safe harbour sits on the critical path more often than people expect. Leave a line for it in the working paper. The Handelsregister extract has to be notarised and apostilled. GDPR and works-council questions travel with the people plan. They do not replace the Indian forms. Compute withholding on the Indian rule, then check the treaty.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Doing it the other way round is how a rate gets applied to the wrong payment. Write invoice descriptions that a tax officer can understand without a call. 'Management support' with no hours and no names will not do. Keep the advance-tax dates in the same diary as the group forecast. A missed instalment is a quiet interest cost the parent will ask about later. GST registration should follow the activity, not a guess in the first week.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Registering too early creates returns with nothing on them. Registering late creates a different problem. Store the treaty residency certificate with the withholding working paper. The rate is only as good as the paper that supports it. Once a year, read the intercompany agreements against the invoices. Contracts and billing drift apart, and the drift is what gets questioned. Corporate tax, GST and transfer pricing are three calendars. A team that watches only the income-tax return will miss a GST date, and the GST date is monthly.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Give every intercompany charge a basis before the invoice goes out. A year-end true-up with no working paper is how a transfer-pricing file gets thin. Do not translate the Indian sequence into the sequence you use at home. The words look familiar. The order is not, and the home order will get a form rejected. When a date moves, tell the parent the same day. A quiet slip becomes a quarter-end surprise, and the person who has to explain it is rarely the person who moved the date.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Save the acknowledgement. The form, on its own, does not prove you filed. The acknowledgement is what you produce when the group auditor asks. Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team. If a step needs a wet-ink signature, book it before the signatory travels.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Chasing a director through an airport lounge is how a simple filing takes a month. One folder for the year, with a dull name, beats a trail of attachments. The next finance manager should be able to open it and see what was filed without calling anyone. Read the activity you registered against the work you actually do. Drift is quiet. It shows up when a bank, a customer or an auditor asks a question you did not expect.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">What we ask on the first call</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before. Ask the bank what it wants before the money leaves.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted. Write the owner's name next to every filing. If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/corporate-tax-gst-transfer-pricing" className="font-semibold text-blue-800 underline">tax and transfer pricing</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

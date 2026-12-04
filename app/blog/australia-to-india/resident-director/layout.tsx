@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Resident Director in India: 2026 Guide for Foreign Firms",
+    absolute: "Resident Director in India for Australian Companies",
   },
   description:
-    "Resident director in India. It covers the structure, the papers your parent signs and the filings that follow, including who signs each paper. We map the steps.",
-  keywords: ["resident director in India", "nominee director services India", "section 149(3) resident director", "182 days", "DIN", "director liability", "Companies Act"],
+    "Every Indian company needs a resident director who stayed in India for 182 days in the year. How Australian groups meet the rule, and the tax points.",
   alternates: guideAlternates("australia", "resident-director"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Resident%20Director%20in%20India%3A%202026%20Guide%20for%20Foreign%20Firms", width: 1200, height: 630, alt: "Resident Director in India: 2026 Guide for Foreign Firms" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Resident%20Director%20for%20an%20Australian-Owned%20Company", width: 1200, height: 630, alt: "Resident Director in India for Australian Companies" }],
     siteName: "AU Corporate",
-    title: "Resident Director in India: 2026 Guide for Foreign Firms",
+    title: "Resident Director in India for Australian Companies",
     description:
-      "Resident director in India. It covers the structure, the papers your parent signs and the filings that follow, including who signs each paper. We map the steps.",
+      "Every Indian company needs a resident director who stayed in India for 182 days in the year. How Australian groups meet the rule, and the tax points.",
     url: "https://www.theaucorp.com/australia-to-india/resident-director",
     locale: "en_AU",
   },
-  twitter: {
-    title: "Resident Director in India: 2026 Guide for Foreign Firms",
+  twitter: { card: "summary_large_image",
+    title: "Resident Director in India for Australian Companies",
     description:
-      "Resident director in India. It covers the structure, the papers your parent signs and the filings that follow, including who signs each paper. We map the steps.",
+      "Every Indian company needs a resident director who stayed in India for 182 days in the year. How Australian groups meet the rule, and the tax points.",
   },
 }
 

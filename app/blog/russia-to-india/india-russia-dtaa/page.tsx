@@ -22,24 +22,28 @@ const toc = [
   { id: "gains", label: "Share gains and exit" },
   { id: "relief", label: "Relief from double tax" },
   { id: "abuse", label: "Anti-abuse and the MLI" },
-  { id: "claim", label: "How to claim treaty rates" },
+  { id: "claim", label: "How to claim DTAA rates" },
   { id: "trc-russia", label: "Getting the Russian tax residency certificate (TRC)" },
   { id: "timing-russia", label: "Withholding is due even when the payment is delayed" },
   { id: "royalty-russia", label: "Royalties and technical fees: what counts" },
   { id: "example-russia", label: "Worked example: dividend to a Russian parent" },
   { id: "map", label: "Disputes" },
+  { id: "claim-pack", label: "The DTAA claim pack, payment by payment" },
+  { id: "royalty-or-not", label: "Royalty or business income: why the label matters" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
 const faqs = [
   { q: "Is there a tax treaty between India and Russia?", a: "Yes. It was signed on 25 March 1997 and entered into force on 11 April 1998." },
-  { q: "What is the Indian withholding tax on dividends paid to a Russian parent?", a: "10% of the gross amount under the treaty if the beneficial owner is taxable in Russia and the paperwork is in place. The domestic rate is about 20% plus surcharge and cess." },
-  { q: "What are the treaty rates on interest, royalties and technical fees?", a: "10% each, with 0% interest for governments, local authorities and the Central Bank." },
-  { q: "When does a Russian company have a permanent establishment in India?", a: "Through a fixed place, a building or installation project over 12 months, or a dependent agent. The treaty has no separate day-count services PE clause." },
+  { q: "What is the Indian withholding tax on dividends paid to a Russian parent?", a: "10% of the gross amount under the DTAA if the beneficial owner is taxable in Russia and the paperwork is in place. The domestic rate is about 20% plus surcharge and cess." },
+  { q: "What are the DTAA rates on interest, royalties and technical fees?", a: "10% each, with 0% interest for governments, local authorities and the Central Bank." },
+  { q: "When does a Russian company have a permanent establishment in India?", a: "Through a fixed place, a building or installation project over 12 months, or a dependent agent. The DTAA has no separate day-count services PE clause." },
   { q: "Are gains on Indian shares taxable in India for a Russian seller?", a: "Yes. Article 13 allows India to tax gains on shares of an Indian company." },
-  { q: "Does the MLI affect the treaty?", a: "Yes. Both countries are covered parties, and the principal purpose test applies to Indian withholding from 1 April 2021." },
-  { q: "What documents prove treaty eligibility?", a: "A tax residency certificate from the Russian Federal Tax Service, Form 41 and a declaration of beneficial ownership and no PE." },
-  { q: "Does the treaty remove sanctions risk?", a: "No. It deals only with tax. Sanctions and banking questions are separate." },
+  { q: "Does the MLI affect the DTAA?", a: "Yes. Both countries are covered parties, and the principal purpose test applies to Indian withholding from 1 April 2021." },
+  { q: "What documents prove DTAA eligibility?", a: "A tax residency certificate from the Russian Federal Tax Service, Form 41 and a declaration of beneficial ownership and no PE." },
+  { q: "Does the DTAA remove sanctions risk?", a: "No. It deals only with tax. Sanctions and banking questions are separate." },
+  { q: "What is Form 41?", a: "The Indian form in which a foreign recipient gives the details needed for a DTAA claim, previously Form 10F." },
+  { q: "What rate applies without a Russian TRC?", a: "The Indian domestic rate, which for dividends is about 20% plus surcharge and cess." },
 ]
 
 const relatedCards = [
@@ -55,9 +59,9 @@ export default function IndiaRussiaDtaaPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="India-Russia Double Taxation Agreement Explained: 10% Dividends, Interest, Royalties and Technical Fees, PE Rules and the MLI"
-        description="India Russia DTAA. It covers corporate tax, GST, intercompany charges and the calendar to track in plain English with the dates named for your finance team now."
+        description="The India-Russia tax treaty explained for a Russian parent: 10% dividends, interest, royalties and fees for technical services, permanent establishment, share gains, credit method, the MLI principal purpose test and how to claim treaty rates."
         datePublished="2026-10-26"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -65,7 +69,7 @@ export default function IndiaRussiaDtaaPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Russia", href: "/russia-to-india" },
+          { label: "India Entry Services for Russian Companies", href: "/russia-to-india" },
           { label: "India-Russia DTAA: Article-by-Article Guide with Tax Rates, PE and Share Gains" },
         ]}
       />
@@ -73,7 +77,7 @@ export default function IndiaRussiaDtaaPage() {
       <GuideHero
         eyebrow="Tax: DTAA"
         title="India-Russia Double Taxation Agreement Explained: 10% Dividends, Interest, Royalties and Technical Fees, PE Rules and the MLI"
-        updated="2 November 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -91,7 +95,7 @@ export default function IndiaRussiaDtaaPage() {
 
         <p className="mb-8">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Russia
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
@@ -136,11 +140,11 @@ export default function IndiaRussiaDtaaPage() {
                 ["Article 10", "Dividends", "10% of the gross amount", "Domestic rate on dividends to non-residents is about 20% plus surcharge and cess; beneficial owner must be subject to tax in Russia"],
                 ["Article 11", "Interest", "10% of the gross amount", "0% for the Government, political sub-divisions, local authorities and the Central Bank"],
                 ["Article 12", "Royalties, including computer software", "10% of the gross amount", "Domestic rate about 20% plus surcharge and cess"],
-                ["Article 12", "Fees for technical services", "10% of the gross amount", "No make-available condition in the treaty text as summarised"],
+                ["Article 12", "Fees for technical services", "10% of the gross amount", "No make-available condition in the DTAA text as summarised"],
                 ["Article 7", "Business profits", "Taxed in India only to the extent attributable to a PE", "Net basis for PE income"],
                 ["Article 13", "Capital gains on shares of an Indian company", "Taxable in India", "12.5% on unlisted shares held more than 24 months under domestic law"],
                 ["Article 13", "Ships and aircraft", "Taxed only in the seller's residence state", "Check the article for scope"],
-                ["Article 15", "Salary of a Russian resident", "Day-count test; confirm conditions in the treaty text", "See the employees guide"],
+                ["Article 15", "Salary of a Russian resident", "Day-count test; confirm conditions in the DTAA text", "See the employees guide"],
               ].map((row, i) => (
                 <tr key={row[0]} className={i % 2 === 1 ? "bg-gray-50" : undefined}>
                   <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">{row[0]}</th>
@@ -157,7 +161,7 @@ export default function IndiaRussiaDtaaPage() {
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
           <li><strong>Fixed place:</strong> a branch, office, factory, workshop or place of management is a PE.</li>
           <li><strong>Building site or installation:</strong> a PE only if it lasts more than 12 months. Under the Protocol, qualifying turnkey projects can be dealt with by agreement between the tax authorities, with supervisory fees taxed at 10% on the gross amount.</li>
-          <li><strong>Services:</strong> the treaty has no separate services PE clause based on day counts. Services are mainly caught as fees for technical services at 10% where they are technical, managerial or consultancy.</li>
+          <li><strong>Services:</strong> the DTAA has no separate services PE clause based on day counts. Services are mainly caught as fees for technical services at 10% where they are technical, managerial or consultancy.</li>
           <li><strong>Dependent agent:</strong> an agent who habitually concludes contracts or secures orders can create a PE; the MLI modifies the agency wording.</li>
           <li><strong>Subsidiary:</strong> an Indian subsidiary is not by itself a PE of the parent, but it can become one if it acts as a dependent agent.</li>
         </ul>
@@ -172,32 +176,32 @@ export default function IndiaRussiaDtaaPage() {
 
         <h2 id="relief" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Relief from double tax</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
-          Both countries use the credit method. The treaty&apos;s tax-sparing clause applied only for the first
+          Both countries use the credit method. The DTAA&apos;s tax-sparing clause applied only for the first
           ten years it was in effect unless extended, so do not assume it applies today. Your Russian adviser
           should confirm the credit available in Russia against Russian tax on the same income.
         </p>
 
         <h2 id="abuse" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Anti-abuse and the MLI</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
-          <li>The treaty has no limitation on benefits article of its own, but the Multilateral Instrument adds a principal purpose test and a simplified limitation on benefits for Indian withholding from 1 April 2021.</li>
+          <li>The DTAA has no limitation on benefits article of its own, but the Multilateral Instrument adds a principal purpose test and a simplified limitation on benefits for Indian withholding from 1 April 2021.</li>
           <li>India&apos;s General Anti-Avoidance Rule can also apply to arrangements whose main purpose is a tax benefit.</li>
           <li>Real commercial reasons and substance in Russia matter, especially where the Russian company is held through another entity or has little activity.</li>
         </ul>
 
-        <h2 id="claim" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How to claim treaty rates</h2>
+        <h2 id="claim" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How to claim DTAA rates</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
           <li>The Russian company obtains a tax residency certificate from the Federal Tax Service.</li>
           <li>It gives the Indian payer Form 41, the certificate and a self-declaration of beneficial ownership and no PE in India.</li>
-          <li>The Indian payer deducts Withholding Tax at the treaty rate under Section 393 of the Income-tax Act, 2025, and deposits it by the 7th of the following month.</li>
+          <li>The Indian payer deducts Withholding Tax at the DTAA rate under Section 393 of the Income-tax Act, 2025, and deposits it by the 7th of the following month.</li>
           <li>The payer issues the certificate, which the Russian company uses to claim credit in Russia.</li>
         </ol>
 
         <h2 id="trc-russia" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Getting the Russian tax residency certificate (TRC)</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          Every treaty claim starts with a <strong>tax residency certificate (TRC)</strong> from the Federal Tax Service of Russia, which Indian law requires before any treaty rate can be applied (Section 159 of the Income-tax Act, 2025). Russian companies can request it through their taxpayer account or the tax office, in Russian and with an English version available.
+          Every DTAA claim starts with a <strong>tax residency certificate (TRC)</strong> from the Federal Tax Service of Russia, which Indian law requires before any treaty rate can be applied (Section 159 of the Income-tax Act, 2025). Russian companies can request it through their taxpayer account or the tax office, in Russian and with an English version available.
         </p>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
-          <li>Ask for the certificate to cover the calendar year in which the Indian payment is made, and renew it each year: Indian payers will not apply the treaty on an expired certificate.</li>
+          <li>Ask for the certificate to cover the calendar year in which the Indian payment is made, and renew it each year: Indian payers will not apply the DTAA on an expired certificate.</li>
           <li>Make sure the company name and address match those on the contract and invoices exactly, including transliteration from Cyrillic.</li>
           <li>Keep the original and a certified translation if the Indian payer or its bank asks for one.</li>
           <li>Add Form 41 (previously Form 10F), filed on the Indian income tax portal, with the Russian taxpayer identification number (INN) and the period covered.</li>
@@ -242,7 +246,7 @@ export default function IndiaRussiaDtaaPage() {
           Under Article 12, royalties and fees for technical services paid from India to a Russian resident are capped at 10%. Royalty covers payments for the use of copyright, patents, trademarks, designs, secret processes and industrial, commercial or scientific equipment, and for information about industrial, commercial or scientific experience. Technical fees cover managerial, technical and consultancy services; there is no make-available test, so ongoing support services are usually included.
         </p>
         <p className="text-gray-600 leading-relaxed mb-10">
-          Two points often come up for Russian groups. Software sold as a standard licence without transfer of copyright is generally not royalty after the Supreme Court&apos;s 2021 Engineering Analysis decision. And where Russian engineers work on site in India, the payment may instead form part of a permanent establishment&apos;s profits if the installation or supervisory project lasts beyond the treaty threshold. See <Link href="#pe" className="text-blue-800 font-semibold hover:underline">permanent establishment</Link> above.
+          Two points often come up for Russian groups. Software sold as a standard licence without transfer of copyright is generally not royalty after the Supreme Court&apos;s 2021 Engineering Analysis decision. And where Russian engineers work on site in India, the payment may instead form part of a permanent establishment&apos;s profits if the installation or supervisory project lasts beyond the DTAA threshold. See <Link href="#pe" className="text-blue-800 font-semibold hover:underline">permanent establishment</Link> above.
         </p>
         <h2 id="example-russia" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Worked example: dividend to a Russian parent</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -282,10 +286,38 @@ export default function IndiaRussiaDtaaPage() {
 
         <h2 id="map" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Disputes</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
-          The treaty provides for mutual agreement between the tax authorities; confirm the procedure and time
+          The DTAA provides for mutual agreement between the tax authorities; confirm the procedure and time
           limits in the text. Keep transfer pricing files in both countries aligned. See{" "}
           <Link href="/russia-to-india/transfer-pricing" className="text-blue-800 font-semibold hover:underline">transfer pricing</Link>.
         </p>
+        <h2 id="claim-pack" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The DTAA claim pack, payment by payment</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Payment to the Russian company</th><th scope="col" className="border border-gray-300 p-3 text-left">Documents the Indian payer needs</th><th scope="col" className="border border-gray-300 p-3 text-left">DTAA rate</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Dividend</th><td className="border border-gray-300 p-3">TRC for the year, Form 41 (previously Form 10F), beneficial ownership declaration, board and shareholder resolutions</td><td className="border border-gray-300 p-3">10%</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Interest on a parent loan</th><td className="border border-gray-300 p-3">TRC, Form 41, loan agreement, ECB registration number</td><td className="border border-gray-300 p-3">10% (0% for government lenders and the Central Bank)</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Royalty for a licence</th><td className="border border-gray-300 p-3">TRC, Form 41, licence agreement, benefit and pricing evidence</td><td className="border border-gray-300 p-3">10%</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Fee for technical services</th><td className="border border-gray-300 p-3">TRC, Form 41, services agreement, deliverables</td><td className="border border-gray-300 p-3">10%</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Payment for goods or general services with no Indian PE</th><td className="border border-gray-300 p-3">TRC, Form 41, no-PE declaration</td><td className="border border-gray-300 p-3">Not taxable in India under the business profits article</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Without a valid TRC and Form 41, the Indian payer must withhold at the domestic rate, which for dividends is about 20% plus surcharge and cess. The DTAA rate is then recoverable only through a refund claim in an Indian tax return, which takes time and needs an Indian PAN.
+        </p>
+
+        <h2 id="royalty-or-not" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Royalty or business income: why the label matters</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Because the India-Russia DTAA taxes royalties and technical fees at 10% of the gross amount, while business profits are taxed only if the Russian company has a permanent establishment in India, the classification of each payment decides whether Indian tax applies at all. Standard software licences without transfer of copyright are generally not royalty after the Supreme Court&apos;s 2021 ruling in Engineering Analysis. Engineering design, training and technical support are usually technical fees, with no make-available test to narrow them. Classify each recurring payment once, document the reasoning, and apply it consistently in Forms 145 and 146.
+        </p>
+
+
+        <h2 id="ru-treaty-routine" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Applying the DTAA to each payment</h2>
+        <p className="text-gray-700 mb-4">The India-Russia DTAA caps Indian tax on most payments to a Russian parent at 10%, but the Indian subsidiary must apply it correctly each time. Classify every invoice as a dividend, interest, royalty, technical fee or business profits before booking it. Confirm that a current Russian tax residency certificate and Form 41 are on file. Withhold at the treaty rate only when they are, and deposit the tax by the due date even if the remittance to Russia is delayed by banking constraints.</p>
+        <p className="text-gray-700 mb-4">Keep a folder for each financial year with the invoices, the remittance forms, the withholding certificates and the residence documents. The Russian parent needs the certificates to claim credit for Indian tax in Russia, and Indian officers will ask for the same folder in an assessment. Where the payment route changes, for example from euros to rupees, record the reason and the exchange rate used.</p>
+        <p className="text-gray-700 mb-4">Review the classification of recurring payments each year. Engineering support, software and know-how arrangements often change as the Indian subsidiary matures, and the DTAA treatment can change with them. A short note in the tax file describing what the Russian parent actually provided keeps the Indian withholding position defensible.</p>
+        <p className="text-gray-700 mb-4">Keep the notes with the payment folder for at least eight years.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -329,81 +361,14 @@ export default function IndiaRussiaDtaaPage() {
 
         <p className="mt-6">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and Russian
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Russian
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Russian team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for India Russia DTAA, start with the decision a Russian company has to make. The form name is the second conversation, not the first. If the parent team asks about India Russia tax treaty, answer it from this same file. It is not a separate project. Keep DTAA rates in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put royalty on the checklist before the first filing, not after someone asks where it went. Form 10F sits on the critical path more often than people expect. Leave a line for it in the working paper. The apostille and the English translation are the document work. The longer conversation is the bank, and whether the payment route is one the bank will actually process. Corporate tax, GST and transfer pricing are three calendars.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A team that watches only the income-tax return will miss a GST date, and the GST date is monthly. Give every intercompany charge a basis before the invoice goes out. A year-end true-up with no working paper is how a transfer-pricing file gets thin. Compute withholding on the Indian rule, then check the treaty. Doing it the other way round is how a rate gets applied to the wrong payment.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Write invoice descriptions that a tax officer can understand without a call. 'Management support' with no hours and no names will not do. Keep the advance-tax dates in the same diary as the group forecast. A missed instalment is a quiet interest cost the parent will ask about later. GST registration should follow the activity, not a guess in the first week. Registering too early creates returns with nothing on them.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Registering late creates a different problem. Store the treaty residency certificate with the withholding working paper. The rate is only as good as the paper that supports it. Once a year, read the intercompany agreements against the invoices. Contracts and billing drift apart, and the drift is what gets questioned. Write the owner's name next to every filing. If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Keep the signed PDF, not a photo of the signed PDF. Banks and the Registrar both send those back, and the week you lose is never the week you had spare. Do not translate the Indian sequence into the sequence you use at home. The words look familiar. The order is not, and the home order will get a form rejected. When a date moves, tell the parent the same day.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A quiet slip becomes a quarter-end surprise, and the person who has to explain it is rarely the person who moved the date. Save the acknowledgement. The form, on its own, does not prove you filed. The acknowledgement is what you produce when the group auditor asks. Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">What we ask on the first call</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If a step needs a wet-ink signature, book it before the signatory travels. Chasing a director through an airport lounge is how a simple filing takes a month. One folder for the year, with a dull name, beats a trail of attachments. The next finance manager should be able to open it and see what was filed without calling anyone. Read the activity you registered against the work you actually do.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Drift is quiet. It shows up when a bank, a customer or an auditor asks a question you did not expect. A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted. Give the work a single name that both offices recognise. If India calls it onboarding and the parent calls it legal, the status email will talk about two projects that are one project. Decide what 'done' means before you start.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Done is not 'we sent the documents'. Done is the acknowledgement in the folder and the parent told, on the same day. Keep a decision log of three columns: the question, the answer, and who may change the answer. Memory is a poor system once a second director joins the thread. Do not collect passport scans in a personal WhatsApp chat. Put them in the folder with a restricted list.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            You will need them again, and you will not want to hunt a phone. When two documents disagree on a date of birth or a spelling, stop. Pick the passport and make everything else match it. Do not file the hopeful version. A weekly fifteen-minute call beats a monthly essay. The call has three questions: what moved, what is stuck, and what you need from the parent before Friday. If the parent wants a dashboard, give them five dates and a red or a green.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A dashboard with forty rows is where real blockers go to hide. Budget a week for the thing you have not thought of. In the first India setup it is usually a document in the wrong language, or a signatory who is on leave. Write the fee and the out-of-pocket items in the same note as the timeline. A timeline without a cost is how a finance controller loses trust in week six.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Do not promise a customer, or a new hire, a date you do not control. Promise the date you control, and describe the date that depends on a government or a bank as a range. After each filing, write one sentence on what it unlocked. The next person should see why the paper mattered, not only that it was uploaded. If you already have an Indian contractor or a consultant on the ground, list what they have signed and in whose name.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Old arrangements are the usual surprise. Keep the group's chart of accounts in mind when you open the Indian books. Rebuilding the mapping at the first close is miserable, and it is avoidable. Say no to a step that belongs to a different structure. Helpful extras are how a liaison office starts selling, or a project office starts hiring for a second client. Leave a note for the person who will do this next year.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            What felt obvious in month one is not obvious in month fourteen, and you may be that person. Check the registered email and the mobile number on the government portals. OTPs go there. If they go to someone who has left, the filing stops for a reason that takes a day to explain. When a PDF is password protected, put the password in the same folder in a plain text file with a dull name.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Auditors do not enjoy treasure hunts, and neither will you. If the parent has a travel freeze or a hiring freeze, say so. The India plan changes when nobody can visit and nobody can be added to payroll. Pretending otherwise wastes a month. Number the documents the way the bank will number them. A covering index with ten lines saves a reviewer from opening every PDF to find the board resolution.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If a translation is required, translate the document you will actually file, not an earlier draft. Version mix-ups are a quiet way to submit the wrong share capital. Put the registered office address on the invoice template before the first invoice goes out. Changing it later means a trail of documents with two addresses, and someone will pick the old one. Agree who may speak to the bank. If three people call with three versions of the purpose, the account opening slows down for a reason that has nothing to do with the paperwork.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Keep a copy of what you told the parent last week. When the date moves, the explanation should start from that note, not from a reconstructed memory of the call. Keep the signed pack in one folder.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/corporate-tax-gst-transfer-pricing" className="font-semibold text-blue-800 underline">tax and transfer pricing</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

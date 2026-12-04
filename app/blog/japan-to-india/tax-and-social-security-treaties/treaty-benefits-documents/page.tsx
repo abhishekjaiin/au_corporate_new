@@ -20,6 +20,8 @@ const toc = [
   { id: "form41", label: "Filing Form 41 in India" },
   { id: "tests", label: "Beneficial ownership and anti-abuse" },
   { id: "routine", label: "A routine for recurring payments" },
+  { id: "form-10f", label: "Form 41, formerly Form 10F: what changed" },
+  { id: "jp-documents-calendar", label: "A calendar for renewing the documents" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -33,6 +35,7 @@ const faqs = [
   { q: "Does a regional holding company change the position?", a: "It can. The treaty then depends on that company's own residence and beneficial ownership, so the structure needs review." },
   { q: "Can the Japanese parent file Form 41 without an Indian PAN?", a: "The portal requires a PAN or a non-resident registration, so the parent usually obtains one." },
   { q: "Which payments benefit from the 10% rate?", a: "Dividends, interest, royalties and fees for technical services paid to a Japanese resident beneficial owner." },
+  { q: "Is Form 10F still needed?", a: "Its replacement, Form 41, is. The content and purpose are the same as the former Form 10F." },
 ]
 
 const relatedCards = [
@@ -48,9 +51,9 @@ export default function TreatyBenefitsDocumentsPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="How to Claim India-Japan Treaty Benefits: Certificate of Residence, Form 41 and Beneficial Ownership"
-        description="Form 10F and tax residency certificate. It covers corporate tax, GST, intercompany charges and the calendar to track so the dates stay honest. We map the steps."
+        description="Documents a Japanese company needs to claim India-Japan treaty rates: certificate of residence, Form 41 (previously Form 10F) and no-PE declaration."
         datePublished="2026-10-20"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -58,7 +61,7 @@ export default function TreatyBenefitsDocumentsPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Japan", href: "/japan-to-india" },
+          { label: "India Entry Services for Japanese Companies", href: "/japan-to-india" },
           { label: "Tax and Social Security Treaties", href: "/japan-to-india/tax-and-social-security-treaties" },
           { label: "Claiming India-Japan Treaty Benefits: Forms and Documents" },
         ]}
@@ -67,7 +70,7 @@ export default function TreatyBenefitsDocumentsPage() {
       <GuideHero
         eyebrow="Treaties: claiming relief"
         title="How to Claim India-Japan Treaty Benefits: Certificate of Residence, Form 41 and Beneficial Ownership"
-        updated="2 November 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -79,7 +82,7 @@ export default function TreatyBenefitsDocumentsPage() {
 
         <p className="mb-8">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Japan
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
@@ -163,6 +166,17 @@ export default function TreatyBenefitsDocumentsPage() {
           <li>Check each payment type against the treaty article that applies.</li>
           <li>Prepare Forms 145 and 146 with the treaty rate stated.</li>
         </ol>
+        <h2 id="form-10f" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Form 41, formerly Form 10F: what changed</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Under the Income-tax Act, 2025, Form 10F has been renumbered as Form 41. The content is the same: the recipient&apos;s status, nationality, tax identification number, residence period and address, filed electronically on the Indian tax portal. Payers still sometimes ask for Form 10F by its old name; a Form 41 filed online meets the same requirement.
+        </p>
+
+
+        <h2 id="jp-documents-calendar" className="text-2xl font-bold text-gray-900 mt-12 mb-4">A calendar for renewing the documents</h2>
+        <p className="text-gray-700 mb-4">Certificates of residence usually cover a single year, and Form 41 (the old Form 10F) should match the period of each certificate. Diary the renewal a month before the period ends so that the Indian company never has to withhold at the higher domestic rate while documents are pending.</p>
+        <p className="text-gray-700 mb-4">Keep scanned copies of every Form 10F or Form 41 submission and certificate in the payment folder for the year, so the Indian finance team can show reviewers which documents supported each reduced rate.</p>
+
+        <p className="text-gray-600 leading-relaxed mb-10">The certificate of residence is India&apos;s tax residency certificate (TRC) requirement for Japanese recipients. It is issued by the Japanese tax office, and the Indian payer should hold it before applying a treaty rate.</p>
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -202,38 +216,14 @@ export default function TreatyBenefitsDocumentsPage() {
 
         <p className="mt-6">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Japanese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for Form 10F and tax residency certificate, start with the decision a Japanese company has to make. The form name is the second conversation, not the first. If the parent team asks about DTAA benefit documents, answer it from this same file. It is not a separate project. Put TRC on the checklist before the first filing, not after someone asks where it went. Tokyo will want a short Japanese recap of what India just filed.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Write that recap when you file, or it becomes a second project. Once a year, read the intercompany agreements against the invoices. Contracts and billing drift apart, and the drift is what gets questioned. Corporate tax, GST and transfer pricing are three calendars. A team that watches only the income-tax return will miss a GST date, and the GST date is monthly. Give every intercompany charge a basis before the invoice goes out.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A year-end true-up with no working paper is how a transfer-pricing file gets thin. Compute withholding on the Indian rule, then check the treaty. Doing it the other way round is how a rate gets applied to the wrong payment. Write invoice descriptions that a tax officer can understand without a call. 'Management support' with no hours and no names will not do. Keep the advance-tax dates in the same diary as the group forecast.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A missed instalment is a quiet interest cost the parent will ask about later. GST registration should follow the activity, not a guess in the first week. Registering too early creates returns with nothing on them. Registering late creates a different problem. Store the treaty residency certificate with the withholding working paper. The rate is only as good as the paper that supports it. One folder for the year, with a dull name, beats a trail of attachments.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The next finance manager should be able to open it and see what was filed without calling anyone.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/corporate-tax-gst-transfer-pricing" className="font-semibold text-blue-800 underline">tax and transfer pricing</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

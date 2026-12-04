@@ -46,7 +46,7 @@ export default function CommonMistakesPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="13 Costly Mistakes UK Companies Make When Setting Up in India"
-        description="Mistakes when setting up a company in India from UK. It covers the structure, the papers your parent signs and the filings that follow so the dates stay honest."
+        description="The 13 most common and costly mistakes UK companies make setting up an Indian subsidiary, with the fix for each and a pre-filing checklist."
         datePublished="2026-10-19"
         dateModified="2026-10-19"
         isPartOfUrl={PARENT_URL}
@@ -56,7 +56,7 @@ export default function CommonMistakesPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the UK", href: "/uk-to-india" },
+          { label: "India Entry Services for UK Companies", href: "/uk-to-india" },
           { label: "13 Mistakes UK Companies Make Setting Up in India, and How to Avoid Them" },
         ]}
       />
@@ -80,7 +80,7 @@ export default function CommonMistakesPage() {
 
         <p className="mb-8">
           <Link href="/uk-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the UK
+            &larr; Back to India Entry Services for UK Companies
           </Link>
         </p>
 
@@ -148,6 +148,12 @@ export default function CommonMistakesPage() {
           <li>Data transfer mechanism, anti-bribery and anti-fraud policies in place.</li>
         </ul>
 
+        <h2 id="uk-mistake-costs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What these mistakes cost to fix</h2>
+        <p className="text-gray-700 mb-4">Most of the thirteen mistakes are cheap to prevent and expensive to correct. A late FC-GPR filing needs a late submission fee or, after a longer delay, a compounding application to the Reserve Bank. A missed treaty claim cannot always be recovered through a refund, so the extra Indian tax may become a permanent cost to the UK group. Transfer pricing gaps lead to adjustments and interest. Fixing a mistake after a UK audit or due diligence exercise has found it also takes management time on both sides, which is why we recommend a short review of the Indian subsidiary every six months.</p>
+        <p className="text-gray-700 mb-4">The review need not be long: an hour with the Indian finance lead and a checklist of the thirteen points above is usually enough to find any gaps.</p>
+
+        <p className="text-gray-700 mb-4">Late FEMA filings are among the most frequent problems. A delayed FC-GPR can usually be regularised with a late submission fee, but repeated or unreported delays can lead to FEMA penalties or compounding with the RBI, which takes time and fees that a simple diary would have avoided.</p>
+
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Check the rules at the primary sources:{" "}
@@ -190,7 +196,7 @@ export default function CommonMistakesPage() {
 
         <p className="mt-6">
           <Link href="/uk-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for UK Companies
           </Link>
         </p>
 
@@ -199,33 +205,6 @@ export default function CommonMistakesPage() {
           Last updated 19 October 2026. General information only, not legal or tax advice. Indian and UK rules
           change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a UK team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for mistakes when setting up a company in India from UK, start with the decision a UK company has to make. The form name is the second conversation, not the first. If the parent team asks about India entry pitfalls, answer it from this same file. It is not a separate project. Put FEMA penalties on the checklist before the first filing, not after someone asks where it went.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            late filing sits on the critical path more often than people expect. Leave a line for it in the working paper. Companies House papers still need a notary and an apostille before India will rely on them. HMRC questions can wait until the Indian facts are finished. Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route. Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep. Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Start the home-country notarisation while the Indian name is in process. That pack is usually the long pole. Waiting until India asks for it is how timelines slip. Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back. Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The certificate of incorporation does not pay anyone. Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment. Save the acknowledgement. The form, on its own, does not prove you filed. The acknowledgement is what you produce when the group auditor asks. Use the legal name of the Indian entity on the invoice, the contract and the bank.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A brand name that is close enough for a website is not close enough for a KYC team.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

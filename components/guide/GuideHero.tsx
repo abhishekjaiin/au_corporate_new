@@ -1,11 +1,13 @@
 import { AuthorLink } from "@/components/AuthorLink"
+import { InquiryTrigger } from "@/components/InquiryTrigger"
+import { GuideHeroFacts } from "@/components/guide/GuideHeroFacts"
 
 /**
- * Hero for the long-form "guide" content format (country-entry hubs and
- * their spoke articles under /blog). Breadcrumb renders separately, above
- * this, per the site's established convention — not as light-on-navy
- * crumbs inside the hero, which would be a one-off pattern just for this
- * template.
+ * Hero for country pages and the other in-depth pages. It uses the same
+ * layout as the service pages (two columns, consultation and quote buttons,
+ * trust line, service summary card) so country pages read as AU Corporate's
+ * services for that country. The reviewer line keeps the author and date
+ * signals. Breadcrumb renders separately, above this.
  */
 export function GuideHero({
   eyebrow,
@@ -19,14 +21,33 @@ export function GuideHero({
   updated: string
 }) {
   return (
-    <section className="py-16 bg-gradient-to-r from-[#081a42] to-[#0d2a5c] text-white">
-      <div className="max-w-4xl mx-auto px-4">
-        <span className="text-sm font-semibold uppercase tracking-wider text-gold">{eyebrow}</span>
-        <h1 className="mb-4 mt-3 text-4xl font-bold md:text-5xl leading-tight">{title}</h1>
-        {dek && <p className="mb-6 text-xl leading-relaxed text-white/85">{dek}</p>}
-        <p className="text-sm text-white/70">
-          By <AuthorLink className="font-semibold text-white hover:underline" />, Chartered Accountant (All India Rank 44; ICAI membership no. 544646), AU Corporate &middot; Last updated {updated}
-        </p>
+    <section className="bg-gradient-to-r from-[#081a42] to-[#0d2a5c] text-white py-14 md:py-16">
+      <div className="max-w-6xl mx-auto px-4">
+        <div className="flex flex-col lg:flex-row gap-10 lg:items-center">
+          <div className="flex-[1.4] min-w-0">
+            <span className="text-sm font-semibold uppercase tracking-wider text-gold">{eyebrow}</span>
+            <h1 className="mb-5 mt-3 text-4xl font-bold md:text-5xl leading-tight">{title}</h1>
+            {dek && <p className="mb-6 text-xl leading-relaxed text-white/85 max-w-2xl">{dek}</p>}
+            <div className="flex flex-wrap gap-3 mb-6">
+              <a
+                href="https://cal.com/abhishek-jaiin-ybbklq/30min"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block px-5 py-3 rounded-lg font-bold text-sm bg-gold text-[#081a42] hover:bg-gold-dark transition"
+              >
+                Book Consultation with an Expert
+              </a>
+              <InquiryTrigger className="inline-block px-5 py-3 rounded-lg font-bold text-sm border-2 border-white text-white hover:bg-white/10 transition">
+                Get a Fixed Quote
+              </InquiryTrigger>
+            </div>
+            <p className="text-sm text-white/70">150+ Subsidiaries Incorporated &middot; Parent Companies from 10+ Countries &middot; Since 2016</p>
+            <p className="mt-3 text-xs text-white/60">
+              Reviewed by <AuthorLink className="font-semibold text-white/80 hover:underline" />, Chartered Accountant (ICAI membership no. 544646) &middot; Updated {updated}
+            </p>
+          </div>
+          <GuideHeroFacts />
+        </div>
       </div>
     </section>
   )

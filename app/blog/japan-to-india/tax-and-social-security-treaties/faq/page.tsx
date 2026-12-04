@@ -127,7 +127,7 @@ export default function TaxAndSocialSecurityTreatiesFaqPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Questions About the India-Japan Tax Treaty and Social Security Agreement"
-        description="India Japan tax treaty FAQ. It covers corporate tax, GST, intercompany charges and the calendar to track, including who signs each paper. Start with the papers."
+        description="50 plain answers on the India-Japan tax treaty, 10% withholding rates, certificate of residence, Form 41, expat tax and the Japan-India social security agreement."
         datePublished="2026-10-20"
         dateModified="2026-10-20"
         isPartOfUrl={PARENT_URL}
@@ -137,7 +137,7 @@ export default function TaxAndSocialSecurityTreatiesFaqPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Japan", href: "/japan-to-india" },
+          { label: "India Entry Services for Japanese Companies", href: "/japan-to-india" },
           { label: "Tax and Social Security Treaties", href: "/japan-to-india/tax-and-social-security-treaties" },
           { label: "FAQs" },
         ]}
@@ -152,8 +152,7 @@ export default function TaxAndSocialSecurityTreatiesFaqPage() {
       <article className="max-w-4xl mx-auto px-4 py-14">
         <p className="mb-8">
           <Link href="/japan-to-india/tax-and-social-security-treaties" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: Tax and Social Security Treaties
-          </Link>
+            &larr; Back to India Entry Services for Japanese Companies</Link>
         </p>
 
         <GuideAnswerBox title="How to use this page">
@@ -204,8 +203,7 @@ export default function TaxAndSocialSecurityTreatiesFaqPage() {
 
         <p className="mb-10">
           <Link href="/japan-to-india/tax-and-social-security-treaties" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: Tax and Social Security Treaties
-          </Link>
+            &larr; Back to India Entry Services for Japanese Companies</Link>
         </p>
 
         <h2 id="guides" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Read the full guides</h2>
@@ -228,7 +226,7 @@ export default function TaxAndSocialSecurityTreatiesFaqPage() {
 
         <p className="mt-6">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Japan
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
@@ -237,17 +235,6 @@ export default function TaxAndSocialSecurityTreatiesFaqPage() {
           Last updated 20 October 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Japanese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for India Japan tax treaty FAQ, start with the decision a Japanese company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/corporate-tax-gst-transfer-pricing" className="font-semibold text-blue-800 underline">tax and transfer pricing</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

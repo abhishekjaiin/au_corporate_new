@@ -126,6 +126,11 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: "/japan-alliance",
+        destination: "/partners/nihon-bashi",
+        permanent: true,
+      },
+      {
         source: "/blog/wholly-owned-subsidiary",
         destination: "/india-subsidiary-registration",
         permanent: true,

@@ -23,6 +23,7 @@ const toc = [
   { id: "compliance", label: "The payroll compliance cycle" },
   { id: "codes", label: "The labour codes" },
   { id: "eor", label: "Employer of Record as a first step" },
+  { id: "ctc", label: "Cost to company (CTC) and the Indian payroll" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -34,6 +35,8 @@ const faqs = [
   { q: "Do Indian employees have a trade union?", a: "Trade unions exist and may be recognised in larger establishments. There is no statutory structure like a Chinese employee congress, but grievance processes and inspections apply." },
   { q: "Is an Employer of Record a long-term solution?", a: "Not usually. It suits a pilot. For a stable team a subsidiary gives control, brand and a clean legal position." },
   { q: "Should a Chinese-owned employer expect extra scrutiny?", a: "Often yes. Keep full records of wages, hours, provident fund and ESI, and written policies, because inspectors and customers look closely at foreign-owned firms." },
+  { q: "Can the Indian payroll be outsourced?", a: "Yes. Many {a}-owned companies outsource payroll processing, statutory filings and payslips to an Indian firm, while HR decisions stay in-house." },
+  { q: "When must payroll deductions be deposited?", a: "Tax deducted through payroll by the 7th of the following month, and provident fund and ESI by the 15th." },
 ]
 
 const relatedCards = [
@@ -49,9 +52,9 @@ export default function HiringInIndiaPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Hiring in India as a Chinese Employer: Local Contracts, Statutory Benefits and Managing Mixed Teams"
-        description="Hiring employees in India for Chinese companies. It covers the right visa, the employer on the contract and the papers to carry for your team. We map the steps."
+        description="A guide for Chinese HR teams hiring in India: written contracts, provident fund, ESI, gratuity, labour codes, notice and termination, working hours, grievance rules and the practical issues of managing a mixed Indian and Chinese team."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-CN"
       />
@@ -59,7 +62,7 @@ export default function HiringInIndiaPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from China", href: "/china-to-india" },
+          { label: "India Entry Services for Chinese Companies", href: "/china-to-india" },
           { label: "Hiring in India for a Chinese-Owned Company: Contracts, Provident Fund, Labour Codes and Local Management" },
         ]}
       />
@@ -67,7 +70,7 @@ export default function HiringInIndiaPage() {
       <GuideHero
         eyebrow="People: hiring in India"
         title="Hiring in India as a Chinese Employer: Local Contracts, Statutory Benefits and Managing Mixed Teams"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -84,7 +87,7 @@ export default function HiringInIndiaPage() {
 
         <p className="mb-8">
           <Link href="/china-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from China
+            &larr; Back to India Entry Services for Chinese Companies
           </Link>
         </p>
 
@@ -185,6 +188,26 @@ export default function HiringInIndiaPage() {
           subsidiary, with the approval needed for Chinese investment, once headcount is stable. See{" "}
           <Link href="/china-to-india/structure-options" className="text-blue-800 font-semibold hover:underline">structure options</Link>.
         </p>
+        <h2 id="ctc" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Cost to company (CTC) and the Indian payroll</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Indian offers are quoted as an annual cost to company (CTC). Chinese HR teams should present offers the same way, because candidates compare on CTC, and the payroll then breaks it into its parts:
+        </p>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">CTC component</th><th scope="col" className="border border-gray-300 p-3 text-left">Note</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Basic salary</th><td className="border border-gray-300 p-3">Wages must be at least 50% of total remuneration under the labour codes</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Allowances</th><td className="border border-gray-300 p-3">House rent and other allowances, partly tax-free for the employee</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Employer provident fund</th><td className="border border-gray-300 p-3">12% of basic wages, often capped by policy</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Gratuity provision</th><td className="border border-gray-300 p-3">15 days&apos; wages per year of service, capped at ₹20 lakh, paid after five years</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Insurance and variable pay</th><td className="border border-gray-300 p-3">Group health cover and an annual bonus are usual</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Each month the payroll deducts income tax, employee provident fund and professional tax, deposits tax by the 7th and provident fund by the 15th, and pays wages by the 7th of the following month. Take-home pay is therefore well below CTC divided by twelve.
+        </p>
+
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -228,39 +251,15 @@ export default function HiringInIndiaPage() {
 
         <p className="mt-6">
           <Link href="/china-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Chinese Companies
           </Link>
         </p>
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Chinese
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Chinese
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Chinese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for hiring employees in India for Chinese companies, start with the decision a Chinese company has to make. The form name is the second conversation, not the first. If the parent team asks about payroll compliance India, answer it from this same file. It is not a separate project. Keep employee benefits India in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put CTC on the checklist before the first filing, not after someone asks where it went. Check the shareholder chain for Press Note 3 before anyone drafts an Indian form. Legalised documents and a certified English translation are the usual long pole. Start the visa work before the person gives notice at home. Document legalisation and appointments take longer than the slide says. Local hires need a real Indian employer.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The parent company abroad is not that employer, even if it pays the group bonus. Keep passport copies, the visa and the address registration where HR can find them. Do not leave them in the person's own laptop only. Tax residence and social security are a separate note from the visa. A person can be allowed to work and still create a payroll question you have not modelled. If the assignment is short, say so in the letter.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Open-ended expat letters are how a six-month plan becomes an unplanned local hire. Match the visa to the stay. A business visa is for visits. It is not permission to live in India and run the office. The employment visa follows the employer. If you later move the person to a new entity, the visa conversation starts again. Plan the employer first. Send one PDF that has the contract, the entity name and the role.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Immigration and payroll both read it, so it has to be the same story. One folder for the year, with a dull name, beats a trail of attachments. The next finance manager should be able to open it and see what was filed without calling anyone.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/payroll-expat-services" className="font-semibold text-blue-800 underline">payroll and expat support</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

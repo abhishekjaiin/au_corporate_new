@@ -22,6 +22,7 @@ const toc = [
   { id: "fema", label: "FEMA pricing and reporting" },
   { id: "closure", label: "Closing the company" },
   { id: "restructure", label: "Restructuring within the group" },
+  { id: "exit-at-a-glance", label: "Exit routes at a glance" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -48,9 +49,9 @@ export default function ExitAndRestructuringPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Exiting an Indian Subsidiary from Hong Kong: Share Sale, Buy-Back, Merger, Voluntary Liquidation and Tax on the Exit"
-        description="How to close a subsidiary in India. It covers the structure, the papers your parent signs and the filings that follow before money moves. Start with the papers."
+        description="How a Hong Kong parent exits or restructures an Indian business: sale of shares, FEMA pricing, FC-TRS, capital gains tax, buy-back, merger, voluntary liquidation, strike-off and the treaty position."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -58,7 +59,7 @@ export default function ExitAndRestructuringPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Hong Kong", href: "/hong-kong-to-india" },
+          { label: "India Entry Services for Hong Kong Companies", href: "/hong-kong-to-india" },
           { label: "Exit and Restructuring in India for a Hong Kong Parent: Share Sale, Buy-Back, Liquidation and Strike-Off" },
         ]}
       />
@@ -66,7 +67,7 @@ export default function ExitAndRestructuringPage() {
       <GuideHero
         eyebrow="Exit: sale and closure"
         title="Exiting an Indian Subsidiary from Hong Kong: Share Sale, Buy-Back, Merger, Voluntary Liquidation and Tax on the Exit"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -84,7 +85,7 @@ export default function ExitAndRestructuringPage() {
 
         <p className="mb-8">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Hong Kong
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
@@ -176,6 +177,25 @@ export default function ExitAndRestructuringPage() {
           See{" "}
           <Link href="/hong-kong-to-india/hong-kong-as-regional-hub-for-india" className="text-blue-800 font-semibold hover:underline">the regional hub guide</Link>.
         </p>
+        <h2 id="exit-at-a-glance" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Exit routes at a glance</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Exit route</th><th scope="col" className="border border-gray-300 p-3 text-left">Main steps</th><th scope="col" className="border border-gray-300 p-3 text-left">Typical time</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share transfer to a buyer</th><td className="border border-gray-300 p-3">Valuation, share purchase agreement, withholding by the buyer, Form FC-TRS within 60 days</td><td className="border border-gray-300 p-3">Two to four months</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Strike-off under Section 248</th><td className="border border-gray-300 p-3">Dormant company; liabilities cleared; Form STK-2 with indemnity and affidavits</td><td className="border border-gray-300 p-3">Several months</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Merger through the NCLT</th><td className="border border-gray-300 p-3">Scheme approved by the National Company Law Tribunal, or the fast-track route for group companies</td><td className="border border-gray-300 p-3">Six to twelve months</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Voluntary liquidation</th><td className="border border-gray-300 p-3">Declaration of solvency, liquidator, sale of assets, final distribution</td><td className="border border-gray-300 p-3">A year or more</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          For a Hong Kong parent the exit choice usually turns on tax on both sides and on how quickly cash is needed. If the buyer, or its beneficial owner, is from a country sharing a land border with India, Press Note 3 approval is needed before the transfer. Plan the exit early, because clean records from the first year make every exit route faster.
+        </p>
+
+
+        <h2 id="hk-exit-records" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Preparing for any exit</h2>
+        <p className="text-gray-700 mb-4">Keep the share register, FEMA filings and tax assessments complete, because every exit route starts with a review of these records.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -219,41 +239,14 @@ export default function ExitAndRestructuringPage() {
 
         <p className="mt-6">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Hong Kong team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for how to close a subsidiary in India, start with the decision a Hong Kong company has to make. The form name is the second conversation, not the first. If the parent team asks about strike off company India, answer it from this same file. It is not a separate project. Keep sale of Indian subsidiary in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put Section 248 on the checklist before the first filing, not after someone asks where it went. share transfer sits on the critical path more often than people expect. Leave a line for it in the working paper. Hong Kong is often the regional signer. The Indian entity still files in its own name, and the Companies Registry extract still needs an apostille. Confirm the parent can own the shares it thinks it can own.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The sector, and the shareholder chain above the parent, sometimes change the route. Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep. Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Start the home-country notarisation while the Indian name is in process. That pack is usually the long pole. Waiting until India asks for it is how timelines slip. Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back. Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The certificate of incorporation does not pay anyone. Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment. Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Keep the signed PDF, not a photo of the signed PDF.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Banks and the Registrar both send those back, and the week you lose is never the week you had spare. Do not translate the Indian sequence into the sequence you use at home. The words look familiar. The order is not, and the home order will get a form rejected. When a date moves, tell the parent the same day. A quiet slip becomes a quarter-end surprise, and the person who has to explain it is rarely the person who moved the date.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

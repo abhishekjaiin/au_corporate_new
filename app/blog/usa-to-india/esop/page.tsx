@@ -53,7 +53,7 @@ export default function EsopPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="ESOPs for Indian Employees of a US Parent: FEMA, Tax and Cost Recharge"
-        description="ESOP for Indian subsidiary employees of US parent. It covers the right visa, the employer on the contract and the papers to carry in practice. We map the steps."
+        description="How ESOPs and RSUs work for employees of an Indian subsidiary: FEMA reporting, employee tax, valuation, cost recharge and transfer pricing for a US parent."
         datePublished="2026-10-07"
         dateModified="2026-10-14"
         isPartOfUrl={PARENT_URL}
@@ -62,7 +62,7 @@ export default function EsopPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the USA", href: "/usa-to-india" },
+          { label: "India Entry Services for US Companies", href: "/usa-to-india" },
           { label: "ESOPs for Indian Employees of a US Parent Company" },
         ]}
       />
@@ -86,7 +86,7 @@ export default function EsopPage() {
 
         <p className="mb-8">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the USA
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -190,6 +190,8 @@ export default function EsopPage() {
           <li>Granting equity without a valuation.</li>
         </ul>
 
+        <p className="text-gray-600 leading-relaxed mb-10">For the Indian employee, the gain at exercise is a perquisite, so perquisite tax is withheld through Indian payroll. Holding shares of the US parent counts as overseas investment, which the FEMA ODI rules allow for employee stock plans. A cash-settled stock appreciation right (SAR) avoids issuing shares altogether, but it is taxed as salary when paid.</p>
+
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           We cover the valuation, FEMA, tax and legal work for ESOPs in India.
@@ -222,7 +224,7 @@ export default function EsopPage() {
         <GuideFaqList
           faqs={faqs}
           seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 216 FAQs"
+          seeAllLabel="See all 320 FAQs"
           seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
         />
 
@@ -242,7 +244,7 @@ export default function EsopPage() {
 
         <p className="mt-6">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -251,17 +253,6 @@ export default function EsopPage() {
           Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a US team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for ESOP for Indian subsidiary employees of US parent, start with the decision a US company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/payroll-expat-services" className="font-semibold text-blue-800 underline">payroll and expat support</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

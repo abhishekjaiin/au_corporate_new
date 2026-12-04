@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Transfer Pricing India for Australian Parent Companies",
+    absolute: "Transfer Pricing in India for Australian-Owned Subsidiaries",
   },
   description:
-    "Transfer pricing India for Australian parent companies. It covers corporate tax, GST, intercompany charges and the calendar to track, written for finance leads.",
-  keywords: ["transfer pricing India for Australian parent companies", "intercompany pricing India", "Form 3CEB", "arm's length", "safe harbour", "APA", "benchmarking", "master file"],
+    "How transfer pricing works for an Indian subsidiary of an Australian company: arm's length pricing, documentation, Form 48, methods, safe harbour and audits.",
   alternates: guideAlternates("australia", "transfer-pricing"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Transfer%20Pricing%20India%20for%20Australian%20Parent%20Companies", width: 1200, height: 630, alt: "Transfer Pricing India for Australian Parent Companies" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Transfer%20Pricing%20in%20India%20for%20Australian-Owned%20Subsidiaries", width: 1200, height: 630, alt: "Transfer Pricing in India for Australian-Owned Subsidiaries" }],
     siteName: "AU Corporate",
-    title: "Transfer Pricing India for Australian Parent Companies",
+    title: "Transfer Pricing in India for Australian-Owned Subsidiaries",
     description:
-      "Transfer pricing India for Australian parent companies. It covers corporate tax, GST, intercompany charges and the calendar to track, written for finance leads.",
+      "How transfer pricing works for an Indian subsidiary of an Australian company: arm's length pricing, documentation, Form 48, methods, safe harbour and audits.",
     url: "https://www.theaucorp.com/australia-to-india/transfer-pricing",
     locale: "en_AU",
   },
-  twitter: {
-    title: "Transfer Pricing India for Australian Parent Companies",
+  twitter: { card: "summary_large_image",
+    title: "Transfer Pricing in India for Australian-Owned Subsidiaries",
     description:
-      "Transfer pricing India for Australian parent companies. It covers corporate tax, GST, intercompany charges and the calendar to track, written for finance leads.",
+      "How transfer pricing works for an Indian subsidiary of an Australian company: arm's length pricing, documentation, Form 48, methods, safe harbour and audits.",
   },
 }
 

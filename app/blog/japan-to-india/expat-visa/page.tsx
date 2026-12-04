@@ -22,6 +22,8 @@ const toc = [
   { id: "social-security", label: "Pension and provident fund" },
   { id: "tax", label: "Income tax on both sides" },
   { id: "settling", label: "Settling in" },
+  { id: "first-month", label: "The chuzaiin's first month in India" },
+  { id: "jp-chuzaiin-family", label: "Supporting the family" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -50,9 +52,9 @@ export default function ExpatVisaPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Sending a Japanese Executive to India: Visa, Housing, Banking and Tax"
-        description="Employment visa India for Japanese nationals. It covers the right visa, the employer on the contract and the papers to carry in practice. Start with the papers."
+        description="How to relocate a Japanese executive to India: employment visa, FRRO registration, housing, banking, tax residency and permanent establishment risk for the parent."
         datePublished="2026-10-20"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -60,7 +62,7 @@ export default function ExpatVisaPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Japan", href: "/japan-to-india" },
+          { label: "India Entry Services for Japanese Companies", href: "/japan-to-india" },
           { label: "Sending a Japanese Executive to India: Visa, Housing and Tax" },
         ]}
       />
@@ -68,7 +70,7 @@ export default function ExpatVisaPage() {
       <GuideHero
         eyebrow="Mobilize: expats"
         title="Sending a Japanese Executive to India: Visa, Housing, Banking and Tax"
-        updated="2 November 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -80,7 +82,7 @@ export default function ExpatVisaPage() {
 
         <p className="mb-8">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Japan
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
@@ -158,6 +160,23 @@ export default function ExpatVisaPage() {
           <li>A PAN obtained early for the tax return and banking.</li>
           <li>A clear handover of who in Japan approves expenses, so local decisions are not slowed.</li>
         </ul>
+        <h2 id="first-month" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The chuzaiin&apos;s first month in India</h2>
+        <ol className="list-decimal pl-6 space-y-2 text-gray-700 mb-4">
+          <li>FRRO registration within 14 days of arrival for stays over 180 days.</li>
+          <li>PAN, so tax is deducted at normal rates.</li>
+          <li>Indian salary account, opened with the passport, FRRO registration and employment letter.</li>
+          <li>Lease and deposit, often advanced by the employer.</li>
+          <li>Certificate of Coverage handed to the Indian employer so provident fund is not deducted.</li>
+        </ol>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The employment category needs a salary of at least USD 25,000 a year, which Japanese assignment packages normally exceed. Business trips by head-office staff can use the e-business route, but hands-on work needs the employment category.
+        </p>
+
+
+        <h2 id="jp-chuzaiin-family" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Supporting the family</h2>
+        <p className="text-gray-700 mb-4">Chuzaiin with families settle faster when schooling, housing and medical care are arranged before arrival. Japanese schools operate in some Indian cities, and international schools fill places early, so apply as soon as the posting is confirmed. Dependants need their own visas and registrations.</p>
+        <p className="text-gray-700 mb-4">Agree, too, how the chuzaiin&apos;s family will be supported if there is a medical emergency, including which hospitals are covered by the group insurance policy and who in India will help with admission and payment.</p>
+        <p className="text-gray-700 mb-4">Share these details with the family before they travel.</p>
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -197,25 +216,14 @@ export default function ExpatVisaPage() {
 
         <p className="mt-6">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Japanese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for employment visa India for Japanese nationals, start with the decision a Japanese company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/payroll-expat-services" className="font-semibold text-blue-800 underline">payroll and expat support</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

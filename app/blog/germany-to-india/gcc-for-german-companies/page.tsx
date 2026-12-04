@@ -22,6 +22,8 @@ const toc = [
   { id: "structure", label: "Structure and tax in India" },
   { id: "germany", label: "German points to settle first" },
   { id: "start", label: "A phased start" },
+  { id: "gcc-models", label: "GCC operating models: own centre, BOT or hybrid" },
+  { id: "de-gcc-works", label: "Works council steps at home" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -46,10 +48,10 @@ export default function GccForGermanCompaniesPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Setting Up a Global Capability Centre in India: A Guide for German Mittelstand and Large Groups"
-        description="GCC in India for German companies. It covers the structure, the papers your parent signs and the filings that follow so the dates stay honest. We map the steps."
+        headline="Setting Up a Global Capability Centre in India for German Mittelstand and Large Groups"
+        description="How German companies set up captive engineering, IT and shared service centres in India: entity choice, cost-plus transfer pricing, export of services, the works council on offshoring, data and build-operate-transfer."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -57,15 +59,15 @@ export default function GccForGermanCompaniesPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Germany", href: "/germany-to-india" },
+          { label: "India Entry Services for German Companies", href: "/germany-to-india" },
           { label: "Global Capability Centres in India for German Companies: Engineering, IT and Shared Services" },
         ]}
       />
 
       <GuideHero
         eyebrow="Model: capability centre"
-        title="Setting Up a Global Capability Centre in India: A Guide for German Mittelstand and Large Groups"
-        updated="26 October 2026"
+        title="Setting Up a Global Capability Centre in India for German Mittelstand and Large Groups"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -81,7 +83,7 @@ export default function GccForGermanCompaniesPage() {
 
         <p className="mb-8">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Germany
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
@@ -173,6 +175,35 @@ export default function GccForGermanCompaniesPage() {
           <li>Document the intercompany agreement, price and data terms before work moves.</li>
           <li>Review scope and cost after 12 months.</li>
         </ol>
+        <h2 id="gcc-models" className="text-2xl font-bold text-gray-900 mt-12 mb-4">GCC operating models: own centre, BOT or hybrid</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">GCC model</th><th scope="col" className="border border-gray-300 p-3 text-left">How it works</th><th scope="col" className="border border-gray-300 p-3 text-left">Suits</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Own GCC from day one</th><td className="border border-gray-300 p-3">The parent forms its Indian company, hires and runs the centre</td><td className="border border-gray-300 p-3">Groups with India experience and a clear long-term plan</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Build-operate-transfer (BOT)</th><td className="border border-gray-300 p-3">A partner builds and runs the GCC, then transfers it to the parent&apos;s own company after an agreed period</td><td className="border border-gray-300 p-3">Groups that want speed and lower early risk</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Hybrid</th><td className="border border-gray-300 p-3">A small own GCC with some functions run by a partner or employer of record</td><td className="border border-gray-300 p-3">Testing new functions before scaling</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          SEZ and STPI units are still used for GCC premises, mainly for customs and GST advantages; the SEZ income-tax holiday is not available to units that started after 31 March 2020. Most new GCCs choose standard commercial premises and price their services to the group on a cost-plus basis.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Talent availability, rather than incentives, usually decides the GCC location. German groups most often look at Pune, Bengaluru or Chennai. See our <Link href="/gcc-setup-india" className="text-blue-800 font-semibold hover:underline">GCC setup service</Link>.
+        </p>
+        <h2 id="de-gcc-works" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Works council steps at home</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Where work moves from German sites to the Indian GCC, the German works council may have information and consultation rights, and a reconciliation of interests may be needed. Plan this before announcing the GCC, alongside the function transfer analysis for German tax.
+        </p>
+
+
+
+        <h2 id="de-gcc-first-year" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The first year of a German capability centre</h2>
+        <p className="text-gray-700 mb-4">German companies, particularly in the Mittelstand, often begin with a small engineering or IT team and grow it once the model is proven. In the first year the priorities are a clear intercompany services agreement on a cost-plus basis, a GDPR-compliant data transfer mechanism, an information security model the German IT team accepts and a German sponsor who meets the centre head regularly.</p>
+        <p className="text-gray-700 mb-4">German works councils may need to be informed or consulted if work moves from Germany to India, so involve HR and the Betriebsrat early. Review the centre after twelve months: decide whether to expand the scope, add teams in a second Indian city or move work that requires more judgement to the centre, and update the transfer pricing and permanent establishment analysis to match.</p>
+        <p className="text-gray-700 mb-4">Report the centre&apos;s results against a small set of agreed indicators each quarter, such as delivery quality, cost per role and attrition, so that the German sponsor can make growth decisions based on evidence rather than impressions.</p>
+        <p className="text-gray-700 mb-4">Review the indicators with the sponsor every year.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -216,52 +247,15 @@ export default function GccForGermanCompaniesPage() {
 
         <p className="mt-6">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and German
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and German
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a German team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for GCC in India for German companies, start with the decision a German company has to make. The form name is the second conversation, not the first. If the parent team asks about global capability centre India, answer it from this same file. It is not a separate project. Keep captive centre in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put BOT on the checklist before the first filing, not after someone asks where it went. SEZ sits on the critical path more often than people expect. Leave a line for it in the working paper. The Handelsregister extract has to be notarised and apostilled. GDPR and works-council questions travel with the people plan. They do not replace the Indian forms. Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route. Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep. Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Start the home-country notarisation while the Indian name is in process. That pack is usually the long pole. Waiting until India asks for it is how timelines slip. Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back. Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The certificate of incorporation does not pay anyone. Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment. Write the owner's name next to every filing. If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed. Keep the signed PDF, not a photo of the signed PDF.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Banks and the Registrar both send those back, and the week you lose is never the week you had spare. Do not translate the Indian sequence into the sequence you use at home. The words look familiar. The order is not, and the home order will get a form rejected. When a date moves, tell the parent the same day. A quiet slip becomes a quarter-end surprise, and the person who has to explain it is rarely the person who moved the date.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Save the acknowledgement. The form, on its own, does not prove you filed. The acknowledgement is what you produce when the group auditor asks. Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team. If a step needs a wet-ink signature, book it before the signatory travels.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">What we ask on the first call</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Chasing a director through an airport lounge is how a simple filing takes a month. One folder for the year, with a dull name, beats a trail of attachments. The next finance manager should be able to open it and see what was filed without calling anyone. Read the activity you registered against the work you actually do. Drift is quiet. It shows up when a bank, a customer or an auditor asks a question you did not expect.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

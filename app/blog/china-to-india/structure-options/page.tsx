@@ -22,6 +22,8 @@ const toc = [
   { id: "third", label: "Why a third-country holding company is not a shortcut" },
   { id: "pick", label: "A quick way to choose" },
   { id: "cost", label: "Cost and time" },
+  { id: "tax-rate-table", label: "Indian tax rate by structure" },
+  { id: "pn3-structure", label: "How Press Note 3 shapes the structure" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -32,6 +34,8 @@ const faqs = [
   { q: "Is an Employer of Record a way around Press Note 3?", a: "No. It is a hiring vehicle for a pilot. If the real business is in a restricted sector or Chinese-controlled, the approval requirement still applies." },
   { q: "Does a joint venture with an Indian partner avoid Press Note 3?", a: "No. The Chinese stake still needs approval. A structure with Indian majority ownership and control may help in the fast-track sectors." },
   { q: "Can I use a Hong Kong or Singapore holding company?", a: "It does not avoid Press Note 3 where Chinese beneficial ownership or control exists, and mis-describing the structure is a FEMA risk." },
+  { q: "Can a Chinese company set up a liaison office in India?", a: "Yes, through the RBI route with security review, which takes longer than for most other applicants." },
+  { q: "Can a Chinese company hold an Indian company through Singapore to avoid approval?", a: "No. Press Note 3 looks through to the beneficial owner, so approval is still needed." },
 ]
 
 const relatedCards = [
@@ -47,9 +51,9 @@ export default function StructureOptionsPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Choosing the Structure in India as a Chinese Investor: Wholly Owned Subsidiary, Joint Venture, Branch or Employer of Record"
-        description="Subsidiary vs branch vs liaison office in India. It covers what the office may do, how expenses are funded and when you renew in writing. Start with the papers."
+        description="A comparison of ways for a Chinese company to operate in India: wholly owned subsidiary, joint venture with an Indian partner, branch or liaison office, LLP and Employer of Record, with Press Note 3 and approval consequences for each."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-CN"
       />
@@ -57,7 +61,7 @@ export default function StructureOptionsPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from China", href: "/china-to-india" },
+          { label: "India Entry Services for Chinese Companies", href: "/china-to-india" },
           { label: "Subsidiary, Joint Venture, Branch or EOR: Choosing the Structure for a Chinese Investor" },
         ]}
       />
@@ -65,7 +69,7 @@ export default function StructureOptionsPage() {
       <GuideHero
         eyebrow="Structure: options"
         title="Choosing the Structure in India as a Chinese Investor: Wholly Owned Subsidiary, Joint Venture, Branch or Employer of Record"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -82,7 +86,7 @@ export default function StructureOptionsPage() {
 
         <p className="mb-8">
           <Link href="/china-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from China
+            &larr; Back to India Entry Services for Chinese Companies
           </Link>
         </p>
 
@@ -173,6 +177,38 @@ export default function StructureOptionsPage() {
           which can take months. Plan the approval time into the project calendar. See{" "}
           <Link href="/china-to-india/incorporation-steps" className="text-blue-800 font-semibold hover:underline">incorporation steps</Link>.
         </p>
+        <h2 id="tax-rate-table" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Indian tax rate by structure</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Structure</th><th scope="col" className="border border-gray-300 p-3 text-left">Indian tax on profits</th><th scope="col" className="border border-gray-300 p-3 text-left">When profits go home</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Private limited company</th><td className="border border-gray-300 p-3">About 25.17% under the concessional regime</td><td className="border border-gray-300 p-3">Dividend withholding of 10% under the DTAA</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">LLP</th><td className="border border-gray-300 p-3">30% plus surcharge and cess, up to about 34.94%</td><td className="border border-gray-300 p-3">No further Indian tax on the profit share</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Branch or project office</th><td className="border border-gray-300 p-3">35% plus surcharge and cess, about 36.4% to 38.22%</td><td className="border border-gray-300 p-3">No Indian tax on remitting net profit</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Liaison office</th><td className="border border-gray-300 p-3">No income allowed</td><td className="border border-gray-300 p-3">Not applicable</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          On ₹1 crore of profit the company route saves roughly ₹11 to 13 lakh a year in Indian corporate tax compared with a branch, which is why most Chinese groups choose an Indian company for any revenue-earning business. A branch or liaison office also needs AD bank approval of the Chinese parent itself, which takes longer than incorporating a company.
+        </p>
+        <h2 id="pn3-structure" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How Press Note 3 shapes the structure</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Because Press Note 3 applies to Chinese investors, every option that brings Chinese capital into an Indian company, whether wholly owned, a joint venture or later rounds, needs government approval first. A liaison or branch office goes through the RBI route, which also involves security review for Chinese applicants. Some Chinese groups therefore start with an Indian partner holding the majority, or with contract manufacturing through Indian companies, while approval for their own company is pending.
+        </p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>Plan the approval timeline into the business plan; it can take months.</li>
+          <li>Disclose the full beneficial ownership chain in the application.</li>
+          <li>Keep later capital rounds in mind, because each needs approval too.</li>
+        </ul>
+
+
+
+        <h2 id="cn-structure-cases" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How Chinese investors usually decide</h2>
+        <p className="text-gray-700 mb-4">Because almost every option needs government approval, the practical question for a Chinese investor is which structure gives the best chance of approval and the most workable business afterwards. Manufacturers frequently choose a joint venture with an Indian partner that holds a significant stake and brings land, local relationships and experience with approvals. Technology and electronics companies sometimes license technology to an Indian manufacturer rather than investing directly. Companies that only need a small team often start with an employer of record or a contract with an Indian service provider while the approval for their own subsidiary is pending.</p>
+        <p className="text-gray-700 mb-4">Whatever the choice, plan the structure with the end state in mind: who will control the Indian company in three to five years, how technology fees and dividends will be paid and how the investor would exit if the business changes direction.</p>
+        <p className="text-gray-700 mb-4">Discuss the options with the Indian partner, the bank and the approval advisers before the application is filed, because changing the structure after approval usually means applying again. Recording why the chosen structure fits the business also helps when the approval application is reviewed.</p>
+        <p className="text-gray-700 mb-4">Record that reasoning in the board minutes when the structure is approved, so it can be revisited later.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -216,58 +252,15 @@ export default function StructureOptionsPage() {
 
         <p className="mt-6">
           <Link href="/china-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Chinese Companies
           </Link>
         </p>
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Chinese
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Chinese
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Chinese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for subsidiary vs branch vs liaison office in India, start with the decision a Chinese company has to make. The form name is the second conversation, not the first. If the parent team asks about India entry structure for Chinese companies, answer it from this same file. It is not a separate project. Keep LLP vs private limited in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put tax rate on the checklist before the first filing, not after someone asks where it went. Check the shareholder chain for Press Note 3 before anyone drafts an Indian form. Legalised documents and a certified English translation are the usual long pole. If the work grows into contracts, stop and restructure. Do not stretch the old permission and hope the wording is wide enough. When you renew, file what you actually did.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A renewal that describes a different office from the one you ran is a problem you wrote yourself. Be honest about the activity. A liaison office cannot invoice Indian customers. If the plan is to sell, you are choosing the wrong structure. Write a one-page note of what the office may do. New hires drift into sales conversations. The note is how you stop that without a speech. Fund the office with expense remittances from the parent, and keep the permission letter in the bank file.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The bank will ask why the money arrived. Track the permission end date on the same calendar as the annual activity certificate. The opening party is not the date that matters. Do not hire a role whose only job is to close Indian revenue. That hire is the moment the office stops looking like a liaison office. Keep the parent's approval for the expense budget. Auditors and the RBI both like to see that the money was expected.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If a step needs a wet-ink signature, book it before the signatory travels. Chasing a director through an airport lounge is how a simple filing takes a month. One folder for the year, with a dull name, beats a trail of attachments. The next finance manager should be able to open it and see what was filed without calling anyone. Read the activity you registered against the work you actually do.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Drift is quiet. It shows up when a bank, a customer or an auditor asks a question you did not expect. A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted. Write the owner's name next to every filing. If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed. Keep the signed PDF, not a photo of the signed PDF.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">What we ask on the first call</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Banks and the Registrar both send those back, and the week you lose is never the week you had spare. Do not translate the Indian sequence into the sequence you use at home. The words look familiar. The order is not, and the home order will get a form rejected. When a date moves, tell the parent the same day. A quiet slip becomes a quarter-end surprise, and the person who has to explain it is rarely the person who moved the date.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Save the acknowledgement. The form, on its own, does not prove you filed. The acknowledgement is what you produce when the group auditor asks. Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team. Give the work a single name that both offices recognise. If India calls it onboarding and the parent calls it legal, the status email will talk about two projects that are one project.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Decide what 'done' means before you start. Done is not 'we sent the documents'. Done is the acknowledgement in the folder and the parent told, on the same day. Keep a decision log of three columns: the question, the answer, and who may change the answer. Memory is a poor system once a second director joins the thread. Do not collect passport scans in a personal WhatsApp chat. Put them in the folder with a restricted list.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            You will need them again, and you will not want to hunt a phone.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/liaison-office-registration" className="font-semibold text-blue-800 underline">liaison office registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

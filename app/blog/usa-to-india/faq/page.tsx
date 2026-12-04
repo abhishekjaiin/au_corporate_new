@@ -695,7 +695,10 @@ export default function UsaToIndiaFaqPage() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: allFaqs.map((item) => ({
+    // Structured data lists the first 40 questions only. Every question stays
+    // visible on the page; repeating all of them in JSON-LD doubled page weight
+    // (it is also copied into the RSC payload), which drives Vercel ISR reads.
+    mainEntity: allFaqs.slice(0, 40).map((item) => ({
       "@type": "Question",
       name: item.q,
       acceptedAnswer: { "@type": "Answer", text: item.a },
@@ -706,8 +709,8 @@ export default function UsaToIndiaFaqPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="216 Questions About Setting Up and Running a Subsidiary in India"
-        description="USA to India company setup FAQ. It covers the structure, the papers your parent signs and the filings that follow, including the usual timing. We map the steps."
+        headline="320 Questions About Setting Up and Running a Subsidiary in India from the US"
+        description="320 plain answers for US companies: incorporation, FEMA, tax, hiring, compliance, repatriation, ESOPs, M&A and closing an Indian subsidiary."
         datePublished="2026-10-07"
         dateModified="2026-10-14"
         isPartOfUrl={PARENT_URL}
@@ -716,21 +719,21 @@ export default function UsaToIndiaFaqPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the USA", href: "/usa-to-india" },
-          { label: "216 FAQs" },
+          { label: "India Entry Services for US Companies", href: "/usa-to-india" },
+          { label: "320 FAQs" },
         ]}
       />
 
       <GuideHero
         eyebrow="FAQ for US companies"
-        title="216 Questions About Setting Up and Running a Subsidiary in India"
+        title="320 Questions About Setting Up and Running a Subsidiary in India from the US"
         updated="14 October 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
         <p className="mb-8">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the USA
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -738,7 +741,7 @@ export default function UsaToIndiaFaqPage() {
           These are the questions US companies ask, in the order they usually arise: from deciding on India,
           through incorporation, funding, hiring, tax and compliance, to repatriating funds, growing, selling,
           and closing the subsidiary. Each answer is short; the{" "}
-          <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">complete guide</Link>{" "}
+          <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">India entry services for US companies</Link>{" "}
           explains the process in depth.
         </GuideAnswerBox>
 
@@ -791,7 +794,7 @@ export default function UsaToIndiaFaqPage() {
 
         <p className="mb-10">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the USA
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -800,17 +803,6 @@ export default function UsaToIndiaFaqPage() {
           Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a US team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for USA to India company setup FAQ, start with the decision a US company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

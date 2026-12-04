@@ -22,6 +22,8 @@ const toc = [
   { id: "ecb", label: "Loans and external commercial borrowing" },
   { id: "transfers", label: "Transfers of shares" },
   { id: "mistakes", label: "Common errors" },
+  { id: "fema-steps", label: "FEMA steps for each capital round" },
+  { id: "hk-approval-first", label: "Approval before remittance" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -34,6 +36,8 @@ const faqs = [
   { q: "Can a Hong Kong group company lend to the Indian subsidiary?", a: "Yes if it meets the external commercial borrowing conditions, with Withholding Tax on interest and arm's length pricing." },
   { q: "Is Press Note 3 approval needed before the money comes in?", a: "For Hong Kong investors, yes. Funding before approval is a contravention." },
   { q: "Can money come from a third party?", a: "No. It should come from the Hong Kong parent's own account to avoid KYC and reporting problems." },
+  { q: "Which FEMA filings follow a capital remittance from the Hong Kong parent?", a: "Reporting the receipt on FIRMS, allotment within 60 days, FC-GPR within 30 days of allotment and the yearly FLA return. Each is a FEMA requirement, and a missed FEMA deadline usually needs a late fee or compounding." },
+  { q: "Who signs the FEMA valuation?", a: "A Chartered Accountant, a SEBI-registered merchant banker or a practising cost accountant, under the FEMA pricing guidelines." },
 ]
 
 const relatedCards = [
@@ -49,9 +53,9 @@ export default function FundingAndFemaPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Funding Your Indian Subsidiary from Hong Kong: Equity, Preference Shares, External Borrowing and FEMA Reporting"
-        description="FDI funding and FEMA compliance for Hong Kong companies. It covers share-capital reporting, parent loans and the clock that starts on allotment before you file."
+        description="How a Hong Kong parent can fund an Indian company: equity share and preference share pricing, 60-day allotment and FC-GPR rules, ECB, loans, FLA return, Press Note 3 and reporting through the authorised dealer bank."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -59,7 +63,7 @@ export default function FundingAndFemaPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Hong Kong", href: "/hong-kong-to-india" },
+          { label: "India Entry Services for Hong Kong Companies", href: "/hong-kong-to-india" },
           { label: "Funding an Indian Subsidiary from Hong Kong: FEMA, FC-GPR and Pricing Rules" },
         ]}
       />
@@ -67,7 +71,7 @@ export default function FundingAndFemaPage() {
       <GuideHero
         eyebrow="Money: funding and FEMA"
         title="Funding Your Indian Subsidiary from Hong Kong: Equity, Preference Shares, External Borrowing and FEMA Reporting"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -85,7 +89,7 @@ export default function FundingAndFemaPage() {
 
         <p className="mb-8">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Hong Kong
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
@@ -173,6 +177,28 @@ export default function FundingAndFemaPage() {
           <li>Pricing below fair value on an issue to the Hong Kong parent.</li>
           <li>Routing the money through a third-party account or an unrelated entity.</li>
         </ul>
+        <h2 id="fema-steps" className="text-2xl font-bold text-gray-900 mt-12 mb-4">FEMA steps for each capital round</h2>
+        <ol className="list-decimal pl-6 space-y-2 text-gray-700 mb-4">
+          <li>The Indian bank issues the foreign inward remittance certificate and a KYC report on the remitter.</li>
+          <li>The receipt is reported on the RBI&apos;s FIRMS portal, where the company first registers.</li>
+          <li>Shares are allotted within 60 days, at no less than fair value under the FEMA pricing guidelines, certified by a Chartered Accountant, a SEBI-registered merchant banker or a practising cost accountant.</li>
+          <li>The return of allotment is filed with the Registrar within 30 days.</li>
+          <li>Form FC-GPR is filed on FIRMS within 30 days of allotment.</li>
+          <li>The FLA return reports the investment every year by 15 July.</li>
+        </ol>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Share capital has no legal minimum; most Hong Kong parents fund the first 12 to 18 months in one round, because every round repeats the FEMA steps. Remit from the shareholder named in the documents, in US or Hong Kong dollars, so the bank&apos;s KYC report matches. A late FEMA report is usually regularised by a late submission fee; a missed allotment deadline needs compounding. Where Press Note 3 applies, the government approval must be in place before the money is sent.
+        </p>
+        <h2 id="hk-approval-first" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Approval before remittance</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          For a Hong Kong investor, Press Note 3 approval must be in place before the capital is sent; a remittance received before approval cannot be allotted and must be returned. Build the approval time into the funding plan.
+        </p>
+
+
+
+        <h2 id="hk-funding-sequence" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sequencing approval, remittance and allotment</h2>
+        <p className="text-gray-700 mb-4">For a Hong Kong investor, the order of events matters. Obtain the government approval, then remit the funds, then allot the shares within 60 days of receipt and file the FEMA reporting within 30 days of allotment. Remitting before approval creates a breach that must be unwound.</p>
+        <p className="text-gray-700 mb-4">Keep the approval letter, the board resolutions, the valuation certificate, the inward remittance certificate and the FEMA filing acknowledgement together in one file for each round. Auditors, banks and future buyers will all ask for the same documents, and having them in one place also helps if the subsidiary later raises more capital.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -216,51 +242,14 @@ export default function FundingAndFemaPage() {
 
         <p className="mt-6">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Hong Kong team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for FDI funding and FEMA compliance for Hong Kong companies, start with the decision a Hong Kong company has to make. The form name is the second conversation, not the first. If the parent team asks about FC-GPR filing, answer it from this same file. It is not a separate project. Keep ECB from parent in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put pricing guidelines on the checklist before the first filing, not after someone asks where it went. share capital sits on the critical path more often than people expect. Leave a line for it in the working paper. Hong Kong is often the regional signer. The Indian entity still files in its own name, and the Companies Registry extract still needs an apostille. Price the shares in a way you can explain.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A round number chosen on a Thursday afternoon is not a valuation, and it will be the number someone asks about. File the annual foreign-liability return even in a quiet year. The year you skip is the year it stops feeling optional. Tell the bank the purpose in the same words you will use on the form. A cheerful payment reference and a formal purpose that disagree will stall the credit.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If the parent is itself owned by another foreign company, draw the chain before you file. The form asks about that chain, and guessing is visible. Keep SWIFT copies, the valuation and the board minute together. The reporting is a pack, not a single upload. A delay is cheaper to explain early. Compounding later is a process, and it is not a favour you want to need. Share capital and a loan from the parent are different products.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Do not put both stories in one transfer and expect the bank to sort the label out. The reporting clock for a share issue starts when the shares are allotted, not when the money hits the account. Keep those two dates on the memo. If a step needs a wet-ink signature, book it before the signatory travels. Chasing a director through an airport lounge is how a simple filing takes a month.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            One folder for the year, with a dull name, beats a trail of attachments. The next finance manager should be able to open it and see what was filed without calling anyone. Read the activity you registered against the work you actually do. Drift is quiet. It shows up when a bank, a customer or an auditor asks a question you did not expect. A fixed scope is kinder than an open promise to 'handle India'.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before. Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">What we ask on the first call</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Write the owner's name next to every filing. If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed. Keep the signed PDF, not a photo of the signed PDF. Banks and the Registrar both send those back, and the week you lose is never the week you had spare. Do not translate the Indian sequence into the sequence you use at home.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The words look familiar. The order is not, and the home order will get a form rejected. When a date moves, tell the parent the same day. A quiet slip becomes a quarter-end surprise, and the person who has to explain it is rarely the person who moved the date. Save the acknowledgement. The form, on its own, does not prove you filed. The acknowledgement is what you produce when the group auditor asks.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/fema-rbi-compliance" className="font-semibold text-blue-800 underline">FEMA and RBI compliance</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

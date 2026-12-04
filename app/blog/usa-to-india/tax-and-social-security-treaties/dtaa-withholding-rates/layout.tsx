@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "DTAA Withholding Tax Rates India USA: 2026 Filing Guide",
+    absolute: "India-US DTAA Withholding Tax Rates for Payments to the US",
   },
   description:
-    "DTAA withholding tax rates India USA. It covers corporate tax, GST, intercompany charges and the calendar to track, written for finance leads. We map the steps.",
-  keywords: ["DTAA withholding tax rates India USA", "India USA DTAA rates", "dividend", "interest", "royalty", "fees for technical services"],
+    "Treaty rates for payments from India to the US: dividends 15% or 25%, interest 10% or 15%, royalties and fees 10% or 15%. Conditions and how to apply them.",
   alternates: guideAlternates("usa", "dtaa-withholding-rates"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=DTAA%20Withholding%20Tax%20Rates%20India%20USA%3A%202026%20Filing%20Guide", width: 1200, height: 630, alt: "DTAA Withholding Tax Rates India USA: 2026 Filing Guide" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=India-US%20DTAA%20Withholding%20Tax%20Rates%20for%20Payments%20to%20the%20US", width: 1200, height: 630, alt: "India-US DTAA Withholding Tax Rates for Payments to the US" }],
     locale: "en_US",
     siteName: "AU Corporate",
-    title: "DTAA Withholding Tax Rates India USA: 2026 Filing Guide",
+    title: "India-US DTAA Withholding Tax Rates for Payments to the US",
     description:
-      "DTAA withholding tax rates India USA. It covers corporate tax, GST, intercompany charges and the calendar to track, written for finance leads. We map the steps.",
+      "Treaty rates for payments from India to the US: dividends 15% or 25%, interest 10% or 15%, royalties and fees 10% or 15%. Conditions and how to apply them.",
     url: "https://www.theaucorp.com/usa-to-india/tax-and-social-security-treaties/dtaa-withholding-rates",
   },
-  twitter: {
-    title: "DTAA Withholding Tax Rates India USA: 2026 Filing Guide",
+  twitter: { card: "summary_large_image",
+    title: "India-US DTAA Withholding Tax Rates for Payments to the US",
     description:
-      "DTAA withholding tax rates India USA. It covers corporate tax, GST, intercompany charges and the calendar to track, written for finance leads. We map the steps.",
+      "Treaty rates for payments from India to the US: dividends 15% or 25%, interest 10% or 15%, royalties and fees 10% or 15%. Conditions and how to apply them.",
   },
 }
 

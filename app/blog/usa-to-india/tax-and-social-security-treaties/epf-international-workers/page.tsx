@@ -50,7 +50,7 @@ export default function EpfInternationalWorkersPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="EPF for International Workers in India: What US Expats and Their Employers Must Know"
-        description="EPF for international workers in India. It covers corporate tax, GST, intercompany charges and the calendar to track so the dates stay honest. We map the steps."
+        description="How Indian provident fund applies to foreign nationals: international worker rules, no wage ceiling, withdrawal, court rulings and the 2026 EPF Scheme."
         datePublished="2026-10-14"
         dateModified="2026-10-14"
         isPartOfUrl={PARENT_URL}
@@ -59,7 +59,7 @@ export default function EpfInternationalWorkersPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the USA", href: "/usa-to-india" },
+          { label: "India Entry Services for US Companies", href: "/usa-to-india" },
           { label: "Tax and Social Security Treaties", href: "/usa-to-india/tax-and-social-security-treaties" },
           { label: "EPF for International Workers in India: Rules for US Expats" },
         ]}
@@ -83,7 +83,7 @@ export default function EpfInternationalWorkersPage() {
 
         <p className="mb-8">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the USA
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -196,6 +196,8 @@ export default function EpfInternationalWorkersPage() {
           <li>Telling the expat they can withdraw on return to the US.</li>
         </ul>
 
+        <p className="text-gray-600 leading-relaxed mb-10">There is no social security agreement (SSA) in force between India and the United States, so US citizens on Indian payroll are international workers. They and the employer each pay the 12% contribution on their full salary, without the wage ceiling that applies to Indian employees.</p>
+
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           We run payroll and provident fund compliance for foreign nationals, classify international workers and
@@ -245,7 +247,7 @@ export default function EpfInternationalWorkersPage() {
 
         <p className="mt-6">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -254,23 +256,6 @@ export default function EpfInternationalWorkersPage() {
           Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a US team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for EPF for international workers in India, start with the decision a US company has to make. The form name is the second conversation, not the first. If the parent team asks about IW PF India, answer it from this same file. It is not a separate project. Put 12% contribution on the checklist before the first filing, not after someone asks where it went. SSA sits on the critical path more often than people expect.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Leave a line for it in the working paper. The slow piece for a US parent is the state apostille on the board resolution, not the Indian portal. Form 5471 and the group audit pack come after the Indian entity exists. Write invoice descriptions that a tax officer can understand without a call. 'Management support' with no hours and no names will not do. Keep the advance-tax dates in the same diary as the group forecast.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A missed instalment is a quiet interest cost the parent will ask about later.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/corporate-tax-gst-transfer-pricing" className="font-semibold text-blue-800 underline">tax and transfer pricing</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

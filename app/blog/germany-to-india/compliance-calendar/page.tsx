@@ -21,6 +21,10 @@ const toc = [
   { id: "rhythm", label: "The Indian monthly rhythm" },
   { id: "annual", label: "The Indian annual cycle" },
   { id: "german", label: "German filings that need Indian numbers" },
+  { id: "gst-compliance", label: "GST returns and other recurring compliance dates" },
+  { id: "de-map", label: "The Indian year mapped to a German 31 December year" },
+  { id: "de-owner", label: "What late filing costs" },
+  { id: "de-calendar-owner", label: "Who should own the calendar" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -49,9 +53,9 @@ export default function ComplianceCalendarPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Compliance Calendar: Indian Deadlines and the German Filings They Feed"
-        description="Indian subsidiary compliance calendar. It covers the structure, the papers your parent signs and the filings that follow before you file. Start with the papers."
+        description="A month-by-month compliance calendar for an Indian subsidiary of a German parent: TDS, GST, PF and ESI, advance tax, AGM, AOC-4, MGT-7, FLA return and the German-side reports."
         datePublished="2026-10-26"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -59,7 +63,7 @@ export default function ComplianceCalendarPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Germany", href: "/germany-to-india" },
+          { label: "India Entry Services for German Companies", href: "/germany-to-india" },
           { label: "Compliance Calendar for an Indian Subsidiary of a German Company" },
         ]}
       />
@@ -67,7 +71,7 @@ export default function ComplianceCalendarPage() {
       <GuideHero
         eyebrow="Calendar: compliance"
         title="Compliance Calendar: Indian Deadlines and the German Filings They Feed"
-        updated="2 November 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -79,7 +83,7 @@ export default function ComplianceCalendarPage() {
 
         <p className="mb-8">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Germany
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
@@ -159,6 +163,47 @@ export default function ComplianceCalendarPage() {
           <li>Transfer pricing documentation consistent with the Indian file.</li>
           <li>Pillar Two information for groups above EUR 750 million revenue.</li>
         </ul>
+        <h2 id="gst-compliance" className="text-2xl font-bold text-gray-900 mt-12 mb-4">GST returns and other recurring compliance dates</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Filing</th><th scope="col" className="border border-gray-300 p-3 text-left">Due</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">GSTR-1</th><td className="border border-gray-300 p-3">11th of the next month, or 13th after the quarter under QRMP</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">GSTR-3B and tax payment</th><td className="border border-gray-300 p-3">20th of the next month, or 22nd or 24th after the quarter under QRMP</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">GSTR-9 annual return (and GSTR-9C above the threshold)</th><td className="border border-gray-300 p-3">31 December after the year end</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">TDS returns</th><td className="border border-gray-300 p-3">31 July, 31 October, 31 January and 31 May</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Advance tax</th><td className="border border-gray-300 p-3">15 June, 15 September, 15 December and 15 March</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Return of deposits (DPT-3)</th><td className="border border-gray-300 p-3">30 June</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">MSME payments return</th><td className="border border-gray-300 p-3">31 October and 30 April, where dues to small suppliers are overdue</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Services bought from the GmbH or AG are usually taxed under reverse charge in GSTR-3B, with the credit claimed in the same return; this is the GST compliance point foreign-owned companies most often miss. Keep one compliance owner in India and send the German parent a monthly compliance summary that maps each Indian date to its own 31 December year.
+        </p>
+        <h2 id="de-map" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The Indian year mapped to a German 31 December year</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">German quarter</th><th scope="col" className="border border-gray-300 p-3 text-left">What happens in India</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Q1 (January to March)</th><td className="border border-gray-300 p-3">Last quarter of the Indian year; advance tax by 15 March; true-ups for transfer pricing</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Q2 (April to June)</th><td className="border border-gray-300 p-3">Indian books closed to 31 March; audit fieldwork; DPT-3 by 30 June</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Q3 (July to September)</th><td className="border border-gray-300 p-3">FLA return by 15 July; tax audit and Form 48; AGM by 30 September</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Q4 (October to December)</th><td className="border border-gray-300 p-3">Tax return by 31 October or 30 November; ROC forms after the AGM; GST annual return by 31 December</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          German parents consolidate from Indian management accounts to 31 December. The compliance calendar above keeps the Indian statutory dates and the German group dates in one view.
+        </p>
+        <h2 id="de-owner" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What late filing costs</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Late filings with the Registrar attract an additional fee for every day of delay, late GST returns carry a daily late fee plus interest on unpaid tax, and late TDS returns and payments carry fees and interest. None of these is large on its own, but they add up, and repeated defaults lead to notices and questions from banks and auditors. A shared calendar with the German finance team is the cheapest way to avoid them.
+        </p>
+
+        <h2 id="de-calendar-owner" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Who should own the calendar</h2>
+        <p className="text-gray-700 mb-4">Assign one person in the Indian subsidiary as owner of the compliance calendar and one reviewer in the German finance team. The owner confirms each month that tax deposits, GST returns and payroll filings were made; the reviewer checks the confirmation and follows up on any gaps. Add the Indian annual dates, such as the audit, the AGM, the transfer pricing report and the Reserve Bank return, to the German group&apos;s close calendar so that both teams plan around them.</p>
+        <p className="text-gray-700 mb-4">Revisit the calendar after each Indian budget and whenever the subsidiary adds a new activity, such as a second GST registration or a group loan, so that new obligations are captured straight away.</p>
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -198,35 +243,14 @@ export default function ComplianceCalendarPage() {
 
         <p className="mt-6">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a German team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for Indian subsidiary compliance calendar, start with the decision a German company has to make. The form name is the second conversation, not the first. If the parent team asks about ROC due dates, answer it from this same file. It is not a separate project. Keep TDS due dates for subsidiaries in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put GST returns on the checklist before the first filing, not after someone asks where it went. The Handelsregister extract has to be notarised and apostilled. GDPR and works-council questions travel with the people plan. They do not replace the Indian forms. Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment. The certificate of incorporation does not pay anyone.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment. Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep. Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

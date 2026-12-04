@@ -47,7 +47,7 @@ export default function DocumentsHandelsregisterApostillePage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Documents a German Company Must Prepare to Set Up an Indian Subsidiary: Handelsregister, Notary, Apostille and Translation"
-        description="Documents required for subsidiary registration in India. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent."
+        description="The document checklist for a German parent forming an Indian subsidiary: Handelsregister extract, articles of association, shareholder resolution, certificate of representation by a notary, apostille from the Landgericht and English translation."
         datePublished="2026-10-26"
         dateModified="2026-10-26"
         isPartOfUrl={PARENT_URL}
@@ -57,7 +57,7 @@ export default function DocumentsHandelsregisterApostillePage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Germany", href: "/germany-to-india" },
+          { label: "India Entry Services for German Companies", href: "/germany-to-india" },
           { label: "Documents for an Indian Subsidiary: Handelsregister Extract, Notary and Apostille from Germany" },
         ]}
       />
@@ -82,7 +82,7 @@ export default function DocumentsHandelsregisterApostillePage() {
 
         <p className="mb-8">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Germany
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
@@ -187,6 +187,8 @@ export default function DocumentsHandelsregisterApostillePage() {
           <li><strong>Rework:</strong> the usual delays are name mismatches between the passport and the register, an extract that is too old, and a translation that omits the apostille text.</li>
         </ul>
 
+        <p className="text-gray-600 leading-relaxed mb-10">In practice the German file has three parts: notarisation of the board resolution and signatures by a German notary, an apostille from the competent German authority, and the KYC documents the Indian bank will ask for. Because both countries belong to the Hague Apostille Convention, consularisation at the Indian embassy is not needed.</p>
+
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Check the rules at the primary sources:{" "}
@@ -230,7 +232,7 @@ export default function DocumentsHandelsregisterApostillePage() {
 
         <p className="mt-6">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
@@ -239,17 +241,6 @@ export default function DocumentsHandelsregisterApostillePage() {
           Last updated 26 October 2026. General information only, not legal or tax advice. Indian and German
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a German team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for documents required for subsidiary registration in India, start with the decision a German company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

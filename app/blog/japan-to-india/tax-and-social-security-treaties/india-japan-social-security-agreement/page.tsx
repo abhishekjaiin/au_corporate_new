@@ -50,7 +50,7 @@ export default function IndiaJapanSocialSecurityAgreementPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="The Japan-India Social Security Agreement: Detached Workers, Certificate of Coverage and Totalization"
-        description="India Japan social security agreement. It covers corporate tax, GST, intercompany charges and the calendar to track for a foreign parent. Start with the papers."
+        description="How the Japan-India Social Security Agreement works: detached workers, five-year coverage, Certificate of Coverage, pension systems covered and totalization."
         datePublished="2026-10-20"
         dateModified="2026-10-20"
         isPartOfUrl={PARENT_URL}
@@ -60,7 +60,7 @@ export default function IndiaJapanSocialSecurityAgreementPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Japan", href: "/japan-to-india" },
+          { label: "India Entry Services for Japanese Companies", href: "/japan-to-india" },
           { label: "Tax and Social Security Treaties", href: "/japan-to-india/tax-and-social-security-treaties" },
           { label: "Japan-India Social Security Agreement: Rules for Expats" },
         ]}
@@ -85,7 +85,7 @@ export default function IndiaJapanSocialSecurityAgreementPage() {
 
         <p className="mb-8">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Japan
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
@@ -205,6 +205,8 @@ export default function IndiaJapanSocialSecurityAgreementPage() {
           <li>Forgetting to apply for an extension when the five years end.</li>
         </ul>
 
+        <p className="text-gray-600 leading-relaxed mb-10">The practical benefit is an exemption from Indian provident fund contributions for Japanese employees on detachment, generally for up to five years, provided the employer obtains the certificate of coverage from Japan before the assignment starts.</p>
+
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           We structure expat employment in India, run payroll and provident fund compliance, and work with your
@@ -257,7 +259,7 @@ export default function IndiaJapanSocialSecurityAgreementPage() {
 
         <p className="mt-6">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
@@ -266,17 +268,6 @@ export default function IndiaJapanSocialSecurityAgreementPage() {
           Last updated 20 October 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Japanese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for India Japan social security agreement, start with the decision a Japanese company has to make. The form name is the second conversation, not the first. If the parent team asks about certificate of coverage Japan, answer it from this same file. It is not a separate project.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/corporate-tax-gst-transfer-pricing" className="font-semibold text-blue-800 underline">tax and transfer pricing</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

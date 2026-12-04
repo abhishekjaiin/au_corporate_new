@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "DPDP Act Compliance for Russian Companies: A 2026 Guide",
+    absolute: "Russia 152-FZ and India's DPDP Act",
   },
   description:
-    "DPDP Act compliance for Russian companies. It covers the structure, the papers your parent signs and the filings that follow in practice. Start with the papers.",
-  keywords: ["DPDP Act compliance for Russian companies", "data protection India", "cross-border data transfer", "Data Fiduciary", "consent", "DPDP Rules 2025", "GDPR"],
+    "How Russia's 152-FZ, with its localisation and transfer notice rules, and India's DPDP Act apply when a Russian company runs an Indian subsidiary.",
   alternates: guideAlternates("russia", "data-protection"),
   openGraph: {
     type: "article",
     images: [{ url: "https://www.theaucorp.com/og?title=Russia%20152-FZ%20and%20India's%20DPDP%20Act", width: 1200, height: 630, alt: "AU Corporate" }],
     siteName: "AU Corporate",
-    title: "DPDP Act Compliance for Russian Companies: A 2026 Guide",
+    title: "Russia 152-FZ and India's DPDP Act",
     description:
-      "DPDP Act compliance for Russian companies. It covers the structure, the papers your parent signs and the filings that follow in practice. Start with the papers.",
+      "How Russia's 152-FZ, with its localisation and transfer notice rules, and India's DPDP Act apply when a Russian company runs an Indian subsidiary.",
     url: "https://www.theaucorp.com/russia-to-india/data-protection-152fz-dpdp",
     locale: "en_RU",
   },
-  twitter: {
-    title: "DPDP Act Compliance for Russian Companies: A 2026 Guide",
+  twitter: { card: "summary_large_image",
+    title: "Russia 152-FZ and India's DPDP Act",
     description:
-      "DPDP Act compliance for Russian companies. It covers the structure, the papers your parent signs and the filings that follow in practice. Start with the papers.",
+      "How Russia's 152-FZ, with its localisation and transfer notice rules, and India's DPDP Act apply when a Russian company runs an Indian subsidiary.",
   },
 }
 

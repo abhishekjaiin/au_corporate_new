@@ -49,7 +49,7 @@ export default function AustralianParentObligationsPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Australian Parent Obligations When You Own an Indian Subsidiary"
-        description="Australian parent company obligations for Indian subsidiary. It covers the structure, the papers your parent signs and the filings that follow with clear dates."
+        description="Australian tax reporting that follows when you own an Indian subsidiary: CFC rules, the International Dealings Schedule, foreign income tax offsets, transfer pricing and thin capitalisation. A guide for Australian finance teams."
         datePublished="2026-10-15"
         dateModified="2026-10-15"
         isPartOfUrl={HUB_URL}
@@ -59,7 +59,7 @@ export default function AustralianParentObligationsPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Australia", href: "/australia-to-india" },
+          { label: "India Entry Services for Australian Companies", href: "/australia-to-india" },
           { label: "Australian Parent Reporting for an Indian Subsidiary: CFC Rules, IDS and More" },
         ]}
       />
@@ -84,7 +84,7 @@ export default function AustralianParentObligationsPage() {
 
         <p className="mb-8">
           <Link href="/australia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Australia
+            &larr; Back to India Entry Services for Australian Companies
           </Link>
         </p>
 
@@ -188,6 +188,8 @@ export default function AustralianParentObligationsPage() {
           <li>Not planning for the different financial years.</li>
         </ul>
 
+        <p className="text-gray-600 leading-relaxed mb-10">For larger Australian groups, Indian reporting extends beyond the subsidiary&apos;s own returns. A group above India&apos;s CbCR threshold must tell the Indian tax authority which entity files its country-by-country report, and the master file (Form 3CEAA under the previous rules) is due where India&apos;s thresholds are met. The subsidiary also files the FLA return with the RBI by 15 July, and names its ultimate beneficial owner, often the ASX-listed parent or its controlling shareholders, in company law filings.</p>
+
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           We supply the Indian books, tax computations, Withholding Tax certificates and intercompany
@@ -236,7 +238,7 @@ export default function AustralianParentObligationsPage() {
 
         <p className="mt-6">
           <Link href="/australia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Australian Companies
           </Link>
         </p>
 
@@ -245,17 +247,6 @@ export default function AustralianParentObligationsPage() {
           Last updated 15 October 2026. General information only, not legal or tax advice. Indian and Australian
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Australian team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for Australian parent company obligations for Indian subsidiary, start with the decision an Australian company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

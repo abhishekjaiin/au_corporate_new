@@ -22,6 +22,11 @@ const toc = [
   { id: "filing", label: "The Indian filing" },
   { id: "bank", label: "Bank account and first capital" },
   { id: "after", label: "After incorporation" },
+  { id: "spice", label: "Inside the SPICe+ filing" },
+  { id: "first-90-days", label: "The first 90 days after incorporation" },
+  { id: "office", label: "Registered office and the state of incorporation" },
+  { id: "resubmissions", label: "Why SPICe+ filings come back" },
+  { id: "ru-incorporation-practical", label: "Practical points that save time" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -35,6 +40,10 @@ const faqs = [
   { q: "Why involve the bank early?", a: "Account opening and the capital route are usually the slowest steps." },
   { q: "What follows incorporation?", a: "Bank account, capital, allotment, FC-GPR, auditor and registrations." },
   { q: "Is Russian approval needed for the investment?", a: "Possibly, from the Bank of Russia above the reported threshold." },
+  { q: "What are the MOA and AOA?", a: "The memorandum of association states the company's objects; the articles of association are its internal rules. Both are filed electronically with SPICe+." },
+  { q: "When are PAN and TAN issued?", a: "Together with the certificate of incorporation." },
+  { q: "Do Russian directors need to visit India for incorporation?", a: "No. Directors sign digitally and their documents are authenticated in Russia. Some banks ask to meet a signatory, by video or in person, when the account is opened." },
+  { q: "How many directors and shareholders does the company need?", a: "At least two directors, one of whom meets the 182-day residence test, and at least two shareholders. A wholly owned company usually has the Russian parent and a nominee as shareholders." },
 ]
 
 const relatedCards = [
@@ -50,9 +59,9 @@ export default function IncorporationStepsPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="How to Incorporate a Private Limited Company in India as a Russian Parent: Sanctions Checks, SPICe+, Bank Account, Capital Inflow and First Filings"
-        description="How to register a company in India from Russia. It covers the structure, the papers your parent signs and the filings that follow in practice. We map the steps."
+        description="Step-by-step route for a Russian parent to set up an Indian private limited company: ownership and sanctions checks, name, SPICe+, DIN and DSC, resident director, PAN and TAN, bank account, capital inflow, FC-GPR and first filings."
         datePublished="2026-10-26"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -60,7 +69,7 @@ export default function IncorporationStepsPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Russia", href: "/russia-to-india" },
+          { label: "India Entry Services for Russian Companies", href: "/russia-to-india" },
           { label: "Incorporating an Indian Subsidiary from Russia: Step-by-Step with Timeline" },
         ]}
       />
@@ -68,7 +77,7 @@ export default function IncorporationStepsPage() {
       <GuideHero
         eyebrow="Setup: step by step"
         title="How to Incorporate a Private Limited Company in India as a Russian Parent: Sanctions Checks, SPICe+, Bank Account, Capital Inflow and First Filings"
-        updated="2 November 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -80,7 +89,7 @@ export default function IncorporationStepsPage() {
 
         <p className="mb-8">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Russia
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
@@ -174,6 +183,68 @@ export default function IncorporationStepsPage() {
           <li>Register for GST, provident fund and ESI as needed.</li>
           <li>Set a quarterly sanctions re-screening routine.</li>
         </ul>
+        <h2 id="spice" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Inside the SPICe+ filing</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          SPICe+ is a single online form on the Ministry of Corporate Affairs portal. It is filed in two parts:
+        </p>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Part</th><th scope="col" className="border border-gray-300 p-3 text-left">What it covers</th><th scope="col" className="border border-gray-300 p-3 text-left">Notes for a Russian parent</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Part A: name reservation</th><td className="border border-gray-300 p-3">Up to two proposed names</td><td className="border border-gray-300 p-3">An approved name is reserved for 20 days, so file Part B quickly</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Part B: incorporation</th><td className="border border-gray-300 p-3">Registered office, share capital, subscribers, directors and DINs for up to three directors</td><td className="border border-gray-300 p-3">Russian names must be transliterated exactly as in the apostilled passports</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">e-MOA and e-AOA</th><td className="border border-gray-300 p-3">The memorandum (MOA), stating the objects, and the articles (AOA), the internal rules</td><td className="border border-gray-300 p-3">Objects should match the activity the bank will be told about</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">AGILE-PRO-S</th><td className="border border-gray-300 p-3">GST, provident fund, ESI, professional tax where applicable, and the bank account application</td><td className="border border-gray-300 p-3">GST can be deferred if not needed at once</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          PAN and TAN are issued together with the certificate of incorporation, which carries the company&apos;s corporate identity number (CIN). The Indian filing usually takes 7 to 15 working days once the documents are complete.
+        </p>
+
+        <h2 id="first-90-days" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The first 90 days after incorporation</h2>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li><strong>First board meeting</strong> within 30 days, which also appoints the first auditor.</li>
+          <li><strong>Bank account</strong> opened and the first share capital received from Russia through the agreed route.</li>
+          <li><strong>Allotment and FC-GPR</strong>: shares allotted within 60 days of receipt and FC-GPR filed within 30 days of allotment.</li>
+          <li><strong>Commencement of business declaration</strong> (Form INC-20A) filed within 180 days of incorporation, after the subscribers&apos; capital is received.</li>
+          <li><strong>Share certificates</strong> issued to the subscribers within two months of incorporation.</li>
+          <li><strong>Registrations</strong> under the state shops and establishments law, and for provident fund and ESI once staff are hired.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Because the bank account is the step most likely to slow a Russian-owned company, we start bank onboarding in parallel with the SPICe+ filing. See <Link href="/russia-to-india/funding-and-fema" className="text-blue-800 font-semibold hover:underline">funding and FEMA</Link> for the capital steps and <Link href="/russia-to-india/hiring-in-india" className="text-blue-800 font-semibold hover:underline">hiring in India</Link> for the first employees.
+        </p>
+        <h2 id="office" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Registered office and the state of incorporation</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The registered office decides the state of incorporation, the Registrar the company reports to, and the stamp duty paid on incorporation. A Russian parent without premises can start with a registered office address service and move later by a simple filing within the same city, or by a longer process across states.
+        </p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>Proof of the registered office is a utility bill not older than two months, plus a no-objection letter from the owner.</li>
+          <li>A lease or service agreement in the company&apos;s name follows after incorporation.</li>
+          <li>Choose the state where most staff will sit, because shops and establishments, professional tax and GST registrations follow the office.</li>
+        </ul>
+
+        <h2 id="resubmissions" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Why SPICe+ filings come back</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Most incorporation delays for Russian parents come from a short list of avoidable errors:
+        </p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>A proposed name too close to an existing company or trademark.</li>
+          <li>Russian names transliterated differently in the passport, the register extract and the forms.</li>
+          <li>An apostille that covers the original but not the notarised translation.</li>
+          <li>A utility bill older than two months, or no owner&apos;s consent for the office.</li>
+          <li>Objects in the memorandum that do not match the activity described to the bank.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          We check each of these before filing, so the incorporation usually goes through on the first submission.
+        </p>
+
+
+
+        <h2 id="ru-incorporation-practical" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Practical points that save time</h2>
+        <p className="text-gray-700 mb-4">Russia is a party to the Apostille Convention, so Russian corporate documents can be apostilled rather than legalised, but they must also be translated into English by a translator whose work is notarised. Check the transliteration of every name against the passport, because Russian names are often spelt differently across documents. Order the documents so that the extract from the Russian state register (EGRUL), the charter and the board resolution are issued close together, as banks prefer recent documents.</p>
+        <p className="text-gray-700 mb-4">In parallel, start discussions with the Indian bank about the account and the remittance of share capital before incorporation, so that the company can be capitalised soon after it is formed.</p>
+        <p className="text-gray-700 mb-4">Keep a second certified and translated set of the core documents, because the Indian bank may ask to see originals after the incorporation. If any document is reissued in Russia during the process, for example a fresh extract from the state register, make sure the new version is translated, notarised and apostilled in the same way so that the documents on file remain consistent. Small inconsistencies between versions are a common reason for bank queries.</p>
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -213,48 +284,14 @@ export default function IncorporationStepsPage() {
 
         <p className="mt-6">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Russian team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for how to register a company in India from Russia, start with the decision a Russian company has to make. The form name is the second conversation, not the first. If the parent team asks about Russian company incorporation in India, answer it from this same file. It is not a separate project. Keep SPICe+ incorporation in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put MOA AOA on the checklist before the first filing, not after someone asks where it went. PAN TAN sits on the critical path more often than people expect. Leave a line for it in the working paper. The apostille and the English translation are the document work. The longer conversation is the bank, and whether the payment route is one the bank will actually process. Appoint a resident director who really spends the required time in India.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A name on a slide is not a director, and the declaration has to be true. Start the home-country notarisation while the Indian name is in process. That pack is usually the long pole. Waiting until India asks for it is how timelines slip. Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment. The certificate of incorporation does not pay anyone. Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment. Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route. Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep. When a date moves, tell the parent the same day. A quiet slip becomes a quarter-end surprise, and the person who has to explain it is rarely the person who moved the date.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Save the acknowledgement. The form, on its own, does not prove you filed. The acknowledgement is what you produce when the group auditor asks. Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team. If a step needs a wet-ink signature, book it before the signatory travels.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Chasing a director through an airport lounge is how a simple filing takes a month. One folder for the year, with a dull name, beats a trail of attachments. The next finance manager should be able to open it and see what was filed without calling anyone. Read the activity you registered against the work you actually do. Drift is quiet. It shows up when a bank, a customer or an auditor asks a question you did not expect.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">What we ask on the first call</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before. Keep the signed pack in one shared folder.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

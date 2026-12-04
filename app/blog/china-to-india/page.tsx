@@ -29,7 +29,9 @@ const toc = [
   { id: "people", label: "People: hiring, visas and provident fund" },
   { id: "cost", label: "What it costs and how long it takes" },
   { id: "mistakes", label: "Six mistakes Chinese companies make" },
+  { id: "exit", label: "Selling, restructuring or closing the Indian subsidiary" },
   { id: "series", label: "The full guide series" },
+  { id: "china-subsidiary-note", label: "A note on timing" },
   { id: "help", label: "How AU Corporate can help" },
   { id: "faq", label: "Frequently asked questions" },
   { id: "sources", label: "Sources and how this page is maintained" },
@@ -80,24 +82,24 @@ export default function ChinaToIndiaHubPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="How to Set Up a Subsidiary in India from China: The 2026 Guide"
-        description="Set up a subsidiary in India from China. It covers the structure, the papers your parent signs and the filings that follow for your team. Start with the papers."
+        headline="Set Up a Subsidiary in India from China"
+        description="How Chinese companies set up a subsidiary in India: Press Note 3 approval, structure, incorporation, FEMA filings, the India-China tax treaty, documents, staff and compliance. By a Chartered Accountant."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         inLanguage="en-CN"
       />
 
       <Breadcrumb
         items={[
-          { label: "How to Set Up a Subsidiary in India from China" },
+          { label: "India Entry Services for Chinese Companies" },
         ]}
       />
 
       <GuideHero
-        eyebrow="Guide for Chinese companies"
-        title="How to Set Up a Subsidiary in India from China: The 2026 Guide"
-        dek="Press Note 3 approval, structure, incorporation, FEMA/RBI filings, the India-China treaty and document legalisation for Chinese companies entering India, in plain terms."
-        updated="26 October 2026"
+        eyebrow="India Entry Services for Chinese Companies"
+        title="Set Up a Subsidiary in India from China"
+        dek="We handle Press Note 3 approval, incorporation, FEMA/RBI filings, the India-China treaty and document legalisation for Chinese companies entering India. Every step is set out below."
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -157,6 +159,7 @@ export default function ChinaToIndiaHubPage() {
         </div>
 
         <h2 id="approval" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Step one: government approval under Press Note 3</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">Need the approval handled for you? See our <Link href="/press-note-3-approval-india" className="text-blue-800 font-semibold hover:underline">Press Note 3 approval service</Link>.</p>
         <GuideAnswerBox>
           Approval comes before incorporation and funding. Plan the project around it.
         </GuideAnswerBox>
@@ -446,7 +449,7 @@ export default function ChinaToIndiaHubPage() {
           <strong>Indicative setup fee:</strong> AU Corporate&apos;s fee for setting up the subsidiary is USD
           750 to USD 1,000 for share capital up to ₹10 lakh (about CNY 70,000 at an indicative ₹14.30 per yuan,
           July 2026 rate). The costing depends on your plan, and it does not include the Press Note 3 approval
-          work, which depends on the sector and structure.
+          work, which depends on the sector and structure. You get the best pricing, better work support and a free first consultation.
         </p>
 
         <div className="flex flex-wrap gap-4 items-center justify-between bg-[#fffbe6] border border-gold-dark rounded-xl p-5 mb-10">
@@ -474,10 +477,30 @@ export default function ChinaToIndiaHubPage() {
           <Link href="/china-to-india/common-mistakes" className="text-blue-800 font-semibold hover:underline">12 common mistakes</Link>.
         </p>
 
+        <h2 id="exit" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Selling, restructuring or closing the Indian subsidiary</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A Chinese parent can leave India by selling the shares, having the company buy them back, winding it up, or
+          having it struck off if it is dormant. A sale is the most common route, and it has two points that do not
+          arise for most other investors:
+        </p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li><strong>The buyer may need approval too.</strong> A buyer that is itself from a country sharing a land border with India, or whose beneficial owner is, needs Press Note 3 approval before it can acquire the shares.</li>
+          <li><strong>Filings in China.</strong> The Chinese seller must handle its own overseas-investment filings for the disposal, alongside the Indian steps.</li>
+          <li><strong>Pricing and reporting in India.</strong> The price must follow FEMA pricing guidelines, and the transfer is reported in Form FC-TRS.</li>
+          <li><strong>Tax.</strong> Long-term gains on unlisted Indian shares held for more than 24 months are taxed at 12.5%, and the treaty position should be confirmed before signing.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          Closing a company is slower than selling it, because tax, labour and company law dues must all be cleared
+          first. See <Link href="/china-to-india/exit-and-restructuring" className="text-blue-800 font-semibold hover:underline">exit and restructuring for Chinese companies</Link>.
+        </p>
+
         <h2 id="series" className="text-2xl font-bold text-gray-900 mt-12 mb-6">The full guide series</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={seriesCards} />
         </div>
+
+        <h2 id="china-subsidiary-note" className="text-2xl font-bold text-gray-900 mt-12 mb-4">A note on timing</h2>
+        <p className="text-gray-700 mb-4">Build the approval period into the subsidiary&apos;s launch plan before committing to customers or hiring in India.</p>
 
         <h2 id="help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate can help</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -560,39 +583,9 @@ export default function ChinaToIndiaHubPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Chinese
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Chinese
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Chinese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for set up a subsidiary in India from China, start with the decision a Chinese company has to make. The form name is the second conversation, not the first. If the parent team asks about Chinese company setup in India, answer it from this same file. It is not a separate project. Keep register a company in India from China in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put FDI on the checklist before the first filing, not after someone asks where it went. wholly owned subsidiary sits on the critical path more often than people expect. Leave a line for it in the working paper. Check the shareholder chain for Press Note 3 before anyone drafts an Indian form. Legalised documents and a certified English translation are the usual long pole. Match every director and shareholder name to the passport, including middle names.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A shortened name that HR uses will not match, and the filing comes back. Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment. The certificate of incorporation does not pay anyone. Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route. Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true. Start the home-country notarisation while the Indian name is in process. That pack is usually the long pole. Waiting until India asks for it is how timelines slip. A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before. Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted. Write the owner's name next to every filing.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed. Keep the signed PDF, not a photo of the signed PDF. Banks and the Registrar both send those back, and the week you lose is never the week you had spare.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

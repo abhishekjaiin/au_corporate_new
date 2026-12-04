@@ -23,6 +23,7 @@ const toc = [
   { id: "reduce", label: "How to reduce PE risk" },
   { id: "japanese-parent", label: "What this means for a Japanese parent" },
   { id: "mistakes", label: "Mistakes to avoid" },
+  { id: "jp-pe-review", label: "An annual permanent establishment check" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -52,7 +53,7 @@ export default function DtaaPeRiskPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="The India-Japan Tax Treaty and Permanent Establishment Risk for Japanese Companies"
-        description="Permanent establishment risk in India. It covers corporate tax, GST, intercompany charges and the calendar to track for a foreign parent. Start with the papers."
+        description="How the India-Japan tax treaty applies to payments to your Japanese parent: 10% Withholding Tax rates, residence certificate, Form 41 and permanent establishment risk."
         datePublished="2026-10-20"
         dateModified="2026-10-20"
         isPartOfUrl={PARENT_URL}
@@ -62,7 +63,7 @@ export default function DtaaPeRiskPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Japan", href: "/japan-to-india" },
+          { label: "India Entry Services for Japanese Companies", href: "/japan-to-india" },
           { label: "India-Japan Tax Treaty and Permanent Establishment Risk" },
         ]}
       />
@@ -86,7 +87,7 @@ export default function DtaaPeRiskPage() {
 
         <p className="mb-8">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Japan
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
@@ -196,6 +197,9 @@ export default function DtaaPeRiskPage() {
           <li>Giving Indian managers signing authority for the parent&apos;s customer contracts.</li>
         </ul>
 
+        <h2 id="jp-pe-review" className="text-2xl font-bold text-gray-900 mt-12 mb-4">An annual permanent establishment check</h2>
+        <p className="text-gray-700 mb-4">Once a year, review the days Japanese staff spent in India, what they did and who they acted for. A short note in the tax file explaining why no permanent establishment arose is the best defence if the question is raised later.</p>
+
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           We confirm the right Withholding Tax rate before each payment, collect treaty documents and review
@@ -227,7 +231,7 @@ export default function DtaaPeRiskPage() {
         <GuideFaqList
           faqs={faqs}
           seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all 216 questions"
+          seeAllLabel="See all 217 questions"
           seeAllDescription="Plain-English answers from pre-incorporation to closure, repatriation, ESOPs, capital increases, sale of business and mergers."
         />
 
@@ -247,7 +251,7 @@ export default function DtaaPeRiskPage() {
 
         <p className="mt-6">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
@@ -256,30 +260,6 @@ export default function DtaaPeRiskPage() {
           Last updated 20 October 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Japanese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for permanent establishment risk in India, start with the decision a Japanese company has to make. The form name is the second conversation, not the first. If the parent team asks about PE risk DTAA Japan, answer it from this same file. It is not a separate project. Keep service PE in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put fixed place on the checklist before the first filing, not after someone asks where it went. dependent agent sits on the critical path more often than people expect. Leave a line for it in the working paper. Tokyo will want a short Japanese recap of what India just filed. Write that recap when you file, or it becomes a second project. GST registration should follow the activity, not a guess in the first week.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Registering too early creates returns with nothing on them. Registering late creates a different problem. Store the treaty residency certificate with the withholding working paper. The rate is only as good as the paper that supports it. Once a year, read the intercompany agreements against the invoices. Contracts and billing drift apart, and the drift is what gets questioned. Corporate tax, GST and transfer pricing are three calendars. A team that watches only the income-tax return will miss a GST date, and the GST date is monthly.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Give every intercompany charge a basis before the invoice goes out. A year-end true-up with no working paper is how a transfer-pricing file gets thin. Compute withholding on the Indian rule, then check the treaty. Doing it the other way round is how a rate gets applied to the wrong payment. Write invoice descriptions that a tax officer can understand without a call. 'Management support' with no hours and no names will not do.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Keep the advance-tax dates in the same diary as the group forecast. A missed instalment is a quiet interest cost the parent will ask about later. Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/corporate-tax-gst-transfer-pricing" className="font-semibold text-blue-800 underline">tax and transfer pricing</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

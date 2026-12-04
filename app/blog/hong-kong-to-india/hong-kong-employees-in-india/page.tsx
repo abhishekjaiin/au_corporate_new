@@ -22,6 +22,7 @@ const toc = [
   { id: "models", label: "Secondment, local contract or business trip" },
   { id: "contract", label: "The secondment letter" },
   { id: "visa", label: "Immigration" },
+  { id: "social-security-summary", label: "Social security in one paragraph" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -32,6 +33,8 @@ const faqs = [
   { q: "Is salary for work in India taxable in India?", a: "Yes, unless the treaty's employment article conditions are met. A secondee whose cost is borne by the Indian subsidiary normally does not meet them." },
   { q: "Who deducts Indian tax on the salary?", a: "The Indian employer, under Section 392 of the Income-tax Act, 2025, by the 7th of the following month." },
   { q: "Can I avoid double contributions?", a: "Not through an agreement. Structure the assignment, for example as a local contract or a short trip, only where the facts support it, and budget for both schemes where they apply." },
+  { q: "Is there a social security agreement with India?", a: "The position for this country is set out above; where there is no agreement, social security contributions are due in India as an international worker, and home social security may continue as well." },
+  { q: "Can social security contributions be refunded when the employee leaves India?", a: "Only in limited cases for international workers from countries without a social security agreement, usually at retirement age; check the position before the assignment starts." },
 ]
 
 const relatedCards = [
@@ -47,9 +50,9 @@ export default function HongKongEmployeesInIndiaPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Hong Kong Employees in India: Salary Tax, the MPF Position and EPF for International Workers"
-        description="India Hong Kong social security for employees. It covers the right visa, the employer on the contract and the papers to carry in writing. Start with the papers."
+        description="What a Hong Kong employer must plan for staff in India: Indian salary tax and the treaty day-count test, Hong Kong salaries tax, MPF, EPF for international workers because there is no social security agreement, and secondment contracts."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -57,7 +60,7 @@ export default function HongKongEmployeesInIndiaPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Hong Kong", href: "/hong-kong-to-india" },
+          { label: "India Entry Services for Hong Kong Companies", href: "/hong-kong-to-india" },
           { label: "Hong Kong Employees in India: Income Tax, MPF and Indian Provident Fund" },
         ]}
       />
@@ -65,7 +68,7 @@ export default function HongKongEmployeesInIndiaPage() {
       <GuideHero
         eyebrow="People: tax and social security"
         title="Hong Kong Employees in India: Salary Tax, the MPF Position and EPF for International Workers"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -84,7 +87,7 @@ export default function HongKongEmployeesInIndiaPage() {
 
         <p className="mb-8">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Hong Kong
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
@@ -186,6 +189,11 @@ export default function HongKongEmployeesInIndiaPage() {
           <Link href="/hong-kong-to-india/relocate-hong-kong-staff" className="text-blue-800 font-semibold hover:underline">relocating Hong Kong staff</Link>.
           Align the tax and immigration plans so that the visa matches the real work.
         </p>
+        <h2 id="social-security-summary" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Social security in one paragraph</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          India and Hong Kong have no social security agreement, so a Hong Kong employee on Indian payroll is an international worker for provident fund on full basic wages, with no exemption. Hong Kong MPF contributions follow Hong Kong rules, so budget for both social security systems where they overlap.
+        </p>
+
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -229,28 +237,14 @@ export default function HongKongEmployeesInIndiaPage() {
 
         <p className="mt-6">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Hong Kong team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for India Hong Kong social security for employees, start with the decision a Hong Kong company has to make. The form name is the second conversation, not the first. If the parent team asks about international worker PF, answer it from this same file. It is not a separate project. Keep certificate of coverage in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put EPF on the checklist before the first filing, not after someone asks where it went.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/payroll-expat-services" className="font-semibold text-blue-800 underline">payroll and expat support</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

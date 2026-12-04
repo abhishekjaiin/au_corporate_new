@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FDI Funding and FEMA Compliance for Russian Companies",
+    absolute: "Funding an Indian Subsidiary from Russia",
   },
   description:
-    "FDI funding and FEMA compliance for Russian companies. It covers share-capital reporting, parent loans and the clock that starts on allotment. We map the steps.",
-  keywords: ["FDI funding and FEMA compliance for Russian companies", "FC-GPR filing", "ECB from parent", "FIRMS portal", "pricing guidelines", "share capital", "RBI"],
+    "How a Russian parent can fund an Indian company: equity and preference share pricing, 60-day allotment and FC-GPR rules, ECB, loans, FLA return.",
   alternates: guideAlternates("russia", "funding-fema-fc-gpr"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=FDI%20Funding%20and%20FEMA%20Compliance%20for%20Russian%20Companies", width: 1200, height: 630, alt: "AU Corporate" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Funding%20an%20Indian%20Subsidiary%20from%20Russia", width: 1200, height: 630, alt: "AU Corporate" }],
     siteName: "AU Corporate",
-    title: "FDI Funding and FEMA Compliance for Russian Companies",
+    title: "Funding an Indian Subsidiary from Russia",
     description:
-      "FDI funding and FEMA compliance for Russian companies. It covers share-capital reporting, parent loans and the clock that starts on allotment. We map the steps.",
+      "How a Russian parent can fund an Indian company: equity and preference share pricing, 60-day allotment and FC-GPR rules, ECB, loans, FLA return.",
     url: "https://www.theaucorp.com/russia-to-india/funding-and-fema",
     locale: "en_RU",
   },
-  twitter: {
-    title: "FDI Funding and FEMA Compliance for Russian Companies",
+  twitter: { card: "summary_large_image",
+    title: "Funding an Indian Subsidiary from Russia",
     description:
-      "FDI funding and FEMA compliance for Russian companies. It covers share-capital reporting, parent loans and the clock that starts on allotment. We map the steps.",
+      "How a Russian parent can fund an Indian company: equity and preference share pricing, 60-day allotment and FC-GPR rules, ECB, loans, FLA return.",
   },
 }
 

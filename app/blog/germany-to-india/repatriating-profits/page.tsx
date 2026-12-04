@@ -22,6 +22,7 @@ const toc = [
   { id: "fees", label: "Fees, royalties and recharges" },
   { id: "limits", label: "Limits and traps" },
   { id: "german-side", label: "On the German side" },
+  { id: "repatriation-checklist", label: "Repatriation checklist for a German parent" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -33,6 +34,10 @@ const faqs = [
   { q: "When is Withholding Tax deposited?", a: "By the 7th of the month following the payment or credit." },
   { q: "Can an Indian subsidiary repay a loan from its German parent at any time?", a: "Principal repayment follows the ECB agreement and the RBI's minimum maturity. Early repayment before the minimum maturity needs care." },
   { q: "Does India limit interest to a foreign parent?", a: "Yes. Interest paid to an associated enterprise abroad is capped under the interest limitation rule and must also meet the RBI cost ceiling and arm's length tests." },
+  { q: "What is the cheapest repatriation route for a German parent?", a: "Usually a dividend, because the repatriation is taxed once in India at the DTAA rate and often relieved at home; fees and royalties suit groups that can use a foreign tax credit. Compare the after-tax repatriation result for each route before deciding." },
+  { q: "How often can profits be repatriated?", a: "A final dividend once a year after the AGM, interim dividends during the year, and regular repatriation through service fees or royalties under signed agreements. Each repatriation payment needs Forms 145 and 146." },
+  { q: "Does repatriation need RBI approval?", a: "No. Dividends and current payments are freely repatriable through the AD bank once Indian tax is paid and the paperwork is filed; repatriation of capital follows the FEMA rules for buy-backs, capital reduction or sale." },
+  { q: "How long does repatriation to Germany take?", a: "Usually a few days after the Forms 145 and 146 are filed and the bank has the treaty documents; plan the repatriation date around the AGM and the dividend payment deadline." },
 ]
 
 const relatedCards = [
@@ -48,9 +53,9 @@ export default function RepatriatingProfitsPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Getting Money Out of India to Germany: Dividends, Service Fees, Royalties, Interest and Loan Repayments"
-        description="Repatriation of profits from India. It covers when profits can go home, the bank pack and what must exist first so the dates stay honest. Start with the papers."
+        description="How a German parent receives money from an Indian subsidiary: the flat 10% treaty rate, Section 393 withholding, Forms 41, 145 and 146, German 95% exemption, VAT on service fees and Indian GST reverse charge."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -58,7 +63,7 @@ export default function RepatriatingProfitsPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Germany", href: "/germany-to-india" },
+          { label: "India Entry Services for German Companies", href: "/germany-to-india" },
           { label: "Repatriating Profits from India to Germany: Dividends, Fees, Royalties and Loans" },
         ]}
       />
@@ -66,7 +71,7 @@ export default function RepatriatingProfitsPage() {
       <GuideHero
         eyebrow="Money out: repatriation"
         title="Getting Money Out of India to Germany: Dividends, Service Fees, Royalties, Interest and Loan Repayments"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -83,7 +88,7 @@ export default function RepatriatingProfitsPage() {
 
         <p className="mb-8">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Germany
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
@@ -179,6 +184,25 @@ export default function RepatriatingProfitsPage() {
           See{" "}
           <Link href="/germany-to-india/german-parent-obligations" className="text-blue-800 font-semibold hover:underline">German parent obligations</Link>.
         </p>
+        <h2 id="repatriation-checklist" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Repatriation checklist for a German parent</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Repatriation route</th><th scope="col" className="border border-gray-300 p-3 text-left">Indian tax under the DTAA</th><th scope="col" className="border border-gray-300 p-3 text-left">Point to note</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Dividend</th><td className="border border-gray-300 p-3">10%</td><td className="border border-gray-300 p-3">95% of the dividend is exempt under section 8b for a qualifying corporate holding</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Royalty or technical fee</th><td className="border border-gray-300 p-3">10%</td><td className="border border-gray-300 p-3">Must reflect real rights or services, priced at arm&apos;s length</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Interest on a parent loan</th><td className="border border-gray-300 p-3">10%</td><td className="border border-gray-300 p-3">External commercial borrowing rules apply</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share buy-back</th><td className="border border-gray-300 p-3">Taxed as a dividend in the shareholder&apos;s hands since 1 October 2024</td><td className="border border-gray-300 p-3">No longer a cheaper route than a dividend</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Each repatriation payment to the GmbH or AG is reported before the money leaves India: Form 145 (previously Form 15CA) is the payer&apos;s online declaration, and Form 146 (previously Form 15CB) is a Chartered Accountant&apos;s certificate of the nature of the payment, the DTAA article and the rate. The bank releases the remittance only after both are filed, with the tax residency certificate and Form 41 on record.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A final dividend follows the Indian audit and AGM, so repatriation of a year&apos;s profit usually happens between July and October. A declared dividend must be paid within 30 days, so confirm the receiving account and the paperwork before the board meeting.
+        </p>
+
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -222,45 +246,15 @@ export default function RepatriatingProfitsPage() {
 
         <p className="mt-6">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and German
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and German
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a German team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for repatriation of profits from India, start with the decision a German company has to make. The form name is the second conversation, not the first. If the parent team asks about dividend repatriation India, answer it from this same file. It is not a separate project. Keep royalty and service fees in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put Form 15CA 15CB on the checklist before the first filing, not after someone asks where it went. The Handelsregister extract has to be notarised and apostilled. GDPR and works-council questions travel with the people plan. They do not replace the Indian forms. The bank will ask for the board minute, the financials and the tax proof. Collect them before you book the remittance, not after the bank asks. Keep a running note of what has already gone out this year.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The second remittance is where people forget the first one. Do not use a service fee as a quiet dividend. If the substance is a share of profit, call it that and take the steps that go with a dividend. Check the withholding on the way out. The gross the parent expects and the net that arrives are different numbers, and someone has to explain the gap. Currency and the purpose code should match the paper.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A mismatch looks small on the form and large to the bank. After the money lands, file the note back to the India board pack. The next year's auditor will ask where it went. You can send profits you have earned, after the tax and the audit steps that apply. You cannot send a number because the parent would like the cash this quarter. Decide whether the payment is a dividend, a royalty or a service fee before you draft the bank request.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The label has to match the agreement. If a step needs a wet-ink signature, book it before the signatory travels. Chasing a director through an airport lounge is how a simple filing takes a month. One folder for the year, with a dull name, beats a trail of attachments. The next finance manager should be able to open it and see what was filed without calling anyone. Read the activity you registered against the work you actually do.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Drift is quiet. It shows up when a bank, a customer or an auditor asks a question you did not expect. A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/fema-rbi-compliance" className="font-semibold text-blue-800 underline">FEMA and RBI compliance</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

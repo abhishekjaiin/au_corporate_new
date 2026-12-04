@@ -22,6 +22,7 @@ const toc = [
   { id: "when", label: "When you need a fresh valuation" },
   { id: "us-parent", label: "What this means for a US parent" },
   { id: "mistakes", label: "Mistakes to avoid" },
+  { id: "us-409a-difference", label: "Why a US 409A report is not enough" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -50,8 +51,8 @@ export default function ShareValuationPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Share Valuation for Foreign Investment: Pricing Rules and Certificates"
-        description="Share valuation for FDI in India. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent. Start with the papers."
+        headline="Share Valuation for Investment from the US: Pricing Rules and Certificates"
+        description="Why shares issued to a US parent need a valuation, who can certify it, the pricing floor under FEMA, and when you need a fresh valuation."
         datePublished="2026-10-07"
         dateModified="2026-10-14"
         isPartOfUrl={PARENT_URL}
@@ -60,14 +61,14 @@ export default function ShareValuationPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the USA", href: "/usa-to-india" },
+          { label: "India Entry Services for US Companies", href: "/usa-to-india" },
           { label: "Share Valuation for Foreign Investment in India" },
         ]}
       />
 
       <GuideHero
         eyebrow="Fund: valuation"
-        title="Share Valuation for Foreign Investment: Pricing Rules and Certificates"
+        title="Share Valuation for Investment from the US: Pricing Rules and Certificates"
         updated="14 October 2026"
       />
 
@@ -83,7 +84,7 @@ export default function ShareValuationPage() {
 
         <p className="mb-8">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the USA
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -148,6 +149,12 @@ export default function ShareValuationPage() {
           <li>Using the wrong certifier for the particular transaction.</li>
         </ul>
 
+        <h2 id="us-409a-difference" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Why a US 409A report is not enough</h2>
+        <p className="text-gray-700 mb-4">US companies often hold a recent 409A report for their own stock and ask whether it can be reused in India. It cannot. The Indian requirement is a certificate on the Indian company&apos;s shares, signed by a professional recognised under Indian rules and dated close to the transaction. The US report can still help, because the Indian valuer will want the group&apos;s projections and capital structure, and reusing the same assumptions keeps the two reports consistent.</p>
+        <p className="text-gray-700 mb-4">Ask the Indian valuer to note in the report how its assumptions compare with the US report, so auditors in both countries can follow the reasoning.</p>
+
+        <p className="text-gray-600 leading-relaxed mb-10">Two sets of rules apply to the same share issue. The FEMA pricing guidelines set a floor for shares issued to the US parent at fair value under an internationally accepted method, and the income tax valuation rules (Rule 11UA under the previous Income-tax Rules) test whether the price is too high. One valuation report can usually cover both if the engagement letter says so.</p>
+
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           Our valuation team prepares share capital and ESOP valuations that support your RBI filings.
@@ -178,7 +185,7 @@ export default function ShareValuationPage() {
         <GuideFaqList
           faqs={faqs}
           seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 216 FAQs"
+          seeAllLabel="See all 320 FAQs"
           seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
         />
 
@@ -197,7 +204,7 @@ export default function ShareValuationPage() {
 
         <p className="mt-6">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -206,30 +213,6 @@ export default function ShareValuationPage() {
           Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a US team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for share valuation for FDI in India, start with the decision a US company has to make. The form name is the second conversation, not the first. If the parent team asks about DCF valuation FEMA, answer it from this same file. It is not a separate project. Keep registered valuer in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put Rule 11UA on the checklist before the first filing, not after someone asks where it went. pricing guidelines sits on the critical path more often than people expect. Leave a line for it in the working paper. The slow piece for a US parent is the state apostille on the board resolution, not the Indian portal. Form 5471 and the group audit pack come after the Indian entity exists.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back. Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment. The certificate of incorporation does not pay anyone. Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route. Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true. Start the home-country notarisation while the Indian name is in process. That pack is usually the long pole. Waiting until India asks for it is how timelines slip. Keep the signed pack in one folder.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

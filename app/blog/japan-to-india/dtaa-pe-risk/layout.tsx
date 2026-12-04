@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Permanent Establishment Risk in India: Key Filing Steps",
+    absolute: "India-Japan Tax Treaty and Permanent Establishment Risk",
   },
   description:
-    "Permanent establishment risk in India. It covers corporate tax, GST, intercompany charges and the calendar to track for a foreign parent. Start with the papers.",
-  keywords: ["permanent establishment risk in India", "PE risk DTAA Japan", "service PE", "fixed place", "dependent agent", "tax treaty", "withholding"],
+    "How the India-Japan tax treaty applies to payments to your Japanese parent: 10% Withholding Tax rates, residence certificate.",
   alternates: guideAlternates("japan", "dtaa-pe-risk"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Permanent%20Establishment%20Risk%20in%20India%3A%20Key%20Filing%20Steps", width: 1200, height: 630, alt: "Permanent Establishment Risk in India: Key Filing Steps" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=India-Japan%20Tax%20Treaty%20and%20Permanent%20Establishment%20Risk", width: 1200, height: 630, alt: "India-Japan Tax Treaty and Permanent Establishment Risk" }],
     locale: "en_JP",
     siteName: "AU Corporate",
-    title: "Permanent Establishment Risk in India: Key Filing Steps",
+    title: "India-Japan Tax Treaty and Permanent Establishment Risk",
     description:
-      "Permanent establishment risk in India. It covers corporate tax, GST, intercompany charges and the calendar to track for a foreign parent. Start with the papers.",
+      "How the India-Japan tax treaty applies to payments to your Japanese parent: 10% Withholding Tax rates, residence certificate.",
     url: "https://www.theaucorp.com/japan-to-india/dtaa-pe-risk",
   },
-  twitter: {
-    title: "Permanent Establishment Risk in India: Key Filing Steps",
+  twitter: { card: "summary_large_image",
+    title: "India-Japan Tax Treaty and Permanent Establishment Risk",
     description:
-      "Permanent establishment risk in India. It covers corporate tax, GST, intercompany charges and the calendar to track for a foreign parent. Start with the papers.",
+      "How the India-Japan tax treaty applies to payments to your Japanese parent: 10% Withholding Tax rates, residence certificate.",
   },
 }
 

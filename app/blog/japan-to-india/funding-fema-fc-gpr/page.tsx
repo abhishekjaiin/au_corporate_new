@@ -23,6 +23,7 @@ const toc = [
   { id: "ringi", label: "Sizing the capital for the ringi" },
   { id: "japan-side", label: "Filings on the Japanese side" },
   { id: "slips", label: "Where Japanese parents slip" },
+  { id: "fc-gpr-pack", label: "What an FC-GPR filing needs" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -52,10 +53,10 @@ export default function FundingFemaFcGprPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Funding the Indian Subsidiary: FEMA Rules, Share Allotment and Form FC-GPR"
-        description="FC-GPR filing for Japanese investors. It covers share-capital reporting, parent loans and the clock that starts on allotment in practice. Start with the papers."
+        headline="Funding the Indian Subsidiary of a Japanese Company: FEMA Rules, Share Allotment and Form FC-GPR"
+        description="How a Japanese parent capitalises an Indian subsidiary: yen remittance, rupee pricing, the 60-day allotment rule, FC-GPR on FIRMS, ECB loans and the Japanese-side report."
         datePublished="2026-10-20"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -63,15 +64,15 @@ export default function FundingFemaFcGprPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Japan", href: "/japan-to-india" },
+          { label: "India Entry Services for Japanese Companies", href: "/japan-to-india" },
           { label: "Funding an Indian Subsidiary: FEMA and Form FC-GPR" },
         ]}
       />
 
       <GuideHero
         eyebrow="Fund: capital infusion"
-        title="Funding the Indian Subsidiary: FEMA Rules, Share Allotment and Form FC-GPR"
-        updated="2 November 2026"
+        title="Funding the Indian Subsidiary of a Japanese Company: FEMA Rules, Share Allotment and Form FC-GPR"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -86,7 +87,7 @@ export default function FundingFemaFcGprPage() {
 
         <p className="mb-8">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Japan
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
@@ -200,6 +201,17 @@ export default function FundingFemaFcGprPage() {
           <li>Letting the 60-day allotment window run past a Japanese holiday period such as Golden Week or Obon.</li>
           <li>Issuing shares on a valuation certificate that is out of date.</li>
         </ul>
+        <h2 id="fc-gpr-pack" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What an FC-GPR filing needs</h2>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>The bank&apos;s foreign inward remittance certificate and its KYC report on the Japanese remitter.</li>
+          <li>The valuation certificate under the FEMA pricing guidelines.</li>
+          <li>The board resolution allotting shares and the return of allotment.</li>
+          <li>Declarations on the sector, route and sectoral cap.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The KYC report must show that the remitter is the shareholder named in the incorporation documents. A remittance from a group treasury company is the most common reason an FC-GPR is held up. Each later round of capital needs its own FC-GPR within 30 days of allotment; a late FC-GPR is usually regularised with a late submission fee.
+        </p>
+
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -253,38 +265,14 @@ export default function FundingFemaFcGprPage() {
 
         <p className="mt-6">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Japanese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for FC-GPR filing for Japanese investors, start with the decision a Japanese company has to make. The form name is the second conversation, not the first. If the parent team asks about FEMA compliance, answer it from this same file. It is not a separate project. Keep FDI reporting in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put KYC on the checklist before the first filing, not after someone asks where it went. Tokyo will want a short Japanese recap of what India just filed. Write that recap when you file, or it becomes a second project. Share capital and a loan from the parent are different products. Do not put both stories in one transfer and expect the bank to sort the label out. The reporting clock for a share issue starts when the shares are allotted, not when the money hits the account.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Keep those two dates on the memo. Price the shares in a way you can explain. A round number chosen on a Thursday afternoon is not a valuation, and it will be the number someone asks about. File the annual foreign-liability return even in a quiet year. The year you skip is the year it stops feeling optional. Tell the bank the purpose in the same words you will use on the form.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A cheerful payment reference and a formal purpose that disagree will stall the credit. If the parent is itself owned by another foreign company, draw the chain before you file. The form asks about that chain, and guessing is visible. Keep SWIFT copies, the valuation and the board minute together. The reporting is a pack, not a single upload. A delay is cheaper to explain early. Compounding later is a process, and it is not a favour you want to need.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Write the owner's name next to every filing. If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed. Keep the signed PDF, not a photo of the signed PDF. Banks and the Registrar both send those back, and the week you lose is never the week you had spare.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/fema-rbi-compliance" className="font-semibold text-blue-800 underline">FEMA and RBI compliance</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

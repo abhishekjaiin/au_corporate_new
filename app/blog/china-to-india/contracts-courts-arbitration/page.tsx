@@ -48,7 +48,7 @@ export default function ContractsCourtsArbitrationPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Contracts, Courts and Arbitration: Choosing Law and Seat and Enforcing Awards and Judgments Between China and India"
-        description="Dispute resolution and arbitration in India for Chinese companies. It covers share-capital reporting, parent loans and the clock that starts on allotment today."
+        description="How a Chinese parent protects its Indian subsidiary contracts: choice of law and seat, CIETAC, HKIAC and SIAC arbitration, enforcement of awards under the New York Convention, judgments, stamping and the investment protection position."
         datePublished="2026-10-26"
         dateModified="2026-10-26"
         isPartOfUrl={PARENT_URL}
@@ -58,7 +58,7 @@ export default function ContractsCourtsArbitrationPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from China", href: "/china-to-india" },
+          { label: "India Entry Services for Chinese Companies", href: "/china-to-india" },
           { label: "Contracts, Courts and Arbitration: Protecting a Chinese Parent and Enforcing in India" },
         ]}
       />
@@ -83,7 +83,7 @@ export default function ContractsCourtsArbitrationPage() {
 
         <p className="mb-8">
           <Link href="/china-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from China
+            &larr; Back to India Entry Services for Chinese Companies
           </Link>
         </p>
 
@@ -186,6 +186,8 @@ export default function ContractsCourtsArbitrationPage() {
           <li>Describe the Chinese party exactly as in the business licence and the approval.</li>
         </ul>
 
+        <p className="text-gray-600 leading-relaxed mb-10">Where a neutral seat is wanted, Chinese and Indian parties commonly choose SIAC or HKIAC, and sometimes LCIA in London. Indian courts enforce awards from these seats under the New York Convention, subject to the usual public policy grounds.</p>
+
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Check the rules at the primary sources:{" "}
@@ -228,7 +230,7 @@ export default function ContractsCourtsArbitrationPage() {
 
         <p className="mt-6">
           <Link href="/china-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Chinese Companies
           </Link>
         </p>
 
@@ -237,17 +239,6 @@ export default function ContractsCourtsArbitrationPage() {
           Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Chinese
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Chinese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for dispute resolution and arbitration in India for Chinese companies, start with the decision a Chinese company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/fema-rbi-compliance" className="font-semibold text-blue-800 underline">FEMA and RBI compliance</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

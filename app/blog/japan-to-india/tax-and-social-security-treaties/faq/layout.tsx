@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "India Japan Tax Treaty FAQ: 2026 Guide for Foreign Firms",
+    absolute: "Treaty and Social Security FAQs for India-Japan Expats",
   },
   description:
-    "India Japan tax treaty FAQ. It covers corporate tax, GST, intercompany charges and the calendar to track, including who signs each paper. Start with the papers.",
-  keywords: ["India Japan tax treaty FAQ", "DTAA FAQ", "treaty", "social security"],
+    "50 plain answers on the India-Japan tax treaty, 10% withholding rates, certificate of residence, Form 41.",
   alternates: guideAlternates("japan", "treaties-faq"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=India%20Japan%20Tax%20Treaty%20FAQ%3A%202026%20Guide%20for%20Foreign%20Firms", width: 1200, height: 630, alt: "India Japan Tax Treaty FAQ: 2026 Guide for Foreign Firms" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Treaty%20and%20Social%20Security%20FAQs%20for%20India-Japan%20Expats", width: 1200, height: 630, alt: "Treaty and Social Security FAQs for India-Japan Expats" }],
     locale: "en_JP",
     siteName: "AU Corporate",
-    title: "India Japan Tax Treaty FAQ: 2026 Guide for Foreign Firms",
+    title: "Treaty and Social Security FAQs for India-Japan Expats",
     description:
-      "India Japan tax treaty FAQ. It covers corporate tax, GST, intercompany charges and the calendar to track, including who signs each paper. Start with the papers.",
+      "50 plain answers on the India-Japan tax treaty, 10% withholding rates, certificate of residence, Form 41.",
     url: "https://www.theaucorp.com/japan-to-india/tax-and-social-security-treaties/faq",
   },
-  twitter: {
-    title: "India Japan Tax Treaty FAQ: 2026 Guide for Foreign Firms",
+  twitter: { card: "summary_large_image",
+    title: "Treaty and Social Security FAQs for India-Japan Expats",
     description:
-      "India Japan tax treaty FAQ. It covers corporate tax, GST, intercompany charges and the calendar to track, including who signs each paper. Start with the papers.",
+      "50 plain answers on the India-Japan tax treaty, 10% withholding rates, certificate of residence, Form 41.",
   },
 }
 

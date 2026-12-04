@@ -22,6 +22,7 @@ const toc = [
   { id: "india", label: "Selling digital services into India" },
   { id: "subsidiary", label: "Where the Indian subsidiary fits" },
   { id: "set-up", label: "Setting up the process" },
+  { id: "export-of-services", label: "When the Indian company exports services to Japan" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -50,9 +51,9 @@ export default function GlobalVatPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Global VAT for Japanese Companies: Registration, Filing and Compliance"
-        description="GST in India vs VAT for Japanese companies. It covers corporate tax, GST, intercompany charges and the calendar to track before you file. Start with the papers."
+        description="How VAT works for Japanese companies selling digital services and goods into Europe, the UK and beyond: registration, B2B and B2C rules and compliance."
         datePublished="2026-10-20"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -60,7 +61,7 @@ export default function GlobalVatPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Japan", href: "/japan-to-india" },
+          { label: "India Entry Services for Japanese Companies", href: "/japan-to-india" },
           { label: "Global VAT for Japanese Companies Selling Abroad" },
         ]}
       />
@@ -68,7 +69,7 @@ export default function GlobalVatPage() {
       <GuideHero
         eyebrow="Beyond India: VAT"
         title="Global VAT for Japanese Companies: Registration, Filing and Compliance"
-        updated="2 November 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -80,7 +81,7 @@ export default function GlobalVatPage() {
 
         <p className="mb-8">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Japan
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
@@ -171,6 +172,16 @@ export default function GlobalVatPage() {
           <li>Assign who files each return and when.</li>
           <li>Reconcile tax collected to returns filed each period.</li>
         </ol>
+        <h2 id="export-of-services" className="text-2xl font-bold text-gray-900 mt-12 mb-4">When the Indian company exports services to Japan</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          When the Indian company provides software, engineering or back-office services to the Japanese parent, the supply is usually an export of services, zero-rated where the recipient and place of supply are outside India and payment is received in foreign exchange.
+        </p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>File a Letter of Undertaking (LUT) each year to export without paying the tax first.</li>
+          <li>Claim refunds of input tax on rent, equipment and purchased services.</li>
+          <li>The Indian company and the Japanese parent are separate persons, so the export treatment applies.</li>
+        </ul>
+
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -211,25 +222,14 @@ export default function GlobalVatPage() {
 
         <p className="mt-6">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Japanese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for GST in India vs VAT for Japanese companies, start with the decision a Japanese company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/corporate-tax-gst-transfer-pricing" className="font-semibold text-blue-800 underline">tax and transfer pricing</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

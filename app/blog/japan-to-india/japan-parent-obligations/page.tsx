@@ -51,7 +51,7 @@ export default function JapanParentObligationsPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Japanese Parent Obligations When You Own an Indian Subsidiary"
-        description="Japanese parent company obligations for Indian subsidiary. It covers the structure, the papers your parent signs and the filings that follow before money moves."
+        description="Japanese reporting that follows when you own an Indian subsidiary: CFC rules, dividend exemption, transfer pricing documentation, J-SOX and overseas reporting."
         datePublished="2026-10-20"
         dateModified="2026-10-20"
         isPartOfUrl={PARENT_URL}
@@ -61,7 +61,7 @@ export default function JapanParentObligationsPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Japan", href: "/japan-to-india" },
+          { label: "India Entry Services for Japanese Companies", href: "/japan-to-india" },
           { label: "Japanese Parent Reporting for an Indian Subsidiary" },
         ]}
       />
@@ -86,7 +86,7 @@ export default function JapanParentObligationsPage() {
 
         <p className="mb-8">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Japan
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
@@ -196,6 +196,8 @@ export default function JapanParentObligationsPage() {
           <li>Not keeping Japanese transfer pricing documentation for services between the parent and the subsidiary.</li>
         </ul>
 
+        <p className="text-gray-600 leading-relaxed mb-10">Japanese groups subject to country-by-country reporting (CbCR) in Japan also have Indian filings: the Indian subsidiary notifies the tax authority of the reporting entity, and files the master file (Form 3CEAA under the previous rules) when India&apos;s thresholds are met. The subsidiary&apos;s FLA return goes to the RBI by 15 July, and its company law filings identify the ultimate beneficial owner behind the Japanese parent, typically the listed KK or its controlling shareholders.</p>
+
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           We provide Indian financial statements, tax computations and reconciliations in a format your Japanese
@@ -227,7 +229,7 @@ export default function JapanParentObligationsPage() {
         <GuideFaqList
           faqs={faqs}
           seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all 216 questions"
+          seeAllLabel="See all 217 questions"
           seeAllDescription="Plain-English answers from pre-incorporation to closure, repatriation, ESOPs, capital increases, sale of business and mergers."
         />
 
@@ -247,7 +249,7 @@ export default function JapanParentObligationsPage() {
 
         <p className="mt-6">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
@@ -256,20 +258,6 @@ export default function JapanParentObligationsPage() {
           Last updated 20 October 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Japanese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for Japanese parent company obligations for Indian subsidiary, start with the decision a Japanese company has to make. The form name is the second conversation, not the first. If the parent team asks about parent company reporting India, answer it from this same file. It is not a separate project. Keep consolidation in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put CbCR on the checklist before the first filing, not after someone asks where it went.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "India Australia DTAA for Foreign Companies: 2026 Guide",
+    absolute: "India-Australia DTAA for Australian Companies",
   },
   description:
-    "India Australia DTAA. It covers corporate tax, GST, intercompany charges and the calendar to track in plain English with the dates named and with one owner now.",
-  keywords: ["India Australia DTAA for Foreign Companies: 2026 Guide", "India Australia tax treaty", "DTAA rates", "dividend", "royalty", "PE", "Form 10F", "TRC"],
+    "The India-Australia DTAA explained article by article, with India as the source state and Australia as the residence state: rates, PE, dividends and more.",
   alternates: guideAlternates("australia", "india-dtaa"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=India%20Australia%20DTAA%20for%20Foreign%20Companies%3A%202026%20Guide", width: 1200, height: 630, alt: "India Australia DTAA for Foreign Companies: 2026 Guide" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=India-Australia%20DTAA%20for%20Australian%20Companies", width: 1200, height: 630, alt: "India-Australia DTAA for Australian Companies" }],
     siteName: "AU Corporate",
-    title: "India Australia DTAA for Foreign Companies: 2026 Guide",
+    title: "India-Australia DTAA for Australian Companies",
     description:
-      "India Australia DTAA. It covers corporate tax, GST, intercompany charges and the calendar to track in plain English with the dates named and with one owner now.",
+      "The India-Australia DTAA explained article by article, with India as the source state and Australia as the residence state: rates, PE, dividends and more.",
     url: "https://www.theaucorp.com/australia-to-india/india-australia-dtaa",
     locale: "en_AU",
   },
-  twitter: {
-    title: "India Australia DTAA for Foreign Companies: 2026 Guide",
+  twitter: { card: "summary_large_image",
+    title: "India-Australia DTAA for Australian Companies",
     description:
-      "India Australia DTAA. It covers corporate tax, GST, intercompany charges and the calendar to track in plain English with the dates named and with one owner now.",
+      "The India-Australia DTAA explained article by article, with India as the source state and Australia as the residence state: rates, PE, dividends and more.",
   },
 }
 

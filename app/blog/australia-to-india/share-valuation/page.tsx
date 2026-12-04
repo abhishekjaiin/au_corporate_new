@@ -22,6 +22,9 @@ const toc = [
   { id: "triggers", label: "When a fresh certificate is needed" },
   { id: "aud", label: "Rupee price, Australian dollar books" },
   { id: "errors", label: "Errors to avoid" },
+  { id: "two-rules", label: "FEMA pricing guidelines and Rule 11UA: two different tests" },
+  { id: "methods", label: "Methods valuers use" },
+  { id: "au-valuation-timing", label: "Timing the certificate around the remittance" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -35,6 +38,10 @@ const faqs = [
   { q: "What limit applies when the parent sells to an Indian buyer?", a: "The price cannot exceed fair value." },
   { q: "What happens if shares are issued below fair value?", a: "The issue breaches FEMA pricing and needs correction, often through compounding." },
   { q: "Which method is used for a captive centre?", a: "Often discounted cash flow or net assets, reflecting its cost-plus remuneration." },
+  { q: "What is Rule 11UA?", a: "The Indian income tax rule that sets how the fair market value of unlisted shares is worked out for tax purposes." },
+  { q: "Who can certify the fair value of Indian shares?", a: "A Chartered Accountant, a SEBI-registered merchant banker or a practising cost accountant." },
+  { q: "How recent must the certificate be?", a: "Close to the date of the issue or transfer; a stale certificate is a common reason for queries." },
+  { q: "Is a fresh certificate needed for each capital round?", a: "Yes. Each issue or transfer needs a certificate dated close to the transaction." },
 ]
 
 const relatedCards = [
@@ -49,10 +56,10 @@ export default function ShareValuationPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Share Valuation for Foreign Investment: Pricing Rules and Certificates"
-        description="Share valuation for FDI in India. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent. Start with the papers."
+        headline="Share Valuation for Investment from Australia: Pricing Rules and Certificates"
+        description="Why shares issued to an Australian parent need a valuation, who can certify it, the pricing floor under FEMA, and when you need a fresh valuation."
         datePublished="2026-10-15"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-AU"
       />
@@ -60,15 +67,15 @@ export default function ShareValuationPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Australia", href: "/australia-to-india" },
+          { label: "India Entry Services for Australian Companies", href: "/australia-to-india" },
           { label: "Share Valuation for Foreign Investment in India" },
         ]}
       />
 
       <GuideHero
         eyebrow="Fund: valuation"
-        title="Share Valuation for Foreign Investment: Pricing Rules and Certificates"
-        updated="2 November 2026"
+        title="Share Valuation for Investment from Australia: Pricing Rules and Certificates"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -80,7 +87,7 @@ export default function ShareValuationPage() {
 
         <p className="mb-8">
           <Link href="/australia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Australia
+            &larr; Back to India Entry Services for Australian Companies
           </Link>
         </p>
 
@@ -157,6 +164,34 @@ export default function ShareValuationPage() {
           <li>Using a valuation certificate from an earlier round for a new issue.</li>
           <li>Assuming the group&apos;s impairment model satisfies FEMA pricing.</li>
         </ul>
+        <h2 id="two-rules" className="text-2xl font-bold text-gray-900 mt-12 mb-4">FEMA pricing guidelines and Rule 11UA: two different tests</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Rule</th><th scope="col" className="border border-gray-300 p-3 text-left">Purpose</th><th scope="col" className="border border-gray-300 p-3 text-left">What it requires</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">FEMA pricing guidelines</th><td className="border border-gray-300 p-3">Protect against money leaving India too cheaply or entering too dear</td><td className="border border-gray-300 p-3">Issue to a non-resident at no less than fair value; transfer from a non-resident at no more than fair value</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Income tax valuation (Rule 11UA)</th><td className="border border-gray-300 p-3">Tax shares issued or transferred below fair market value</td><td className="border border-gray-300 p-3">Fair market value under the prescribed methods for gift-type and transfer pricing purposes</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The two tests can give different answers for the same transaction, so a well-drafted valuation report addresses both where they apply. The Indian valuation is also separate from the fair value the Australian parent books under Australian Accounting Standards.
+        </p>
+
+        <h2 id="methods" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Methods valuers use</h2>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li><strong>Discounted cash flow:</strong> the usual method for an operating company with a business plan, using projections approved by the board.</li>
+          <li><strong>Net asset value:</strong> common for new or asset-holding companies, and at incorporation, where shares are issued at face value.</li>
+          <li><strong>Market multiples:</strong> used where listed comparables exist, as a cross-check.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Give the valuer projections that match those used for the Australian board and the transfer pricing model, so the numbers tell one consistent story.
+        </p>
+
+
+        <h2 id="au-valuation-timing" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Timing the certificate around the remittance</h2>
+        <p className="text-gray-700 mb-4">The fair value certificate should be dated close to the share issue, and the price per share must not be lower than the certified value. If the remittance from Australia is delayed by a few months, ask the valuer whether the certificate still holds or needs updating, particularly if the Indian company&apos;s results or the exchange rate have moved materially in the meantime.</p>
+        <p className="text-gray-700 mb-4">It also helps to keep the valuation report with the board resolution, the remittance advice and the FC-GPR acknowledgement for each round. If the Indian tax authorities later review whether the shares were issued at fair value under income tax rules, the same file supports both the FEMA and the tax position. Where the Australian parent is investing in several tranches over a year, discuss with the valuer whether one report can cover all of them or whether each tranche needs its own certificate.</p>
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -196,38 +231,14 @@ export default function ShareValuationPage() {
 
         <p className="mt-6">
           <Link href="/australia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Australian Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Australian team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for share valuation for FDI in India, start with the decision an Australian company has to make. The form name is the second conversation, not the first. If the parent team asks about DCF valuation FEMA, answer it from this same file. It is not a separate project. Keep registered valuer in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put Rule 11UA on the checklist before the first filing, not after someone asks where it went. pricing guidelines sits on the critical path more often than people expect. Leave a line for it in the working paper. The Australian year-end is not 31 March. If the group pack is due on the Australian calendar, build the bridge workbook before someone asks for it in June. Pick two company names you would actually answer the phone as.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The first name is often taken. The second name should not be a joke you would hate to keep. Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true. Start the home-country notarisation while the Indian name is in process. That pack is usually the long pole. Waiting until India asks for it is how timelines slip.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back. Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment. The certificate of incorporation does not pay anyone. Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

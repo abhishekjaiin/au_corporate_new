@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Income Tax Notices for Foreign Subsidiaries in India",
+    absolute: "Handling Indian Tax Notices for a Japanese-Owned Subsidiary",
   },
   description:
-    "Income tax notices for foreign subsidiaries in India. It covers corporate tax, GST, intercompany charges and the calendar to track today. Start with the papers.",
-  keywords: ["income tax notices for foreign subsidiaries in India", "tax litigation India", "faceless assessment", "appeal", "CIT(A)", "ITAT"],
+    "How a Japanese-owned Indian subsidiary should handle Indian income tax, GST and transfer pricing notices: deadlines, replies, appeals and the India-Japan MAP.",
   alternates: guideAlternates("japan", "tax-notices-and-litigation"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Income%20Tax%20Notices%20for%20Foreign%20Subsidiaries%20in%20India", width: 1200, height: 630, alt: "Income Tax Notices for Foreign Subsidiaries in India" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Handling%20Indian%20Tax%20Notices%20for%20a%20Japanese-Owned%20Subsidiary", width: 1200, height: 630, alt: "Handling Indian Tax Notices for a Japanese-Owned Subsidiary" }],
     locale: "en_JP",
     siteName: "AU Corporate",
-    title: "Income Tax Notices for Foreign Subsidiaries in India",
+    title: "Handling Indian Tax Notices for a Japanese-Owned Subsidiary",
     description:
-      "Income tax notices for foreign subsidiaries in India. It covers corporate tax, GST, intercompany charges and the calendar to track today. Start with the papers.",
+      "How a Japanese-owned Indian subsidiary should handle Indian income tax, GST and transfer pricing notices: deadlines, replies, appeals and the India-Japan MAP.",
     url: "https://www.theaucorp.com/japan-to-india/tax-notices-and-litigation",
   },
-  twitter: {
-    title: "Income Tax Notices for Foreign Subsidiaries in India",
+  twitter: { card: "summary_large_image",
+    title: "Handling Indian Tax Notices for a Japanese-Owned Subsidiary",
     description:
-      "Income tax notices for foreign subsidiaries in India. It covers corporate tax, GST, intercompany charges and the calendar to track today. Start with the papers.",
+      "How a Japanese-owned Indian subsidiary should handle Indian income tax, GST and transfer pricing notices: deadlines, replies, appeals and the India-Japan MAP.",
   },
 }
 

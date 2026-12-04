@@ -24,6 +24,7 @@ const toc = [
   { id: "convert", label: "Moving from an EOR to your own subsidiary" },
   { id: "us-parent", label: "What this means for a US parent" },
   { id: "mistakes", label: "Mistakes to avoid" },
+  { id: "us-transition-budget", label: "Budgeting the switch for a US parent" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -52,8 +53,8 @@ export default function EorVsSubsidiaryPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Employer of Record vs. Subsidiary in India: When to Use Each"
-        description="EOR vs subsidiary in India. It covers the employer, the pay date, provident fund and the expat papers in plain English with the dates named this year carefully."
+        headline="Employer of Record vs. Subsidiary in India for US Companies: When to Use Each"
+        description="Compare an Employer of Record with your own Indian subsidiary: speed, control, compliance, tax presence and when to convert. A guide for US companies."
         datePublished="2026-10-07"
         dateModified="2026-10-14"
         isPartOfUrl={PARENT_URL}
@@ -62,14 +63,14 @@ export default function EorVsSubsidiaryPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the USA", href: "/usa-to-india" },
+          { label: "India Entry Services for US Companies", href: "/usa-to-india" },
           { label: "EOR vs Subsidiary in India: Which Is Right for a US Company?" },
         ]}
       />
 
       <GuideHero
         eyebrow="Launch: EOR or entity"
-        title="Employer of Record vs. Subsidiary in India: When to Use Each"
+        title="Employer of Record vs. Subsidiary in India for US Companies: When to Use Each"
         updated="14 October 2026"
       />
 
@@ -85,7 +86,7 @@ export default function EorVsSubsidiaryPage() {
 
         <p className="mb-8">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the USA
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -204,6 +205,11 @@ export default function EorVsSubsidiaryPage() {
           <Link href="/usa-to-india/tax-and-social-security-treaties/social-security-us-expats-india" className="text-blue-800 font-semibold hover:underline">social security for US expats in India</Link>.
         </p>
 
+        <h2 id="us-transition-budget" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Budgeting the switch for a US parent</h2>
+        <p className="text-gray-700 mb-4">When a US company moves its Indian staff from a provider to its own entity, the one-time spend is usually incorporation, the first audit, payroll registrations and a short overlap period when both arrangements run. Ask the provider for its notice period and any conversion fee in writing, and time the switch to the start of a month so that provident fund and tax withholding records begin cleanly in the new company. Budget for the gratuity and leave balances you agree to recognise for transferred employees, and record that decision in the new offer letters.</p>
+
+        <p className="text-gray-600 leading-relaxed mb-10">Check IP ownership before anyone starts work. Under an Employer of Record, the EOR is the legal employer, so the EOR agreement and each employment contract should assign all work product and inventions to the US company. With your own subsidiary, the Indian company owns the IP first and assigns or licenses it to the US parent under the intercompany agreement.</p>
+
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           We provide Employer of Record and HR services and can convert your EOR team into your own subsidiary.
@@ -236,7 +242,7 @@ export default function EorVsSubsidiaryPage() {
         <GuideFaqList
           faqs={faqs}
           seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 216 FAQs"
+          seeAllLabel="See all 320 FAQs"
           seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
         />
 
@@ -256,7 +262,7 @@ export default function EorVsSubsidiaryPage() {
 
         <p className="mt-6">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -265,30 +271,6 @@ export default function EorVsSubsidiaryPage() {
           Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a US team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for EOR vs subsidiary in India, start with the decision a US company has to make. The form name is the second conversation, not the first. If the parent team asks about employer of record India, answer it from this same file. It is not a separate project. Keep when to set up subsidiary in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put IP ownership on the checklist before the first filing, not after someone asks where it went. The slow piece for a US parent is the state apostille on the board resolution, not the Indian portal. Form 5471 and the group audit pack come after the Indian entity exists. Set the pay date, the tax deposit and the salary register as one routine. Missing one of them is how a small team meets a notice in month four.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put expat gross-up, Indian provident fund and any home-country social security on one sheet. They do not net off by themselves. Contractors are not a quieter way to hire employees. If the person works like staff, treat them as staff and take the registrations that go with that. Keep contracts, ID and the monthly pay file for the year in one place. The labour inspection, when it comes, does not accept a search through inboxes.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Tell the parent the monthly payroll number in the group format. Do not make a controller in another city rebuild it from Indian payslips. When someone leaves, finish the full and final settlement and the exit letters. A dangling employee on the register is a small mess that grows. Do not pay an India hire from a parent card or a personal account. It feels practical for a month. It is a payroll and a permanent-establishment problem after that.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The offer letter should name the Indian employer. A group brand on the letter and a different company on the PF record will not survive a question. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/payroll-expat-services" className="font-semibold text-blue-800 underline">payroll and expat support</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

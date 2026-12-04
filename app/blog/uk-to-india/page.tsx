@@ -29,7 +29,12 @@ const toc = [
   { id: "people", label: "People: hiring, secondments and share plans" },
   { id: "cost", label: "What it costs and how long it takes" },
   { id: "mistakes", label: "Six mistakes UK companies make" },
+  { id: "ceta-checklist", label: "CETA in practice" },
+  { id: "contracts", label: "Contracts and enforcement: a UK advantage" },
+  { id: "gcc", label: "Captive centres for UK groups" },
+  { id: "exit", label: "Leaving or restructuring later" },
   { id: "series", label: "The full guide series" },
+  { id: "uk-subsidiary-governance", label: "Governing the subsidiary from the UK" },
   { id: "help", label: "How AU Corporate can help" },
   { id: "faq", label: "Frequently asked questions" },
   { id: "sources", label: "Sources and how this page is maintained" },
@@ -77,24 +82,24 @@ export default function UkToIndiaHubPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="How to Set Up a Subsidiary in India from the UK: The 2026 Guide"
-        description="Set up a subsidiary in India from UK. It covers the structure, the papers your parent signs and the filings that follow with clear dates. Start with the papers."
+        headline="Set Up a Subsidiary in India from the UK"
+        description="How UK companies set up a subsidiary in India: structure, FDI rules, incorporation, FEMA filings, the India-UK tax treaty, CETA, staff and compliance. By a Chartered Accountant."
         datePublished="2026-10-19"
-        dateModified="2026-10-19"
+        dateModified="2026-11-13"
         inLanguage="en-GB"
       />
 
       <Breadcrumb
         items={[
-          { label: "How to Set Up a Subsidiary in India from the UK" },
+          { label: "India Entry Services for UK Companies" },
         ]}
       />
 
       <GuideHero
-        eyebrow="Guide for UK companies"
-        title="How to Set Up a Subsidiary in India from the UK: The 2026 Guide"
-        dek="Structure, incorporation, FEMA/RBI filings, the India-UK treaty, CETA and compliance for UK companies entering India — in plain terms, with the form names your advisers will use."
-        updated="19 October 2026"
+        eyebrow="India Entry Services for UK Companies"
+        title="Set Up a Subsidiary in India from the UK"
+        dek="We incorporate the Indian subsidiary of your UK company and run its FEMA/RBI filings, tax and compliance, including the India-UK treaty and CETA."
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -405,7 +410,7 @@ export default function UkToIndiaHubPage() {
         <p className="text-gray-600 leading-relaxed mb-4">
           <strong>Indicative setup fee:</strong> AU Corporate&apos;s fee for setting up the subsidiary is USD
           750 to USD 1,000 for share capital up to ₹10 lakh (about £7,900 at an indicative ₹126.9 per pound in
-          mid-October 2026). The costing depends on your plan.
+          mid-October 2026). The costing depends on your plan. You get the best pricing, better work support and a free first consultation.
         </p>
 
         <div className="flex flex-wrap gap-4 items-center justify-between bg-[#fffbe6] border border-gold-dark rounded-xl p-5 mb-10">
@@ -433,10 +438,79 @@ export default function UkToIndiaHubPage() {
           <Link href="/uk-to-india/common-mistakes" className="text-blue-800 font-semibold hover:underline">13 common mistakes</Link>.
         </p>
 
+        <h2 id="ceta-checklist" className="text-2xl font-bold text-gray-900 mt-12 mb-4">CETA in practice: what it changes for a UK company in India</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The India-UK Comprehensive Economic and Trade Agreement has been in force since 15 July 2026, together with a
+          Double Contributions Convention on social security. UK boards often ask whether it makes setting up an Indian
+          subsidiary easier. It helps with trade and people, but not with incorporation.
+        </p>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white">
+              <tr>
+                <th scope="col" className="border border-gray-300 p-3 text-left">Area</th>
+                <th scope="col" className="border border-gray-300 p-3 text-left">Effect of CETA and the Convention</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Services sold from the UK</th><td className="border border-gray-300 p-3">Defined market access for UK service firms and more predictable trade rules</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Staff sent to India</th><td className="border border-gray-300 p-3">Clearer mobility routes; a worker on a covered temporary assignment with a certificate of coverage stays in UK National Insurance and out of Indian provident fund</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Goods</th><td className="border border-gray-300 p-3">Tariff reductions under the agreement&apos;s schedules and rules of origin</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Forming and funding the subsidiary</th><td className="border border-gray-300 p-3">No change: the Companies Act, FEMA and the FDI Policy still apply, with FC-GPR after each allotment</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Tax on profits, dividends and fees</th><td className="border border-gray-300 p-3">No change: the India-UK tax treaty and Indian tax law still decide it</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          The Convention only helps if the certificate of coverage is in place before the secondment starts. See 
+          <Link href="/uk-to-india/india-uk-ceta" className="text-blue-800 font-semibold hover:underline">the India-UK CETA explained</Link> 
+          and 
+          <Link href="/uk-to-india/uk-employees-in-india-dcc" className="text-blue-800 font-semibold hover:underline">UK employees in India and the Double Contributions Convention</Link>.
+        </p>
+
+        <h2 id="contracts" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Contracts and enforcement: a UK advantage</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          UK companies are in a better position than most foreign groups when a contract goes wrong. The UK is a
+          reciprocating territory under Section 44A of India&apos;s Code of Civil Procedure, so a money judgment of a UK
+          superior court can be filed for execution in India without a fresh suit. Arbitral awards from London are
+          enforceable as foreign awards under the New York Convention. English law and a London seat are therefore
+          realistic choices for intercompany and customer contracts, although Indian stamp duty, employment law and
+          FEMA still apply to the Indian subsidiary. The right forum depends on where the other side&apos;s assets are
+          and how quickly you need a result. See 
+          <Link href="/uk-to-india/contracts-courts-arbitration" className="text-blue-800 font-semibold hover:underline">contracts, courts and arbitration for UK companies</Link>.
+        </p>
+
+        <h2 id="gcc" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Captive centres for UK groups: from pilot to scale</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          Many UK groups use India for engineering, finance, data and operations work through a Global Capability
+          Centre. The usual path is a pilot team through an Employer of Record, a subsidiary once the team reaches 20 to
+          50 people, and scaled operations priced on a cost-plus basis. UK regulated firms must also meet the PRA and
+          FCA rules on outsourcing and third-party risk when work moves to a group company in India, and UK GDPR
+          applies to any personal data the centre handles, because India does not have UK adequacy. See 
+          <Link href="/uk-to-india/gcc-for-uk-companies" className="text-blue-800 font-semibold hover:underline">GCC setup for UK companies</Link>, 
+          <Link href="/uk-to-india/data-protection-uk-gdpr-dpdp" className="text-blue-800 font-semibold hover:underline">UK GDPR and India&apos;s DPDP Act</Link> 
+          and our <Link href="/gcc-setup-india" className="text-blue-800 font-semibold hover:underline">GCC setup service</Link>.
+        </p>
+
+        <h2 id="exit" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Leaving or restructuring later</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          A UK parent can exit an Indian subsidiary by selling the shares, selling the business as a slump sale, merging
+          it into another company, buying back shares, or closing it by strike-off or liquidation. India taxes the gain
+          in most cases and the treaty does not cap it, while the UK often exempts it under the substantial
+          shareholding exemption, so the Indian tax is usually the final cost. Plan the RBI pricing rules, Form FC-TRS
+          reporting and tax clearances before signing anything. See 
+          <Link href="/uk-to-india/exit-and-restructuring" className="text-blue-800 font-semibold hover:underline">exit and restructuring for UK parents</Link>.
+        </p>
+
         <h2 id="series" className="text-2xl font-bold text-gray-900 mt-12 mb-6">The full guide series</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={seriesCards} />
         </div>
+
+        <h2 id="uk-subsidiary-governance" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Governing the subsidiary from the UK</h2>
+        <p className="text-gray-700 mb-4">A UK parent usually controls its Indian subsidiary through three tools: the board, a delegation of authority and a reporting pack. The board should include at least one UK executive alongside the resident director, and meet at least four times a year. The delegation of authority sets out which decisions the subsidiary&apos;s managers can take alone and which need UK approval, such as capital spending, hiring senior staff and signing contracts above a set value. The monthly reporting pack should show the subsidiary&apos;s results in the UK chart of accounts as well as the Indian statutory format.</p>
+        <p className="text-gray-700 mb-4">UK groups that set these three tools up in the first quarter rarely have governance problems later. Those that rely on informal email approvals often find, at the first Indian audit, that board minutes and approvals do not match what actually happened in the subsidiary.</p>
+        <p className="text-gray-700 mb-4">A short annual review of the subsidiary&apos;s governance, comparing board minutes and approvals with the delegation of authority, keeps the arrangement working as the Indian team grows.</p>
 
         <h2 id="help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate can help</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -519,58 +593,9 @@ export default function UkToIndiaHubPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 19 October 2026. General information only, not legal or tax advice. Indian and UK rules
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and UK rules
           change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a UK team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for set up a subsidiary in India from UK, start with the decision a UK company has to make. The form name is the second conversation, not the first. If the parent team asks about UK company setup in India, answer it from this same file. It is not a separate project. Keep register a company in India from UK in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put FDI on the checklist before the first filing, not after someone asks where it went. wholly owned subsidiary sits on the critical path more often than people expect. Leave a line for it in the working paper. Companies House papers still need a notary and an apostille before India will rely on them. HMRC questions can wait until the Indian facts are finished. Pick two company names you would actually answer the phone as.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The first name is often taken. The second name should not be a joke you would hate to keep. Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true. Start the home-country notarisation while the Indian name is in process. That pack is usually the long pole. Waiting until India asks for it is how timelines slip.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back. Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment. The certificate of incorporation does not pay anyone. Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route. If a step needs a wet-ink signature, book it before the signatory travels. Chasing a director through an airport lounge is how a simple filing takes a month.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            One folder for the year, with a dull name, beats a trail of attachments. The next finance manager should be able to open it and see what was filed without calling anyone. Read the activity you registered against the work you actually do. Drift is quiet. It shows up when a bank, a customer or an auditor asks a question you did not expect. A fixed scope is kinder than an open promise to 'handle India'.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before. Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">What we ask on the first call</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Write the owner's name next to every filing. If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed. Keep the signed PDF, not a photo of the signed PDF. Banks and the Registrar both send those back, and the week you lose is never the week you had spare. Do not translate the Indian sequence into the sequence you use at home.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The words look familiar. The order is not, and the home order will get a form rejected. When a date moves, tell the parent the same day. A quiet slip becomes a quarter-end surprise, and the person who has to explain it is rarely the person who moved the date. Save the acknowledgement. The form, on its own, does not prove you filed. The acknowledgement is what you produce when the group auditor asks.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team. Give the work a single name that both offices recognise. If India calls it onboarding and the parent calls it legal, the status email will talk about two projects that are one project. Decide what 'done' means before you start.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Done is not 'we sent the documents'. Done is the acknowledgement in the folder and the parent told, on the same day. Keep a decision log of three columns: the question, the answer, and who may change the answer. Memory is a poor system once a second director joins the thread. Do not collect passport scans in a personal WhatsApp chat. Put them in the folder with a restricted list.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            You will need them again, and you will not want to hunt a phone. When two documents disagree on a date of birth or a spelling, stop. Pick the passport and make everything else match it. Do not file the hopeful version. A weekly fifteen-minute call beats a monthly essay. The call has three questions: what moved, what is stuck, and what you need from the parent before Friday. If the parent wants a dashboard, give them five dates and a red or a green.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A dashboard with forty rows is where real blockers go to hide. Budget a week for the thing you have not thought of. In the first India setup it is usually a document in the wrong language, or a signatory who is on leave. Write the fee and the out-of-pocket items in the same note as the timeline. A timeline without a cost is how a finance controller loses trust in week six.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

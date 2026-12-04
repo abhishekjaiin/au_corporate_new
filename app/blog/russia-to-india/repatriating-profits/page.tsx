@@ -22,6 +22,10 @@ const toc = [
   { id: "documents", label: "Documents for the treaty rate" },
   { id: "dividend", label: "Paying a dividend" },
   { id: "russian-tax", label: "How Russia taxes what arrives" },
+  { id: "route-choice", label: "Choosing a repatriation route: dividend, buy-back or fees" },
+  { id: "remittance-forms", label: "The repatriation paperwork: Forms 145 and 146" },
+  { id: "blocked-route", label: "If the repatriation route fails after a dividend is declared" },
+  { id: "ru-repatriation-plan", label: "A repatriation plan before profits arise" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -35,6 +39,10 @@ const faqs = [
   { q: "Can a new subsidiary pay dividends?", a: "Only from audited distributable profits." },
   { q: "How does Russia tax foreign dividends?", a: "Possibly at 0% for qualifying holdings, subject to conditions; confirm with a Russian adviser." },
   { q: "When is the Indian tax deposited?", a: "By the 7th of the following month." },
+  { q: "Is a share buy-back still a tax-efficient way to repatriate cash to Russia?", a: "Less than before. Since 1 October 2024 the buy-back amount is taxed as a dividend in the shareholder's hands, so it is taxed much like a dividend under the treaty." },
+  { q: "What are Forms 145 and 146?", a: "The online declaration of a payment abroad and the Chartered Accountant's certificate behind it, previously Forms 15CA and 15CB." },
+  { q: "What happens if a declared dividend cannot be paid to Russia?", a: "It must be paid within 30 days; any unpaid amount goes to an unpaid dividend account, so confirm the payment route before declaring it." },
+  { q: "How long does repatriation to Russia take?", a: "Allow several weeks: the treaty documents, Forms 145 and 146, and the bank's review of the route all come before the money leaves. Repatriation is faster when the route is agreed in advance and used regularly." },
 ]
 
 const relatedCards = [
@@ -50,9 +58,9 @@ export default function RepatriatingProfitsPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Getting Money Out of India to a Russian Parent: Dividends at 10%, Service Fees, Royalties, Interest and Loan Repayments"
-        description="Repatriation of profits from India. It covers when profits can go home, the bank pack and what must exist first so the dates stay honest. Start with the papers."
+        description="How a Russian parent receives money from an Indian subsidiary: 10% treaty withholding, Section 393, Forms 41, 145 and 146, Russian tax treatment, payment routes acceptable to banks and the documents banks ask for."
         datePublished="2026-10-26"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -60,7 +68,7 @@ export default function RepatriatingProfitsPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Russia", href: "/russia-to-india" },
+          { label: "India Entry Services for Russian Companies", href: "/russia-to-india" },
           { label: "Repatriating Profits from India to Russia: Dividends, Fees, Royalties and Loans" },
         ]}
       />
@@ -68,7 +76,7 @@ export default function RepatriatingProfitsPage() {
       <GuideHero
         eyebrow="Money out: repatriation"
         title="Getting Money Out of India to a Russian Parent: Dividends at 10%, Service Fees, Royalties, Interest and Loan Repayments"
-        updated="2 November 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -80,7 +88,7 @@ export default function RepatriatingProfitsPage() {
 
         <p className="mb-8">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Russia
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
@@ -166,6 +174,52 @@ export default function RepatriatingProfitsPage() {
         <p className="text-gray-600 leading-relaxed mb-10">
           Foreign dividends can be taxed at 0% in Russia for qualifying holdings, generally 50% held for 365 days, subject to conditions; other income is taxed with credit for the Indian tax. Russian currency control rules on receiving funds also apply. Confirm the position with a Russian adviser.
         </p>
+        <h2 id="route-choice" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Choosing a repatriation route: dividend, buy-back or fees</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Profit repatriation to Russia can take several legal forms. The right one depends on how much cash is surplus, whether the Indian company has distributable profits, and how the Russian parent is taxed on each type of receipt.
+        </p>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Route</th><th scope="col" className="border border-gray-300 p-3 text-left">How it works</th><th scope="col" className="border border-gray-300 p-3 text-left">Indian tax position</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Dividend</th><td className="border border-gray-300 p-3">Paid from audited distributable profits after the AGM, or as an interim dividend by the board</td><td className="border border-gray-300 p-3">10% under the DTAA with the treaty documents; about 20% plus surcharge and cess without them</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share buy-back</th><td className="border border-gray-300 p-3">The Indian company buys back part of the parent&apos;s shares, within Companies Act limits and FEMA pricing rules</td><td className="border border-gray-300 p-3">Since 1 October 2024 the buy-back amount is taxed as a dividend in the parent&apos;s hands, so the 10% treaty rate is the usual reference; the cost of the shares becomes a capital loss</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Capital reduction</th><td className="border border-gray-300 p-3">Court or tribunal-approved reduction of share capital, returning surplus cash</td><td className="border border-gray-300 p-3">Treated as a dividend to the extent of accumulated profits; the rest reduces the cost of the shares</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Service fees and royalties</th><td className="border border-gray-300 p-3">Paid during the year for real services or a licence, under a signed agreement</td><td className="border border-gray-300 p-3">10% on technical fees and royalties under the DTAA; deductible for the Indian company if priced at arm&apos;s length</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Loan repayment</th><td className="border border-gray-300 p-3">Repays principal and interest under an external commercial borrowing</td><td className="border border-gray-300 p-3">No tax on principal; 10% on interest under the DTAA</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          For most Russian parents a regular dividend is the simplest repatriation route. A buy-back used to be attractive because the tax fell on the company; since the 2024 change it no longer has that advantage, but it remains useful where a group wants to return capital rather than profit. See <Link href="/russia-to-india/transfer-pricing" className="text-blue-800 font-semibold hover:underline">transfer pricing between India and Russia</Link> before using fees or royalties as a repatriation channel.
+        </p>
+
+        <h2 id="remittance-forms" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The repatriation paperwork: Forms 145 and 146</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Every repatriation payment to the Russian parent is reported before the money leaves India. Form 145 (previously Form 15CA) is the payer&apos;s online declaration of the payment and the tax withheld. Form 146 (previously Form 15CB) is a Chartered Accountant&apos;s certificate confirming the nature of the payment, the DTAA article relied on and the rate applied. The Indian bank will not release the remittance without them, so we prepare both once the treaty documents are on file.
+        </p>
+
+        <h2 id="blocked-route" className="text-2xl font-bold text-gray-900 mt-12 mb-4">If the repatriation route fails after a dividend is declared</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Under the Companies Act, a declared dividend must be paid within 30 days. Any amount still unpaid is moved to a separate unpaid dividend account within the next seven days, and directors can face penalties for a failure to pay that is not covered by one of the Act&apos;s limited exceptions. For a Russian shareholder whose bank route is uncertain, that creates a real risk.
+        </p>
+        <ol className="list-decimal pl-6 space-y-2 text-gray-700 mb-4">
+          <li>Confirm the receiving bank, currency and correspondent with the Indian bank in writing before the board meeting.</li>
+          <li>Declare the dividend only once the route is confirmed, or declare a smaller amount that can be paid at once.</li>
+          <li>If a route fails after declaration, record why in the board minutes, move the amount to the unpaid dividend account on time and take legal advice on the exceptions.</li>
+          <li>Hold surplus cash in India in fixed deposits or use it for the Indian business until a repatriation route is available; retained profits are not taxed again.</li>
+        </ol>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Repatriation planning for Russian groups is mostly about sequence: route first, then the board decision, then the treaty documents, then the payment. Our <Link href="/russia-to-india/sanctions-and-payments-for-russian-companies" className="text-blue-800 font-semibold hover:underline">sanctions and payments guide</Link> explains how Indian banks screen these payments.
+        </p>
+
+
+        <h2 id="ru-repatriation-plan" className="text-2xl font-bold text-gray-900 mt-12 mb-4">A repatriation plan before profits arise</h2>
+        <p className="text-gray-700 mb-4">Agree the repatriation route with the Indian bank before the first dividend is declared. Decide in advance which currency will be used, which documents the bank will need and how long the payment is likely to take, so that dividends, fees and loan repayments can be made on time and the withholding tax position is clear.</p>
+        <p className="text-gray-700 mb-4">Keep a record of each repatriation with the board resolution, the withholding tax calculation, the tax residency certificate, Form 41 and the bank&apos;s remittance advice, so that the Russian parent can claim credit for Indian tax and the auditor can trace every payment.</p>
+        <p className="text-gray-700 mb-4">Review the route with the bank each year.</p>
+
+        <p className="text-gray-600 leading-relaxed mb-4">A share buyback is another route to return cash to the Russian parent. Since 1 October 2024, buyback proceeds are taxed in the shareholder&apos;s hands as a deemed dividend, so compare the buyback and dividend routes with the treaty rate before choosing.</p>
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -205,48 +259,14 @@ export default function RepatriatingProfitsPage() {
 
         <p className="mt-6">
           <Link href="/russia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Russian Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Russian team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for repatriation of profits from India, start with the decision a Russian company has to make. The form name is the second conversation, not the first. If the parent team asks about dividend repatriation India, answer it from this same file. It is not a separate project. Keep royalty and service fees in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put DTAA on the checklist before the first filing, not after someone asks where it went. buyback sits on the critical path more often than people expect. Leave a line for it in the working paper. The apostille and the English translation are the document work. The longer conversation is the bank, and whether the payment route is one the bank will actually process. Currency and the purpose code should match the paper.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A mismatch looks small on the form and large to the bank. After the money lands, file the note back to the India board pack. The next year's auditor will ask where it went. You can send profits you have earned, after the tax and the audit steps that apply. You cannot send a number because the parent would like the cash this quarter. Decide whether the payment is a dividend, a royalty or a service fee before you draft the bank request.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The label has to match the agreement. The bank will ask for the board minute, the financials and the tax proof. Collect them before you book the remittance, not after the bank asks. Keep a running note of what has already gone out this year. The second remittance is where people forget the first one. Do not use a service fee as a quiet dividend. If the substance is a share of profit, call it that and take the steps that go with a dividend.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Check the withholding on the way out. The gross the parent expects and the net that arrives are different numbers, and someone has to explain the gap. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before. Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Write the owner's name next to every filing. If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed. Keep the signed PDF, not a photo of the signed PDF. Banks and the Registrar both send those back, and the week you lose is never the week you had spare. Do not translate the Indian sequence into the sequence you use at home.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The words look familiar. The order is not, and the home order will get a form rejected. When a date moves, tell the parent the same day. A quiet slip becomes a quarter-end surprise, and the person who has to explain it is rarely the person who moved the date. Save the acknowledgement. The form, on its own, does not prove you filed. The acknowledgement is what you produce when the group auditor asks.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">What we ask on the first call</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team. Keep the signed pack in one folder.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/fema-rbi-compliance" className="font-semibold text-blue-800 underline">FEMA and RBI compliance</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "ESOP for Indian Subsidiary Employees of Australian Parent",
+    absolute: "ESOPs for Indian Employees of an Australian Parent Company",
   },
   description:
-    "ESOP for Indian subsidiary employees of Australian parent. See the papers, the order and the timing and how long the papers usually take. Start with the papers.",
-  keywords: ["ESOP for Indian subsidiary employees of Australian parent", "cross-border ESOP India", "RSU taxation India", "perquisite tax", "FEMA ODI", "vesting", "SAR"],
+    "How Australian parent ESOPs and RSUs work for Indian employees: Indian tax at exercise or vesting, FEMA reporting, valuation and cost recharges.",
   alternates: guideAlternates("australia", "esop"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=ESOP%20for%20Indian%20Subsidiary%20Employees%20of%20Australian%20Parent", width: 1200, height: 630, alt: "ESOP for Indian Subsidiary Employees of Australian Parent" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=ESOPs%20for%20Indian%20Employees%20of%20an%20Australian%20Parent%20Company", width: 1200, height: 630, alt: "ESOPs for Indian Employees of an Australian Parent Company" }],
     siteName: "AU Corporate",
-    title: "ESOP for Indian Subsidiary Employees of Australian Parent",
+    title: "ESOPs for Indian Employees of an Australian Parent Company",
     description:
-      "ESOP for Indian subsidiary employees of Australian parent. See the papers, the order and the timing and how long the papers usually take. Start with the papers.",
+      "How Australian parent ESOPs and RSUs work for Indian employees: Indian tax at exercise or vesting, FEMA reporting, valuation and cost recharges.",
     url: "https://www.theaucorp.com/australia-to-india/esop",
     locale: "en_AU",
   },
-  twitter: {
-    title: "ESOP for Indian Subsidiary Employees of Australian Parent",
+  twitter: { card: "summary_large_image",
+    title: "ESOPs for Indian Employees of an Australian Parent Company",
     description:
-      "ESOP for Indian subsidiary employees of Australian parent. See the papers, the order and the timing and how long the papers usually take. Start with the papers.",
+      "How Australian parent ESOPs and RSUs work for Indian employees: Indian tax at exercise or vesting, FEMA reporting, valuation and cost recharges.",
   },
 }
 

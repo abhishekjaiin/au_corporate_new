@@ -340,6 +340,7 @@ export default function CorporateTaxGstTransferPricingPage() {
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-gray-900 mb-4">The Corporate Tax Calendar for an Indian Subsidiary</h2>
+          <p className="text-gray-600 leading-relaxed mb-8">For every transaction with the parent or other group companies, the subsidiary must show an arm&apos;s length price, supported by a transfer pricing study, and file the accountant&apos;s report, Form 48 (formerly Form 3CEB), before the income tax return.</p>
           <p className="text-gray-600 leading-relaxed mb-8">What is due, and when, for an Indian subsidiary with a 1 April to 31 March year. We track every date for you.</p>
           <div className="overflow-x-auto bg-white border border-gray-200 rounded-lg">
             <table className="w-full text-sm">
@@ -457,9 +458,9 @@ export default function CorporateTaxGstTransferPricingPage() {
                 description: "Payroll TDS and expat tax residence rules that feed into the subsidiary's overall tax position.",
               },
               {
-                label: "Banking & Taxation Setup",
-                href: "/india-business-setup/banking-taxation",
-                description: "The initial banking, GST and tax registration steps that precede ongoing compliance.",
+                label: "Transfer Pricing for US Groups in India",
+                href: "/usa-to-india/transfer-pricing",
+                description: "How cost-plus pricing, benchmarking and Form 48 work for a US parent and its Indian subsidiary.",
               },
               {
                 label: "OIDAR GST Registration for AI and SaaS Companies",
@@ -488,17 +489,6 @@ export default function CorporateTaxGstTransferPricingPage() {
           }),
         }}
       />
-            {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What to do with this in practice</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for transfer pricing services in India, start with the decision a foreign company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/contact" className="font-semibold text-blue-800 underline">contact AU Corporate</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
     </main>
   )
 }

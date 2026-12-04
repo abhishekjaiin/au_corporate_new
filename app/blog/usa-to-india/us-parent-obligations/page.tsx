@@ -54,7 +54,7 @@ export default function UsParentObligationsPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="US Parent Obligations When You Own an Indian Subsidiary"
-        description="US parent company obligations for Indian subsidiary. It covers the structure, the papers your parent signs and the filings that follow so the dates stay honest."
+        description="US reporting that follows when you own an Indian subsidiary: Form 5471, FBAR, Form 8938 and international tax regimes. A guide for US finance teams."
         datePublished="2026-10-07"
         dateModified="2026-10-14"
         isPartOfUrl={PARENT_URL}
@@ -63,7 +63,7 @@ export default function UsParentObligationsPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the USA", href: "/usa-to-india" },
+          { label: "India Entry Services for US Companies", href: "/usa-to-india" },
           { label: "US Reporting for an Indian Subsidiary: Form 5471, FBAR" },
         ]}
       />
@@ -86,7 +86,7 @@ export default function UsParentObligationsPage() {
 
         <p className="mb-8">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the USA
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -188,6 +188,8 @@ export default function UsParentObligationsPage() {
           <Link href="/usa-to-india/tax-and-social-security-treaties/india-us-dtaa-guide" className="text-blue-800 font-semibold hover:underline">India-US tax treaty explained</Link>.
         </p>
 
+        <p className="text-gray-600 leading-relaxed mb-10">Large US groups also have Indian group reporting duties. If consolidated revenue exceeds India&apos;s threshold, the Indian subsidiary must notify the tax authority of the group&apos;s country-by-country reporting (CbCR) entity, and file a master file (Form 3CEAA under the previous rules) when the master file thresholds are met. Separately, the subsidiary files the FLA return with the RBI by 15 July, and identifies its ultimate beneficial owner, usually the listed US parent or its controlling holders, in its company law filings.</p>
+
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           We provide Indian financial statements, tax computations and reconciliations in a format your US CPA
@@ -219,7 +221,7 @@ export default function UsParentObligationsPage() {
         <GuideFaqList
           faqs={faqs}
           seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 216 FAQs"
+          seeAllLabel="See all 320 FAQs"
           seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
         />
 
@@ -239,7 +241,7 @@ export default function UsParentObligationsPage() {
 
         <p className="mt-6">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -248,17 +250,6 @@ export default function UsParentObligationsPage() {
           Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a US team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for US parent company obligations for Indian subsidiary, start with the decision a US company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

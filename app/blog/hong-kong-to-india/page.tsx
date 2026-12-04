@@ -29,7 +29,9 @@ const toc = [
   { id: "people", label: "People: hiring, visas and provident fund" },
   { id: "cost", label: "What it costs and how long it takes" },
   { id: "mistakes", label: "Six mistakes Hong Kong companies make" },
+  { id: "exit", label: "Selling, restructuring or closing the Indian subsidiary" },
   { id: "series", label: "The full guide series" },
+  { id: "hk-subsidiary-note", label: "A note on timing for Hong Kong parents" },
   { id: "help", label: "How AU Corporate can help" },
   { id: "faq", label: "Frequently asked questions" },
   { id: "sources", label: "Sources and how this page is maintained" },
@@ -80,24 +82,24 @@ export default function HongKongToIndiaHubPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="How to Set Up a Subsidiary in India from Hong Kong: The 2026 Guide"
-        description="Set up a subsidiary in India from Hong Kong. It covers the structure, the papers your parent signs and the filings that follow this year. Start with the papers."
+        headline="Set Up a Subsidiary in India from Hong Kong"
+        description="How Hong Kong companies set up a subsidiary in India: Press Note 3 approval, structure, incorporation, FEMA filings, the India-Hong Kong tax treaty, documents, staff and compliance. By a Chartered Accountant."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         inLanguage="en-HK"
       />
 
       <Breadcrumb
         items={[
-          { label: "How to Set Up a Subsidiary in India from Hong Kong" },
+          { label: "India Entry Services for Hong Kong Companies" },
         ]}
       />
 
       <GuideHero
-        eyebrow="Guide for Hong Kong companies"
-        title="How to Set Up a Subsidiary in India from Hong Kong: The 2026 Guide"
-        dek="Structure, incorporation, Press Note 3 approval, FEMA/RBI filings, the India-Hong Kong treaty and the Hong Kong apostille for Hong Kong companies entering India, in plain terms."
-        updated="26 October 2026"
+        eyebrow="India Entry Services for Hong Kong Companies"
+        title="Set Up a Subsidiary in India from Hong Kong"
+        dek="We handle Press Note 3 checks, incorporation, FEMA/RBI filings, the India-Hong Kong treaty and the Hong Kong apostille for Hong Kong companies entering India."
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -158,6 +160,7 @@ export default function HongKongToIndiaHubPage() {
         </div>
 
         <h2 id="approval" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Step one: government approval under Press Note 3</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">Need the approval handled for you? See our <Link href="/press-note-3-approval-india" className="text-blue-800 font-semibold hover:underline">Press Note 3 approval service</Link>.</p>
         <GuideAnswerBox>
           Approval comes before incorporation and funding. Plan the project around it.
         </GuideAnswerBox>
@@ -435,7 +438,7 @@ export default function HongKongToIndiaHubPage() {
           <strong>Indicative setup fee:</strong> AU Corporate&apos;s fee for setting up the subsidiary is USD
           750 to USD 1,000 for share capital up to ₹10 lakh (about HK$83,000 at an indicative ₹12.07 per Hong
           Kong dollar, 15 October 2026 rate). The costing depends on your plan, and it does not include the
-          Press Note 3 approval work, which depends on the sector and structure.
+          Press Note 3 approval work, which depends on the sector and structure. You get the best pricing, better work support and a free first consultation.
         </p>
 
         <div className="flex flex-wrap gap-4 items-center justify-between bg-[#fffbe6] border border-gold-dark rounded-xl p-5 mb-10">
@@ -463,10 +466,32 @@ export default function HongKongToIndiaHubPage() {
           <Link href="/hong-kong-to-india/common-mistakes" className="text-blue-800 font-semibold hover:underline">12 common mistakes</Link>.
         </p>
 
+        <h2 id="exit" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Selling, restructuring or closing the Indian subsidiary</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A Hong Kong parent can exit by selling the Indian shares, by a buy-back, by a merger, or by closing the
+          company through voluntary liquidation or strike-off. Hong Kong generally does not tax capital gains, but gains
+          on Indian shares are taxed in India under the treaty, so the Indian tax is usually the main cost.
+        </p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li><strong>Tax rate.</strong> A long-term gain on unlisted shares held for more than 24 months is taxed at 12.5%.</li>
+          <li><strong>FEMA pricing.</strong> A purchase from a non-resident cannot be above fair value, and a sale to a non-resident cannot be below it.</li>
+          <li><strong>Reporting.</strong> The transfer is reported on Form FC-TRS within 60 days.</li>
+          <li><strong>Buyer approval.</strong> If the buyer, or its beneficial owner, is from a land-border country, Press Note 3 approval is needed before it can acquire the shares.</li>
+          <li><strong>Clearances.</strong> Obtain the tax clearances before the money leaves India.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          The same steps apply when a group moves its Indian shares from Hong Kong to another holding company. See 
+          <Link href="/hong-kong-to-india/exit-and-restructuring" className="text-blue-800 font-semibold hover:underline">exit and restructuring for Hong Kong companies</Link>.
+        </p>
+
         <h2 id="series" className="text-2xl font-bold text-gray-900 mt-12 mb-6">The full guide series</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={seriesCards} />
         </div>
+
+        <h2 id="hk-subsidiary-note" className="text-2xl font-bold text-gray-900 mt-12 mb-4">A note on timing for Hong Kong parents</h2>
+        <p className="text-gray-700 mb-4">Because approval comes before incorporation, plan the Indian subsidiary&apos;s launch, hiring and customer commitments around a realistic approval period rather than the four to six weeks a typical incorporation takes.</p>
+        <p className="text-gray-700 mb-4">Using the approval period to prepare documents, the business plan and the subsidiary&apos;s leadership team means the company can start operating soon after approval arrives.</p>
 
         <h2 id="help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate can help</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -548,43 +573,9 @@ export default function HongKongToIndiaHubPage() {
         />
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Hong Kong team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for set up a subsidiary in India from Hong Kong, start with the decision a Hong Kong company has to make. The form name is the second conversation, not the first. If the parent team asks about Hong Kong company setup in India, answer it from this same file. It is not a separate project. Keep register a company in India from Hong Kong in the kickoff note.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            People use different words for it, and the papers are the same papers. Put FDI on the checklist before the first filing, not after someone asks where it went. wholly owned subsidiary sits on the critical path more often than people expect. Leave a line for it in the working paper. Hong Kong is often the regional signer. The Indian entity still files in its own name, and the Companies Registry extract still needs an apostille.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep. Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true. Start the home-country notarisation while the Indian name is in process. That pack is usually the long pole.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Waiting until India asks for it is how timelines slip. Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back. Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment. The certificate of incorporation does not pay anyone. Allot the shares, then report the investment.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment. Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Do not translate the Indian sequence into the sequence you use at home. The words look familiar. The order is not, and the home order will get a form rejected. When a date moves, tell the parent the same day. A quiet slip becomes a quarter-end surprise, and the person who has to explain it is rarely the person who moved the date. Save the acknowledgement. The form, on its own, does not prove you filed.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The acknowledgement is what you produce when the group auditor asks. Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team. If a step needs a wet-ink signature, book it before the signatory travels. Chasing a director through an airport lounge is how a simple filing takes a month.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">What we ask on the first call</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Keep the signed pack in one shared folder.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

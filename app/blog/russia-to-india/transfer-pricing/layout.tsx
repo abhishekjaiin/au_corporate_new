@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Transfer Pricing India for Russian Parent Companies",
+    absolute: "Transfer Pricing for Russian Groups in India",
   },
   description:
-    "Transfer pricing India for Russian parent companies. It covers corporate tax, GST, intercompany charges and the calendar to track in practice. We map the steps.",
-  keywords: ["transfer pricing India for Russian parent companies", "intercompany pricing India", "Form 3CEB", "arm's length", "safe harbour", "APA", "benchmarking", "master file"],
+    "Transfer pricing for a Russian group with an Indian subsidiary: arm's length rules, accountant's report, master file and local file.",
   alternates: guideAlternates("russia", "transfer-pricing"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Transfer%20Pricing%20India%20for%20Russian%20Parent%20Companies", width: 1200, height: 630, alt: "AU Corporate" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Transfer%20Pricing%20for%20Russian%20Groups%20in%20India", width: 1200, height: 630, alt: "AU Corporate" }],
     siteName: "AU Corporate",
-    title: "Transfer Pricing India for Russian Parent Companies",
+    title: "Transfer Pricing for Russian Groups in India",
     description:
-      "Transfer pricing India for Russian parent companies. It covers corporate tax, GST, intercompany charges and the calendar to track in practice. We map the steps.",
+      "Transfer pricing for a Russian group with an Indian subsidiary: arm's length rules, accountant's report, master file and local file.",
     url: "https://www.theaucorp.com/russia-to-india/transfer-pricing",
     locale: "en_RU",
   },
-  twitter: {
-    title: "Transfer Pricing India for Russian Parent Companies",
+  twitter: { card: "summary_large_image",
+    title: "Transfer Pricing for Russian Groups in India",
     description:
-      "Transfer pricing India for Russian parent companies. It covers corporate tax, GST, intercompany charges and the calendar to track in practice. We map the steps.",
+      "Transfer pricing for a Russian group with an Indian subsidiary: arm's length rules, accountant's report, master file and local file.",
   },
 }
 

@@ -22,6 +22,9 @@ const toc = [
   { id: "when", label: "When a new valuation is needed" },
   { id: "yen", label: "Rupee valuation, yen accounting" },
   { id: "transfers", label: "Transfers between the parent and others" },
+  { id: "two-rules", label: "FEMA pricing guidelines and Rule 11UA" },
+  { id: "records", label: "Keeping records" },
+  { id: "jp-valuation-approval", label: "Fitting the certificate into head office approval" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -35,6 +38,7 @@ const faqs = [
   { q: "Does the yen value of the investment affect the Indian price?", a: "No. The Indian price is fixed in rupees; the yen amount only decides how many shares the rupees buy." },
   { q: "Is a valuation needed when the parent sells shares to an Indian buyer?", a: "Yes. The price cannot exceed fair value, and the transfer is reported in Form FC-TRS." },
   { q: "Does the group's own impairment test replace the FEMA valuation?", a: "No. The accounting review and the FEMA certificate are separate exercises with different purposes." },
+  { q: "Who can certify fair value?", a: "A Chartered Accountant, a SEBI-registered merchant banker or a practising cost accountant." },
 ]
 
 const relatedCards = [
@@ -49,10 +53,10 @@ export default function ShareValuationPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Share Valuation for Foreign Investment: Pricing Rules and Certificates"
-        description="Share valuation for FDI in India. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent. Start with the papers."
+        headline="Share Valuation for Investment from Japan: Pricing Rules and Certificates"
+        description="Why shares issued to a Japanese parent need a valuation, who can certify it, the pricing floor under FEMA, and when you need a fresh valuation."
         datePublished="2026-10-20"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -60,15 +64,15 @@ export default function ShareValuationPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Japan", href: "/japan-to-india" },
+          { label: "India Entry Services for Japanese Companies", href: "/japan-to-india" },
           { label: "Share Valuation for Foreign Investment in India" },
         ]}
       />
 
       <GuideHero
         eyebrow="Fund: valuation"
-        title="Share Valuation for Foreign Investment: Pricing Rules and Certificates"
-        updated="2 November 2026"
+        title="Share Valuation for Investment from Japan: Pricing Rules and Certificates"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -80,7 +84,7 @@ export default function ShareValuationPage() {
 
         <p className="mb-8">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Japan
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
@@ -158,6 +162,30 @@ export default function ShareValuationPage() {
         <p className="text-gray-600 leading-relaxed mb-10">
           If the Japanese parent buys shares from an Indian joint venture partner, it must pay at least fair value. If it sells shares to an Indian buyer, it cannot receive more than fair value. Transfers between the parent and another non-resident, such as a regional holding company, are not priced by FEMA in the same way, but tax valuation rules may still apply.
         </p>
+        <h2 id="two-rules" className="text-2xl font-bold text-gray-900 mt-12 mb-4">FEMA pricing guidelines and Rule 11UA</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Rule</th><th scope="col" className="border border-gray-300 p-3 text-left">What it tests</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">FEMA pricing guidelines</th><td className="border border-gray-300 p-3">Issue to a non-resident at no less than fair value; transfer from a non-resident at no more</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Income tax, Rule 11UA</th><td className="border border-gray-300 p-3">Fair market value of unlisted shares for tax on issues or transfers below that value</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Both can apply to the same share issue, so the report should address both where relevant. Neither is the same as the fair value the Japanese parent books under its own accounting standards.
+        </p>
+        <h2 id="records" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Keeping records</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Keep each fair value certificate with the board resolution and the FC-GPR or FC-TRS it supported. Auditors, the RBI and the tax department may ask for them years later, often when a later transaction is reviewed.
+        </p>
+
+
+
+        <h2 id="jp-valuation-approval" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Fitting the certificate into head office approval</h2>
+        <p className="text-gray-700 mb-4">Head office approval can take weeks. Obtain the fair value certificate early enough that it is still current when the remittance is made, and ask the valuer to update it if the approval takes longer than expected.</p>
+        <p className="text-gray-700 mb-4">Keep the certificate with the board resolution, the remittance advice and the FEMA filing acknowledgement, so the head office, the auditor and any later buyer can see that the share price was supported.</p>
+        <p className="text-gray-700 mb-4">Keep the file for at least eight years.</p>
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -197,38 +225,14 @@ export default function ShareValuationPage() {
 
         <p className="mt-6">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Japanese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for share valuation for FDI in India, start with the decision a Japanese company has to make. The form name is the second conversation, not the first. If the parent team asks about DCF valuation FEMA, answer it from this same file. It is not a separate project. Keep registered valuer in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put Rule 11UA on the checklist before the first filing, not after someone asks where it went. pricing guidelines sits on the critical path more often than people expect. Leave a line for it in the working paper. Tokyo will want a short Japanese recap of what India just filed. Write that recap when you file, or it becomes a second project. Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The certificate of incorporation does not pay anyone. Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment. Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Confirm the parent can own the shares it thinks it can own.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The sector, and the shareholder chain above the parent, sometimes change the route. Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep. Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Start the home-country notarisation while the Indian name is in process. That pack is usually the long pole. Waiting until India asks for it is how timelines slip. Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

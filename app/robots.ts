@@ -36,11 +36,18 @@ export default function robots(): MetadataRoute.Robots {
       allowPublic("Applebot-Extended"),
       allowPublic("CCBot"),
 
-      // SEO crawlers may fetch public pages. Private paths stay disallowed.
+      // SEO crawlers the team uses (Ahrefs and Semrush site audits).
       allowPublic("AhrefsBot"),
       allowPublic("SemrushBot"),
-      allowPublic("MJ12bot"),
-      allowPublic("DotBot"),
+
+      // High-volume crawlers that bring no search or AI-answer traffic. Each of
+      // their requests to an uncached page is a Vercel ISR read, so they are
+      // blocked (see docs/VERCEL_USAGE.md). Bots that ignore robots.txt need a
+      // Vercel Firewall rule instead.
+      ...["MJ12bot", "DotBot", "Bytespider", "PetalBot", "BLEXBot", "DataForSeoBot", "Barkrowler", "SeekportBot"].map((userAgent) => ({
+        userAgent,
+        disallow: "/",
+      })),
     ],
     sitemap: ["https://www.theaucorp.com/sitemap.xml"],
   }

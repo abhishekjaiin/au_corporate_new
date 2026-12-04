@@ -21,6 +21,7 @@ const toc = [
   { id: "llc", label: "US LLCs and pass-through entities" },
   { id: "us-parent", label: "What this means for a US parent" },
   { id: "mistakes", label: "Mistakes to avoid" },
+  { id: "form-10f", label: "Form 41, formerly Form 10F" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -34,6 +35,7 @@ const faqs = [
   { q: "What is beneficial ownership?", a: "It means the recipient is the true owner of the income and not merely passing it to someone else." },
   { q: "Can a US LLC claim treaty benefits?", a: "Sometimes. It depends on how the LLC is taxed in the US and on its owners. Take advice before claiming." },
   { q: "What happens if we have no documents?", a: "The Indian payer may deduct Withholding Tax at the higher domestic rate, and you may have to claim a refund later." },
+  { q: "Is Form 10F still accepted?", a: "Form 10F has been replaced by Form 41 with the same content; payers may still refer to Form 10F, but the online Form 41 meets the requirement." },
 ]
 
 const relatedCards = [
@@ -49,16 +51,16 @@ export default function TreatyBenefitsDocumentsPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="How to Claim India-US Treaty Benefits: Form 6166, Form 41 and Beneficial Ownership"
-        description="Form 10F and tax residency certificate. It covers corporate tax, GST, intercompany charges and the calendar to track so the dates stay honest. We map the steps."
+        description="Documents needed to claim India-US treaty rates: IRS Form 6166, Form 41 (previously Form 10F), no-PE declaration and beneficial ownership."
         datePublished="2026-10-14"
-        dateModified="2026-10-14"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
       />
 
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the USA", href: "/usa-to-india" },
+          { label: "India Entry Services for US Companies", href: "/usa-to-india" },
           { label: "Tax and Social Security Treaties", href: "/usa-to-india/tax-and-social-security-treaties" },
           { label: "Claiming India-US Treaty Benefits: Form 6166 and Form 41" },
         ]}
@@ -67,7 +69,7 @@ export default function TreatyBenefitsDocumentsPage() {
       <GuideHero
         eyebrow="Treaties: claiming relief"
         title="How to Claim India-US Treaty Benefits: Form 6166, Form 41 and Beneficial Ownership"
-        updated="14 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -82,7 +84,7 @@ export default function TreatyBenefitsDocumentsPage() {
 
         <p className="mb-8">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the USA
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -179,6 +181,11 @@ export default function TreatyBenefitsDocumentsPage() {
           <li>Filing Form 41 with a different entity name from the recipient on the invoice.</li>
           <li>Skipping the beneficial ownership check for holding entities.</li>
         </ul>
+        <h2 id="form-10f" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Form 41, formerly Form 10F</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Under the Income-tax Act, 2025, Form 10F has been renumbered as Form 41, with the same content: the US recipient&apos;s status, nationality, tax identification number, period of residence and address, filed electronically on the Indian tax portal. Indian payers and banks sometimes still ask for Form 10F by its old name; a Form 41 filed online meets the requirement. File it once a year, before the first payment, together with the IRS certificate of residency (Form 6166), which serves as the TRC.
+        </p>
+
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -230,36 +237,15 @@ export default function TreatyBenefitsDocumentsPage() {
 
         <p className="mt-6">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a US team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for Form 10F and tax residency certificate, start with the decision a US company has to make. The form name is the second conversation, not the first. If the parent team asks about DTAA benefit documents, answer it from this same file. It is not a separate project. Put TRC on the checklist before the first filing, not after someone asks where it went. The slow piece for a US parent is the state apostille on the board resolution, not the Indian portal.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Form 5471 and the group audit pack come after the Indian entity exists. Store the treaty residency certificate with the withholding working paper. The rate is only as good as the paper that supports it. Once a year, read the intercompany agreements against the invoices. Contracts and billing drift apart, and the drift is what gets questioned. Corporate tax, GST and transfer pricing are three calendars. A team that watches only the income-tax return will miss a GST date, and the GST date is monthly.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Give every intercompany charge a basis before the invoice goes out. A year-end true-up with no working paper is how a transfer-pricing file gets thin. Compute withholding on the Indian rule, then check the treaty. Doing it the other way round is how a rate gets applied to the wrong payment. Write invoice descriptions that a tax officer can understand without a call. 'Management support' with no hours and no names will not do.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Keep the advance-tax dates in the same diary as the group forecast. A missed instalment is a quiet interest cost the parent will ask about later. GST registration should follow the activity, not a guess in the first week. Registering too early creates returns with nothing on them. Registering late creates a different problem. If a step needs a wet-ink signature, book it before the signatory travels. Chasing a director through an airport lounge is how a simple filing takes a month.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/corporate-tax-gst-transfer-pricing" className="font-semibold text-blue-800 underline">tax and transfer pricing</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

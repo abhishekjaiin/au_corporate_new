@@ -50,7 +50,7 @@ export default function ExpatTaxResidencyIndiaUsPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Tax Residency for US Expats in India: Residency Tests, Treaty Tie-Breaker and Double Tax Relief"
-        description="Tax residency of US expats in India. It covers the right visa, the employer on the contract and the papers to carry for a foreign parent. Start with the papers."
+        description="Which country taxes a US expat in India: Indian residency tests, US worldwide tax, the treaty tie-breaker, foreign tax credit and exclusion."
         datePublished="2026-10-14"
         dateModified="2026-10-14"
         isPartOfUrl={PARENT_URL}
@@ -59,7 +59,7 @@ export default function ExpatTaxResidencyIndiaUsPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the USA", href: "/usa-to-india" },
+          { label: "India Entry Services for US Companies", href: "/usa-to-india" },
           { label: "Tax and Social Security Treaties", href: "/usa-to-india/tax-and-social-security-treaties" },
           { label: "Tax Residency for US Expats in India: Treaty and Credits" },
         ]}
@@ -83,7 +83,7 @@ export default function ExpatTaxResidencyIndiaUsPage() {
 
         <p className="mb-8">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the USA
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -213,6 +213,8 @@ export default function ExpatTaxResidencyIndiaUsPage() {
           <li>Not filing an Indian return because tax was deducted at source.</li>
         </ul>
 
+        <p className="text-gray-600 leading-relaxed mb-4">Many US assignees qualify as Resident but Not Ordinarily Resident (RNOR) in their first years, which keeps their US-source income outside Indian tax. Where both countries treat the person as resident, the DTAA tie-breaker in Article 4 decides, looking first at permanent home and then at centre of vital interests.</p>
+
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           We handle expat payroll, Indian tax returns and residency analysis in India, and coordinate with your
@@ -264,7 +266,7 @@ export default function ExpatTaxResidencyIndiaUsPage() {
 
         <p className="mt-6">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 
@@ -273,17 +275,6 @@ export default function ExpatTaxResidencyIndiaUsPage() {
           Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a US team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for tax residency of US expats in India, start with the decision a US company has to make. The form name is the second conversation, not the first. If the parent team asks about expat tax India, answer it from this same file. It is not a separate project.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/payroll-expat-services" className="font-semibold text-blue-800 underline">payroll and expat support</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

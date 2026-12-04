@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Relocate Singapore Staff to India: Timeline and Filings",
+    absolute: "Relocating Singapore Staff to India",
   },
   description:
-    "Relocate Singapore staff to India. It covers the right visa, the employer on the contract and the papers to carry, including the usual timing. We map the steps.",
-  keywords: ["relocate Singapore staff to India", "employment visa India", "expat tax India", "FRRO", "social security", "e-visa", "tax residency"],
+    "How to move employees from Singapore to India: e-Business and employment visas, the USD 25,000 salary floor, dependants, OCI for people of Indian origin.",
   alternates: guideAlternates("singapore", "expat-visa"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Relocate%20Singapore%20Staff%20to%20India%3A%20Timeline%20and%20Filings", width: 1200, height: 630, alt: "Relocate Singapore Staff to India: Timeline and Filings" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Relocating%20Singapore%20Staff%20to%20India", width: 1200, height: 630, alt: "Relocating Singapore Staff to India" }],
     siteName: "AU Corporate",
-    title: "Relocate Singapore Staff to India: Timeline and Filings",
+    title: "Relocating Singapore Staff to India",
     description:
-      "Relocate Singapore staff to India. It covers the right visa, the employer on the contract and the papers to carry, including the usual timing. We map the steps.",
+      "How to move employees from Singapore to India: e-Business and employment visas, the USD 25,000 salary floor, dependants, OCI for people of Indian origin.",
     url: "https://www.theaucorp.com/singapore-to-india/relocate-singapore-staff",
     locale: "en_SG",
   },
-  twitter: {
-    title: "Relocate Singapore Staff to India: Timeline and Filings",
+  twitter: { card: "summary_large_image",
+    title: "Relocating Singapore Staff to India",
     description:
-      "Relocate Singapore staff to India. It covers the right visa, the employer on the contract and the papers to carry, including the usual timing. We map the steps.",
+      "How to move employees from Singapore to India: e-Business and employment visas, the USD 25,000 salary floor, dependants, OCI for people of Indian origin.",
   },
 }
 

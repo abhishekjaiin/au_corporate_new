@@ -23,6 +23,8 @@ const toc = [
   { id: "pe", label: "Avoiding a permanent establishment" },
   { id: "controls", label: "Controls for regulated groups" },
   { id: "start", label: "A practical start" },
+  { id: "gcc-models", label: "GCC operating models: own centre, BOT or hybrid" },
+  { id: "sg-gcc-regional", label: "A regional GCC serving Singapore and beyond" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -33,6 +35,7 @@ const faqs = [
   { q: "Does a GCC create a permanent establishment for the Singapore parent?", a: "Not by itself if the Indian entity is a separate low-risk provider, but Singapore staff directing the work or concluding contracts in India can create one." },
   { q: "Does MAS regulate a captive centre in India?", a: "MAS regulates the Singapore financial institution, and expects controls over work done by a group company in India, as for any third-party arrangement." },
   { q: "Should we use build-operate-transfer?", a: "It reduces early risk and time, but check the transfer terms, tax on the transfer and who owns the know-how." },
+  { q: "How many people does a GCC need to start?", a: "There is no minimum; many start with 20 to 50 people, often after a pilot through an employer of record." },
 ]
 
 const relatedCards = [
@@ -48,9 +51,9 @@ export default function GccForSingaporeCompaniesPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Setting Up a Global Capability Centre in India for a Singapore Group: Models, Pricing, Tax and Risk"
-        description="GCC in India for Singapore companies. It covers the structure, the papers your parent signs and the filings that follow with clear dates. Start with the papers."
+        description="How Singapore headquartered groups build captive centres in India: build-operate-transfer, captive subsidiary and hybrid models, cost-plus pricing, GST on exports, PE risk, MAS third-party rules and talent."
         datePublished="2026-10-21"
-        dateModified="2026-10-21"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-SG"
       />
@@ -58,7 +61,7 @@ export default function GccForSingaporeCompaniesPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Singapore", href: "/singapore-to-india" },
+          { label: "India Entry Services for Singapore Companies", href: "/singapore-to-india" },
           { label: "Global Capability Centres in India for Singapore Companies: Models, Pricing and Tax" },
         ]}
       />
@@ -66,7 +69,7 @@ export default function GccForSingaporeCompaniesPage() {
       <GuideHero
         eyebrow="Operate: the captive centre"
         title="Setting Up a Global Capability Centre in India for a Singapore Group: Models, Pricing, Tax and Risk"
-        updated="21 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -83,7 +86,7 @@ export default function GccForSingaporeCompaniesPage() {
 
         <p className="mb-8">
           <Link href="/singapore-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Singapore
+            &larr; Back to India Entry Services for Singapore Companies
           </Link>
         </p>
 
@@ -179,6 +182,35 @@ export default function GccForSingaporeCompaniesPage() {
           <li>Hire leaders first, then the team, with a knowledge transfer plan from Singapore.</li>
           <li>Review the pricing and the tax position after the first year.</li>
         </ol>
+        <h2 id="gcc-models" className="text-2xl font-bold text-gray-900 mt-12 mb-4">GCC operating models: own centre, BOT or hybrid</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">GCC model</th><th scope="col" className="border border-gray-300 p-3 text-left">How it works</th><th scope="col" className="border border-gray-300 p-3 text-left">Suits</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Own GCC from day one</th><td className="border border-gray-300 p-3">The parent forms its Indian company, hires and runs the centre</td><td className="border border-gray-300 p-3">Groups with India experience and a clear long-term plan</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Build-operate-transfer (BOT)</th><td className="border border-gray-300 p-3">A partner builds and runs the GCC, then transfers it to the parent&apos;s own company after an agreed period</td><td className="border border-gray-300 p-3">Groups that want speed and lower early risk</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Hybrid</th><td className="border border-gray-300 p-3">A small own GCC with some functions run by a partner or employer of record</td><td className="border border-gray-300 p-3">Testing new functions before scaling</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          SEZ and STPI units are still used for GCC premises, mainly for customs and GST advantages; the SEZ income-tax holiday is not available to units that started after 31 March 2020. Most new GCCs choose standard commercial premises and price their services to the group on a cost-plus basis.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Talent availability, rather than incentives, usually decides the GCC location. Singapore groups most often look at Bengaluru, Chennai or Mumbai. See our <Link href="/gcc-setup-india" className="text-blue-800 font-semibold hover:underline">GCC setup service</Link>.
+        </p>
+        <h2 id="sg-gcc-regional" className="text-2xl font-bold text-gray-900 mt-12 mb-4">A regional GCC serving Singapore and beyond</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Many Singapore groups run their Indian GCC for the whole Asia-Pacific region, not only for Singapore. Where the GCC serves several group companies, agree how costs are recharged to each, sign intercompany agreements with each recipient, and keep the transfer pricing consistent across them.
+        </p>
+
+
+
+        <h2 id="sg-gcc-governance" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Governance between Singapore and the Indian centre</h2>
+        <p className="text-gray-700 mb-4">Singapore groups often run regional functions from Singapore and delivery from India, which makes the line between the two important for tax and regulation. Decide which decisions are taken in Singapore, such as pricing, client acceptance and risk sign-off, and which in India, such as hiring, delivery and day-to-day management. Record this in the intercompany services agreement and in the job descriptions of senior staff.</p>
+        <p className="text-gray-700 mb-4">For regulated groups, the Monetary Authority of Singapore&apos;s outsourcing expectations still apply when the work is done by a group company in India. Keep an outsourcing register entry, a business continuity plan for the centre and audit access rights for the Singapore entity and its regulator. Review the centre&apos;s scope every year, because centres tend to take on more judgement-based work over time and the pricing and permanent establishment analysis should follow.</p>
+        <p className="text-gray-700 mb-4">Report the centre&apos;s performance against agreed indicators, such as delivery quality, cost per role and attrition, to the Singapore sponsor every quarter, so that decisions to expand are based on evidence.</p>
+        <p className="text-gray-700 mb-4">Review the indicators every year.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -222,55 +254,15 @@ export default function GccForSingaporeCompaniesPage() {
 
         <p className="mt-6">
           <Link href="/singapore-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Singapore Companies
           </Link>
         </p>
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 21 October 2026. General information only, not legal or tax advice. Indian and Singapore
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Singapore team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for GCC in India for Singapore companies, start with the decision a Singapore company has to make. The form name is the second conversation, not the first. If the parent team asks about global capability centre India, answer it from this same file. It is not a separate project. Keep captive centre in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put BOT on the checklist before the first filing, not after someone asks where it went. SEZ sits on the critical path more often than people expect. Leave a line for it in the working paper. A Singapore holding company does not skip Indian reporting. It only changes who signs the parent set. ACRA papers still need an apostille. Appoint a resident director who really spends the required time in India.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A name on a slide is not a director, and the declaration has to be true. Start the home-country notarisation while the Indian name is in process. That pack is usually the long pole. Waiting until India asks for it is how timelines slip. Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment. The certificate of incorporation does not pay anyone. Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment. Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route. Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep. One folder for the year, with a dull name, beats a trail of attachments. The next finance manager should be able to open it and see what was filed without calling anyone.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Read the activity you registered against the work you actually do. Drift is quiet. It shows up when a bank, a customer or an auditor asks a question you did not expect. A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted. Write the owner's name next to every filing. If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed. Keep the signed PDF, not a photo of the signed PDF.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">What we ask on the first call</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Banks and the Registrar both send those back, and the week you lose is never the week you had spare. Do not translate the Indian sequence into the sequence you use at home. The words look familiar. The order is not, and the home order will get a form rejected. When a date moves, tell the parent the same day. A quiet slip becomes a quarter-end surprise, and the person who has to explain it is rarely the person who moved the date.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Save the acknowledgement. The form, on its own, does not prove you filed. The acknowledgement is what you produce when the group auditor asks. Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team. If a step needs a wet-ink signature, book it before the signatory travels.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Chasing a director through an airport lounge is how a simple filing takes a month.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

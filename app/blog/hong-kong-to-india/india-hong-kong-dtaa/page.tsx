@@ -32,12 +32,12 @@ const toc = [
 
 const faqs = [
   { q: "Is there a tax treaty between India and Hong Kong?", a: "Yes. It was signed on 19 March 2018, entered into force on 30 November 2018 and applies in India from 1 April 2019." },
-  { q: "What is the Indian withholding rate on dividends paid to a Hong Kong parent?", a: "5% of the gross amount under the treaty, if the beneficial owner is a Hong Kong resident and the paperwork is in place. The domestic rate is higher." },
-  { q: "What are the treaty rates on interest, royalties and technical fees?", a: "10% of the gross amount for each, with 0% on interest paid to the government, the RBI and designated bodies such as the HKMA." },
+  { q: "What is the Indian withholding rate on dividends paid to a Hong Kong parent?", a: "5% of the gross amount under the DTAA, if the beneficial owner is a Hong Kong resident and the paperwork is in place. The domestic rate is higher." },
+  { q: "What are the DTAA rates on interest, royalties and technical fees?", a: "10% of the gross amount for each, with 0% on interest paid to the government, the RBI and designated bodies such as the HKMA." },
   { q: "When does a Hong Kong company have a permanent establishment in India?", a: "Through a fixed place, a building site or installation over six months, services through personnel for more than 183 days in any 12-month period, or a dependent agent." },
-  { q: "Are gains on Indian shares taxable in India for a Hong Kong seller?", a: "Yes. Summaries of the treaty say gains on shares of an Indian company are taxable in India, and Hong Kong does not tax capital gains in general." },
-  { q: "What is the principal purpose test?", a: "A rule that denies a treaty benefit if obtaining it was one of the principal purposes of an arrangement and granting it would be contrary to the treaty's object and purpose." },
-  { q: "Does the treaty remove the need for Press Note 3 approval?", a: "No. The treaty deals with tax. Press Note 3 is a separate foreign investment approval rule." },
+  { q: "Are gains on Indian shares taxable in India for a Hong Kong seller?", a: "Yes. Summaries of the DTAA say gains on shares of an Indian company are taxable in India, and Hong Kong does not tax capital gains in general." },
+  { q: "What is the principal purpose test?", a: "A rule that denies a treaty benefit if obtaining it was one of the principal purposes of an arrangement and granting it would be contrary to the DTAA's object and purpose." },
+  { q: "Does the DTAA remove the need for Press Note 3 approval?", a: "No. The DTAA deals with tax. Press Note 3 is a separate foreign investment approval rule." },
   { q: "What documents prove treaty eligibility?", a: "A Tax Residency Certificate from the Hong Kong Inland Revenue Department, Form 41, and a declaration of beneficial ownership and no PE." },
   { q: "How long do I have to bring a mutual agreement case?", a: "Three years from the first notification of the action that gives rise to the taxation, under Article 25." },
 ]
@@ -55,9 +55,9 @@ export default function IndiaHongKongDtaaPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="India-Hong Kong Double Taxation Agreement Explained: 5% Dividends, 10% Royalties and Fees, PE Rules and the Principal Purpose Test"
-        description="India Hong Kong DTAA. It covers corporate tax, GST, intercompany charges and the calendar to track in plain English with the dates named and with one owner now."
+        description="The India-Hong Kong tax treaty explained for a Hong Kong parent: 5% dividend rate, 10% interest, royalties and fees for technical services, permanent establishment rules, share gains, anti-abuse tests and how to claim treaty rates."
         datePublished="2026-10-26"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -65,7 +65,7 @@ export default function IndiaHongKongDtaaPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Hong Kong", href: "/hong-kong-to-india" },
+          { label: "India Entry Services for Hong Kong Companies", href: "/hong-kong-to-india" },
           { label: "India-Hong Kong DTAA: Article-by-Article Guide with Tax Rates, PE and Anti-Abuse Test" },
         ]}
       />
@@ -73,7 +73,7 @@ export default function IndiaHongKongDtaaPage() {
       <GuideHero
         eyebrow="Tax: DTAA"
         title="India-Hong Kong Double Taxation Agreement Explained: 5% Dividends, 10% Royalties and Fees, PE Rules and the Principal Purpose Test"
-        updated="2 November 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -92,7 +92,7 @@ export default function IndiaHongKongDtaaPage() {
 
         <p className="mb-8">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Hong Kong
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
@@ -142,7 +142,7 @@ export default function IndiaHongKongDtaaPage() {
                 ["Article 7", "Business profits", "Taxed in India only to the extent attributable to a PE", "Net basis for PE income"],
                 ["Article 14", "Capital gains", "Shares of an Indian company: taxable in India", "Domestic law sets the rate; 12.5% for unlisted shares held more than 24 months"],
                 ["Article 8", "Shipping and air transport", "Source country may tax at 50% of its normal rate, as reported", "Check the article for the exact scope"],
-                ["Article 15", "Salary of a Hong Kong resident", "Standard day-count test; confirm the period and conditions in the treaty text", "See the employees guide"],
+                ["Article 15", "Salary of a Hong Kong resident", "Standard day-count test; confirm the period and conditions in the DTAA text", "See the employees guide"],
               ].map((row, i) => (
                 <tr key={row[0]} className={i % 2 === 1 ? "bg-gray-50" : undefined}>
                   <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">{row[0]}</th>
@@ -167,7 +167,7 @@ export default function IndiaHongKongDtaaPage() {
 
         <h2 id="gains" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Share gains</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
-          Summaries of the treaty place share gains in Article 14 and say that gains on shares of an Indian
+          Summaries of the DTAA place share gains in Article 14 and say that gains on shares of an Indian
           company are taxable in India. Hong Kong does not tax capital gains generally, so the Indian tax is the
           main cost on an exit. Domestic law taxes a non-resident&apos;s long-term gain on unlisted Indian
           shares at 12.5% (held more than 24 months), and a short-term gain at the normal rate. See{" "}
@@ -176,27 +176,27 @@ export default function IndiaHongKongDtaaPage() {
 
         <h2 id="abuse" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Anti-abuse: the principal purpose test</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
-          <li>The dividend, interest, royalty, technical services and capital gains articles contain a principal purpose test. A benefit is denied if obtaining it was one of the principal purposes of the arrangement and granting it would be contrary to the treaty&apos;s object and purpose.</li>
+          <li>The dividend, interest, royalty, technical services and capital gains articles contain a principal purpose test. A benefit is denied if obtaining it was one of the principal purposes of the arrangement and granting it would be contrary to the DTAA&apos;s object and purpose.</li>
           <li>A Hong Kong company needs commercial reasons and real substance: board decisions, people, premises and spend in Hong Kong. A letterbox holding company is exposed.</li>
           <li>India&apos;s General Anti-Avoidance Rule can apply where the arrangement&apos;s main purpose is a tax benefit above INR 3 crore.</li>
-          <li>Summaries of the treaty say the Multilateral Instrument does not modify it. Have your adviser confirm.</li>
-          <li>The 5% dividend rate is the main attraction. Press Note 3 approval, not the treaty, is the gating issue for most Hong Kong investors. See <Link href="/hong-kong-to-india/india-press-note-3-and-hong-kong-entities" className="text-blue-800 font-semibold hover:underline">Press Note 3 and Hong Kong entities</Link>.</li>
+          <li>Summaries of the DTAA say the Multilateral Instrument does not modify it. Have your adviser confirm.</li>
+          <li>The 5% dividend rate is the main attraction. Press Note 3 approval, not the DTAA, is the gating issue for most Hong Kong investors. See <Link href="/hong-kong-to-india/india-press-note-3-and-hong-kong-entities" className="text-blue-800 font-semibold hover:underline">Press Note 3 and Hong Kong entities</Link>.</li>
         </ul>
 
-        <h2 id="claim" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How to claim treaty rates</h2>
+        <h2 id="claim" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How to claim DTAA rates</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
           <li>The Hong Kong company obtains a Tax Residency Certificate from the Inland Revenue Department.</li>
           <li>It gives the Indian payer Form 41 (previously Form 10F), the certificate and a self-declaration of beneficial ownership and no PE in India.</li>
-          <li>The Indian payer deducts Withholding Tax at the treaty rate under Section 393 of the Income-tax Act, 2025, and deposits it by the 7th of the following month.</li>
+          <li>The Indian payer deducts Withholding Tax at the DTAA rate under Section 393 of the Income-tax Act, 2025, and deposits it by the 7th of the following month.</li>
           <li>The payer issues the certificate, which the Hong Kong company keeps for its Hong Kong return and any credit claim.</li>
         </ol>
 
         <h2 id="trc-hk" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The Hong Kong certificate of resident status</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          To claim the treaty, a Hong Kong company needs a <strong>certificate of resident status</strong>, Hong Kong&apos;s tax residency certificate (TRC), issued by the Inland Revenue Department (IRD). For a company, the IRD looks at whether it is normally managed or controlled in Hong Kong, so the application asks where the board meets, where directors live, and whether the company has an office, staff and real operations in Hong Kong.
+          To claim the DTAA, a Hong Kong company needs a <strong>certificate of resident status</strong>, Hong Kong&apos;s tax residency certificate (TRC), issued by the Inland Revenue Department (IRD). For a company, the IRD looks at whether it is normally managed or controlled in Hong Kong, so the application asks where the board meets, where directors live, and whether the company has an office, staff and real operations in Hong Kong.
         </p>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
-          <li>A company incorporated in Hong Kong but managed from elsewhere may be refused, so holding companies with no Hong Kong substance should check before relying on the treaty.</li>
+          <li>A company incorporated in Hong Kong but managed from elsewhere may be refused, so holding companies with no Hong Kong substance should check before relying on the DTAA.</li>
           <li>Certificates are issued for a specific year of assessment; request one covering the period of the Indian payments.</li>
           <li>Filing Form 41 (previously Form 10F) on the Indian income tax portal and giving a beneficial ownership and no-PE declaration completes the Indian paperwork.</li>
         </ul>
@@ -238,7 +238,7 @@ export default function IndiaHongKongDtaaPage() {
           </table>
         </div>
         <p className="text-gray-600 leading-relaxed mb-10">
-          Hong Kong does not tax dividends received and does not withhold tax on dividends paid onward, so the 5% Indian tax is usually the only tax on the profit flow, and there is nothing in Hong Kong to credit it against. On an INR 1 crore dividend, Indian tax is INR 5 lakh with the treaty, against about INR 20.8 lakh or more without it.
+          Hong Kong does not tax dividends received and does not withhold tax on dividends paid onward, so the 5% Indian tax is usually the only tax on the profit flow, and there is nothing in Hong Kong to credit it against. On an INR 1 crore dividend, Indian tax is INR 5 lakh with the DTAA, against about INR 20.8 lakh or more without it.
         </p>
         <h2 id="holdco-hk" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Using a Hong Kong company to hold the Indian subsidiary</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -250,22 +250,28 @@ export default function IndiaHongKongDtaaPage() {
           <li><strong>Press Note 3.</strong> If the ultimate owner is Chinese, or a resident or citizen of another country sharing a land border with India, every Indian investment through the Hong Kong company needs Government of India approval. See <Link href="/hong-kong-to-india/india-press-note-3-and-hong-kong-entities" className="text-blue-800 font-semibold hover:underline">Press Note 3 and Hong Kong entities</Link>.</li>
         </ol>
         <p className="text-gray-600 leading-relaxed mb-10">
-          Capital gains are a further point: India can tax gains on the sale of shares of an Indian company under the treaty, so an exit through the Hong Kong company does not escape Indian capital gains tax.
+          Capital gains are a further point: India can tax gains on the sale of shares of an Indian company under the DTAA, so an exit through the Hong Kong company does not escape Indian capital gains tax.
         </p>
 
         <h2 id="hk" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The Hong Kong side</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
           <li>Hong Kong taxes profits arising in or derived from Hong Kong. Indian-source dividends received by a Hong Kong company may be exempt if they are not Hong Kong-sourced, but the foreign-sourced income exemption regime for multinational groups can deem certain foreign dividends, interest, gains and IP income to be received in Hong Kong unless economic substance or participation conditions are met. This is for your Hong Kong adviser.</li>
-          <li>Summaries note that the foreign tax credit under the treaty is limited to the Hong Kong profits tax payable on the same income.</li>
+          <li>Summaries note that the foreign tax credit under the DTAA is limited to the Hong Kong profits tax payable on the same income.</li>
           <li>Hong Kong does not levy withholding tax on dividends and interest paid to non-residents; royalties are subject to a withholding tax at an effective rate of 4.95% in the summaries.</li>
         </ul>
 
         <h2 id="map" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Disputes and information exchange</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           The mutual agreement procedure allows a case to be presented within three years of the first
-          notification of the action that gives rise to taxation not in line with the treaty. The treaty also
+          notification of the action that gives rise to taxation not in line with the DTAA. The DTAA also
           provides for exchange of information. Keep the transfer pricing files of both jurisdictions aligned.
         </p>
+
+        <h2 id="hk-treaty-routine" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Applying the DTAA in practice</h2>
+        <p className="text-gray-700 mb-4">The India-Hong Kong agreement offers low withholding rates, but only to a Hong Kong resident that is the beneficial owner of the income and meets the anti-abuse test. In practice the Indian subsidiary should check three things before paying a dividend, royalty, interest or fee to Hong Kong at the treaty rate: that a current certificate of resident status from the Hong Kong Inland Revenue Department is on file, that Form 41 has been provided and that the Hong Kong company has real substance, such as staff, an office and decision-making in Hong Kong.</p>
+        <p className="text-gray-700 mb-4">Deposit the tax withheld by the due date, which runs from the date the amount is credited in the books, and issue the withholding certificate promptly. Keep each year&apos;s invoices, remittance forms and residence documents together. Because Hong Kong taxes on a territorial basis and generally does not tax foreign-source dividends, Indian withholding tax on dividends is usually a final cost for the Hong Kong parent, which makes the 5% dividend rate valuable when it can be claimed properly.</p>
+        <p className="text-gray-700 mb-4">Review the substance of the Hong Kong company each year as well. Indian officers increasingly look beyond the certificate of resident status at whether the Hong Kong entity has its own staff, office and decision-making, especially where it holds the Indian subsidiary or receives royalties. A short annual note describing the Hong Kong company&apos;s activities, with board minutes showing that decisions are taken in Hong Kong, supports the claim that the company is entitled to the DTAA rates and is not simply a conduit for owners elsewhere.</p>
+        <p className="text-gray-700 mb-4">Keep the annual note with the residence certificate and Form 41 in the payment folder for each financial year, ready for review.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -309,66 +315,14 @@ export default function IndiaHongKongDtaaPage() {
 
         <p className="mt-6">
           <Link href="/hong-kong-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Hong Kong Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Hong Kong team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for India Hong Kong DTAA, start with the decision a Hong Kong company has to make. The form name is the second conversation, not the first. If the parent team asks about India Hong Kong tax treaty, answer it from this same file. It is not a separate project. Keep DTAA rates in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put TRC on the checklist before the first filing, not after someone asks where it went. Hong Kong is often the regional signer. The Indian entity still files in its own name, and the Companies Registry extract still needs an apostille. Compute withholding on the Indian rule, then check the treaty. Doing it the other way round is how a rate gets applied to the wrong payment. Write invoice descriptions that a tax officer can understand without a call.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            'Management support' with no hours and no names will not do. Keep the advance-tax dates in the same diary as the group forecast. A missed instalment is a quiet interest cost the parent will ask about later. GST registration should follow the activity, not a guess in the first week. Registering too early creates returns with nothing on them. Registering late creates a different problem. Store the treaty residency certificate with the withholding working paper.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The rate is only as good as the paper that supports it. Once a year, read the intercompany agreements against the invoices. Contracts and billing drift apart, and the drift is what gets questioned. Corporate tax, GST and transfer pricing are three calendars. A team that watches only the income-tax return will miss a GST date, and the GST date is monthly. Give every intercompany charge a basis before the invoice goes out.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A year-end true-up with no working paper is how a transfer-pricing file gets thin. Do not translate the Indian sequence into the sequence you use at home. The words look familiar. The order is not, and the home order will get a form rejected. When a date moves, tell the parent the same day. A quiet slip becomes a quarter-end surprise, and the person who has to explain it is rarely the person who moved the date.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Save the acknowledgement. The form, on its own, does not prove you filed. The acknowledgement is what you produce when the group auditor asks. Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team. If a step needs a wet-ink signature, book it before the signatory travels.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Chasing a director through an airport lounge is how a simple filing takes a month. One folder for the year, with a dull name, beats a trail of attachments. The next finance manager should be able to open it and see what was filed without calling anyone. Read the activity you registered against the work you actually do. Drift is quiet. It shows up when a bank, a customer or an auditor asks a question you did not expect.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">What we ask on the first call</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before. Ask the bank what it wants before the money leaves.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted. Write the owner's name next to every filing. If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed. Keep the signed PDF, not a photo of the signed PDF. Banks and the Registrar both send those back, and the week you lose is never the week you had spare.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Give the work a single name that both offices recognise. If India calls it onboarding and the parent calls it legal, the status email will talk about two projects that are one project. Decide what 'done' means before you start. Done is not 'we sent the documents'. Done is the acknowledgement in the folder and the parent told, on the same day. Keep a decision log of three columns: the question, the answer, and who may change the answer.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Memory is a poor system once a second director joins the thread. Do not collect passport scans in a personal WhatsApp chat. Put them in the folder with a restricted list. You will need them again, and you will not want to hunt a phone. When two documents disagree on a date of birth or a spelling, stop. Pick the passport and make everything else match it. Do not file the hopeful version.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A weekly fifteen-minute call beats a monthly essay. The call has three questions: what moved, what is stuck, and what you need from the parent before Friday. If the parent wants a dashboard, give them five dates and a red or a green. A dashboard with forty rows is where real blockers go to hide. Budget a week for the thing you have not thought of. In the first India setup it is usually a document in the wrong language, or a signatory who is on leave.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Write the fee and the out-of-pocket items in the same note as the timeline. A timeline without a cost is how a finance controller loses trust in week six. Do not promise a customer, or a new hire, a date you do not control. Promise the date you control, and describe the date that depends on a government or a bank as a range. After each filing, write one sentence on what it unlocked.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The next person should see why the paper mattered, not only that it was uploaded. If you already have an Indian contractor or a consultant on the ground, list what they have signed and in whose name. Old arrangements are the usual surprise. Keep the group's chart of accounts in mind when you open the Indian books. Rebuilding the mapping at the first close is miserable, and it is avoidable.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/corporate-tax-gst-transfer-pricing" className="font-semibold text-blue-800 underline">tax and transfer pricing</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

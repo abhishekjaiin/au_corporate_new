@@ -2,28 +2,27 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "OIDAR Registration in India: 2026 Guide for Foreign Firms",
+    absolute: "OIDAR GST Registration and GSTR-5A Filing Service in India",
   },
   description:
-    "OIDAR registration in India. It covers corporate tax, GST, intercompany charges and the calendar to track so your parent is not guessing. Start with the papers.",
-  keywords: ["OIDAR registration in India", "OIDAR GST registration", "GSTR-5A filing", "GST for foreign SaaS", "NTOR", "B2C", "REG-10", "digital services", "IGST", "place of supply"],
+    "OIDAR GST registration, GSTR-5A filing and GST payment for foreign AI and SaaS companies selling in India. CA-led, 18% IGST. Free consultation.",
   alternates: {
     canonical: "https://www.theaucorp.com/oidar-gst-registration-india",
   },
   openGraph: {
     type: "website",
-    images: [{ url: "https://www.theaucorp.com/og?title=OIDAR%20Registration%20in%20India%3A%202026%20Guide%20for%20Foreign%20Firms", width: 1200, height: 630, alt: "OIDAR Registration in India: 2026 Guide for Foreign Firms" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=OIDAR%20GST%20Registration%20and%20GSTR-5A%20Filing%20Service%20in%20India", width: 1200, height: 630, alt: "OIDAR GST Registration and GSTR-5A Filing Service in India" }],
     locale: "en_IN",
     siteName: "AU Corporate",
-    title: "OIDAR Registration in India: 2026 Guide for Foreign Firms",
+    title: "OIDAR GST Registration and GSTR-5A Filing Service in India",
     description:
-      "OIDAR registration in India. It covers corporate tax, GST, intercompany charges and the calendar to track so your parent is not guessing. Start with the papers.",
+      "OIDAR GST registration, GSTR-5A filing and GST payment for foreign AI and SaaS companies selling in India. CA-led, 18% IGST. Free consultation.",
     url: "https://www.theaucorp.com/oidar-gst-registration-india",
   },
-  twitter: {
-    title: "OIDAR Registration in India: 2026 Guide for Foreign Firms",
+  twitter: { card: "summary_large_image",
+    title: "OIDAR GST Registration and GSTR-5A Filing Service in India",
     description:
-      "OIDAR registration in India. It covers corporate tax, GST, intercompany charges and the calendar to track so your parent is not guessing. Start with the papers.",
+      "OIDAR GST registration, GSTR-5A filing and GST payment for foreign AI and SaaS companies selling in India. CA-led, 18% IGST. Free consultation.",
   },
 }
 

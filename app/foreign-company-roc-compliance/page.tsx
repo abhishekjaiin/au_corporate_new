@@ -78,6 +78,7 @@ const faqs = [
   { q: "Does CSR apply to the branch office of a foreign company in India?", a: "It can. The CSR rules apply to a foreign company with a branch or project office if it meets the net worth, turnover or profit test of the Companies Act. AU Corporate checks each year against the current thresholds." },
   { q: "Do charges on branch office assets need to be registered with the ROC?", a: "Yes, where a branch office creates a charge on its property in India, such as a bank loan secured on assets, it must be registered with the ROC within the prescribed time. AU Corporate prepares and files the form." },
   { q: "What happens if a foreign company misses an FC filing?", a: "A missed FC filing can lead to fines on the company and its officers, with a daily penalty for continued delay, and notices from the ROC. AU Corporate reviews past filings, files late forms and sets a calendar to avoid repeats." },
+  { q: "What happens if a foreign company misses its FC-3 or FC-4 filing?", a: "Late filing attracts additional fees for each day of delay, and continued default can lead to penalties for the foreign company and its officers in default. If filings have been missed for several years, we prepare the overdue forms in order, calculate the additional fees and advise whether a compounding or condonation application is needed before the next filing." },
   { q: "Can AU Corporate take over ROC compliance for my existing branch office?", a: "Yes. AU Corporate reviews your earlier FC forms and ROC records, files anything overdue, and then runs the yearly calendar. AU Corporate handles this for foreign companies from more than 10 countries, including the USA, UK, Singapore, Australia, Germany, Japan and China. We prepare country-specific documents for FC-1 and for later changes." },
 ]
 
@@ -205,6 +206,7 @@ export default function ForeignCompanyRocCompliancePage() {
       <section className="py-20 bg-secondary/30">
         <div className="max-w-5xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-gray-900 mb-4">The ROC Calendar for a Branch Office</h2>
+          <p className="text-gray-600 leading-relaxed mb-8">All of these forms are filed online on the Ministry of Corporate Affairs (MCA) portal. A filing made after its due date carries a late fee that grows with each day of delay, and a long default can also lead to penalties, so we track every date against the branch&apos;s financial year.</p>
           <p className="text-gray-600 leading-relaxed mb-8">What is due, and when. Dates can change by notification, so we confirm those that apply to your branch office.</p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse border border-gray-300 bg-white">
@@ -325,27 +327,6 @@ export default function ForeignCompanyRocCompliancePage() {
           }),
         }}
       />
-            {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What to do with this in practice</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for foreign company ROC compliance, start with the decision a foreign company has to make. The form name is the second conversation, not the first. If the parent team asks about Form FC-3 filing, answer it from this same file. It is not a separate project. Keep Form FC-4 annual return in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put MCA on the checklist before the first filing, not after someone asks where it went. Companies Act section 380 sits on the critical path more often than people expect. Leave a line for it in the working paper. Start the home-country notarisation while the Indian name is in process. That pack is usually the long pole. Waiting until India asks for it is how timelines slip. Match every director and shareholder name to the passport, including middle names.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A shortened name that HR uses will not match, and the filing comes back. Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment. The certificate of incorporation does not pay anyone. Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
     </main>
   )
 }

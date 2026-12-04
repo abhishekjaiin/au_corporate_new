@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Dispute Resolution and Arbitration in India: 2026 Guide",
+    absolute: "Contracts, Courts and Arbitration for UK Companies in India",
   },
   description:
-    "Dispute resolution and arbitration in India for UK companies. It covers share-capital reporting, parent loans and the clock that starts on allotment in writing.",
-  keywords: ["dispute resolution and arbitration in India for UK companies", "enforcing contracts in India", "arbitration clause", "Arbitration and Conciliation Act", "SIAC", "LCIA", "enforcement", "jurisdiction"],
+    "How a UK company should draft contracts with its Indian subsidiary and customers, choose governing law and seat.",
   alternates: guideAlternates("uk", "contracts-and-arbitration"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Dispute%20Resolution%20and%20Arbitration%20in%20India%3A%202026%20Guide", width: 1200, height: 630, alt: "Dispute Resolution and Arbitration in India: 2026 Guide" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Contracts%2C%20Courts%20and%20Arbitration%20for%20UK%20Companies%20in%20India", width: 1200, height: 630, alt: "Contracts, Courts and Arbitration for UK Companies in India" }],
     siteName: "AU Corporate",
-    title: "Dispute Resolution and Arbitration in India: 2026 Guide",
+    title: "Contracts, Courts and Arbitration for UK Companies in India",
     description:
-      "Dispute resolution and arbitration in India for UK companies. It covers share-capital reporting, parent loans and the clock that starts on allotment in writing.",
+      "How a UK company should draft contracts with its Indian subsidiary and customers, choose governing law and seat.",
     url: "https://www.theaucorp.com/uk-to-india/contracts-courts-arbitration",
     locale: "en_GB",
   },
-  twitter: {
-    title: "Dispute Resolution and Arbitration in India: 2026 Guide",
+  twitter: { card: "summary_large_image",
+    title: "Contracts, Courts and Arbitration for UK Companies in India",
     description:
-      "Dispute resolution and arbitration in India for UK companies. It covers share-capital reporting, parent loans and the clock that starts on allotment in writing.",
+      "How a UK company should draft contracts with its Indian subsidiary and customers, choose governing law and seat.",
   },
 }
 

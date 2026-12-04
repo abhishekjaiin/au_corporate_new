@@ -345,6 +345,7 @@ export default function AccountingReportingAuditSupportPage() {
       <section className="py-20 bg-secondary/30">
         <div className="max-w-5xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-gray-900 mb-4">Reporting in Your Parent&apos;s Framework</h2>
+          <p className="text-gray-600 leading-relaxed mb-8">Your Indian statutory accounts follow Indian accounting standards: Ind AS for listed companies, companies with a net worth of ₹250 crore or more and group companies of those, and the older Accounting Standards for most other private companies. We keep a mapping from the Indian accounts to your group framework, such as IFRS or US GAAP, so the same trial balance serves both.</p>
           <p className="text-gray-600 leading-relaxed mb-8">What changes from one parent company to the next is the reporting framework, not the Indian books. Tell us what your group uses and we set the pack up that way.</p>
           <div className="grid sm:grid-cols-2 gap-5 mb-8">
             {reportingFrameworks.map((item) => (
@@ -489,17 +490,6 @@ export default function AccountingReportingAuditSupportPage() {
           }),
         }}
       />
-            {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What to do with this in practice</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for accounting services for foreign companies in India, start with the decision a foreign company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/contact" className="font-semibold text-blue-800 underline">contact AU Corporate</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
     </main>
   )
 }

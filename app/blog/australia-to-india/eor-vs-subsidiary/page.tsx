@@ -22,6 +22,11 @@ const toc = [
   { id: "risk", label: "Permanent establishment and the 183-day test" },
   { id: "tipping", label: "The tipping point" },
   { id: "move", label: "Moving staff into your own entity" },
+  { id: "ip", label: "IP ownership: who owns what the Indian team creates" },
+  { id: "cost-compare", label: "Cost comparison at different team sizes" },
+  { id: "compliance-burden", label: "What your own Indian company must handle that a provider does for you" },
+  { id: "contract-terms", label: "Contract terms to check with a provider" },
+  { id: "au-eor-questions", label: "Questions to ask before you sign with an EOR" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -35,6 +40,10 @@ const faqs = [
   { q: "Who owns IP created by EOR staff?", a: "It depends on the EOR contract, so assign IP to the right group company in writing." },
   { q: "How long does a subsidiary take to set up?", a: "About 4 to 6 weeks from receipt of apostilled documents." },
   { q: "Can staff move from the EOR to the subsidiary?", a: "Yes, through new contracts and an agreed treatment of benefits." },
+  { q: "Who owns IP created by staff hired through an employer of record?", a: "The provider first; the Australian company owns it only if the provider's agreement assigns it and the employment contracts assign it to the provider." },
+  { q: "Does an employer of record create a permanent establishment for the Australian company?", a: "It can, if the Indian staff work under the Australian company's direction on its core business; see the PE section above and keep the work and contracts structured carefully." },
+  { q: "How long does it take to move staff from a provider to our own company?", a: "Usually a month or two after incorporation: new contracts on equivalent terms, provident fund transfers and continuity of service for gratuity." },
+  { q: "Can we keep some staff with the provider after forming the company?", a: "Yes. Some groups keep a few specialist or short-term roles with the provider while the core team moves across." },
 ]
 
 const relatedCards = [
@@ -49,10 +58,10 @@ export default function EorVsSubsidiaryPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Employer of Record vs. Subsidiary in India: When to Use Each"
-        description="EOR vs subsidiary in India. It covers the employer, the pay date, provident fund and the expat papers in plain English with the dates named this year carefully."
+        headline="Employer of Record vs. Subsidiary in India for Australian Companies: When to Use Each"
+        description="Compare an Employer of Record with your own Indian subsidiary: speed, control, compliance, tax presence and when to convert. A guide for Australian companies."
         datePublished="2026-10-15"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-AU"
       />
@@ -60,15 +69,15 @@ export default function EorVsSubsidiaryPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Australia", href: "/australia-to-india" },
+          { label: "India Entry Services for Australian Companies", href: "/australia-to-india" },
           { label: "EOR vs Subsidiary in India: Which Is Right for an Australian Company?" },
         ]}
       />
 
       <GuideHero
         eyebrow="Launch: EOR or entity"
-        title="Employer of Record vs. Subsidiary in India: When to Use Each"
-        updated="2 November 2026"
+        title="Employer of Record vs. Subsidiary in India for Australian Companies: When to Use Each"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -80,7 +89,7 @@ export default function EorVsSubsidiaryPage() {
 
         <p className="mb-8">
           <Link href="/australia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Australia
+            &larr; Back to India Entry Services for Australian Companies
           </Link>
         </p>
 
@@ -174,6 +183,63 @@ export default function EorVsSubsidiaryPage() {
           <li>Settle or transfer gratuity and leave balances.</li>
           <li>Move payroll, provident fund and ESI to the subsidiary.</li>
         </ol>
+        <h2 id="ip" className="text-2xl font-bold text-gray-900 mt-12 mb-4">IP ownership: who owns what the Indian team creates</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          With an employer of record, the employment contract is between the Indian provider and the employee, so the intellectual property created by the team first belongs to the provider. The Australian company owns it only if the provider&apos;s contract assigns it, and the employees&apos; contracts assign it to the provider. Check three things before the team starts work:
+        </p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>The provider&apos;s services agreement assigns all work product and intellectual property to the Australian company.</li>
+          <li>Each employment contract assigns inventions and copyright to the provider, so the chain is complete.</li>
+          <li>Confidentiality and source-code access are covered, with the right to audit and to take over records when the arrangement ends.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          In your own company, the employment contracts assign IP directly to the Indian company, and an intercompany agreement then deals with ownership between India and Australia.
+        </p>
+
+        <h2 id="cost-compare" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Cost comparison at different team sizes</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Team size</th><th scope="col" className="border border-gray-300 p-3 text-left">Typical choice</th><th scope="col" className="border border-gray-300 p-3 text-left">Why</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">1 to 5 people</th><td className="border border-gray-300 p-3">Employer of record</td><td className="border border-gray-300 p-3">No entity to run; quick start; fee per head is acceptable</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">5 to 20 people</th><td className="border border-gray-300 p-3">Either, depending on plans</td><td className="border border-gray-300 p-3">Provider fees add up, but an entity needs a resident director and annual filings</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">20 people or more</th><td className="border border-gray-300 p-3">Own company</td><td className="border border-gray-300 p-3">Fixed entity costs are spread wider; direct control of hiring, IP and premises</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The change-over is usually planned around a quarter end, with employees offered equivalent terms and their service and gratuity accrual carried over. See <Link href="/australia-to-india/hiring-and-payroll" className="text-blue-800 font-semibold hover:underline">hiring and payroll for Australian companies</Link> and <Link href="/australia-to-india/incorporation-process" className="text-blue-800 font-semibold hover:underline">incorporation from Australia</Link>.
+        </p>
+        <h2 id="compliance-burden" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What your own Indian company must handle that a provider does for you</h2>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>A resident director who meets the 182-day test.</li>
+          <li>Statutory audit, AGM and annual returns to the Registrar.</li>
+          <li>Monthly tax deduction, provident fund, ESI and professional tax filings.</li>
+          <li>FEMA filings for each capital round and the yearly FLA return.</li>
+          <li>Transfer pricing documentation for charges to Australia.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Most Australian groups outsource these to an Indian firm once they own the company. The cost is fixed rather than per head, which is why the comparison changes as the team grows.
+        </p>
+        <h2 id="contract-terms" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Contract terms to check with a provider</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Before signing with a provider, check the notice period for ending the arrangement, the fee for transferring staff to your own company, who holds the employees&apos; records and data, and how statutory benefits such as gratuity are handled on transfer. These terms decide how smoothly the team can later move into your own Indian company.
+        </p>
+
+
+
+
+        <h2 id="au-eor-questions" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Questions to ask before you sign with an EOR</h2>
+        <p className="text-gray-700 mb-4">If you start with an employer of record, the contract decides how easy the later move to your own company will be. Ask each provider these questions before signing.</p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-8">
+          <li>Will the provider release the employees to your own Indian company without a placement or conversion fee, and on what notice?</li>
+          <li>Who owns the intellectual property the team creates, and does the employment contract assign it to your Australian company?</li>
+          <li>How are gratuity and accrued leave handled if employees move to your company, and will the provider pay out or transfer the balances?</li>
+          <li>Does the provider hold the registrations, insurance and labour code compliance needed for the cities where your staff work?</li>
+          <li>What data protection terms apply to employee and customer data the team handles?</li>
+        </ul>
+        <p className="text-gray-700 mb-4">Clear answers make the EOR a genuine stepping stone rather than an arrangement that becomes expensive to leave.</p>
+        <p className="text-gray-700 mb-4">Ask for the answers in writing as part of the contract, not in a sales email, so they are enforceable when you decide to move the team.</p>
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -213,41 +279,14 @@ export default function EorVsSubsidiaryPage() {
 
         <p className="mt-6">
           <Link href="/australia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Australian Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Australian team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for EOR vs subsidiary in India, start with the decision an Australian company has to make. The form name is the second conversation, not the first. If the parent team asks about employer of record India, answer it from this same file. It is not a separate project. Keep when to set up subsidiary in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put IP ownership on the checklist before the first filing, not after someone asks where it went. The Australian year-end is not 31 March. If the group pack is due on the Australian calendar, build the bridge workbook before someone asks for it in June. When someone leaves, finish the full and final settlement and the exit letters. A dangling employee on the register is a small mess that grows.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Do not pay an India hire from a parent card or a personal account. It feels practical for a month. It is a payroll and a permanent-establishment problem after that. The offer letter should name the Indian employer. A group brand on the letter and a different company on the PF record will not survive a question. Set the pay date, the tax deposit and the salary register as one routine.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Missing one of them is how a small team meets a notice in month four. Put expat gross-up, Indian provident fund and any home-country social security on one sheet. They do not net off by themselves. Contractors are not a quieter way to hire employees. If the person works like staff, treat them as staff and take the registrations that go with that. Keep contracts, ID and the monthly pay file for the year in one place.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The labour inspection, when it comes, does not accept a search through inboxes. Tell the parent the monthly payroll number in the group format. Do not make a controller in another city rebuild it from Indian payslips. Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted. Write the owner's name next to every filing.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed. Keep the signed PDF, not a photo of the signed PDF. Banks and the Registrar both send those back, and the week you lose is never the week you had spare.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/payroll-expat-services" className="font-semibold text-blue-800 underline">payroll and expat support</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

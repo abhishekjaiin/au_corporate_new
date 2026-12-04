@@ -20,6 +20,7 @@ const toc = [
   { id: "dpdp", label: "India's DPDP Act: what applies and when" },
   { id: "exemption", label: "The processor exemption that helps captive centres" },
   { id: "governance", label: "Setting up governance in the Indian subsidiary" },
+  { id: "dpdp-rules", label: "The DPDP Rules 2025 timeline" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -45,9 +46,9 @@ export default function DataProtectionUkGdprDpdpPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Data Protection for a UK Group with an Indian Subsidiary: UK GDPR Transfers and India's DPDP Act"
-        description="DPDP Act compliance for UK companies. It covers the structure, the papers your parent signs and the filings that follow with clear dates. Start with the papers."
+        description="How a UK company moves personal data to and from an Indian subsidiary: UK GDPR transfer rules, India's Digital Personal Data Protection Act and Rules, timelines, and practical contract terms."
         datePublished="2026-10-19"
-        dateModified="2026-10-19"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-GB"
       />
@@ -55,7 +56,7 @@ export default function DataProtectionUkGdprDpdpPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the UK", href: "/uk-to-india" },
+          { label: "India Entry Services for UK Companies", href: "/uk-to-india" },
           { label: "Data Protection for UK Companies in India: UK GDPR, the DPDP Act and Transfers to India" },
         ]}
       />
@@ -63,7 +64,7 @@ export default function DataProtectionUkGdprDpdpPage() {
       <GuideHero
         eyebrow="Data: UK GDPR and DPDP"
         title="Data Protection for a UK Group with an Indian Subsidiary: UK GDPR Transfers and India's DPDP Act"
-        updated="19 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -80,7 +81,7 @@ export default function DataProtectionUkGdprDpdpPage() {
 
         <p className="mb-8">
           <Link href="/uk-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the UK
+            &larr; Back to India Entry Services for UK Companies
           </Link>
         </p>
 
@@ -173,6 +174,17 @@ export default function DataProtectionUkGdprDpdpPage() {
           <li>Treat data localisation as a live possibility for regulated sectors such as financial services, payments and telecoms.</li>
           <li>Review the position each year, because the Indian Rules phase in and UK law is still being updated.</li>
         </ul>
+        <h2 id="dpdp-rules" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The DPDP Rules 2025 timeline</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          India&apos;s Digital Personal Data Protection Act, 2023 (the DPDP Act) is coming into force in stages under the DPDP Rules 2025, notified on 13 November 2025. The Data Protection Board provisions came first; the main duties of a Data Fiduciary, including notice, consent, security safeguards and breach reporting, start on 13 May 2027.
+        </p>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>Map personal data held by the Indian company and every flow abroad before May 2027.</li>
+          <li>Prepare DPDP notices and consent records for Indian customers and staff.</li>
+          <li>Set up DPDP security safeguards and a breach response plan.</li>
+          <li>Watch for any government notification restricting transfers to particular countries; the DPDP Act otherwise allows transfers abroad, including to the UK group.</li>
+        </ul>
+
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -216,29 +228,15 @@ export default function DataProtectionUkGdprDpdpPage() {
 
         <p className="mt-6">
           <Link href="/uk-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for UK Companies
           </Link>
         </p>
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 19 October 2026. General information only, not legal or tax advice. Indian and UK rules
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and UK rules
           change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a UK team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for DPDP Act compliance for UK companies, start with the decision a UK company has to make. The form name is the second conversation, not the first. If the parent team asks about data protection India, answer it from this same file. It is not a separate project. Keep cross-border data transfer in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put DPDP Rules 2025 on the checklist before the first filing, not after someone asks where it went. Companies House papers still need a notary and an apostille before India will rely on them. HMRC questions can wait until the Indian facts are finished. Keep the signed pack in one folder.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

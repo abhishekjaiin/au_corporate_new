@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 
 const TITLE = "Japan–India Business Alliance | AU Corporate × Nihon-bashi"
 const DESCRIPTION =
-  "AU Corporate partners with Nihon-bashi International Accounting Firm in Japan to support Japanese businesses entering India and Indian businesses expanding into Japan through incorporation, accounting, taxation and compliance."
+  "AU Corporate and Nihon-bashi International Accounting Firm (Tokyo) support Japanese companies entering India and Indian companies expanding into Japan."
 const URL = "https://www.theaucorp.com/partners/nihon-bashi"
 
 export const metadata: Metadata = {
@@ -22,6 +22,7 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: URL,
+    languages: { en: URL, ja: "https://www.theaucorp.com/ja/japan-alliance", "x-default": URL },
   },
   robots: {
     index: true,
@@ -44,6 +45,7 @@ export const metadata: Metadata = {
     url: URL,
   },
   twitter: {
+    card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
   },

@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Hiring Employees in India for Singapore Companies: Guide",
+    absolute: "Hiring and Employee Benefits in India for Singapore Firms",
   },
   description:
-    "Hiring employees in India for Singapore companies. It covers the right visa, the employer on the contract and the papers to carry in practice. We map the steps.",
-  keywords: ["hiring employees in India for Singapore companies", "payroll compliance India", "employee benefits India", "PF", "ESI", "gratuity", "labour codes", "CTC"],
+    "A comparison for Singapore HR teams hiring in India: employment contracts, provident fund, ESI, gratuity, labour codes, notice and termination.",
   alternates: guideAlternates("singapore", "hiring-and-payroll"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Hiring%20Employees%20in%20India%20for%20Singapore%20Companies%3A%20Guide", width: 1200, height: 630, alt: "Hiring Employees in India for Singapore Companies: Guide" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Hiring%20in%20India%20for%20a%20Singapore%20Company", width: 1200, height: 630, alt: "Hiring and Employee Benefits in India for Singapore Firms" }],
     siteName: "AU Corporate",
-    title: "Hiring Employees in India for Singapore Companies: Guide",
+    title: "Hiring and Employee Benefits in India for Singapore Firms",
     description:
-      "Hiring employees in India for Singapore companies. It covers the right visa, the employer on the contract and the papers to carry in practice. We map the steps.",
+      "A comparison for Singapore HR teams hiring in India: employment contracts, provident fund, ESI, gratuity, labour codes, notice and termination.",
     url: "https://www.theaucorp.com/singapore-to-india/hiring-in-india",
     locale: "en_SG",
   },
-  twitter: {
-    title: "Hiring Employees in India for Singapore Companies: Guide",
+  twitter: { card: "summary_large_image",
+    title: "Hiring and Employee Benefits in India for Singapore Firms",
     description:
-      "Hiring employees in India for Singapore companies. It covers the right visa, the employer on the contract and the papers to carry in practice. We map the steps.",
+      "A comparison for Singapore HR teams hiring in India: employment contracts, provident fund, ESI, gratuity, labour codes, notice and termination.",
   },
 }
 

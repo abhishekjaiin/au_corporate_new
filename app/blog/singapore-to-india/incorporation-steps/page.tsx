@@ -48,7 +48,7 @@ export default function IncorporationStepsPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Incorporating a Subsidiary in India from Singapore: Who Does What, in What Order"
-        description="How to register a company in India from Singapore. It covers the structure, the papers your parent signs and the filings that follow, written for finance leads."
+        description="A split plan for a Singapore parent forming an Indian private limited company: what the Singapore team does, what the Indian team does, SPICe+, bank account, FC-GPR and the first 180 days."
         datePublished="2026-10-21"
         dateModified="2026-10-21"
         isPartOfUrl={PARENT_URL}
@@ -58,7 +58,7 @@ export default function IncorporationStepsPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Singapore", href: "/singapore-to-india" },
+          { label: "India Entry Services for Singapore Companies", href: "/singapore-to-india" },
           { label: "Incorporating an Indian Subsidiary from Singapore: Who Does What, and When" },
         ]}
       />
@@ -82,7 +82,7 @@ export default function IncorporationStepsPage() {
 
         <p className="mb-8">
           <Link href="/singapore-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Singapore
+            &larr; Back to India Entry Services for Singapore Companies
           </Link>
         </p>
 
@@ -185,6 +185,12 @@ export default function IncorporationStepsPage() {
           <li>No Resident Director in place when the Registrar asks.</li>
         </ul>
 
+        <h2 id="sg-documents" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Preparing the Singapore documents</h2>
+        <p className="text-gray-700 mb-4">Singapore parents usually move quickly because ACRA records are easy to obtain. Download the business profile from BizFile, have the company&apos;s constitution and the board resolution certified, and have each document notarised by a Singapore notary public before the Singapore Academy of Law adds the apostille. Check that directors&apos; names and addresses match their passports and proof of address exactly.</p>
+        <p className="text-gray-700 mb-4">If the Singapore company is a holding company owned by individuals or funds in other countries, prepare an ownership chart up to the beneficial owners before the incorporation starts. The Indian bank and, where any owner is in a country sharing a land border with India, the approval process will both need it. Sending scanned copies to India for checking before the originals are couriered avoids a second round of notarisation if anything needs correcting.</p>
+        <p className="text-gray-700 mb-4">Allow for Singapore Academy of Law processing times and keep a second certified set of the core documents, because Indian banks sometimes ask for originals after incorporation when the account is opened.</p>
+        <p className="text-gray-700 mb-4">Track the originals by courier and record when each document was certified, because banks prefer documents issued within the last few months.</p>
+
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Check the rules at the primary sources:{" "}
@@ -227,7 +233,7 @@ export default function IncorporationStepsPage() {
 
         <p className="mt-6">
           <Link href="/singapore-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Singapore Companies
           </Link>
         </p>
 
@@ -236,36 +242,6 @@ export default function IncorporationStepsPage() {
           Last updated 21 October 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Singapore team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for how to register a company in India from Singapore, start with the decision a Singapore company has to make. The form name is the second conversation, not the first. If the parent team asks about Singapore company incorporation in India, answer it from this same file. It is not a separate project. Keep SPICe+ incorporation in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put name approval on the checklist before the first filing, not after someone asks where it went. MOA AOA sits on the critical path more often than people expect. Leave a line for it in the working paper. A Singapore holding company does not skip Indian reporting. It only changes who signs the parent set. ACRA papers still need an apostille. Start the home-country notarisation while the Indian name is in process.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            That pack is usually the long pole. Waiting until India asks for it is how timelines slip. Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back. Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment. The certificate of incorporation does not pay anyone.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment. Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Confirm the parent can own the shares it thinks it can own. The sector, and the shareholder chain above the parent, sometimes change the route.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep. Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true. Read the activity you registered against the work you actually do. Drift is quiet.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            It shows up when a bank, a customer or an auditor asks a question you did not expect. A fixed scope is kinder than an open promise to 'handle India'. List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

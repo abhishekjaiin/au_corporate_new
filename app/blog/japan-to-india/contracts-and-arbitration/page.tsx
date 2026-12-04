@@ -23,6 +23,7 @@ const toc = [
   { id: "clause", label: "Drafting the arbitration clause" },
   { id: "enforcement", label: "Enforcing in India" },
   { id: "checklist", label: "Signing checklist" },
+  { id: "seat-table", label: "Choosing the seat: SIAC, LCIA, JCAA or India" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -50,10 +51,10 @@ export default function ContractsAndArbitrationPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Contracts and Arbitration in India: A Guide for Japanese Companies"
-        description="Dispute resolution and arbitration in India for Japanese companies. See the papers, the order and the timing, including the usual timing. Start with the papers."
+        headline="Contracts and Arbitration in India for Japanese Companies"
+        description="Contracts for a Japanese-owned Indian subsidiary: intercompany agreements, adapting Japanese templates, JCAA or SIAC arbitration, enforcing awards and why Japanese court judgments need a fresh suit."
         datePublished="2026-10-20"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -61,15 +62,15 @@ export default function ContractsAndArbitrationPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Japan", href: "/japan-to-india" },
+          { label: "India Entry Services for Japanese Companies", href: "/japan-to-india" },
           { label: "Contracts and Arbitration in India for Japanese Companies" },
         ]}
       />
 
       <GuideHero
         eyebrow="Defend: contracts and arbitration"
-        title="Contracts and Arbitration in India: A Guide for Japanese Companies"
-        updated="2 November 2026"
+        title="Contracts and Arbitration in India for Japanese Companies"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -81,7 +82,7 @@ export default function ContractsAndArbitrationPage() {
 
         <p className="mb-8">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Japan
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
@@ -179,6 +180,22 @@ export default function ContractsAndArbitrationPage() {
           <li>Store the executed originals with the stamp paper or e-stamp certificate.</li>
           <li>Update the transfer pricing file when an intercompany agreement changes.</li>
         </ol>
+        <h2 id="seat-table" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Choosing the seat: SIAC, LCIA, JCAA or India</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Seat and rules</th><th scope="col" className="border border-gray-300 p-3 text-left">Typical use for a Japanese group</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Singapore, SIAC</th><td className="border border-gray-300 p-3">The most common neutral choice for contracts with Indian companies</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Tokyo, JCAA</th><td className="border border-gray-300 p-3">Intercompany contracts governed by Japanese law</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">London, LCIA</th><td className="border border-gray-300 p-3">Contracts governed by English law</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">India, MCIA or DIAC</th><td className="border border-gray-300 p-3">Where the counterparty and assets are in India and speed of enforcement matters</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          All foreign seats listed are in New York Convention countries notified by India. Name the institution, seat, language and number of members of the tribunal in the clause.
+        </p>
+
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -219,25 +236,14 @@ export default function ContractsAndArbitrationPage() {
 
         <p className="mt-6">
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Japanese Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Japanese team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for dispute resolution and arbitration in India for Japanese companies, start with the decision a Japanese company has to make. The form name is the second conversation, not the first. If the parent team asks about enforcing contracts in India, answer it from this same file. It is not a separate project. Keep arbitration clause in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/fema-rbi-compliance" className="font-semibold text-blue-800 underline">FEMA and RBI compliance</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

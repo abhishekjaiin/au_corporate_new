@@ -20,6 +20,7 @@ const toc = [
   { id: "list", label: "Mistakes and fixes" },
   { id: "mindset", label: "Three habits that avoid most of these" },
   { id: "early-warning", label: "Early warning signs" },
+  { id: "fema-mistakes", label: "What a FEMA mistake costs" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
 
@@ -45,9 +46,9 @@ export default function CommonMistakesPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Common Mistakes German Companies Make in India and How to Avoid Them"
-        description="Mistakes when setting up a company in India from Germany. It covers the structure, the papers your parent signs and the filings that follow this year carefully."
+        description="The most frequent mistakes German companies make when setting up in India: late FEMA filings, missing forms for treaty relief, works council surprises, apostille errors, PE creation and transfer pricing gaps."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -55,7 +56,7 @@ export default function CommonMistakesPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Germany", href: "/germany-to-india" },
+          { label: "India Entry Services for German Companies", href: "/germany-to-india" },
           { label: "Common Mistakes German Companies Make When Entering India" },
         ]}
       />
@@ -63,7 +64,7 @@ export default function CommonMistakesPage() {
       <GuideHero
         eyebrow="Risks: mistakes"
         title="Common Mistakes German Companies Make in India and How to Avoid Them"
-        updated="26 October 2026"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -78,7 +79,7 @@ export default function CommonMistakesPage() {
 
         <p className="mb-8">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Germany
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
@@ -196,6 +197,11 @@ export default function CommonMistakesPage() {
           <li>Payments to the German parent have no contract behind them.</li>
           <li>Share certificates are issued but no filing has been made.</li>
         </ul>
+        <h2 id="fema-mistakes" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What a FEMA mistake costs</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Several mistakes on this list are FEMA mistakes: capital allotted late, FC-GPR filed after 30 days, a missed FLA return or a share transfer priced outside the rules. FEMA penalties can reach three times the amount involved, so such a mistake is usually settled by compounding with the RBI, or by a late submission fee where only a report was late. Each mistake costs more the longer it goes unnoticed, because compounding needs the full history. We set the FEMA calendar at incorporation so that no mistake of this kind waits for the German parent&apos;s annual review.
+        </p>
+
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -239,39 +245,15 @@ export default function CommonMistakesPage() {
 
         <p className="mt-6">
           <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for German Companies
           </Link>
         </p>
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and German
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and German
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a German team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for mistakes when setting up a company in India from Germany, start with the decision a German company has to make. The form name is the second conversation, not the first. If the parent team asks about India entry pitfalls, answer it from this same file. It is not a separate project. Put FEMA penalties on the checklist before the first filing, not after someone asks where it went.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            late filing sits on the critical path more often than people expect. Leave a line for it in the working paper. The Handelsregister extract has to be notarised and apostilled. GDPR and works-council questions travel with the people plan. They do not replace the Indian forms. Appoint a resident director who really spends the required time in India. A name on a slide is not a director, and the declaration has to be true.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Start the home-country notarisation while the Indian name is in process. That pack is usually the long pole. Waiting until India asks for it is how timelines slip. Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back. Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The certificate of incorporation does not pay anyone. Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment. Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Confirm the parent can own the shares it thinks it can own.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The sector, and the shareholder chain above the parent, sometimes change the route. Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep. Keep the signed pack in one shared folder.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

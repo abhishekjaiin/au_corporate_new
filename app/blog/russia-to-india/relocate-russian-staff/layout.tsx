@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Relocate Russian Staff to India: A Practical 2026 Guide",
+    absolute: "Relocating Russian Staff to India",
   },
   description:
-    "Relocate Russian staff to India. It covers the right visa, the employer on the contract and the papers to carry so the dates stay honest. Start with the papers.",
-  keywords: ["relocate Russian staff to India", "employment visa India", "expat tax India", "FRRO", "social security", "e-visa", "tax residency"],
+    "How to relocate Russian staff to an Indian subsidiary: e-visa and business visa limits, employment visa and the salary floor.",
   alternates: guideAlternates("russia", "expat-visa"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Relocate%20Russian%20Staff%20to%20India%3A%20A%20Practical%202026%20Guide", width: 1200, height: 630, alt: "AU Corporate" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Relocating%20Russian%20Staff%20to%20India", width: 1200, height: 630, alt: "AU Corporate" }],
     siteName: "AU Corporate",
-    title: "Relocate Russian Staff to India: A Practical 2026 Guide",
+    title: "Relocating Russian Staff to India",
     description:
-      "Relocate Russian staff to India. It covers the right visa, the employer on the contract and the papers to carry so the dates stay honest. Start with the papers.",
+      "How to relocate Russian staff to an Indian subsidiary: e-visa and business visa limits, employment visa and the salary floor.",
     url: "https://www.theaucorp.com/russia-to-india/relocate-russian-staff",
     locale: "en_RU",
   },
-  twitter: {
-    title: "Relocate Russian Staff to India: A Practical 2026 Guide",
+  twitter: { card: "summary_large_image",
+    title: "Relocating Russian Staff to India",
     description:
-      "Relocate Russian staff to India. It covers the right visa, the employer on the contract and the papers to carry so the dates stay honest. Start with the papers.",
+      "How to relocate Russian staff to an Indian subsidiary: e-visa and business visa limits, employment visa and the salary floor.",
   },
 }
 

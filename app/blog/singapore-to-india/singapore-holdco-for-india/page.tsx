@@ -48,7 +48,7 @@ export default function SingaporeHoldcoForIndiaPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Using a Singapore Holding Company for Indian Investments: What the Treaty Gives, and What Substance Is Needed to Keep It"
-        description="Singapore holding company for India. It covers the structure, the papers your parent signs and the filings that follow in plain English and with one owner here."
+        description="How a Singapore holdco is used to own Indian subsidiaries: treaty positions on dividends and gains, grandfathering, Article 24A limitation of benefits, principal purpose test, POEM, GAAR and indirect transfer risk."
         datePublished="2026-10-21"
         dateModified="2026-10-21"
         isPartOfUrl={PARENT_URL}
@@ -58,7 +58,7 @@ export default function SingaporeHoldcoForIndiaPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Singapore", href: "/singapore-to-india" },
+          { label: "India Entry Services for Singapore Companies", href: "/singapore-to-india" },
           { label: "Using a Singapore Holding Company for India: Treaty Benefits, Substance and Limits" },
         ]}
       />
@@ -83,7 +83,7 @@ export default function SingaporeHoldcoForIndiaPage() {
 
         <p className="mb-8">
           <Link href="/singapore-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Singapore
+            &larr; Back to India Entry Services for Singapore Companies
           </Link>
         </p>
 
@@ -200,6 +200,8 @@ export default function SingaporeHoldcoForIndiaPage() {
           <li>An ultimate owner is in a land-border country: Press Note 3 approval may be needed and should be planned first.</li>
         </ul>
 
+        <p className="text-gray-600 leading-relaxed mb-10">The India-Singapore DTAA includes a limitation of benefits (LOB clause): a Singapore company with no real business, including one that spends below the expenditure threshold in Singapore, can be denied treaty benefits. Substance in Singapore, such as staff, office and decision-making, is what protects the treaty position.</p>
+
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Check the rules at the primary sources:{" "}
@@ -242,7 +244,7 @@ export default function SingaporeHoldcoForIndiaPage() {
 
         <p className="mt-6">
           <Link href="/singapore-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Singapore Companies
           </Link>
         </p>
 
@@ -251,20 +253,6 @@ export default function SingaporeHoldcoForIndiaPage() {
           Last updated 21 October 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Singapore team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for Singapore holding company for India, start with the decision a Singapore company has to make. The form name is the second conversation, not the first. If the parent team asks about Singapore holdco structure, answer it from this same file. It is not a separate project. Put LOB clause on the checklist before the first filing, not after someone asks where it went. A Singapore holding company does not skip Indian reporting.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            It only changes who signs the parent set. ACRA papers still need an apostille. Match every director and shareholder name to the passport, including middle names. A shortened name that HR uses will not match, and the filing comes back. Keep the signed pack in one shared folder.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

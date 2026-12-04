@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Documents Required for Subsidiary Registration in India",
+    absolute: "German Documents and Apostille for an India Subsidiary",
   },
   description:
-    "Documents required for subsidiary registration in India. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent.",
-  keywords: ["documents required for subsidiary registration in India", "apostille documents for India", "German parent company documents", "notarisation", "board resolution", "certificate of incorporation", "KYC", "consularisation"],
+    "The document checklist for a German parent forming an Indian subsidiary: Handelsregister extract, articles of association, shareholder resolution.",
   alternates: guideAlternates("germany", "documents-and-apostille"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Documents%20Required%20for%20Subsidiary%20Registration%20in%20India", width: 1200, height: 630, alt: "Documents Required for Subsidiary Registration in India" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=German%20Documents%20and%20Apostille%20for%20an%20India%20Subsidiary", width: 1200, height: 630, alt: "German Documents and Apostille for an India Subsidiary" }],
     siteName: "AU Corporate",
-    title: "Documents Required for Subsidiary Registration in India",
+    title: "German Documents and Apostille for an India Subsidiary",
     description:
-      "Documents required for subsidiary registration in India. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent.",
+      "The document checklist for a German parent forming an Indian subsidiary: Handelsregister extract, articles of association, shareholder resolution.",
     url: "https://www.theaucorp.com/germany-to-india/documents-handelsregister-apostille",
     locale: "en_DE",
   },
-  twitter: {
-    title: "Documents Required for Subsidiary Registration in India",
+  twitter: { card: "summary_large_image",
+    title: "German Documents and Apostille for an India Subsidiary",
     description:
-      "Documents required for subsidiary registration in India. It covers the structure, the papers your parent signs and the filings that follow for a foreign parent.",
+      "The document checklist for a German parent forming an Indian subsidiary: Handelsregister extract, articles of association, shareholder resolution.",
   },
 }
 

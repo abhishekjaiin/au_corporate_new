@@ -2,28 +2,27 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Liaison Office Payroll in India: A Practical 2026 Guide",
+    absolute: "Payroll, PF, Labour Law & FRRO for Liaison Offices in India",
   },
   description:
-    "Liaison office payroll in India. It covers what the office may do, how expenses are funded and when you renew, including who signs each paper. We map the steps.",
-  keywords: ["liaison office payroll in India", "PF for liaison office", "professional tax", "FRRO"],
+    "Payroll, social security compliance, professional tax, TDS, Labour Codes and FRRO support for expats at the India liaison office of a foreign company.",
   alternates: {
     canonical: "https://www.theaucorp.com/liaison-office-payroll-compliance",
   },
   openGraph: {
     type: "website",
-    images: [{ url: "https://www.theaucorp.com/og?title=Liaison%20Office%20Payroll%20in%20India%3A%20A%20Practical%202026%20Guide", width: 1200, height: 630, alt: "Liaison Office Payroll in India: A Practical 2026 Guide" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Payroll%2C%20PF%2C%20Labour%20Law%20%26%20FRRO%20for%20Liaison%20Offices%20in%20India", width: 1200, height: 630, alt: "Payroll, PF, Labour Law & FRRO for Liaison Offices in India" }],
     locale: "en_IN",
     siteName: "AU Corporate",
-    title: "Liaison Office Payroll in India: A Practical 2026 Guide",
+    title: "Payroll, PF, Labour Law & FRRO for Liaison Offices in India",
     description:
-      "Liaison office payroll in India. It covers what the office may do, how expenses are funded and when you renew, including who signs each paper. We map the steps.",
+      "Payroll, social security compliance, professional tax, TDS, Labour Codes and FRRO support for expats at the India liaison office of a foreign company.",
     url: "https://www.theaucorp.com/liaison-office-payroll-compliance",
   },
-  twitter: {
-    title: "Liaison Office Payroll in India: A Practical 2026 Guide",
+  twitter: { card: "summary_large_image",
+    title: "Payroll, PF, Labour Law & FRRO for Liaison Offices in India",
     description:
-      "Liaison office payroll in India. It covers what the office may do, how expenses are funded and when you renew, including who signs each paper. We map the steps.",
+      "Payroll, social security compliance, professional tax, TDS, Labour Codes and FRRO support for expats at the India liaison office of a foreign company.",
   },
 }
 

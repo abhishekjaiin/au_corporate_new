@@ -22,6 +22,9 @@ const toc = [
   { id: "tax", label: "The tax side for an Australian director" },
   { id: "authority", label: "Limiting the resident director's authority" },
   { id: "upkeep", label: "Keeping the director compliant" },
+  { id: "din-dsc", label: "DIN and digital signature for the resident director" },
+  { id: "liability", label: "Director liability: what the resident director is exposed to" },
+  { id: "au-rd-handover", label: "Replacing the resident director" },
   { id: "how-we-help", label: "How AU Corporate handles this" },
   { id: "faqs", label: "Frequently asked questions" },
 ]
@@ -35,6 +38,10 @@ const faqs = [
   { q: "What do Australian non-resident directors need?", a: "A DIN and Digital Signature Certificate obtained with a DFAT-apostilled passport and address proof." },
   { q: "When is director KYC due?", a: "By 30 September each year, for every director with a DIN." },
   { q: "How many directors does the company need?", a: "At least two, one of whom meets the residence test." },
+  { q: "What liability does a resident director have?", a: "Liability under company, tax, labour and FEMA law as a director, which is why professional directors ask for a limited role, an indemnity and D&O insurance." },
+  { q: "Can an Australian director be the resident director?", a: "Only if he or she stays in India for 182 days or more in the Indian financial year, which usually also makes them Indian tax resident; the treaty tie-breaker then decides residence." },
+  { q: "What does a professional resident director cost?", a: "It depends on the company's size and risk; expect an annual fee and a request for an indemnity and insurance." },
+  { q: "Does the resident director need to be an Indian citizen?", a: "No. The test is physical stay in India of 182 days or more in the financial year, not nationality." },
 ]
 
 const relatedCards = [
@@ -49,10 +56,10 @@ export default function ResidentDirectorPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Resident Director Rules for an Indian Subsidiary: Who Can Be One and How to Plan"
-        description="Resident director in India. It covers the structure, the papers your parent signs and the filings that follow, including who signs each paper. We map the steps."
+        headline="Resident Director Rules for a Australian-Owned Indian Subsidiary: Who Can Be One and How to Plan"
+        description="Every Indian company needs a Resident Director who has stayed in India 182 days in the financial year. Who qualifies, options for Australian parents, and duties."
         datePublished="2026-10-15"
-        dateModified="2026-11-02"
+        dateModified="2026-11-13"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-AU"
       />
@@ -60,15 +67,15 @@ export default function ResidentDirectorPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Australia", href: "/australia-to-india" },
+          { label: "India Entry Services for Australian Companies", href: "/australia-to-india" },
           { label: "Resident Director Requirement for an Indian Company" },
         ]}
       />
 
       <GuideHero
         eyebrow="Enter: directors"
-        title="Resident Director Rules for an Indian Subsidiary: Who Can Be One and How to Plan"
-        updated="2 November 2026"
+        title="Resident Director Rules for a Australian-Owned Indian Subsidiary: Who Can Be One and How to Plan"
+        updated="13 November 2026"
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
@@ -80,7 +87,7 @@ export default function ResidentDirectorPage() {
 
         <p className="mb-8">
           <Link href="/australia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Australia
+            &larr; Back to India Entry Services for Australian Companies
           </Link>
         </p>
 
@@ -164,6 +171,27 @@ export default function ResidentDirectorPage() {
           <li>Renew the digital signature before it expires.</li>
           <li>Appoint a replacement before a departing resident director leaves India.</li>
         </ol>
+        <h2 id="din-dsc" className="text-2xl font-bold text-gray-900 mt-12 mb-4">DIN and digital signature for the resident director</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The resident director needs a Director Identification Number (DIN) and a digital signature certificate, like every other director. An Indian manager usually obtains both quickly with an Indian PAN and Aadhaar. A professional resident director already has a DIN. The DIN must be kept active through the director KYC filing the Registrar requires, or the director cannot sign filings.
+        </p>
+
+        <h2 id="liability" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Director liability: what the resident director is exposed to</h2>
+        <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+          <li>Under company law, directors can be liable for defaults in filings, accounts and meetings, usually as an officer in default.</li>
+          <li>Under tax law, directors of a private company can be liable for tax the company cannot pay, unless they show the non-recovery is not due to their gross neglect.</li>
+          <li>Under labour and other laws, the person in charge of the business can be prosecuted for the company&apos;s offences.</li>
+          <li>Under FEMA, persons responsible for the company&apos;s conduct of business can face penalties for contraventions.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A professional resident director will therefore ask for a limited role, an indemnity from the Australian parent, directors&apos; and officers&apos; insurance and access to records. Australian boards should agree these terms in writing, and keep compliance current so the director&apos;s exposure stays low.
+        </p>
+
+
+        <h2 id="au-rd-handover" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Replacing the resident director</h2>
+        <p className="text-gray-700 mb-4">Plan replacements before they are needed. If the only resident director resigns, the company must appoint another one promptly to stay compliant. Keep a named successor in mind, whether an Indian manager or a professional director, and agree a handover of board records and digital signature arrangements as part of the original appointment.</p>
+        <p className="text-gray-700 mb-4">Write the succession plan into the board minutes when the first resident director is appointed. It should name who will step in, how quickly a director identification number and digital signature can be obtained for that person and who will hand over the statutory registers and board papers. If the plan is to use an Indian employee, check early whether the employee is willing to accept the responsibility, because many decline. A professional director can be appointed within days if no internal candidate is ready.</p>
+        <p className="text-gray-700 mb-4">Review the plan each year at the first board meeting.</p>
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -202,35 +230,14 @@ export default function ResidentDirectorPage() {
 
         <p className="mt-6">
           <Link href="/australia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for Australian Companies
           </Link>
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Australian team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for resident director in India, start with the decision an Australian company has to make. The form name is the second conversation, not the first. If the parent team asks about nominee director services India, answer it from this same file. It is not a separate project. Keep section 149(3) resident director in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put DIN on the checklist before the first filing, not after someone asks where it went. director liability sits on the critical path more often than people expect. Leave a line for it in the working paper. The Australian year-end is not 31 March. If the group pack is due on the Australian calendar, build the bridge workbook before someone asks for it in June. Open the bank account in the entity's exact legal name before you promise a salary date or a vendor payment.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The certificate of incorporation does not pay anyone. Allot the shares, then report the investment. The day the money arrives and the day the shares are allotted are different days, and the reporting clock follows the allotment. Decide the structure before you collect passports. A subsidiary, a branch and a liaison office are different permissions, different tax and a different way out. Confirm the parent can own the shares it thinks it can own.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The sector, and the shareholder chain above the parent, sometimes change the route. Pick two company names you would actually answer the phone as. The first name is often taken. The second name should not be a joke you would hate to keep.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

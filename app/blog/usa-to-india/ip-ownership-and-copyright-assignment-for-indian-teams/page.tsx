@@ -61,7 +61,7 @@ export default function IpOwnershipAndCopyrightAssignmentForIndianTeamsPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the USA", href: "/usa-to-india" },
+          { label: "India Entry Services for US Companies", href: "/usa-to-india" },
           { label: "Who Owns the Work? IP Assignment, Copyright and Patent Filing Rules for Indian Teams of US Companies" },
         ]}
       />
@@ -90,8 +90,7 @@ export default function IpOwnershipAndCopyrightAssignmentForIndianTeamsPage() {
 
         <p className="mb-8">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the US
-          </Link>
+            &larr; Back to India Entry Services for US Companies</Link>
         </p>
 
         <GuideCountryContext country="usa" topic="ip-ownership" />
@@ -248,7 +247,7 @@ export default function IpOwnershipAndCopyrightAssignmentForIndianTeamsPage() {
 
         <p className="mt-6">
           <Link href="/usa-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide
+            &larr; Back to India Entry Services for US Companies
           </Link>
         </p>
 

@@ -3,26 +3,25 @@ import { guideAlternates } from "@/lib/guides/countries"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Transfer Pricing India for UK Parent Companies: Filings",
+    absolute: "Transfer Pricing for UK-Owned Indian Subsidiaries",
   },
   description:
-    "Transfer pricing India for UK parent companies. It covers corporate tax, GST, intercompany charges and the calendar to track in practice. Start with the papers.",
-  keywords: ["transfer pricing India for UK parent companies", "intercompany pricing India", "Form 3CEB", "arm's length", "safe harbour", "APA", "benchmarking", "master file"],
+    "How Indian transfer pricing applies to an Indian subsidiary of a UK group: arm's length pricing, Form 48, documentation, methods, safe harbours.",
   alternates: guideAlternates("uk", "transfer-pricing"),
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Transfer%20Pricing%20India%20for%20UK%20Parent%20Companies%3A%20Filings", width: 1200, height: 630, alt: "Transfer Pricing India for UK Parent Companies: Filings" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Transfer%20Pricing%20for%20UK-Owned%20Indian%20Subsidiaries", width: 1200, height: 630, alt: "Transfer Pricing for UK-Owned Indian Subsidiaries" }],
     siteName: "AU Corporate",
-    title: "Transfer Pricing India for UK Parent Companies: Filings",
+    title: "Transfer Pricing for UK-Owned Indian Subsidiaries",
     description:
-      "Transfer pricing India for UK parent companies. It covers corporate tax, GST, intercompany charges and the calendar to track in practice. Start with the papers.",
+      "How Indian transfer pricing applies to an Indian subsidiary of a UK group: arm's length pricing, Form 48, documentation, methods, safe harbours.",
     url: "https://www.theaucorp.com/uk-to-india/transfer-pricing",
     locale: "en_GB",
   },
-  twitter: {
-    title: "Transfer Pricing India for UK Parent Companies: Filings",
+  twitter: { card: "summary_large_image",
+    title: "Transfer Pricing for UK-Owned Indian Subsidiaries",
     description:
-      "Transfer pricing India for UK parent companies. It covers corporate tax, GST, intercompany charges and the calendar to track in practice. Start with the papers.",
+      "How Indian transfer pricing applies to an Indian subsidiary of a UK group: arm's length pricing, Form 48, documentation, methods, safe harbours.",
   },
 }
 

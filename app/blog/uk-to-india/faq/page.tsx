@@ -299,7 +299,10 @@ export default function UkToIndiaFaqPage() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: allFaqs.map((item) => ({
+    // Structured data lists the first 40 questions only. Every question stays
+    // visible on the page; repeating all of them in JSON-LD doubled page weight
+    // (it is also copied into the RSC payload), which drives Vercel ISR reads.
+    mainEntity: allFaqs.slice(0, 40).map((item) => ({
       "@type": "Question",
       name: item.q,
       acceptedAnswer: { "@type": "Answer", text: item.a },
@@ -311,7 +314,7 @@ export default function UkToIndiaFaqPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="122 Questions About Setting Up and Running a Subsidiary in India"
-        description="UK to India company setup FAQ. It covers the structure, the papers your parent signs and the filings that follow, with the bank pack included. We map the steps."
+        description="122 plain answers for UK companies: incorporation, FEMA, the India-UK tax treaty, CETA, staff and social security, data protection, compliance, repatriation and exit."
         datePublished="2026-10-19"
         dateModified="2026-10-19"
         isPartOfUrl={PARENT_URL}
@@ -321,7 +324,7 @@ export default function UkToIndiaFaqPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from the UK", href: "/uk-to-india" },
+          { label: "India Entry Services for UK Companies", href: "/uk-to-india" },
           { label: "122 FAQs" },
         ]}
       />
@@ -335,14 +338,14 @@ export default function UkToIndiaFaqPage() {
       <article className="max-w-4xl mx-auto px-4 py-14">
         <p className="mb-8">
           <Link href="/uk-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the UK
+            &larr; Back to India Entry Services for UK Companies
           </Link>
         </p>
 
         <GuideAnswerBox title="How to use this page">
           The questions are grouped by topic, starting with the decisions before you commit and then following
           each guide in the series. Answers are short; the{" "}
-          <Link href="/uk-to-india" className="text-blue-800 font-semibold hover:underline">complete guide</Link>{" "}
+          <Link href="/uk-to-india" className="text-blue-800 font-semibold hover:underline">India entry services for UK companies</Link>{" "}
           and the linked pages go deeper.
         </GuideAnswerBox>
 
@@ -388,7 +391,7 @@ export default function UkToIndiaFaqPage() {
 
         <p className="mb-10">
           <Link href="/uk-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from the UK
+            &larr; Back to India Entry Services for UK Companies
           </Link>
         </p>
 
@@ -397,17 +400,6 @@ export default function UkToIndiaFaqPage() {
           Last updated 19 October 2026. General information only, not legal or tax advice. Indian and UK rules
           change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a UK team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for UK to India company setup FAQ, start with the decision a UK company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm

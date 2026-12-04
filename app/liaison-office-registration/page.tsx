@@ -68,6 +68,17 @@ const included = [
 
 const countryGuides = [
   { label: "USA", href: "/usa-to-india" },
+  { label: "UK", href: "/uk-to-india" },
+  { label: "Australia", href: "/australia-to-india" },
+  { label: "Singapore", href: "/singapore-to-india" },
+  { label: "Germany", href: "/germany-to-india" },
+  { label: "Spain", href: "/spain-to-india" },
+  { label: "Japan", href: "/japan-to-india" },
+  { label: "China", href: "/china-to-india" },
+  { label: "Hong Kong", href: "/hong-kong-to-india" },
+  { label: "Russia", href: "/russia-to-india" },
+  { label: "UAE", href: "/uae-to-india" },
+  { label: "Europe", href: "/europe-to-india" },
 ]
 
 const afterLinks = [
@@ -154,7 +165,7 @@ export default function LiaisonOfficeRegistrationPage() {
               A foreign company can open a liaison office in India, to represent it and act as a communication channel without earning income, only with approval under FEMA. It applies in Form FNC through an authorised dealer bank, normally needing three years of profits and a net worth of USD 50,000, receives a Unique Identification Number, files Form FC-1 with the Registrar of Companies within 30 days, and then obtains PAN and TAN. Applicants from Sri Lanka need prior RBI approval. AU Corporate, a pan-India firm of Chartered Accountants and Company Secretaries serving foreign companies since 2016, handles the full process.
             </p>
             <p className="mt-3 text-sm text-gray-500">
-              Written and reviewed by <AuthorLink className="font-semibold text-gray-700 hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) · Last reviewed: 2 November 2026
+              Written and reviewed by <AuthorLink className="font-semibold text-gray-700 hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) · Last reviewed: 13 November 2026
             </p>
           </div>
           <div className="grid sm:grid-cols-2 gap-10">
@@ -228,6 +239,17 @@ export default function LiaisonOfficeRegistrationPage() {
             </table>
           </div>
           <p className="text-sm text-gray-500 mt-4">Eligibility tests and conditions differ for each office. Our team confirms the right choice for your case.</p>
+        </div>
+      </section>
+
+      {/* AFTER APPROVAL */}
+      <section className="py-20 bg-white">
+        <div className="max-w-4xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-gray-900 mb-4">After Approval: The First Year of Your Liaison Office</h2>
+          <p className="text-gray-600 leading-relaxed mb-8">Approval usually comes with a 3-year validity. For non-banking financial companies and construction or development companies the period is shorter, so check the approval letter and diarise the renewal date.</p>
+          <p className="text-gray-600 leading-relaxed mb-4">The approval letter is the start, not the end. In the first months the office needs a PAN and TAN, a bank account with the authorised dealer bank that processed the application, and registration under the local shops and establishments law where staff work. Running costs must be met only from money remitted by the head office through normal banking channels; the office cannot earn income in India or borrow locally.</p>
+          <p className="text-gray-600 leading-relaxed mb-4">Each year, after the financial year closes, the office files an Annual Activity Certificate from a chartered accountant with the authorised dealer bank, confirming that it carried out only the permitted activities. It also files Form 49C with the income tax department within 60 days of the year end, and its accounts are audited. Missing these filings is the most common reason renewals are delayed.</p>
+          <p className="text-gray-600 leading-relaxed">Approval is granted for a fixed period, typically three years, so renewal should be planned well ahead of expiry. If the office starts to need revenue in India, the usual next step is to convert to a <Link href="/branch-office-registration" className="text-blue-800 font-semibold hover:underline">branch office</Link> or set up a <Link href="/india-subsidiary-registration" className="text-blue-800 font-semibold hover:underline">subsidiary</Link>. Our <Link href="/compliance-calendar" className="text-blue-800 font-semibold hover:underline">compliance calendar</Link> lists the dates.</p>
         </div>
       </section>
 
@@ -329,7 +351,7 @@ export default function LiaisonOfficeRegistrationPage() {
           <h2 className="text-3xl font-bold mb-4 text-center text-gray-900">Questions Before You Start</h2>
           <p className="text-gray-600 text-center max-w-2xl mx-auto mb-2">Straight answers to the questions foreign finance teams ask most about a liaison office in India.</p>
           <p className="text-sm text-gray-500 text-center">
-            Written and reviewed by <AuthorLink className="font-semibold text-gray-700 hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) · Last reviewed: 2 November 2026
+            Written and reviewed by <AuthorLink className="font-semibold text-gray-700 hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) · Last reviewed: 13 November 2026
           </p>
           <p className="text-sm text-gray-500 text-center mb-10">This is general guidance based on Indian law and practice as at the date above. It is not advice for your specific case, and rules can change.</p>
           <div className="grid sm:grid-cols-2 gap-x-10">
@@ -381,58 +403,6 @@ export default function LiaisonOfficeRegistrationPage() {
           }),
         }}
       />
-            {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What to do with this in practice</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for liaison office registration in India, start with the decision a foreign company has to make. The form name is the second conversation, not the first. If the parent team asks about liaison office in India, answer it from this same file. It is not a separate project. Keep RBI approval liaison office in the kickoff note. People use different words for it, and the papers are the same papers.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Put 3-year validity on the checklist before the first filing, not after someone asks where it went. Keep the parent's approval for the expense budget. Auditors and the RBI both like to see that the money was expected. If the work grows into contracts, stop and restructure. Do not stretch the old permission and hope the wording is wide enough. When you renew, file what you actually did. A renewal that describes a different office from the one you ran is a problem you wrote yourself.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Be honest about the activity. A liaison office cannot invoice Indian customers. If the plan is to sell, you are choosing the wrong structure. Write a one-page note of what the office may do. New hires drift into sales conversations. The note is how you stop that without a speech. Fund the office with expense remittances from the parent, and keep the permission letter in the bank file. The bank will ask why the money arrived.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">The order that usually works</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Track the permission end date on the same calendar as the annual activity certificate. The opening party is not the date that matters. Do not hire a role whose only job is to close Indian revenue. That hire is the moment the office stops looking like a liaison office. Keep the signed PDF, not a photo of the signed PDF. Banks and the Registrar both send those back, and the week you lose is never the week you had spare.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Do not translate the Indian sequence into the sequence you use at home. The words look familiar. The order is not, and the home order will get a form rejected. When a date moves, tell the parent the same day. A quiet slip becomes a quarter-end surprise, and the person who has to explain it is rarely the person who moved the date. Save the acknowledgement. The form, on its own, does not prove you filed.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            The acknowledgement is what you produce when the group auditor asks. Use the legal name of the Indian entity on the invoice, the contract and the bank. A brand name that is close enough for a website is not close enough for a KYC team. If a step needs a wet-ink signature, book it before the signatory travels. Chasing a director through an airport lounge is how a simple filing takes a month.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            One folder for the year, with a dull name, beats a trail of attachments. The next finance manager should be able to open it and see what was filed without calling anyone. Read the activity you registered against the work you actually do. Drift is quiet. It shows up when a bank, a customer or an auditor asks a question you did not expect. A fixed scope is kinder than an open promise to 'handle India'.
-          </p>
-          <h2 className="text-xl font-bold text-gray-900 mt-8 mb-3 scroll-mt-24">What we ask on the first call</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            List the forms, the period and what is outside the work. People can plan around a list. The first year is clumsier than the third. Budget time for a portal that wants the same document twice, and for a director who has not used an Indian login before. Ask the bank what it wants before the money leaves. Every bank has a slightly different pack, and the second version of the pack is the one that gets accepted.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Write the owner's name next to every filing. If the owner is 'the team', then nobody owns it, and the reminder will sit in a channel until the date has passed. Give the work a single name that both offices recognise. If India calls it onboarding and the parent calls it legal, the status email will talk about two projects that are one project. Decide what 'done' means before you start.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Done is not 'we sent the documents'. Done is the acknowledgement in the folder and the parent told, on the same day. Keep a decision log of three columns: the question, the answer, and who may change the answer. Memory is a poor system once a second director joins the thread. Do not collect passport scans in a personal WhatsApp chat. Put them in the folder with a restricted list.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            You will need them again, and you will not want to hunt a phone. When two documents disagree on a date of birth or a spelling, stop. Pick the passport and make everything else match it. Do not file the hopeful version. A weekly fifteen-minute call beats a monthly essay. The call has three questions: what moved, what is stuck, and what you need from the parent before Friday. If the parent wants a dashboard, give them five dates and a red or a green.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            A dashboard with forty rows is where real blockers go to hide. Budget a week for the thing you have not thought of. In the first India setup it is usually a document in the wrong language, or a signatory who is on leave. Write the fee and the out-of-pocket items in the same note as the timeline. A timeline without a cost is how a finance controller loses trust in week six.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Do not promise a customer, or a new hire, a date you do not control. Promise the date you control, and describe the date that depends on a government or a bank as a range. After each filing, write one sentence on what it unlocked. The next person should see why the paper mattered, not only that it was uploaded. If you already have an Indian contractor or a consultant on the ground, list what they have signed and in whose name.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            Old arrangements are the usual surprise.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/contact" className="font-semibold text-blue-800 underline">contact AU Corporate</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
     </main>
   )
 }

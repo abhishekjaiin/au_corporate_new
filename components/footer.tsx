@@ -33,6 +33,7 @@ const companyLinks = [
   { label: "Partner – Nihon-bashi", href: "/partners/nihon-bashi" },
   { label: "Careers", href: "/career" },
   { label: "Contact", href: "/contact" },
+  { label: "Free Consultation", href: "/free-consultation" },
 ]
 
 /* Compliance pages for each foreign entity type. Linked site-wide so search

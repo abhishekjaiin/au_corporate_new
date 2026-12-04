@@ -518,7 +518,10 @@ export default function AustraliaToIndiaFaqPage() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: allFaqs.map((item) => ({
+    // Structured data lists the first 40 questions only. Every question stays
+    // visible on the page; repeating all of them in JSON-LD doubled page weight
+    // (it is also copied into the RSC payload), which drives Vercel ISR reads.
+    mainEntity: allFaqs.slice(0, 40).map((item) => ({
       "@type": "Question",
       name: item.q,
       acceptedAnswer: { "@type": "Answer", text: item.a },
@@ -530,7 +533,7 @@ export default function AustraliaToIndiaFaqPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="266 Questions About Setting Up and Running a Subsidiary in India"
-        description="Australia to India company setup FAQ. It covers the structure, the papers your parent signs and the filings that follow with clear dates. Start with the papers."
+        description="266 plain answers for Australian companies: incorporation, FEMA, tax, the India-Australia treaty, hiring, compliance, repatriation, ESOPs, M&A and closing an Indian subsidiary."
         datePublished="2026-10-15"
         dateModified="2026-10-15"
         isPartOfUrl={HUB_URL}
@@ -540,7 +543,7 @@ export default function AustraliaToIndiaFaqPage() {
       <Breadcrumb
         items={[
           { label: "Blog", href: "/blog" },
-          { label: "How to Set Up a Subsidiary in India from Australia", href: "/australia-to-india" },
+          { label: "India Entry Services for Australian Companies", href: "/australia-to-india" },
           { label: "266 FAQs" },
         ]}
       />
@@ -554,7 +557,7 @@ export default function AustraliaToIndiaFaqPage() {
       <article className="max-w-4xl mx-auto px-4 py-14">
         <p className="mb-8">
           <Link href="/australia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Australia
+            &larr; Back to India Entry Services for Australian Companies
           </Link>
         </p>
 
@@ -562,7 +565,7 @@ export default function AustraliaToIndiaFaqPage() {
           Start with the six general groups for the questions Australian boards raise first, then use the topic
           groups, which follow each guide in the series and end with a link to it. For the full walkthrough,
           read the{" "}
-          <Link href="/australia-to-india" className="text-blue-800 font-semibold hover:underline">complete guide</Link>{" "}
+          <Link href="/australia-to-india" className="text-blue-800 font-semibold hover:underline">India entry services for Australian companies</Link>{" "}
           for Australian companies.
         </GuideAnswerBox>
 
@@ -608,7 +611,7 @@ export default function AustraliaToIndiaFaqPage() {
 
         <p className="mb-10">
           <Link href="/australia-to-india" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to the complete guide: How to Set Up a Subsidiary in India from Australia
+            &larr; Back to India Entry Services for Australian Companies
           </Link>
         </p>
 
@@ -617,17 +620,6 @@ export default function AustraliaToIndiaFaqPage() {
           Last updated 15 October 2026. General information only, not legal or tax advice. Indian and Australian
           rules change often; confirm current requirements before acting.
         </p>
-              {/* seo-expand:start */}
-        <section id="how-this-works-in-practice" className="mt-12 max-w-full" aria-label="Practical notes">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4 scroll-mt-24 break-words">What a Australian team should do next</h2>
-          <p className="text-base leading-relaxed text-gray-700 mb-4 break-words">
-            If you are here for Australia to India company setup FAQ, start with the decision an Australian company has to make. The form name is the second conversation, not the first.
-          </p>
-          <p className="text-base leading-relaxed text-gray-700 mb-4">
-            If you want the filings done rather than only explained, see our <a href="/india-subsidiary-registration" className="font-semibold text-blue-800 underline">Indian subsidiary registration</a>.
-          </p>
-        </section>
-        {/* seo-expand:end */}
       </article>
 
       <GuideLeadForm
