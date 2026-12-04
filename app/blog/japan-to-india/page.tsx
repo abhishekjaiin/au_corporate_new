@@ -37,7 +37,7 @@ const toc = [
   { id: "steps", label: "Incorporating the subsidiary, step by step" },
   { id: "payroll", label: "Hiring the first Indian team" },
   { id: "parent-reporting", label: "What the Japanese parent reports at home" },
-  { id: "series", label: "The full guide series" },
+  { id: "series", label: "Our Services and Resources for Japanese Companies" },
   { id: "japan-subsidiary-note", label: "One last planning note for the head office" },
   { id: "help", label: "How AU Corporate works with Japanese groups" },
   { id: "japan-alliance", label: "Our Japan alliance: Nihon-bashi International Accounting Firm" },
@@ -119,10 +119,10 @@ export default function JapanToIndiaHubPage() {
         <GuideTOC items={toc} />
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          This guide follows the order in which a Japanese head office usually makes the India decision: the
+          This page follows the order in which a Japanese head office usually makes the India decision: the
           questions to settle before the ringi, the choice of vehicle, the documents prepared in Japan, the
           filing and first capital, and then the tax, compliance and people questions that follow for years.
-          Each section links to a deeper guide written for Japanese parents.
+          Each section links to the detailed page and to the AU Corporate service that handles it written for Japanese parents.
         </p>
 
         <h2 id="decision" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The decision in one table</h2>
@@ -423,7 +423,7 @@ export default function JapanToIndiaHubPage() {
           <Link href="/japan-to-india/japan-parent-obligations" className="text-blue-800 font-semibold hover:underline">obligations of the Japanese parent</Link>.
         </p>
 
-        <h2 id="series" className="text-2xl font-bold text-gray-900 mt-12 mb-6">The full guide series</h2>
+        <h2 id="series" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Our Services and Resources for Japanese Companies</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={seriesCards} />
         </div>
@@ -512,7 +512,7 @@ export default function JapanToIndiaHubPage() {
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources and how this page is maintained</h2>
         <GuideSources
-          note="This guide is based on the Companies Act, 2013, the Foreign Exchange Management Act, 1999 and the Non-Debt Instruments Rules, 2019, the Consolidated FDI Policy, and guidance from the Ministry of Corporate Affairs and the Reserve Bank of India. Indian rules, forms and due dates change often. We review this page at least quarterly and after major budget or RBI changes, and show the date of the last review at the top. This page is general information, not legal or tax advice."
+          note="This page is based on the Companies Act, 2013, the Foreign Exchange Management Act, 1999 and the Non-Debt Instruments Rules, 2019, the Consolidated FDI Policy, and guidance from the Ministry of Corporate Affairs and the Reserve Bank of India. Indian rules, forms and due dates change often. We review this page at least quarterly and after major budget or RBI changes, and show the date of the last review at the top. This page is general information, not legal or tax advice."
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
             { label: "Reserve Bank of India: FEMA and FIRMS portal", href: "https://www.rbi.org.in" },

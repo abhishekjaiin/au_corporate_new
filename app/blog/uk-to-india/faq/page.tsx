@@ -55,7 +55,7 @@ const faqGroups: FaqGroup[] = [
       { n: 12, id: "does-an-indian-subsidiary-need-an-audit", q: "Does an Indian subsidiary need an audit?", a: "Yes. Every company must have its accounts audited by a Chartered Accountant firm each year, regardless of size, and appoint the Auditor within 30 days of incorporation." },
       { n: 13, id: "what-corporate-tax-rate-does-an-indian-subsidiary-pay", q: "What corporate tax rate does an Indian subsidiary pay?", a: "Under the concessional regime without incentives, a domestic company pays 22% plus surcharge and cess, about 25.17%. Other regimes and rates apply to specific cases." },
       { n: 14, id: "must-the-indian-subsidiary-register-for-gst", q: "Must the Indian subsidiary register for GST?", a: "Registration is required above turnover thresholds and in some other cases, such as interstate supplies and reverse-charge liabilities. Services exported to the UK parent can be zero-rated where the conditions are met." },
-      { n: 15, id: "can-the-indian-subsidiary-send-profits-to-the-uk-freely", q: "Can the Indian subsidiary send profits to the UK freely?", a: "Yes, through dividends, fees, royalties and loan repayments, with the tax and RBI formalities in each route. See the guide on getting money out of India." },
+      { n: 15, id: "can-the-indian-subsidiary-send-profits-to-the-uk-freely", q: "Can the Indian subsidiary send profits to the UK freely?", a: "Yes, through dividends, fees, royalties and loan repayments, with the tax and RBI formalities in each route. See our page on getting money out of India." },
       { n: 16, id: "is-there-a-tax-treaty-between-india-and-the-uk", q: "Is there a tax treaty between India and the UK?", a: "Yes, the 1993 India-UK double taxation convention, modified by the Multilateral Instrument. It caps Indian withholding at 10% on dividends and 15% on interest, royalties and technical fees." },
       { n: 17, id: "does-the-india-uk-trade-agreement-change-how-i-set-up", q: "Does the India-UK trade agreement change how I set up?", a: "No. The CETA improves services access and staff mobility, but company law, FEMA and tax rules for the subsidiary are unchanged." },
       { n: 18, id: "can-the-indian-subsidiary-employ-uk-nationals", q: "Can the Indian subsidiary employ UK nationals?", a: "Yes, with an employment visa and registration, and with attention to tax and social security. See the guides on relocating UK staff and the Double Contributions Convention." },
@@ -69,7 +69,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "common-mistakes",
     label: "13 Mistakes UK Companies Make Setting Up in India, and How to Avoid Them",
-    readMore: { href: "/uk-to-india/common-mistakes", label: "Read the full guide: 13 Mistakes UK Companies Make Setting Up in India, and How to Avoid Them" },
+    readMore: { href: "/uk-to-india/common-mistakes", label: "Read more: 13 Mistakes UK Companies Make Setting Up in India, and How to Avoid Them" },
     items: [
       { n: 24, id: "what-is-the-most-common-mistake-uk-companies-make-in-india", q: "What is the most common mistake UK companies make in India?", a: "Treating India as a copy of UK practice: using UK contracts unchanged, assuming UK transfer pricing exemptions apply, and starting UK documents too late are the most frequent." },
       { n: 25, id: "what-are-the-deadlines-uk-companies-most-often-miss", q: "What are the deadlines UK companies most often miss?", a: "The 60-day allotment after the funds arrive, the 30-day Form FC-GPR filing after allotment and the INC-20A commencement filing within 180 days of incorporation." },
@@ -80,7 +80,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "compliance-calendar",
     label: "Compliance Calendar for an Indian Subsidiary of a UK Company: Month by Month Against the UK Year",
-    readMore: { href: "/uk-to-india/compliance-calendar", label: "Read the full guide: Compliance Calendar for an Indian Subsidiary of a UK Company: Month by Month Against the UK Year" },
+    readMore: { href: "/uk-to-india/compliance-calendar", label: "Read more: Compliance Calendar for an Indian Subsidiary of a UK Company: Month by Month Against the UK Year" },
     items: [
       { n: 28, id: "what-is-the-financial-year-of-an-indian-subsidiary", q: "What is the financial year of an Indian subsidiary?", a: "1 April to 31 March. Most UK groups also report to 31 March, which makes consolidation and audit timetables easier to align." },
       { n: 29, id: "when-must-the-indian-subsidiary-hold-its-agm", q: "When must the Indian subsidiary hold its AGM?", a: "Within six months of the financial year end, so by 30 September, and the first AGM within nine months of the first year end." },
@@ -92,7 +92,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "contracts-courts-arbitration",
     label: "Contracts, Courts and Arbitration for UK Companies in India: English Judgments, LCIA and Indian Courts",
-    readMore: { href: "/uk-to-india/contracts-courts-arbitration", label: "Read the full guide: Contracts, Courts and Arbitration for UK Companies in India: English Judgments, LCIA and Indian Courts" },
+    readMore: { href: "/uk-to-india/contracts-courts-arbitration", label: "Read more: Contracts, Courts and Arbitration for UK Companies in India: English Judgments, LCIA and Indian Courts" },
     items: [
       { n: 33, id: "can-an-english-court-judgment-be-enforced-in-india", q: "Can an English court judgment be enforced in India?", a: "Yes, for a money judgment of a UK superior court. The UK is a reciprocating territory under Section 44A of the Code of Civil Procedure, so the decree can be filed for execution in India, subject to the statutory exceptions." },
       { n: 34, id: "are-london-arbitration-awards-enforceable-in-india", q: "Are London arbitration awards enforceable in India?", a: "Yes. They are foreign awards under Part II of the Arbitration and Conciliation Act, 1996, and are enforced as a decree if the court is satisfied that no ground for refusal applies." },
@@ -104,7 +104,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "data-protection-uk-gdpr-dpdp",
     label: "Data Protection for UK Companies in India: UK GDPR, the DPDP Act and Transfers to India",
-    readMore: { href: "/uk-to-india/data-protection-uk-gdpr-dpdp", label: "Read the full guide: Data Protection for UK Companies in India: UK GDPR, the DPDP Act and Transfers to India" },
+    readMore: { href: "/uk-to-india/data-protection-uk-gdpr-dpdp", label: "Read more: Data Protection for UK Companies in India: UK GDPR, the DPDP Act and Transfers to India" },
     items: [
       { n: 38, id: "is-india-adequate-for-uk-gdpr-transfers", q: "Is India adequate for UK GDPR transfers?", a: "No. India does not currently have a UK adequacy regulation, so a UK controller sending personal data to an Indian subsidiary needs a transfer mechanism such as the International Data Transfer Agreement or the UK Addendum, plus a transfer risk assessment." },
       { n: 39, id: "what-is-india-s-dpdp-act", q: "What is India's DPDP Act?", a: "India's Digital Personal Data Protection Act, 2023, which the Digital Personal Data Protection Rules, 2025 bring into effect in phases. The main duties and penalties begin on 13 May 2027." },
@@ -117,7 +117,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "documents-companies-house-apostille",
     label: "Documents for an Indian Subsidiary from the UK: Companies House, Notary and Apostille",
-    readMore: { href: "/uk-to-india/documents-companies-house-apostille", label: "Read the full guide: Documents for an Indian Subsidiary from the UK: Companies House, Notary and Apostille" },
+    readMore: { href: "/uk-to-india/documents-companies-house-apostille", label: "Read more: Documents for an Indian Subsidiary from the UK: Companies House, Notary and Apostille" },
     items: [
       { n: 44, id: "which-uk-documents-need-an-apostille-and-who-issues-it", q: "Which UK documents need an apostille for an Indian subsidiary, and who issues it?", a: "An apostille is a Hague Convention certificate that makes a UK public document valid in India. The UK parent's certificate of incorporation, articles of association, board resolution, Companies House profile or good standing certificate, and the notarised passports and address proofs of its directors and authorised signatory all need one. The FCDO Legalisation Office issues apostilles, on paper or as an e-apostille, after a UK notary public has signed the private documents. No Indian High Commission legalisation is needed." },
       { n: 45, id: "do-uk-documents-need-indian-embassy-legalisation-as-well", q: "Do UK documents need Indian embassy legalisation as well?", a: "No. India and the UK are both parties to the Hague Apostille Convention, so an apostille replaces embassy legalisation." },
@@ -130,7 +130,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "exit-and-restructuring",
     label: "Selling, Restructuring or Closing an Indian Subsidiary: A Guide for UK Parents",
-    readMore: { href: "/uk-to-india/exit-and-restructuring", label: "Read the full guide: Selling, Restructuring or Closing an Indian Subsidiary: A Guide for UK Parents" },
+    readMore: { href: "/uk-to-india/exit-and-restructuring", label: "Read more: Selling, Restructuring or Closing an Indian Subsidiary: A Guide for UK Parents" },
     items: [
       { n: 50, id: "how-is-the-sale-of-an-indian-subsidiary-taxed-for-a-uk-paren", q: "How is the sale of an Indian subsidiary taxed for a UK parent?", a: "India taxes the gain under its domestic law, with 12.5% (plus surcharge and cess) for unlisted shares held more than 24 months. The treaty does not cap capital gains, and the UK often exempts the gain under the substantial shareholding exemption." },
       { n: 51, id: "what-is-a-slump-sale", q: "What is a slump sale?", a: "A transfer of an undertaking as a whole for a lump sum, without values for individual assets. The company pays the tax on the gain, and the proceeds are paid up to the parent later." },
@@ -142,7 +142,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "funding-and-fema",
     label: "Funding an Indian Subsidiary from the UK: FEMA, Pricing, Valuation and Form FC-GPR",
-    readMore: { href: "/uk-to-india/funding-and-fema", label: "Read the full guide: Funding an Indian Subsidiary from the UK: FEMA, Pricing, Valuation and Form FC-GPR" },
+    readMore: { href: "/uk-to-india/funding-and-fema", label: "Read more: Funding an Indian Subsidiary from the UK: FEMA, Pricing, Valuation and Form FC-GPR" },
     items: [
       { n: 55, id: "how-does-a-uk-company-send-money-to-an-indian-subsidiary", q: "How does a UK company send money to an Indian subsidiary?", a: "By subscribing to shares in the subsidiary, with a remittance from the parent's own UK bank account to the subsidiary's Indian bank account, valued at not less than fair value. The subsidiary allots the shares within 60 days and files Form FC-GPR within 30 days of allotment." },
       { n: 56, id: "what-is-form-fc-gpr", q: "What is Form FC-GPR?", a: "The RBI form reporting the issue of equity or compulsorily convertible instruments to a non-resident. It is filed on the RBI's portal within 30 days of allotment, with the valuation certificate and the Company Secretary certificate." },
@@ -155,7 +155,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "gcc-for-uk-companies",
     label: "Global Capability Centres in India for UK Companies: Models, Regulation and Transfer Pricing",
-    readMore: { href: "/uk-to-india/gcc-for-uk-companies", label: "Read the full guide: Global Capability Centres in India for UK Companies: Models, Regulation and Transfer Pricing" },
+    readMore: { href: "/uk-to-india/gcc-for-uk-companies", label: "Read more: Global Capability Centres in India for UK Companies: Models, Regulation and Transfer Pricing" },
     items: [
       { n: 61, id: "what-is-a-global-capability-centre", q: "What is a Global Capability Centre?", a: "A captive centre, usually an Indian subsidiary, that carries out engineering, finance, analytics, operations or support work for its parent group." },
       { n: 62, id: "how-big-should-a-uk-company-s-first-india-team-be", q: "How big should a UK company's first India team be?", a: "Many groups start with a pilot of 10 to 20 people, often through an Employer of Record, then form a subsidiary once the model is proven." },
@@ -167,7 +167,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "hiring-in-india",
     label: "Hiring in India as a UK Employer: Contracts, Payroll, Labour Codes and Share Plans",
-    readMore: { href: "/uk-to-india/hiring-in-india", label: "Read the full guide: Hiring in India as a UK Employer: Contracts, Payroll, Labour Codes and Share Plans" },
+    readMore: { href: "/uk-to-india/hiring-in-india", label: "Read more: Hiring in India as a UK Employer: Contracts, Payroll, Labour Codes and Share Plans" },
     items: [
       { n: 66, id: "do-uk-employment-contracts-work-in-india", q: "Do UK employment contracts work in India?", a: "Not unchanged. Indian employment is governed by Indian statutes and state rules, so the notice, benefits, termination, IP and restrictive covenant terms must be rewritten. The UK contract can be the starting point for structure and policy." },
       { n: 67, id: "is-there-redundancy-pay-in-india", q: "Is there redundancy pay in India?", a: "There is no UK-style statutory redundancy for all staff. Retrenchment compensation and notice apply for covered workmen in qualifying establishments, while managerial staff terms come mainly from their contracts." },
@@ -180,7 +180,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "incorporation-steps",
     label: "Incorporating an Indian Subsidiary from the UK: A 12-Week Plan",
-    readMore: { href: "/uk-to-india/incorporation-steps", label: "Read the full guide: Incorporating an Indian Subsidiary from the UK: A 12-Week Plan" },
+    readMore: { href: "/uk-to-india/incorporation-steps", label: "Read more: Incorporating an Indian Subsidiary from the UK: A 12-Week Plan" },
     items: [
       { n: 72, id: "how-long-does-it-take-to-incorporate-an-indian-subsidiary-fr", q: "How long does it take to incorporate an Indian subsidiary from the UK?", a: "About 4 to 6 weeks from complete documents, mostly depending on name approval and the Registrar. The overall project to a working bank account, payroll and first filings usually takes around 12 weeks." },
       { n: 73, id: "do-uk-directors-have-to-travel-to-india-to-incorporate", q: "Do UK directors have to travel to India to incorporate?", a: "No. The incorporation runs online. Directors need Digital Signature Certificates and identity papers that are notarised and apostilled, but nobody has to travel." },
@@ -193,7 +193,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "india-uk-ceta",
     label: "India-UK CETA: What the Trade Agreement Changes for UK Companies Entering India",
-    readMore: { href: "/uk-to-india/india-uk-ceta", label: "Read the full guide: India-UK CETA: What the Trade Agreement Changes for UK Companies Entering India" },
+    readMore: { href: "/uk-to-india/india-uk-ceta", label: "Read more: India-UK CETA: What the Trade Agreement Changes for UK Companies Entering India" },
     items: [
       { n: 78, id: "does-the-ceta-reduce-indian-tax-on-dividends-paid-to-a-uk-pa", q: "Does the CETA reduce Indian tax on dividends paid to a UK parent?", a: "No. CETA is a trade agreement. Withholding Tax on dividends, interest, royalties and fees is governed by the Income-tax Act, 2025 and the 1993 India-UK tax treaty, which caps dividends at 10%." },
       { n: 79, id: "does-the-india-uk-ceta-let-a-uk-company-skip-indian-incorpor", q: "Does the India-UK CETA let a UK company skip Indian incorporation?", a: "No. A UK company that wants to hold property, employ people or contract locally in India still needs an Indian entity (or an approved branch or liaison office) and has to follow FEMA and the FDI Policy." },
@@ -205,7 +205,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "india-uk-dtaa",
     label: "India-UK DTAA: Article-by-Article Guide to the Tax Treaty for UK Companies",
-    readMore: { href: "/uk-to-india/india-uk-dtaa", label: "Read the full guide: India-UK DTAA: Article-by-Article Guide to the Tax Treaty for UK Companies" },
+    readMore: { href: "/uk-to-india/india-uk-dtaa", label: "Read more: India-UK DTAA: Article-by-Article Guide to the Tax Treaty for UK Companies" },
     items: [
       { n: 83, id: "what-is-the-withholding-tax-on-dividends-under-the-india-uk-", q: "What is the withholding tax on dividends under the India-UK DTAA?", a: "Article 11 caps Indian tax on a dividend paid to a UK company at 10% of the gross amount, or 15% for certain property investment vehicles. The domestic rate for non-residents is 20% plus surcharge and cess, so the treaty rate is lower where the documents are in place." },
       { n: 84, id: "how-many-days-in-india-create-a-permanent-establishment-unde", q: "How many days in India create a permanent establishment under the India-UK DTAA?", a: "Services furnished through employees create a PE after more than 90 days in any 12 months, and services to an associated enterprise after more than 30 days in any 12 months. Building and construction projects create one after more than 6 months." },
@@ -219,7 +219,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "relocate-uk-staff",
     label: "Relocating UK Staff to India: Visas, FRRO Registration, Housing and Day-Count Control",
-    readMore: { href: "/uk-to-india/relocate-uk-staff", label: "Read the full guide: Relocating UK Staff to India: Visas, FRRO Registration, Housing and Day-Count Control" },
+    readMore: { href: "/uk-to-india/relocate-uk-staff", label: "Read more: Relocating UK Staff to India: Visas, FRRO Registration, Housing and Day-Count Control" },
     items: [
       { n: 90, id: "does-a-uk-citizen-need-a-visa-to-work-in-india", q: "Does a UK citizen need a visa to work in India?", a: "Yes. A UK citizen working in India needs an appropriate visa, generally an employment visa, and short business visits use a business or e-business visa. Productive work for an Indian company needs a work route." },
       { n: 91, id: "what-is-the-minimum-salary-for-an-indian-employment-visa", q: "What is the minimum salary for an Indian employment visa?", a: "Generally USD 25,000 a year, with limited exceptions. The rules and thresholds change, so confirm the current requirement before applying." },
@@ -231,7 +231,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "repatriating-profits",
     label: "Getting Money Out of India: Dividends, Fees, Royalties and Loan Repayments to a UK Parent",
-    readMore: { href: "/uk-to-india/repatriating-profits", label: "Read the full guide: Getting Money Out of India: Dividends, Fees, Royalties and Loan Repayments to a UK Parent" },
+    readMore: { href: "/uk-to-india/repatriating-profits", label: "Read more: Getting Money Out of India: Dividends, Fees, Royalties and Loan Repayments to a UK Parent" },
     items: [
       { n: 95, id: "how-does-a-uk-parent-receive-dividends-from-an-indian-subsid", q: "How does a UK parent receive dividends from an Indian subsidiary?", a: "The subsidiary declares a dividend out of distributable profits, deducts Withholding Tax at 10% where the treaty documents are on file, files Form 145 and, where required, Form 146, and pays the net amount to the parent within 30 days of declaration." },
       { n: 96, id: "are-service-fees-to-a-uk-parent-taxed-in-india", q: "Are service fees to a UK parent taxed in India?", a: "Not unless the parent has a permanent establishment in India, or the fee makes technical knowledge available, in which case up to 15% applies under the treaty. The fee must also be at arm's length and attract GST under reverse charge." },
@@ -243,7 +243,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "structure-options",
     label: "Subsidiary, Branch, Liaison Office or LLP: Choosing a Structure in India from the UK",
-    readMore: { href: "/uk-to-india/structure-options", label: "Read the full guide: Subsidiary, Branch, Liaison Office or LLP: Choosing a Structure in India from the UK" },
+    readMore: { href: "/uk-to-india/structure-options", label: "Read more: Subsidiary, Branch, Liaison Office or LLP: Choosing a Structure in India from the UK" },
     items: [
       { n: 100, id: "which-structure-do-most-uk-companies-choose-in-india", q: "Which structure do most UK companies choose in India?", a: "A wholly owned private limited company. It limits liability, can earn revenue and employ staff, is taxed at the domestic company rate and is the easiest vehicle to sell or restructure." },
       { n: 101, id: "what-is-the-difference-between-a-branch-office-and-a-subsidi", q: "What is the difference between a branch office and a subsidiary in India?", a: "A branch is part of the UK company, needs RBI approval, is limited to specified activities and is taxed as a foreign company. A subsidiary is a separate Indian company that can carry out its own business." },
@@ -255,7 +255,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "transfer-pricing",
     label: "Transfer Pricing for UK-Owned Indian Subsidiaries: Documentation, Methods and Audits",
-    readMore: { href: "/uk-to-india/transfer-pricing", label: "Read the full guide: Transfer Pricing for UK-Owned Indian Subsidiaries: Documentation, Methods and Audits" },
+    readMore: { href: "/uk-to-india/transfer-pricing", label: "Read more: Transfer Pricing for UK-Owned Indian Subsidiaries: Documentation, Methods and Audits" },
     items: [
       { n: 105, id: "what-is-transfer-pricing-in-india", q: "What is transfer pricing in India?", a: "Rules requiring transactions between the Indian company and its foreign group companies to be priced as if between independent parties. They apply to services, royalties, loans, guarantees and cost sharing." },
       { n: 106, id: "what-is-form-48", q: "What is Form 48?", a: "Form 48 (previously Form 3CEB) is a Chartered Accountant's report on international transactions with associated enterprises, filed before the income tax return due date." },
@@ -268,7 +268,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "uk-employees-in-india-dcc",
     label: "UK Employees in India: Tax Treaty, Residence and the Double Contributions Convention",
-    readMore: { href: "/uk-to-india/uk-employees-in-india-dcc", label: "Read the full guide: UK Employees in India: Tax Treaty, Residence and the Double Contributions Convention" },
+    readMore: { href: "/uk-to-india/uk-employees-in-india-dcc", label: "Read more: UK Employees in India: Tax Treaty, Residence and the Double Contributions Convention" },
     items: [
       { n: 111, id: "how-many-days-can-a-uk-employee-work-in-india-without-paying", q: "How many days can a UK employee work in India without paying Indian tax?", a: "Under Article 16 of the India-UK treaty, up to 183 days in the Indian tax year (1 April to 31 March), if a UK employer pays, the employer is not resident in India and no Indian entity or Indian permanent establishment bears the cost. Local employment and recharged secondments fail the test." },
       { n: 112, id: "do-uk-employees-in-india-have-to-pay-provident-fund", q: "Do UK employees in India have to pay provident fund?", a: "A foreign national working in an Indian establishment is an international worker and generally contributes to provident fund on full wages, unless an agreement with their home country exempts them. The India-UK Double Contributions Convention, in force from 15 July 2026, exempts a worker on a covered temporary assignment who holds a certificate of coverage." },
@@ -281,7 +281,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "uk-parent-reporting",
     label: "UK Parent Obligations for an Indian Subsidiary: CFC Rules, Dividend Exemption and Transfer Pricing",
-    readMore: { href: "/uk-to-india/uk-parent-reporting", label: "Read the full guide: UK Parent Obligations for an Indian Subsidiary: CFC Rules, Dividend Exemption and Transfer Pricing" },
+    readMore: { href: "/uk-to-india/uk-parent-reporting", label: "Read more: UK Parent Obligations for an Indian Subsidiary: CFC Rules, Dividend Exemption and Transfer Pricing" },
     items: [
       { n: 117, id: "are-dividends-from-an-indian-subsidiary-taxed-in-the-uk", q: "Are dividends from an Indian subsidiary taxed in the UK?", a: "Normally not. A UK company parent usually falls within an exempt class of the distribution exemption in Part 9A of the Corporation Tax Act 2009. The Indian withholding of up to 10% under the treaty is then the cost." },
       { n: 118, id: "does-a-uk-parent-have-to-report-its-indian-subsidiary-to-hmr", q: "Does a UK parent have to report its Indian subsidiary to HMRC?", a: "The subsidiary's results can be relevant to the UK return through the CFC rules, transfer pricing, foreign tax credit claims and group disclosures. The exact forms depend on the size of the group and the facts, so confirm them with your UK tax adviser." },

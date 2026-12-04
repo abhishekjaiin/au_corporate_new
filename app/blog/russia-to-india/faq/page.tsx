@@ -57,7 +57,7 @@ const faqGroups: FaqGroup[] = [
       { n: 13, id: "does-an-indian-subsidiary-need-an-audit", q: "Does an Indian subsidiary need an audit?", a: "Yes. Every company must have its accounts audited by a Chartered Accountant firm each year, whatever its size, and appoint the auditor within 30 days of incorporation." },
       { n: 14, id: "what-corporate-tax-rate-does-an-indian-subsidiary-pay", q: "What corporate tax rate does an Indian subsidiary pay?", a: "Under the concessional regime without incentives, a domestic company pays 22% plus surcharge and cess, about 25.17%. Other regimes and rates apply to specific cases." },
       { n: 15, id: "must-the-indian-subsidiary-register-for-gst", q: "Must the Indian subsidiary register for GST?", a: "Registration is required above turnover thresholds and in some other cases, such as interstate supplies and reverse-charge liabilities. Services exported to the Russian parent can be zero-rated where the conditions are met." },
-      { n: 16, id: "can-the-indian-subsidiary-send-profits-to-russia-freely", q: "Can the Indian subsidiary send profits to Russia freely?", a: "Yes in law, through dividends, fees, royalties and loan repayments, with the tax and RBI formalities for each route. In practice the receiving bank and payment route must be acceptable to the Indian bank. See the guide on getting money out of India." },
+      { n: 16, id: "can-the-indian-subsidiary-send-profits-to-russia-freely", q: "Can the Indian subsidiary send profits to Russia freely?", a: "Yes in law, through dividends, fees, royalties and loan repayments, with the tax and RBI formalities for each route. In practice the receiving bank and payment route must be acceptable to the Indian bank. See our page on getting money out of India." },
       { n: 17, id: "is-there-a-tax-treaty-between-india-and-russia", q: "Is there a tax treaty between India and Russia?", a: "Yes, signed on 25 March 1997 and in force from 11 April 1998. It caps Indian tax at 10% on dividends, interest, royalties and fees for technical services. The MLI principal purpose test also applies. Confirm the current text." },
       { n: 18, id: "is-there-a-social-security-agreement-between-india-and-russi", q: "Is there a social security agreement between India and Russia?", a: "We found none. A Russian employee in India generally falls under the Indian provident fund rules for international workers, so budget for EPF." },
       { n: 19, id: "is-there-an-india-russia-free-trade-agreement-or-investment-", q: "Is there an India-Russia free trade agreement or investment treaty?", a: "No free trade agreement is in force, though India and the Eurasian Economic Union are negotiating one. A 1994 investment treaty is listed, but its current status must be checked." },
@@ -72,7 +72,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "common-mistakes",
     label: "Common Mistakes Russian Companies Make When Entering India",
-    readMore: { href: "/russia-to-india/common-mistakes", label: "Read the full guide: Common Mistakes Russian Companies Make When Entering India" },
+    readMore: { href: "/russia-to-india/common-mistakes", label: "Read more: Common Mistakes Russian Companies Make When Entering India" },
     items: [
       { n: 26, id: "what-is-the-biggest-mistake-russian-companies-make-in-india", q: "What is the biggest mistake Russian companies make in India?", a: "Treating the Indian FDI rules as the only gate. Banking access and sanctions exposure decide whether the investment works in practice." },
       { n: 27, id: "does-press-note-3-apply-to-russian-investors", q: "Does Press Note 3 apply to Russian investors?", a: "Not by nationality, because Russia does not share a land border with India, but a land-border beneficial owner can bring it into play." },
@@ -86,7 +86,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "compliance-calendar",
     label: "Compliance Calendar for an Indian Subsidiary of a Russian Company",
-    readMore: { href: "/russia-to-india/compliance-calendar", label: "Read the full guide: Compliance Calendar for an Indian Subsidiary of a Russian Company" },
+    readMore: { href: "/russia-to-india/compliance-calendar", label: "Read more: Compliance Calendar for an Indian Subsidiary of a Russian Company" },
     items: [
       { n: 33, id: "when-is-the-agm-of-an-indian-subsidiary-due", q: "When is the AGM of an Indian subsidiary due?", a: "Within six months of the 31 March year end, which is by 30 September in most cases." },
       { n: 34, id: "what-is-due-after-the-agm", q: "What is due after the AGM?", a: "AOC-4 (financial statements) within 30 days and MGT-7 (annual return) within 60 days of the AGM." },
@@ -100,7 +100,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "contracts-courts-arbitration",
     label: "Contracts, Courts and Arbitration between India and Russia: Seats, Awards and Judgments",
-    readMore: { href: "/russia-to-india/contracts-courts-arbitration", label: "Read the full guide: Contracts, Courts and Arbitration between India and Russia: Seats, Awards and Judgments" },
+    readMore: { href: "/russia-to-india/contracts-courts-arbitration", label: "Read more: Contracts, Courts and Arbitration between India and Russia: Seats, Awards and Judgments" },
     items: [
       { n: 40, id: "can-a-russian-arbitral-award-be-enforced-in-india", q: "Can a Russian arbitral award be enforced in India?", a: "A foreign award from a convention seat can be enforced under Part II of the Arbitration and Conciliation Act, 1996 if the seat country is notified. Check the notification for your seat." },
       { n: 41, id: "can-an-indian-award-be-enforced-in-russia", q: "Can an Indian award be enforced in Russia?", a: "Russia is a party to the New York Convention and recognises awards subject to limited grounds, including public policy. Confirm with Russian counsel." },
@@ -114,7 +114,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "data-protection-152fz-dpdp",
     label: "Data Protection: Russia's Federal Law 152-FZ and India's DPDP Act for Cross-Border Groups",
-    readMore: { href: "/russia-to-india/data-protection-152fz-dpdp", label: "Read the full guide: Data Protection: Russia's Federal Law 152-FZ and India's DPDP Act for Cross-Border Groups" },
+    readMore: { href: "/russia-to-india/data-protection-152fz-dpdp", label: "Read more: Data Protection: Russia's Federal Law 152-FZ and India's DPDP Act for Cross-Border Groups" },
     items: [
       { n: 47, id: "does-russian-data-localisation-affect-an-indian-subsidiary", q: "Does Russian data localisation affect an Indian subsidiary?", a: "It can, if the group handles personal data of Russian citizens. The initial collection and storage must be in Russia, so India should receive copies only as the law permits. Confirm with Russian counsel." },
       { n: 48, id: "must-i-notify-the-russian-regulator-before-sending-data-to-i", q: "Must I notify the Russian regulator before sending data to India?", a: "Russian rules require notification of the regulator before cross-border transfers and an assessment of the recipient country's protection. Confirm the current procedure." },
@@ -128,7 +128,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "documents-apostille-and-translation",
     label: "Russian Documents for India: Apostille, Notarised Translation and Checklist",
-    readMore: { href: "/russia-to-india/documents-apostille-and-translation", label: "Read the full guide: Russian Documents for India: Apostille, Notarised Translation and Checklist" },
+    readMore: { href: "/russia-to-india/documents-apostille-and-translation", label: "Read more: Russian Documents for India: Apostille, Notarised Translation and Checklist" },
     items: [
       { n: 54, id: "does-india-accept-a-russian-apostille", q: "Does India accept a Russian apostille?", a: "Both countries are parties to the Apostille Convention, so an apostille from the competent Russian authority is the normal route and consular legalisation is not usually required." },
       { n: 55, id: "who-issues-apostilles-in-russia", q: "Who issues apostilles in Russia?", a: "It depends on the document. Notarised documents, registry extracts and certificates each have a competent authority; your Russian notary can tell you which." },
@@ -142,7 +142,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "exit-and-restructuring",
     label: "Exit and Restructuring in India for a Russian Parent: Share Sale, Buy-Back, Liquidation and Strike-Off",
-    readMore: { href: "/russia-to-india/exit-and-restructuring", label: "Read the full guide: Exit and Restructuring in India for a Russian Parent: Share Sale, Buy-Back, Liquidation and Strike-Off" },
+    readMore: { href: "/russia-to-india/exit-and-restructuring", label: "Read more: Exit and Restructuring in India for a Russian Parent: Share Sale, Buy-Back, Liquidation and Strike-Off" },
     items: [
       { n: 61, id: "how-is-a-share-sale-by-a-russian-parent-taxed-in-india", q: "How is a share sale by a Russian parent taxed in India?", a: "The gain is taxed in India. For unlisted shares held more than 24 months the long-term rate is 12.5%; a shorter holding is taxed at the normal rate." },
       { n: 62, id: "what-is-the-fema-pricing-rule-on-exit", q: "What is the FEMA pricing rule on exit?", a: "A purchase from a non-resident cannot be above fair value, and a sale to another non-resident cannot be below it." },
@@ -156,7 +156,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "funding-and-fema",
     label: "Funding an Indian Subsidiary from Russia: FEMA, FC-GPR, Pricing Rules and Payment Routes",
-    readMore: { href: "/russia-to-india/funding-and-fema", label: "Read the full guide: Funding an Indian Subsidiary from Russia: FEMA, FC-GPR, Pricing Rules and Payment Routes" },
+    readMore: { href: "/russia-to-india/funding-and-fema", label: "Read more: Funding an Indian Subsidiary from Russia: FEMA, FC-GPR, Pricing Rules and Payment Routes" },
     items: [
       { n: 68, id: "how-can-a-russian-company-fund-its-indian-subsidiary", q: "How can a Russian company fund its Indian subsidiary?", a: "By equity, compulsorily convertible preference shares or a compliant external commercial borrowing, always through a bank." },
       { n: 69, id: "how-soon-must-shares-be-allotted", q: "How soon must shares be allotted?", a: "Within 60 days of receiving the money." },
@@ -171,7 +171,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "goods-trade-customs-and-eaeu-fta",
     label: "Goods, Trade and Procurement for Russian Companies in India: Customs, EAEU Talks and Sensitive Sectors",
-    readMore: { href: "/russia-to-india/goods-trade-customs-and-eaeu-fta", label: "Read the full guide: Goods, Trade and Procurement for Russian Companies in India: Customs, EAEU Talks and Sensitive Sectors" },
+    readMore: { href: "/russia-to-india/goods-trade-customs-and-eaeu-fta", label: "Read more: Goods, Trade and Procurement for Russian Companies in India: Customs, EAEU Talks and Sensitive Sectors" },
     items: [
       { n: 76, id: "is-there-a-free-trade-agreement-between-india-and-russia", q: "Is there a free trade agreement between India and Russia?", a: "No agreement is in force. India and the Eurasian Economic Union have begun free trade negotiations, with reports of advanced-stage talks." },
       { n: 77, id: "do-russian-goods-get-lower-customs-duty-in-india", q: "Do Russian goods get lower customs duty in India?", a: "Not at present. Normal customs duties and IGST apply unless and until an agreement is notified." },
@@ -185,7 +185,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "hiring-in-india",
     label: "Hiring in India for a Russian-Owned Company: Contracts, Payroll and Labour Codes",
-    readMore: { href: "/russia-to-india/hiring-in-india", label: "Read the full guide: Hiring in India for a Russian-Owned Company: Contracts, Payroll and Labour Codes" },
+    readMore: { href: "/russia-to-india/hiring-in-india", label: "Read more: Hiring in India for a Russian-Owned Company: Contracts, Payroll and Labour Codes" },
     items: [
       { n: 83, id: "do-i-need-an-employment-contract-in-india", q: "Do I need an employment contract in India?", a: "Yes, a written appointment letter is standard and needed for clarity on pay, notice and confidentiality." },
       { n: 84, id: "is-provident-fund-mandatory", q: "Is provident fund mandatory?", a: "For covered establishments, yes. Check the thresholds and apply for registration early." },
@@ -199,7 +199,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "incorporation-steps",
     label: "Incorporating an Indian Subsidiary from Russia: Step-by-Step with Timeline",
-    readMore: { href: "/russia-to-india/incorporation-steps", label: "Read the full guide: Incorporating an Indian Subsidiary from Russia: Step-by-Step with Timeline" },
+    readMore: { href: "/russia-to-india/incorporation-steps", label: "Read more: Incorporating an Indian Subsidiary from Russia: Step-by-Step with Timeline" },
     items: [
       { n: 90, id: "how-long-does-it-take-to-set-up-an-indian-company-from-russi", q: "How long does it take to set up an Indian company from Russia?", a: "Incorporation takes about two to three weeks from complete documents, but bank onboarding for a Russian-owned company can take longer." },
       { n: 91, id: "does-a-russian-company-need-government-approval-in-india", q: "Does a Russian company need government approval in India?", a: "Not under Press Note 3 as such, because Russia does not share a land border with India. Approval applies only in sectors or above caps that need it for any foreign investor." },
@@ -214,7 +214,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "india-fdi-rules-for-russian-companies",
     label: "India FDI Rules for Russian Companies: Automatic Route, Sector Caps and Why Press Note 3 Does Not Apply",
-    readMore: { href: "/russia-to-india/india-fdi-rules-for-russian-companies", label: "Read the full guide: India FDI Rules for Russian Companies: Automatic Route, Sector Caps and Why Press Note 3 Does Not Apply" },
+    readMore: { href: "/russia-to-india/india-fdi-rules-for-russian-companies", label: "Read more: India FDI Rules for Russian Companies: Automatic Route, Sector Caps and Why Press Note 3 Does Not Apply" },
     items: [
       { n: 98, id: "does-press-note-3-apply-to-russian-companies", q: "Does Press Note 3 apply to Russian companies?", a: "Not by reason of Russian nationality, because Russia does not share a land border with India. It can apply if a beneficial owner is from a land-border country." },
       { n: 99, id: "which-sectors-need-approval-for-russian-investors", q: "Which sectors need approval for Russian investors?", a: "The same as for other foreign investors: sectors or caps requiring approval, such as defence above 74%." },
@@ -227,7 +227,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "india-russia-dtaa",
     label: "India-Russia DTAA: Article-by-Article Guide with Tax Rates, PE and Share Gains",
-    readMore: { href: "/russia-to-india/india-russia-dtaa", label: "Read the full guide: India-Russia DTAA: Article-by-Article Guide with Tax Rates, PE and Share Gains" },
+    readMore: { href: "/russia-to-india/india-russia-dtaa", label: "Read more: India-Russia DTAA: Article-by-Article Guide with Tax Rates, PE and Share Gains" },
     items: [
       { n: 104, id: "what-is-the-indian-withholding-tax-on-dividends-paid-to-a-ru", q: "What is the Indian withholding tax on dividends paid to a Russian parent?", a: "10% of the gross amount under the treaty if the beneficial owner is taxable in Russia and the paperwork is in place. The domestic rate is about 20% plus surcharge and cess." },
       { n: 105, id: "what-are-the-treaty-rates-on-interest-royalties-and-technica", q: "What are the treaty rates on interest, royalties and technical fees?", a: "10% each, with 0% interest for governments, local authorities and the Central Bank." },
@@ -241,7 +241,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "relocate-russian-staff",
     label: "Relocating Russian Staff to India: Visas, Registration and Family",
-    readMore: { href: "/russia-to-india/relocate-russian-staff", label: "Read the full guide: Relocating Russian Staff to India: Visas, Registration and Family" },
+    readMore: { href: "/russia-to-india/relocate-russian-staff", label: "Read more: Relocating Russian Staff to India: Visas, Registration and Family" },
     items: [
       { n: 111, id: "what-visa-does-a-russian-employee-need-to-work-in-an-indian-", q: "What visa does a Russian employee need to work in an Indian subsidiary?", a: "An employment visa, with a minimum salary of USD 25,000 a year and an appointment letter from the Indian company. A business visa or e-visa does not allow productive work." },
       { n: 112, id: "do-russian-staff-need-to-register-in-india", q: "Do Russian staff need to register in India?", a: "A foreign national staying more than 180 days must register with the FRRO within 14 days of arrival." },
@@ -255,7 +255,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "repatriating-profits",
     label: "Repatriating Profits from India to Russia: Dividends, Fees, Royalties and Loans",
-    readMore: { href: "/russia-to-india/repatriating-profits", label: "Read the full guide: Repatriating Profits from India to Russia: Dividends, Fees, Royalties and Loans" },
+    readMore: { href: "/russia-to-india/repatriating-profits", label: "Read more: Repatriating Profits from India to Russia: Dividends, Fees, Royalties and Loans" },
     items: [
       { n: 118, id: "what-is-the-withholding-tax-on-dividends-paid-from-india-to-", q: "What is the withholding tax on dividends paid from India to a Russian parent?", a: "10% of the gross amount under the treaty if the Russian company is the beneficial owner and the paperwork is in place. The domestic rate is about 20% plus surcharge and cess." },
       { n: 119, id: "which-forms-do-i-need-to-send-money-to-russia", q: "Which forms do I need to send money to Russia?", a: "Form 145 for the remittance, and Form 146 where a chartered accountant's certificate is needed, along with Form 41 and the tax residency certificate for treaty rates." },
@@ -269,7 +269,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "russian-employees-in-india",
     label: "Russian Employees in India: Income Tax, Provident Fund and Russian Social Contributions",
-    readMore: { href: "/russia-to-india/russian-employees-in-india", label: "Read the full guide: Russian Employees in India: Income Tax, Provident Fund and Russian Social Contributions" },
+    readMore: { href: "/russia-to-india/russian-employees-in-india", label: "Read more: Russian Employees in India: Income Tax, Provident Fund and Russian Social Contributions" },
     items: [
       { n: 125, id: "does-a-russian-secondee-still-pay-russian-contributions", q: "Does a Russian secondee still pay Russian contributions?", a: "Possibly, depending on the contract and Russian rules. Take Russian advice." },
       { n: 126, id: "is-salary-for-work-in-india-taxable-in-india", q: "Is salary for work in India taxable in India?", a: "Yes, unless the treaty's employment article conditions are met. A secondee whose cost is borne by the Indian subsidiary normally does not meet them." },
@@ -281,7 +281,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "russian-parent-obligations",
     label: "Russian Parent Obligations: Bank of Russia Approval, Currency Control and Tax Reporting",
-    readMore: { href: "/russia-to-india/russian-parent-obligations", label: "Read the full guide: Russian Parent Obligations: Bank of Russia Approval, Currency Control and Tax Reporting" },
+    readMore: { href: "/russia-to-india/russian-parent-obligations", label: "Read more: Russian Parent Obligations: Bank of Russia Approval, Currency Control and Tax Reporting" },
     items: [
       { n: 130, id: "does-a-russian-company-need-approval-to-invest-in-india", q: "Does a Russian company need approval to invest in India?", a: "Russian residents face restrictions on paying for shares abroad. As reported, transactions up to RUB 30 million in aggregate per counterparty need no individual Bank of Russia approval from 1 July 2026, and larger ones do. Confirm with Russian counsel." },
       { n: 131, id: "how-is-the-rub-30-million-threshold-calculated", q: "How is the RUB 30 million threshold calculated?", a: "Transactions with the same non-resident entity are added together, counting those made on or after 1 April 2024, with foreign currency converted at the Bank of Russia rate." },
@@ -295,7 +295,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "sanctions-and-payments-for-russian-companies",
     label: "Sanctions and Payments for Russian Companies in India: Banking, Screening and Settlement Channels",
-    readMore: { href: "/russia-to-india/sanctions-and-payments-for-russian-companies", label: "Read the full guide: Sanctions and Payments for Russian Companies in India: Banking, Screening and Settlement Channels" },
+    readMore: { href: "/russia-to-india/sanctions-and-payments-for-russian-companies", label: "Read more: Sanctions and Payments for Russian Companies in India: Banking, Screening and Settlement Channels" },
     items: [
       { n: 137, id: "does-india-apply-us-or-eu-sanctions-on-russia", q: "Does India apply US or EU sanctions on Russia?", a: "The Government of India has not adopted unilateral sanctions, but Indian banks and companies with dollar, euro or sterling exposure screen against them in practice." },
       { n: 138, id: "can-a-russian-company-open-an-indian-bank-account", q: "Can a Russian company open an Indian bank account?", a: "Yes in principle, but expect enhanced due diligence and possible refusals. Prepare ownership, source of funds and a business plan." },
@@ -309,7 +309,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "structure-options",
     label: "Structure Options in India for a Russian Company: Subsidiary, LLP, Branch, Liaison, Project Office or JV",
-    readMore: { href: "/russia-to-india/structure-options", label: "Read the full guide: Structure Options in India for a Russian Company: Subsidiary, LLP, Branch, Liaison, Project Office or JV" },
+    readMore: { href: "/russia-to-india/structure-options", label: "Read more: Structure Options in India for a Russian Company: Subsidiary, LLP, Branch, Liaison, Project Office or JV" },
     items: [
       { n: 144, id: "what-is-the-best-structure-for-a-russian-company-in-india", q: "What is the best structure for a Russian company in India?", a: "For most, a wholly owned private limited company, because it limits liability and is easier to bank, fund and exit." },
       { n: 145, id: "can-i-use-an-llp", q: "Can I use an LLP?", a: "In sectors with 100% automatic FDI and no performance-linked conditions." },
@@ -323,7 +323,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "transfer-pricing",
     label: "Transfer Pricing for Russian Groups in India: Services, Supply Chains and Documentation",
-    readMore: { href: "/russia-to-india/transfer-pricing", label: "Read the full guide: Transfer Pricing for Russian Groups in India: Services, Supply Chains and Documentation" },
+    readMore: { href: "/russia-to-india/transfer-pricing", label: "Read more: Transfer Pricing for Russian Groups in India: Services, Supply Chains and Documentation" },
     items: [
       { n: 151, id: "does-india-apply-transfer-pricing-to-russian-related-parties", q: "Does India apply transfer pricing to Russian related parties?", a: "Yes. International transactions with associated enterprises, including Russian affiliates, must be at arm's length and documented." },
       { n: 152, id: "are-management-fees-to-russia-deductible", q: "Are management fees to Russia deductible?", a: "Yes if they are for services actually received at an arm's length price, with Withholding Tax and evidence of benefit." },

@@ -40,7 +40,7 @@ const faqs = [
 
 const relatedCards = [
   { title: "Spanish Employees Working in India: Indian Salary Tax, Spain's Exemption for Work Abroad, EPF for International Workers and Double Contributions", desc: "What a Spanish employer must plan when staff work in India: Indian salary tax and the treaty test, the Spanish IRPF exemption for work abroad, Indian provident fund rules for international workers, Spanish social security for posted staff, and secondment contracts.", href: "/spain-to-india/spanish-employees-in-india" },
-  { title: "Resident Director for an Indian Subsidiary of a Spanish Company: The 182-Day Rule, Who Can Fill the Role, Duties, Liability and Alternatives", desc: "Every Indian company needs a director who has lived in India for 182 days. This guide explains the rule, the four ways a Spanish group can meet it, the duties and personal liability that come with the seat, what a professional or nominee arrangement must and must not do, and a checklist for appointing one.", href: "/spain-to-india/resident-director-service-for-spanish-companies" },
+  { title: "Resident Director for an Indian Subsidiary of a Spanish Company: The 182-Day Rule, Who Can Fill the Role, Duties, Liability and Alternatives", desc: "Every Indian company needs a director who has lived in India for 182 days. This page explains the rule, the four ways a Spanish group can meet it, the duties and personal liability that come with the seat, what a professional or nominee arrangement must and must not do, and a checklist for appointing one.", href: "/spain-to-india/resident-director-service-for-spanish-companies" },
   { title: "Hiring Staff in India from Spain: Employment Contracts, Provident Fund, State Insurance, the Four Labour Codes, Notice Periods and the Employer-of-Record Option", desc: "How a Spanish company hires in India: the entity or employer-of-record choice, offer letters and contracts, salary structure, payroll deductions, the labour codes reported in force from 21 November 2025, notice and termination, share awards and the differences that surprise Spanish managers.", href: "/spain-to-india/hiring-in-india" },
   { title: "EU-India Free Trade Agreement for Spanish Companies: Status After the January 2026 Conclusion, Services and Investment, Rules of Origin and How to Plan Before It Is in Force", desc: "The EU-India trade agreement as it affects a Spanish company exporting to or investing in India: the 27 January 2026 conclusion, the signature and ratification steps reported for December 2026 and early 2027, what it is expected to cover, the separate investment protection agreement, and a planning checklist.", href: "/spain-to-india/eu-india-fta-and-spanish-exporters" },
 ]
@@ -224,7 +224,7 @@ export default function RelocateSpanishStaffPage() {
           seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
         />
 
-        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related guides</h2>
+        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={relatedCards} />
         </div>

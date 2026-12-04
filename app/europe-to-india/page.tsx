@@ -45,8 +45,8 @@ const faqs = [
 ]
 
 const relatedCards = [
-  { title: "Germany to India", desc: "The complete guide for German companies.", href: "/germany-to-india" },
-  { title: "Spain to India", desc: "The complete guide for Spanish companies.", href: "/spain-to-india" },
+  { title: "Germany to India", desc: "Our services and resources for German companies.", href: "/germany-to-india" },
+  { title: "Spain to India", desc: "Our services and resources for Spanish companies.", href: "/spain-to-india" },
   { title: "India subsidiary registration", desc: "Our incorporation service.", href: "/india-subsidiary-registration" },
   { title: "Cost of setting up a subsidiary", desc: "One-time and annual costs.", href: "/cost-of-setting-up-a-subsidiary-in-india" },
 ]
@@ -221,7 +221,7 @@ export default function EuropeToIndiaPage() {
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
         <GuideFaqList faqs={faqs} />
 
-        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related guides</h2>
+        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={relatedCards} />
         </div>

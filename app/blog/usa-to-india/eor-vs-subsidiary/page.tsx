@@ -246,7 +246,7 @@ export default function EorVsSubsidiaryPage() {
           seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
         />
 
-        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related guides</h2>
+        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={relatedCards} />
         </div>

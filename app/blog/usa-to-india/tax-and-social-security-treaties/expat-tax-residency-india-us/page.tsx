@@ -89,7 +89,7 @@ export default function ExpatTaxResidencyIndiaUsPage() {
 
         <p className="mb-8">
           <Link href="/usa-to-india/tax-and-social-security-treaties" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to India-US tax treaty and social security: the complete guide
+            &larr; Back to India-US tax treaty and social security
           </Link>
         </p>
 
@@ -250,7 +250,7 @@ export default function ExpatTaxResidencyIndiaUsPage() {
           seeAllDescription="50 plain answers on the India-US tax treaty, withholding rates, expat tax and social security."
         />
 
-        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related guides</h2>
+        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={relatedCards} />
         </div>

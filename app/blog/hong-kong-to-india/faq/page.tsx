@@ -57,12 +57,12 @@ const faqGroups: FaqGroup[] = [
       { n: 13, id: "does-an-indian-subsidiary-need-an-audit", q: "Does an Indian subsidiary need an audit?", a: "Yes. Every company must have its accounts audited by a Chartered Accountant firm each year, whatever its size, and appoint the auditor within 30 days of incorporation." },
       { n: 14, id: "what-corporate-tax-rate-does-an-indian-subsidiary-pay", q: "What corporate tax rate does an Indian subsidiary pay?", a: "Under the concessional regime without incentives, a domestic company pays 22% plus surcharge and cess, about 25.17%. Other regimes and rates apply to specific cases." },
       { n: 15, id: "must-the-indian-subsidiary-register-for-gst", q: "Must the Indian subsidiary register for GST?", a: "Registration is required above turnover thresholds and in some other cases, such as interstate supplies and reverse-charge liabilities. Services exported to the Hong Kong parent can be zero-rated where the conditions are met." },
-      { n: 16, id: "can-the-indian-subsidiary-send-profits-to-hong-kong-freely", q: "Can the Indian subsidiary send profits to Hong Kong freely?", a: "Yes, through dividends, fees, royalties and loan repayments, with the tax and RBI formalities for each route. Related-party payments get closer checks, so keep contracts and evidence. See the guide on getting money out of India." },
+      { n: 16, id: "can-the-indian-subsidiary-send-profits-to-hong-kong-freely", q: "Can the Indian subsidiary send profits to Hong Kong freely?", a: "Yes, through dividends, fees, royalties and loan repayments, with the tax and RBI formalities for each route. Related-party payments get closer checks, so keep contracts and evidence. See our page on getting money out of India." },
       { n: 17, id: "is-there-a-tax-treaty-between-india-and-hong-kong", q: "Is there a tax treaty between India and Hong Kong?", a: "Yes, signed on 19 March 2018, in force from 30 November 2018 and applicable in India from 1 April 2019. It caps Indian tax at 5% on dividends and 10% on interest, royalties and fees for technical services. Confirm the current text." },
       { n: 18, id: "is-there-a-social-security-agreement-between-india-and-hong-", q: "Is there a social security agreement between India and Hong Kong?", a: "No. A Hong Kong employee in India generally falls under the Indian provident fund rules for international workers, so budget for EPF alongside any MPF obligation." },
       { n: 19, id: "is-there-an-india-hong-kong-free-trade-agreement-or-investme", q: "Is there an India-Hong Kong free trade agreement or investment treaty?", a: "There is no free trade agreement and no investment protection agreement was found. Check the facts before relying on any treaty protection, because India terminated many older investment treaties from 2016 and 2017." },
       { n: 20, id: "do-hong-kong-documents-need-an-apostille-for-india", q: "Do Hong Kong documents need an apostille for India?", a: "Hong Kong applies the Apostille Convention in its own right and India is a party, so a Hong Kong apostille is generally expected to work. Because India objected to China's accession, confirm with the Indian mission before relying on it, and use consular legalisation if refused." },
-      { n: 21, id: "can-the-indian-subsidiary-employ-hong-kong-nationals", q: "Can the Indian subsidiary employ Hong Kong nationals?", a: "Yes, with an employment visa (salary floor USD 25,000 a year, with exceptions) and registration. A business visa is not for hands-on work. See the guide on relocating staff." },
+      { n: 21, id: "can-the-indian-subsidiary-employ-hong-kong-nationals", q: "Can the Indian subsidiary employ Hong Kong nationals?", a: "Yes, with an employment visa (salary floor USD 25,000 a year, with exceptions) and registration. A business visa is not for hands-on work. See our page on relocating staff." },
       { n: 22, id: "does-the-hong-kong-parent-need-approval-in-hong-kong", q: "Does the Hong Kong parent need approval in Hong Kong?", a: "No outbound approval or exchange control applies. You need a board resolution, a company secretary and registers, and your Hong Kong tax position, including the foreign-sourced income rules, checked with a Hong Kong adviser." },
       { n: 23, id: "who-files-the-rbi-forms-for-the-investment", q: "Who files the RBI forms for the investment?", a: "The Indian subsidiary files Form FC-GPR with its authorised dealer bank and advisers, using the documents the Hong Kong parent provides. The annual FLA return is filed by 15 July." },
       { n: 24, id: "can-i-close-the-indian-subsidiary-later", q: "Can I close the Indian subsidiary later?", a: "Yes, by strike-off for a dormant company or voluntary liquidation for one with assets, after clearing tax, employee and RBI matters. A Hong Kong buyer of the shares would itself need Press Note 3 approval." },
@@ -71,7 +71,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "common-mistakes",
     label: "Common Mistakes Hong Kong Companies Make When Entering India",
-    readMore: { href: "/hong-kong-to-india/common-mistakes", label: "Read the full guide: Common Mistakes Hong Kong Companies Make When Entering India" },
+    readMore: { href: "/hong-kong-to-india/common-mistakes", label: "Read more: Common Mistakes Hong Kong Companies Make When Entering India" },
     items: [
       { n: 25, id: "what-is-the-biggest-mistake-hong-kong-companies-make-in-indi", q: "What is the biggest mistake Hong Kong companies make in India?", a: "Assuming they can use the Automatic Route. Hong Kong-registered investors are reported to need prior approval under Press Note 3." },
       { n: 26, id: "why-is-a-shell-hong-kong-company-risky", q: "Why is a shell Hong Kong company risky?", a: "The principal purpose test, India's anti-avoidance rule and transfer pricing can deny treaty benefits and adjust profits." },
@@ -85,7 +85,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "compliance-calendar",
     label: "Compliance Calendar for an Indian Subsidiary of a Hong Kong Company",
-    readMore: { href: "/hong-kong-to-india/compliance-calendar", label: "Read the full guide: Compliance Calendar for an Indian Subsidiary of a Hong Kong Company" },
+    readMore: { href: "/hong-kong-to-india/compliance-calendar", label: "Read more: Compliance Calendar for an Indian Subsidiary of a Hong Kong Company" },
     items: [
       { n: 32, id: "when-is-the-agm-of-an-indian-subsidiary-due", q: "When is the AGM of an Indian subsidiary due?", a: "Within six months of the 31 March year end, which is by 30 September in most cases." },
       { n: 33, id: "what-is-due-after-the-agm", q: "What is due after the AGM?", a: "AOC-4 (financial statements) within 30 days and MGT-7 (annual return) within 60 days of the AGM." },
@@ -99,7 +99,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "contracts-courts-arbitration",
     label: "Contracts, Courts and Arbitration between India and Hong Kong: HKIAC, Section 44A and the New York Convention",
-    readMore: { href: "/hong-kong-to-india/contracts-courts-arbitration", label: "Read the full guide: Contracts, Courts and Arbitration between India and Hong Kong: HKIAC, Section 44A and the New York Convention" },
+    readMore: { href: "/hong-kong-to-india/contracts-courts-arbitration", label: "Read more: Contracts, Courts and Arbitration between India and Hong Kong: HKIAC, Section 44A and the New York Convention" },
     items: [
       { n: 39, id: "can-a-hong-kong-arbitral-award-be-enforced-in-india", q: "Can a Hong Kong arbitral award be enforced in India?", a: "Yes. India has notified Hong Kong for the New York Convention route, so an award with a Hong Kong seat is enforced as a foreign award, subject to the limited grounds for refusal." },
       { n: 40, id: "is-hong-kong-a-reciprocating-territory-under-section-44a", q: "Is Hong Kong a reciprocating territory under Section 44A?", a: "Yes. A decree from a superior Hong Kong court can be filed for execution in India as if it were an Indian decree, subject to the exceptions in Section 13." },
@@ -113,7 +113,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "data-protection-pdpo-dpdp",
     label: "Data Protection: Hong Kong PDPO and India DPDP Act for Cross-Border Groups",
-    readMore: { href: "/hong-kong-to-india/data-protection-pdpo-dpdp", label: "Read the full guide: Data Protection: Hong Kong PDPO and India DPDP Act for Cross-Border Groups" },
+    readMore: { href: "/hong-kong-to-india/data-protection-pdpo-dpdp", label: "Read more: Data Protection: Hong Kong PDPO and India DPDP Act for Cross-Border Groups" },
     items: [
       { n: 46, id: "does-the-pdpo-apply-to-my-indian-subsidiary", q: "Does the PDPO apply to my Indian subsidiary?", a: "The PDPO applies to data users who control the collection, holding, processing or use of data in or from Hong Kong. Indian processing for a Hong Kong group still needs contractual protections. Take Hong Kong advice on scope." },
       { n: 47, id: "when-do-the-indian-data-protection-duties-start", q: "When do the Indian data protection duties start?", a: "The Rules were notified on 13 November 2025 and the main duties apply from 13 May 2027." },
@@ -127,7 +127,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "documents-hong-kong-apostille",
     label: "Hong Kong Documents for India: Notarisation, Apostille and Legalisation",
-    readMore: { href: "/hong-kong-to-india/documents-hong-kong-apostille", label: "Read the full guide: Hong Kong Documents for India: Notarisation, Apostille and Legalisation" },
+    readMore: { href: "/hong-kong-to-india/documents-hong-kong-apostille", label: "Read more: Hong Kong Documents for India: Notarisation, Apostille and Legalisation" },
     items: [
       { n: 53, id: "does-india-accept-a-hong-kong-apostille", q: "Does India accept a Hong Kong apostille?", a: "Hong Kong applies the Apostille Convention in its own right and India is a party, so it is generally expected to work. Because India objected to China's accession, confirm with the Indian mission or the receiving authority before relying on it." },
       { n: 54, id: "who-issues-apostilles-in-hong-kong", q: "Who issues apostilles in Hong Kong?", a: "The High Court registry issues Hong Kong apostilles, after a notary public or solicitor certifies private documents." },
@@ -141,7 +141,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "exit-and-restructuring",
     label: "Exit and Restructuring in India for a Hong Kong Parent: Share Sale, Buy-Back, Liquidation and Strike-Off",
-    readMore: { href: "/hong-kong-to-india/exit-and-restructuring", label: "Read the full guide: Exit and Restructuring in India for a Hong Kong Parent: Share Sale, Buy-Back, Liquidation and Strike-Off" },
+    readMore: { href: "/hong-kong-to-india/exit-and-restructuring", label: "Read more: Exit and Restructuring in India for a Hong Kong Parent: Share Sale, Buy-Back, Liquidation and Strike-Off" },
     items: [
       { n: 60, id: "how-is-a-share-sale-by-a-hong-kong-parent-taxed-in-india", q: "How is a share sale by a Hong Kong parent taxed in India?", a: "The gain is taxed in India. For unlisted shares held more than 24 months the long-term rate is 12.5%; a shorter holding is taxed at the normal rate." },
       { n: 61, id: "does-hong-kong-tax-the-gain", q: "Does Hong Kong tax the gain?", a: "Generally not, but group disposal gains can be caught by the foreign-sourced income exemption rules without economic substance." },
@@ -155,7 +155,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "funding-and-fema",
     label: "Funding an Indian Subsidiary from Hong Kong: FEMA, FC-GPR and Pricing Rules",
-    readMore: { href: "/hong-kong-to-india/funding-and-fema", label: "Read the full guide: Funding an Indian Subsidiary from Hong Kong: FEMA, FC-GPR and Pricing Rules" },
+    readMore: { href: "/hong-kong-to-india/funding-and-fema", label: "Read more: Funding an Indian Subsidiary from Hong Kong: FEMA, FC-GPR and Pricing Rules" },
     items: [
       { n: 67, id: "how-can-a-hong-kong-company-fund-its-indian-subsidiary", q: "How can a Hong Kong company fund its Indian subsidiary?", a: "By equity, compulsorily convertible preference shares or a compliant external commercial borrowing, always through a bank." },
       { n: 68, id: "how-soon-must-shares-be-allotted", q: "How soon must shares be allotted?", a: "Within 60 days of receiving the money." },
@@ -170,7 +170,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "goods-via-hong-kong-origin-customs-and-procurement",
     label: "Goods via Hong Kong: Rules of Origin, Customs Value and Procurement Restrictions for India",
-    readMore: { href: "/hong-kong-to-india/goods-via-hong-kong-origin-customs-and-procurement", label: "Read the full guide: Goods via Hong Kong: Rules of Origin, Customs Value and Procurement Restrictions for India" },
+    readMore: { href: "/hong-kong-to-india/goods-via-hong-kong-origin-customs-and-procurement", label: "Read more: Goods via Hong Kong: Rules of Origin, Customs Value and Procurement Restrictions for India" },
     items: [
       { n: 75, id: "does-shipping-through-hong-kong-change-the-origin-of-goods", q: "Does shipping through Hong Kong change the origin of goods?", a: "No. Origin is where the goods were wholly obtained or last substantially transformed, not where they were shipped from or invoiced." },
       { n: 76, id: "is-there-a-trade-agreement-between-india-and-hong-kong", q: "Is there a trade agreement between India and Hong Kong?", a: "No. Normal customs duties apply." },
@@ -184,7 +184,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "hiring-in-india",
     label: "Hiring in India for a Hong Kong-Owned Company: Contracts, Payroll and Labour Codes",
-    readMore: { href: "/hong-kong-to-india/hiring-in-india", label: "Read the full guide: Hiring in India for a Hong Kong-Owned Company: Contracts, Payroll and Labour Codes" },
+    readMore: { href: "/hong-kong-to-india/hiring-in-india", label: "Read more: Hiring in India for a Hong Kong-Owned Company: Contracts, Payroll and Labour Codes" },
     items: [
       { n: 82, id: "do-i-need-an-employment-contract-in-india", q: "Do I need an employment contract in India?", a: "Yes, a written appointment letter is standard and needed for clarity on pay, notice and confidentiality." },
       { n: 83, id: "is-provident-fund-mandatory", q: "Is provident fund mandatory?", a: "For covered establishments, yes. Check the thresholds and apply for registration early." },
@@ -198,7 +198,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "hong-kong-as-regional-hub-for-india",
     label: "Using Hong Kong as a Regional Hub for India: Holding, Trading and Treasury Structures",
-    readMore: { href: "/hong-kong-to-india/hong-kong-as-regional-hub-for-india", label: "Read the full guide: Using Hong Kong as a Regional Hub for India: Holding, Trading and Treasury Structures" },
+    readMore: { href: "/hong-kong-to-india/hong-kong-as-regional-hub-for-india", label: "Read more: Using Hong Kong as a Regional Hub for India: Holding, Trading and Treasury Structures" },
     items: [
       { n: 89, id: "is-hong-kong-a-good-holding-location-for-india", q: "Is Hong Kong a good holding location for India?", a: "It offers a 5% treaty dividend rate and a territorial tax system, but a Hong Kong holding company needs prior approval under Press Note 3, as reported, and real substance to keep treaty benefits." },
       { n: 90, id: "can-i-use-hong-kong-as-a-trading-hub-for-india", q: "Can I use Hong Kong as a trading hub for India?", a: "Yes, if the Hong Kong entity has the people, premises and risk control to earn the profit and transfer pricing is documented." },
@@ -212,7 +212,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "hong-kong-employees-in-india",
     label: "Hong Kong Employees in India: Income Tax, MPF and Indian Provident Fund",
-    readMore: { href: "/hong-kong-to-india/hong-kong-employees-in-india", label: "Read the full guide: Hong Kong Employees in India: Income Tax, MPF and Indian Provident Fund" },
+    readMore: { href: "/hong-kong-to-india/hong-kong-employees-in-india", label: "Read more: Hong Kong Employees in India: Income Tax, MPF and Indian Provident Fund" },
     items: [
       { n: 96, id: "does-a-hong-kong-secondee-still-pay-mpf", q: "Does a Hong Kong secondee still pay MPF?", a: "Employees employed in Hong Kong generally remain within MPF, subject to its exemptions. Confirm the position for your assignment with the MPF Authority or a Hong Kong adviser." },
       { n: 97, id: "how-much-is-the-mandatory-mpf-contribution", q: "How much is the mandatory MPF contribution?", a: "5% of relevant income each for employer and employee, with a ceiling of HK$30,000 of monthly income, so at most HK$1,500 each. The income limits change from time to time." },
@@ -224,7 +224,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "hong-kong-parent-obligations",
     label: "Hong Kong Parent Obligations: Companies Ordinance, Profits Tax, FSIE and Reporting",
-    readMore: { href: "/hong-kong-to-india/hong-kong-parent-obligations", label: "Read the full guide: Hong Kong Parent Obligations: Companies Ordinance, Profits Tax, FSIE and Reporting" },
+    readMore: { href: "/hong-kong-to-india/hong-kong-parent-obligations", label: "Read more: Hong Kong Parent Obligations: Companies Ordinance, Profits Tax, FSIE and Reporting" },
     items: [
       { n: 101, id: "does-a-hong-kong-company-need-permission-to-invest-in-india", q: "Does a Hong Kong company need permission to invest in India?", a: "Not under Hong Kong law. There are no exchange controls or outbound approval. The Indian approval under Press Note 3 is the main gate." },
       { n: 102, id: "does-a-hong-kong-company-need-a-company-secretary", q: "Does a Hong Kong company need a company secretary?", a: "Yes. Every Hong Kong company must have a company secretary who is a Hong Kong-resident individual or a Hong Kong-registered company." },
@@ -238,7 +238,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "incorporation-steps",
     label: "Incorporating an Indian Subsidiary from Hong Kong: Step-by-Step with Timeline",
-    readMore: { href: "/hong-kong-to-india/incorporation-steps", label: "Read the full guide: Incorporating an Indian Subsidiary from Hong Kong: Step-by-Step with Timeline" },
+    readMore: { href: "/hong-kong-to-india/incorporation-steps", label: "Read more: Incorporating an Indian Subsidiary from Hong Kong: Step-by-Step with Timeline" },
     items: [
       { n: 108, id: "how-long-does-it-take-to-set-up-an-indian-company-from-hong-", q: "How long does it take to set up an Indian company from Hong Kong?", a: "After the approval and documents are ready, about two to three weeks for incorporation. The Press Note 3 approval is the long step." },
       { n: 109, id: "what-form-is-used-to-incorporate", q: "What form is used to incorporate?", a: "SPICe+ with AGILE-PRO-S, which also gives PAN, TAN, GST, EPFO and ESIC registrations where applicable." },
@@ -253,7 +253,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "india-hong-kong-dtaa",
     label: "India-Hong Kong DTAA: Article-by-Article Guide with Tax Rates, PE and Anti-Abuse Test",
-    readMore: { href: "/hong-kong-to-india/india-hong-kong-dtaa", label: "Read the full guide: India-Hong Kong DTAA: Article-by-Article Guide with Tax Rates, PE and Anti-Abuse Test" },
+    readMore: { href: "/hong-kong-to-india/india-hong-kong-dtaa", label: "Read more: India-Hong Kong DTAA: Article-by-Article Guide with Tax Rates, PE and Anti-Abuse Test" },
     items: [
       { n: 116, id: "what-is-the-indian-withholding-rate-on-dividends-paid-to-a-h", q: "What is the Indian withholding rate on dividends paid to a Hong Kong parent?", a: "5% of the gross amount under the treaty, if the beneficial owner is a Hong Kong resident and the paperwork is in place. The domestic rate is higher." },
       { n: 117, id: "what-are-the-treaty-rates-on-interest-royalties-and-technica", q: "What are the treaty rates on interest, royalties and technical fees?", a: "10% of the gross amount for each, with 0% on interest paid to the government, the RBI and designated bodies such as the HKMA." },
@@ -267,7 +267,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "india-press-note-3-and-hong-kong-entities",
     label: "Press Note 3 and Hong Kong Companies: Why a Hong Kong Parent Still Needs Government Approval",
-    readMore: { href: "/hong-kong-to-india/india-press-note-3-and-hong-kong-entities", label: "Read the full guide: Press Note 3 and Hong Kong Companies: Why a Hong Kong Parent Still Needs Government Approval" },
+    readMore: { href: "/hong-kong-to-india/india-press-note-3-and-hong-kong-entities", label: "Read more: Press Note 3 and Hong Kong Companies: Why a Hong Kong Parent Still Needs Government Approval" },
     items: [
       { n: 123, id: "does-a-hong-kong-company-need-government-approval-to-invest-", q: "Does a Hong Kong company need government approval to invest in India?", a: "Treat it as yes. India has treated Hong Kong with China for Press Note 3, and after the March 2026 Cabinet decision a DPIIT official was reported to say that firms registered in China and Hong Kong still need prior approval." },
       { n: 124, id: "does-the-2026-easing-help-a-hong-kong-parent", q: "Does the 2026 easing help a Hong Kong parent?", a: "No, as reported. The 10% passive-ownership route is for entities from non-land-border countries with minority land-border beneficial owners." },
@@ -281,7 +281,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "relocate-hong-kong-staff",
     label: "Relocating Hong Kong Staff to India: Visas, Registration and Family",
-    readMore: { href: "/hong-kong-to-india/relocate-hong-kong-staff", label: "Read the full guide: Relocating Hong Kong Staff to India: Visas, Registration and Family" },
+    readMore: { href: "/hong-kong-to-india/relocate-hong-kong-staff", label: "Read more: Relocating Hong Kong Staff to India: Visas, Registration and Family" },
     items: [
       { n: 130, id: "what-visa-does-a-hong-kong-employee-need-to-work-in-an-india", q: "What visa does a Hong Kong employee need to work in an Indian subsidiary?", a: "An employment visa, with a minimum salary of USD 25,000 a year and an appointment letter from the Indian company. A business visa does not allow productive work." },
       { n: 131, id: "do-hong-kong-staff-need-to-register-in-india", q: "Do Hong Kong staff need to register in India?", a: "A foreign national staying more than 180 days must register with the FRRO within 14 days of arrival." },
@@ -295,7 +295,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "repatriating-profits",
     label: "Repatriating Profits from India to Hong Kong: Dividends, Fees, Royalties and Loans",
-    readMore: { href: "/hong-kong-to-india/repatriating-profits", label: "Read the full guide: Repatriating Profits from India to Hong Kong: Dividends, Fees, Royalties and Loans" },
+    readMore: { href: "/hong-kong-to-india/repatriating-profits", label: "Read more: Repatriating Profits from India to Hong Kong: Dividends, Fees, Royalties and Loans" },
     items: [
       { n: 137, id: "what-is-the-withholding-tax-on-dividends-paid-from-india-to-", q: "What is the withholding tax on dividends paid from India to a Hong Kong parent?", a: "5% of the gross amount under the treaty if the Hong Kong company is the beneficial owner and the paperwork is in place. The domestic rate on dividends to non-residents is about 20% plus surcharge and cess." },
       { n: 138, id: "which-forms-do-i-need-to-send-money-to-hong-kong", q: "Which forms do I need to send money to Hong Kong?", a: "Form 145 for the remittance, and Form 146 where a chartered accountant's certificate is needed, along with Form 41 and the tax residency certificate for treaty rates." },
@@ -309,7 +309,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "structure-options",
     label: "Structure Options in India for a Hong Kong Company: Subsidiary, LLP, Branch, Liaison, Project Office or JV",
-    readMore: { href: "/hong-kong-to-india/structure-options", label: "Read the full guide: Structure Options in India for a Hong Kong Company: Subsidiary, LLP, Branch, Liaison, Project Office or JV" },
+    readMore: { href: "/hong-kong-to-india/structure-options", label: "Read more: Structure Options in India for a Hong Kong Company: Subsidiary, LLP, Branch, Liaison, Project Office or JV" },
     items: [
       { n: 144, id: "what-is-the-best-structure-for-a-hong-kong-company-in-india", q: "What is the best structure for a Hong Kong company in India?", a: "For most, a wholly owned private limited company, because it limits liability and is easy to fund and exit." },
       { n: 145, id: "can-i-use-an-llp", q: "Can I use an LLP?", a: "In sectors with 100% automatic FDI and no performance-linked conditions, subject to the Press Note 3 approval for Hong Kong investors." },
@@ -323,7 +323,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "transfer-pricing",
     label: "Transfer Pricing for Hong Kong Groups in India: Trading Hubs, Re-Invoicing and Services",
-    readMore: { href: "/hong-kong-to-india/transfer-pricing", label: "Read the full guide: Transfer Pricing for Hong Kong Groups in India: Trading Hubs, Re-Invoicing and Services" },
+    readMore: { href: "/hong-kong-to-india/transfer-pricing", label: "Read more: Transfer Pricing for Hong Kong Groups in India: Trading Hubs, Re-Invoicing and Services" },
     items: [
       { n: 151, id: "does-india-apply-transfer-pricing-to-hong-kong-related-parti", q: "Does India apply transfer pricing to Hong Kong related parties?", a: "Yes. International transactions with associated enterprises, including Hong Kong affiliates, must be at arm's length and documented." },
       { n: 152, id: "can-i-use-a-hong-kong-re-invoicing-company", q: "Can I use a Hong Kong re-invoicing company?", a: "Only with real functions and risk control in Hong Kong. A thin re-invoicing layer can be disallowed or recharacterised." },

@@ -31,7 +31,7 @@ const toc = [
   { id: "cost", label: "What it costs and how long it takes" },
   { id: "mistakes", label: "Six mistakes Russian companies make" },
   { id: "exit", label: "Selling, restructuring or closing the Indian subsidiary" },
-  { id: "series", label: "The full guide series" },
+  { id: "series", label: "Our Services and Resources for Russian Companies" },
   { id: "russia-subsidiary-checks", label: "Three checks before you commit" },
   { id: "help", label: "How AU Corporate can help" },
   { id: "faq", label: "Frequently asked questions" },
@@ -122,10 +122,10 @@ export default function RussiaToIndiaHubPage() {
         <GuideTOC items={toc} />
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          This guide is written for the founders, finance heads and operations leads of Russian companies
+          This page is written for the founders, finance heads and operations leads of Russian companies
           deciding how to enter India, including engineering, energy, pharmaceutical, technology and trading
           groups. It follows the order of the decisions: FDI route, sanctions and banking, structure, set-up,
-          money, tax, Russian-side duties, compliance and people. Each section links to a deeper guide. Indian
+          money, tax, Russian-side duties, compliance and people. Each section links to the detailed page and to the AU Corporate service that handles it. Indian
           tax law changed on 1 April 2026, when the Income-tax Act, 2025 replaced the 1961 Act; where a form has
           a new name, we show the new name with the earlier one in brackets.
         </p>
@@ -202,7 +202,7 @@ export default function RussiaToIndiaHubPage() {
         </ul>
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          Read the full guide:{" "}
+          Read more:{" "}
           <Link href="/russia-to-india/sanctions-and-payments-for-russian-companies" className="text-blue-800 font-semibold hover:underline">Sanctions, banking and payments</Link>.
         </p>
 
@@ -287,7 +287,7 @@ export default function RussiaToIndiaHubPage() {
         </ul>
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          Related guides:{" "}
+          Related services and resources:{" "}
           <Link href="/russia-to-india/funding-and-fema" className="text-blue-800 font-semibold hover:underline">Funding and FEMA</Link>{" "}
           and{" "}
           <Link href="/russia-to-india/repatriating-profits" className="text-blue-800 font-semibold hover:underline">Getting money out of India</Link>.
@@ -352,7 +352,7 @@ export default function RussiaToIndiaHubPage() {
         </ul>
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          Related guides:{" "}
+          Related services and resources:{" "}
           <Link href="/russia-to-india/transfer-pricing" className="text-blue-800 font-semibold hover:underline">Transfer pricing</Link>,{" "}
           <Link href="/russia-to-india/india-russia-dtaa" className="text-blue-800 font-semibold hover:underline">India-Russia tax treaty, article by article</Link>{" "}
           and{" "}
@@ -501,7 +501,7 @@ export default function RussiaToIndiaHubPage() {
           <Link href="/russia-to-india/exit-and-restructuring" className="text-blue-800 font-semibold hover:underline">exit and restructuring for Russian companies</Link>.
         </p>
 
-        <h2 id="series" className="text-2xl font-bold text-gray-900 mt-12 mb-6">The full guide series</h2>
+        <h2 id="series" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Our Services and Resources for Russian Companies</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={seriesCards} />
         </div>
@@ -579,7 +579,7 @@ export default function RussiaToIndiaHubPage() {
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources and how this page is maintained</h2>
         <GuideSources
-          note="This guide is based on Press Note 3 (2020) and its 2026 amendments, the Companies Act, 2013, FEMA and the Non-Debt Instruments Rules, 2019, the Consolidated FDI Policy, the Income-tax Act, 2025, the India-Russia tax treaty and the MLI, reported Bank of Russia rules, and India's Digital Personal Data Protection Rules, 2025. Rules change often. We review this page at least quarterly and show the review date at the top."
+          note="This page is based on Press Note 3 (2020) and its 2026 amendments, the Companies Act, 2013, FEMA and the Non-Debt Instruments Rules, 2019, the Consolidated FDI Policy, the Income-tax Act, 2025, the India-Russia tax treaty and the MLI, reported Bank of Russia rules, and India's Digital Personal Data Protection Rules, 2025. Rules change often. We review this page at least quarterly and show the review date at the top."
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
             { label: "Reserve Bank of India", href: "https://www.rbi.org.in" },

@@ -132,7 +132,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "incorporation-process",
     label: "Incorporation Process for an Indian Subsidiary, Step by Step",
-    readMore: { href: "/japan-to-india/incorporation-process", label: "Read the full guide: Incorporation Process for an Indian Subsidiary, Step by Step" },
+    readMore: { href: "/japan-to-india/incorporation-process", label: "Read more: Incorporation Process for an Indian Subsidiary, Step by Step" },
     items: [
       { n: 56, id: "how-long-does-it-take-to-incorporate-an-indian-subsidiary-fr", q: "How long does it take to incorporate an Indian subsidiary from Japan?", a: "Typically 4 to 6 weeks from the day the apostilled Japanese documents reach India, with the SPICe+ filing itself taking 7 to 15 working days." },
       { n: 57, id: "which-japanese-documents-are-needed", q: "Which Japanese documents are needed?", a: "A certificate of registered matters, the articles of incorporation, a board or member resolution and identity documents for the directors, with certified English translations." },
@@ -147,7 +147,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "subsidiary-vs-branch-vs-liaison-office-vs-llp",
     label: "Subsidiary vs Branch vs Liaison Office vs LLP in India",
-    readMore: { href: "/japan-to-india/subsidiary-vs-branch-vs-liaison-office-vs-llp", label: "Read the full guide: Subsidiary vs Branch vs Liaison Office vs LLP in India" },
+    readMore: { href: "/japan-to-india/subsidiary-vs-branch-vs-liaison-office-vs-llp", label: "Read more: Subsidiary vs Branch vs Liaison Office vs LLP in India" },
     items: [
       { n: 64, id: "which-structure-do-most-japanese-companies-use-in-india", q: "Which structure do most Japanese companies use in India?", a: "A wholly owned private limited subsidiary, sometimes with an Indian partner as a joint venture." },
       { n: 65, id: "can-a-japanese-company-own-100-of-an-indian-subsidiary", q: "Can a Japanese company own 100% of an Indian subsidiary?", a: "Yes, in most sectors under the Automatic Route. A few sectors cap foreign ownership or require government approval." },
@@ -162,7 +162,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "resident-director",
     label: "Resident Director Requirement for an Indian Company",
-    readMore: { href: "/japan-to-india/resident-director", label: "Read the full guide: Resident Director Requirement for an Indian Company" },
+    readMore: { href: "/japan-to-india/resident-director", label: "Read more: Resident Director Requirement for an Indian Company" },
     items: [
       { n: 72, id: "does-the-resident-director-have-to-be-an-indian-citizen", q: "Does the resident director have to be an Indian citizen?", a: "No. Any individual who stayed in India for 182 days or more in the financial year qualifies, including a Japanese national posted to India." },
       { n: 73, id: "can-a-chuzaiin-be-the-resident-director", q: "Can a chuzaiin be the resident director?", a: "Yes, if the chuzaiin is in India for at least 182 days in the financial year. A full-year posting usually meets the test." },
@@ -177,7 +177,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "funding-fema-fc-gpr",
     label: "Funding an Indian Subsidiary: FEMA and Form FC-GPR",
-    readMore: { href: "/japan-to-india/funding-fema-fc-gpr", label: "Read the full guide: Funding an Indian Subsidiary: FEMA and Form FC-GPR" },
+    readMore: { href: "/japan-to-india/funding-fema-fc-gpr", label: "Read more: Funding an Indian Subsidiary: FEMA and Form FC-GPR" },
     items: [
       { n: 80, id: "can-a-japanese-parent-remit-in-yen", q: "Can a Japanese parent remit in yen?", a: "Yes. The parent can send yen or US dollars. The Indian authorised dealer bank converts the money into rupees on arrival and issues a foreign inward remittance certificate (FIRC), which supports the later RBI filing." },
       { n: 81, id: "when-must-the-indian-company-allot-shares-to-the-japanese-pa", q: "When must the Indian company allot shares to the Japanese parent?", a: "Within 60 days of the money reaching the Indian bank account. If shares are not allotted in time, the amount has to be returned to the parent within the following 15 days unless the RBI allows otherwise." },
@@ -194,7 +194,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "share-valuation",
     label: "Share Valuation for Foreign Investment in India",
-    readMore: { href: "/japan-to-india/share-valuation", label: "Read the full guide: Share Valuation for Foreign Investment in India" },
+    readMore: { href: "/japan-to-india/share-valuation", label: "Read more: Share Valuation for Foreign Investment in India" },
     items: [
       { n: 90, id: "who-can-certify-the-value-of-shares-issued-to-a-japanese-par", q: "Who can certify the value of shares issued to a Japanese parent?", a: "A Chartered Accountant or a SEBI-registered merchant banker, using an internationally accepted pricing method." },
       { n: 91, id: "can-shares-be-issued-to-the-japanese-parent-at-face-value", q: "Can shares be issued to the Japanese parent at face value?", a: "At incorporation, usually yes, because face value equals fair value for a new company. Later issues must be at or above the fair value at that time." },
@@ -209,7 +209,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "eor-vs-subsidiary",
     label: "EOR vs Subsidiary in India: Right for a Japanese Company?",
-    readMore: { href: "/japan-to-india/eor-vs-subsidiary", label: "Read the full guide: EOR vs Subsidiary in India: Right for a Japanese Company?" },
+    readMore: { href: "/japan-to-india/eor-vs-subsidiary", label: "Read more: EOR vs Subsidiary in India: Right for a Japanese Company?" },
     items: [
       { n: 98, id: "what-is-an-employer-of-record-in-india", q: "What is an employer of record in India?", a: "An Indian company that legally employs staff on behalf of a foreign business, which directs the work and pays a service fee." },
       { n: 99, id: "is-an-eor-cheaper-than-a-subsidiary-for-a-japanese-company", q: "Is an EOR cheaper than a subsidiary for a Japanese company?", a: "For a few employees, usually yes. As the team grows, the per-employee fees usually make a subsidiary cheaper." },
@@ -224,7 +224,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "hiring-and-payroll",
     label: "Hiring in India: Contracts, Payroll and Statutory Compliance",
-    readMore: { href: "/japan-to-india/hiring-and-payroll", label: "Read the full guide: Hiring in India: Contracts, Payroll and Statutory Compliance" },
+    readMore: { href: "/japan-to-india/hiring-and-payroll", label: "Read more: Hiring in India: Contracts, Payroll and Statutory Compliance" },
     items: [
       { n: 106, id: "does-every-indian-employee-need-a-written-contract", q: "Does every Indian employee need a written contract?", a: "Yes. A written contract or appointment letter setting out pay, hours, leave and notice is expected under the labour codes." },
       { n: 107, id: "when-does-provident-fund-become-compulsory", q: "When does provident fund become compulsory?", a: "From 20 employees, though many Japanese-owned companies register earlier voluntarily." },
@@ -239,7 +239,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "expat-visa",
     label: "Sending a Japanese Executive to India: Visa, Housing and Tax",
-    readMore: { href: "/japan-to-india/expat-visa", label: "Read the full guide: Sending a Japanese Executive to India: Visa, Housing and Tax" },
+    readMore: { href: "/japan-to-india/expat-visa", label: "Read more: Sending a Japanese Executive to India: Visa, Housing and Tax" },
     items: [
       { n: 114, id: "what-visa-does-a-japanese-chuzaiin-need-for-india", q: "What visa does a Japanese chuzaiin need for India?", a: "An Employment Visa sponsored by the Indian company, with family members on dependant visas." },
       { n: 115, id: "when-must-a-chuzaiin-register-with-the-frro", q: "When must a chuzaiin register with the FRRO?", a: "Within 14 days of arrival, if the stay will exceed 180 days." },
@@ -254,7 +254,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "esop",
     label: "ESOPs for Indian Employees of a Japanese Parent Company",
-    readMore: { href: "/japan-to-india/esop", label: "Read the full guide: ESOPs for Indian Employees of a Japanese Parent Company" },
+    readMore: { href: "/japan-to-india/esop", label: "Read more: ESOPs for Indian Employees of a Japanese Parent Company" },
     items: [
       { n: 122, id: "can-indian-employees-join-a-japanese-parent-s-stock-option-p", q: "Can Indian employees join a Japanese parent's stock option plan?", a: "Yes. Indian residents can acquire shares of a foreign parent under an employee plan, subject to FEMA conditions and reporting." },
       { n: 123, id: "when-are-indian-employees-taxed-on-parent-plan-awards", q: "When are Indian employees taxed on parent-plan awards?", a: "At exercise of an option or vesting of an RSU, on the fair market value less the price paid, as salary; and again on sale, as capital gains." },
@@ -269,7 +269,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "transfer-pricing",
     label: "Transfer Pricing in India for Japanese-Owned Subsidiaries",
-    readMore: { href: "/japan-to-india/transfer-pricing", label: "Read the full guide: Transfer Pricing in India for Japanese-Owned Subsidiaries" },
+    readMore: { href: "/japan-to-india/transfer-pricing", label: "Read more: Transfer Pricing in India for Japanese-Owned Subsidiaries" },
     items: [
       { n: 130, id: "which-transactions-with-the-japanese-parent-need-transfer-pr", q: "Which transactions with the Japanese parent need transfer pricing?", a: "Services, goods, royalties, management fees, cost allocations, loans and guarantees between the subsidiary and any group company outside India." },
       { n: 131, id: "what-is-form-48", q: "What is Form 48?", a: "The accountant's report on international transactions under the Income-tax Act, 2025, previously Form 3CEB, certified by a Chartered Accountant." },
@@ -284,7 +284,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "repatriating-profits",
     label: "Repatriating Profits from India to Japan: Forms and Tax",
-    readMore: { href: "/japan-to-india/repatriating-profits", label: "Read the full guide: Repatriating Profits from India to Japan: Forms and Tax" },
+    readMore: { href: "/japan-to-india/repatriating-profits", label: "Read more: Repatriating Profits from India to Japan: Forms and Tax" },
     items: [
       { n: 138, id: "what-is-the-indian-tax-on-dividends-paid-to-a-japanese-paren", q: "What is the Indian tax on dividends paid to a Japanese parent?", a: "10% under the India-Japan treaty, with a Japanese Certificate of Residence and Form 41, against a higher domestic rate." },
       { n: 139, id: "are-dividends-from-india-taxed-in-japan", q: "Are dividends from India taxed in Japan?", a: "If the parent holds 25% or more for six months, 95% of the dividend is exempt under Japan's foreign dividend exemption." },
@@ -299,7 +299,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "compliance-calendar",
     label: "India Subsidiary Compliance Calendar for Japanese Companies",
-    readMore: { href: "/japan-to-india/compliance-calendar", label: "Read the full guide: India Subsidiary Compliance Calendar for Japanese Companies" },
+    readMore: { href: "/japan-to-india/compliance-calendar", label: "Read more: India Subsidiary Compliance Calendar for Japanese Companies" },
     items: [
       { n: 146, id: "does-a-japanese-parent-with-a-31-march-year-end-avoid-a-repo", q: "Does a Japanese parent with a 31 March year end avoid a reporting bridge?", a: "Mostly, because both years end on 31 March. The Indian accounts still follow Indian standards, so the group pack maps them to J-GAAP or IFRS." },
       { n: 147, id: "when-must-the-indian-agm-be-held", q: "When must the Indian AGM be held?", a: "Within six months of the year end, so by 30 September for a 31 March year." },
@@ -314,7 +314,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "audit-icofr",
     label: "Audit and ICOFR for Indian Subsidiaries of Japanese Companies",
-    readMore: { href: "/japan-to-india/audit-icofr", label: "Read the full guide: Audit and ICOFR for Indian Subsidiaries of Japanese Companies" },
+    readMore: { href: "/japan-to-india/audit-icofr", label: "Read more: Audit and ICOFR for Indian Subsidiaries of Japanese Companies" },
     items: [
       { n: 154, id: "does-every-indian-subsidiary-need-an-audit", q: "Does every Indian subsidiary need an audit?", a: "Yes. Every company must have its financial statements audited each year by a Chartered Accountant, whatever its size." },
       { n: 155, id: "when-is-the-first-auditor-appointed", q: "When is the first auditor appointed?", a: "By the board within 30 days of incorporation; shareholders then appoint the auditor for a five-year term." },
@@ -329,7 +329,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "tax-notices-and-litigation",
     label: "Handling Indian Tax Notices for a Japanese-Owned Subsidiary",
-    readMore: { href: "/japan-to-india/tax-notices-and-litigation", label: "Read the full guide: Handling Indian Tax Notices for a Japanese-Owned Subsidiary" },
+    readMore: { href: "/japan-to-india/tax-notices-and-litigation", label: "Read more: Handling Indian Tax Notices for a Japanese-Owned Subsidiary" },
     items: [
       { n: 162, id: "what-should-a-japanese-owned-subsidiary-do-first-on-receivin", q: "What should a Japanese-owned subsidiary do first on receiving a notice?", a: "Note the section, the tax year and the response date, collect the documents asked for, and inform the parent's tax team if payments to Japan are involved." },
       { n: 163, id: "why-do-withholding-tax-queries-arise-on-payments-to-japan", q: "Why do Withholding Tax queries arise on payments to Japan?", a: "Usually because the 10% treaty rate was applied without a Japanese Certificate of Residence and Form 41 on file for that period." },
@@ -344,7 +344,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "contracts-and-arbitration",
     label: "Contracts and Arbitration in India for Japanese Companies",
-    readMore: { href: "/japan-to-india/contracts-and-arbitration", label: "Read the full guide: Contracts and Arbitration in India for Japanese Companies" },
+    readMore: { href: "/japan-to-india/contracts-and-arbitration", label: "Read more: Contracts and Arbitration in India for Japanese Companies" },
     items: [
       { n: 170, id: "can-a-japanese-court-judgment-be-enforced-in-india", q: "Can a Japanese court judgment be enforced in India?", a: "Not directly. Japan is not a reciprocating territory under Section 44A of the Code of Civil Procedure, so the winning party must file a fresh suit in India, using the Japanese judgment as evidence." },
       { n: 171, id: "is-a-jcaa-arbitration-award-enforceable-in-india", q: "Is a JCAA arbitration award enforceable in India?", a: "Yes. Japan and India are both parties to the New York Convention, so an award seated in Japan can be enforced in India under Part II of the Arbitration and Conciliation Act, 1996, on limited grounds of refusal." },
@@ -359,7 +359,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "global-vat",
     label: "Global VAT for Japanese Companies Selling Abroad",
-    readMore: { href: "/japan-to-india/global-vat", label: "Read the full guide: Global VAT for Japanese Companies Selling Abroad" },
+    readMore: { href: "/japan-to-india/global-vat", label: "Read more: Global VAT for Japanese Companies Selling Abroad" },
     items: [
       { n: 178, id: "does-a-japanese-app-seller-need-indian-gst-registration", q: "Does a Japanese app seller need Indian GST registration?", a: "Yes, if it sells online services to Indian consumers. There is no threshold for OIDAR services, and the rate is 18% IGST." },
       { n: 179, id: "what-if-the-indian-customers-are-businesses", q: "What if the Indian customers are businesses?", a: "Indian businesses registered for GST account for the tax under reverse charge, so the Japanese seller usually does not register for those sales." },
@@ -374,7 +374,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "restructuring-and-exit",
     label: "Restructuring, Mergers and Exit for an Indian Subsidiary",
-    readMore: { href: "/japan-to-india/restructuring-and-exit", label: "Read the full guide: Restructuring, Mergers and Exit for an Indian Subsidiary" },
+    readMore: { href: "/japan-to-india/restructuring-and-exit", label: "Read more: Restructuring, Mergers and Exit for an Indian Subsidiary" },
     items: [
       { n: 186, id: "can-a-japanese-parent-move-its-indian-subsidiary-under-a-sin", q: "Can a Japanese parent move its Indian subsidiary under a Singapore regional headquarters?", a: "Yes, by transferring the shares to the regional company. It is a sale between two non-residents, so FEMA pricing is not tested the same way as a sale to a resident, but Indian capital gains tax and the treaty position of both the seller and the new holder must be checked first." },
       { n: 187, id: "how-are-two-indian-subsidiaries-of-the-same-japanese-group-c", q: "How are two Indian subsidiaries of the same Japanese group combined?", a: "Through a merger scheme approved by the National Company Law Tribunal, or the fast-track route under Section 233 of the Companies Act, 2013 where one is the wholly owned subsidiary of the other." },
@@ -389,7 +389,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "common-mistakes",
     label: "10 Common Mistakes Japanese Companies Make Setting Up in India",
-    readMore: { href: "/japan-to-india/common-mistakes", label: "Read the full guide: 10 Common Mistakes Japanese Companies Make Setting Up in India" },
+    readMore: { href: "/japan-to-india/common-mistakes", label: "Read more: 10 Common Mistakes Japanese Companies Make Setting Up in India" },
     items: [
       { n: 194, id: "what-is-the-most-common-mistake-japanese-companies-make-in-i", q: "What is the most common mistake Japanese companies make in India?", a: "Running internal approvals and Indian deadlines on separate tracks, so that allotment, reporting or auditor appointments miss their fixed windows." },
       { n: 195, id: "why-do-japanese-documents-get-rejected", q: "Why do Japanese documents get rejected?", a: "Usually because the steps were done out of order, the translation is uncertified, or the certificate of registered matters is older than MOFA accepts for an apostille." },
@@ -404,7 +404,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "dtaa-pe-risk",
     label: "India-Japan Tax Treaty and Permanent Establishment Risk",
-    readMore: { href: "/japan-to-india/dtaa-pe-risk", label: "Read the full guide: India-Japan Tax Treaty and Permanent Establishment Risk" },
+    readMore: { href: "/japan-to-india/dtaa-pe-risk", label: "Read more: India-Japan Tax Treaty and Permanent Establishment Risk" },
     items: [
       { n: 202, id: "what-is-a-dtaa", q: "What is a DTAA?", a: "A double taxation avoidance agreement. It allocates taxing rights between two countries and can reduce Withholding Tax on cross-border payments." },
       { n: 203, id: "what-does-the-parent-need-to-claim-treaty-rates", q: "What does the parent need to claim treaty rates?", a: "A Japanese certificate of residence, Form 41 (previously Form 10F) and, where asked, a declaration of no permanent establishment in India." },
@@ -418,7 +418,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "documents-and-apostille",
     label: "Documents and Apostille for a Japanese Parent Company",
-    readMore: { href: "/japan-to-india/documents-and-apostille", label: "Read the full guide: Documents and Apostille for a Japanese Parent Company" },
+    readMore: { href: "/japan-to-india/documents-and-apostille", label: "Read more: Documents and Apostille for a Japanese Parent Company" },
     items: [
       { n: 209, id: "which-japanese-documents-need-an-apostille-for-an-indian-sub", q: "Which Japanese documents need an apostille for an Indian subsidiary, and who issues it?", a: "The Japanese parent's certificate of registered matters and seal certificate, its articles of incorporation, the board resolution authorizing the investment, and the passports and address proofs of its directors and authorized signatory all need an apostille, with English translations. The Ministry of Foreign Affairs of Japan issues apostilles. Official documents from the Legal Affairs Bureau are apostilled directly, while private documents such as board resolutions are notarized and certified by the Legal Affairs Bureau first. No Indian embassy legalization is needed." },
       { n: 210, id: "are-india-and-japan-both-members-of-the-hague-apostille-conv", q: "Are India and Japan both members of the Hague Apostille Convention?", a: "India and Japan are both members of the Hague Apostille Convention. Documents apostilled in Japan are accepted in India without further consular legalization." },
@@ -429,7 +429,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "japan-parent-obligations",
     label: "Japanese Parent Reporting for an Indian Subsidiary",
-    readMore: { href: "/japan-to-india/japan-parent-obligations", label: "Read the full guide: Japanese Parent Reporting for an Indian Subsidiary" },
+    readMore: { href: "/japan-to-india/japan-parent-obligations", label: "Read more: Japanese Parent Reporting for an Indian Subsidiary" },
     items: [
       { n: 213, id: "does-a-japanese-company-have-to-report-its-indian-subsidiary", q: "Does a Japanese company have to report its Indian subsidiary to Japan's National Tax Agency?", a: "A Japanese company generally reflects its Indian subsidiary in its Japanese corporate tax return, including tests under the CFC rules, the foreign dividend exemption and transfer pricing documentation. This should be confirmed with a Japanese tax adviser." },
       { n: 214, id: "will-the-indian-financial-year-cause-problems", q: "Will the Indian financial year cause problems?", a: "The Indian financial year needs planning, because the Indian year ends 31 March and a Japanese parent often reports on a different year-end. A reporting bridge solves this." },
@@ -492,7 +492,7 @@ export default function JapanToIndiaFaqPage() {
         <GuideAnswerBox title="How to use this page">
           The first five groups answer the general questions Japanese head offices raise when planning India.
           The groups after them follow each topic guide in the series, from incorporation to exit, with a link
-          to the full guide at the end of each group. For the step-by-step picture, start with the{" "}
+          to the detailed page at the end of each group. For the step-by-step picture, start with the{" "}
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">India entry services for Japanese companies</Link>{" "}
           for Japanese companies.
         </GuideAnswerBox>

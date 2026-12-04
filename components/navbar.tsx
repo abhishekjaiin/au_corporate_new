@@ -9,7 +9,6 @@ import {
   X,
   ChevronDown,
   ArrowRight,
-  Cpu,
 } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { WhatsAppIcon } from "@/components/WhatsAppIcon"
@@ -55,12 +54,6 @@ const dbiColumns: { heading: string; items: DbiItem[] }[] = [
     ],
   },
 ]
-
-// ── Services — matches the /services hub's own 8 categories & icons ────────
-const coreServiceLinks = [
-  { label: "India – OIDAR & GST Registration", desc: "GST registration & GSTR-5A filing", href: "/oidar-gst-registration-india", icon: Cpu },
-]
-
 
 // ── About ────────────────────────────────────────────────────────────────
 const insightsLinks = [
@@ -193,64 +186,6 @@ export function Navbar() {
               )}
             </div>
 
-            {/* SERVICES */}
-            <div
-              className="relative flex items-center"
-              onMouseEnter={() => openMenu("services")}
-              onMouseLeave={scheduleClose}
-            >
-              <button
-                type="button"
-                onClick={() => setActiveMenu(activeMenu === "services" ? null : "services")}
-                className="flex items-center gap-1 px-3 py-2 text-sm text-gray-700 hover:text-black"
-                aria-haspopup="true"
-                aria-expanded={activeMenu === "services"}
-              >
-                Services <ChevronDown className="h-4 w-4" aria-hidden="true" />
-              </button>
-
-              {activeMenu === "services" && (
-                <div
-                  className="fixed left-1/2 top-20 z-50 w-[min(640px,calc(100vw-2rem))] -translate-x-1/2"
-                  onMouseEnter={cancelClose}
-                  onMouseLeave={scheduleClose}
-                >
-                  <div className="flex overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-2xl">
-                    {/* Navy service-line rail */}
-                    <div className="w-[62%] py-4 bg-blue">
-                      {coreServiceLinks.map((item) => (
-                        <Link
-                          key={item.label}
-                          href={item.href}
-                          className="group mx-2 flex items-start gap-3 rounded-lg px-4 py-2.5 transition-colors hover:bg-white/10"
-                        >
-                          <item.icon className="mt-0.5 h-4 w-4 shrink-0 text-yellow-400" aria-hidden="true" />
-                          <span>
-                            <span className="block text-sm font-medium text-white">{item.label}</span>
-                            <span className="block text-xs text-white/60">{item.desc}</span>
-                          </span>
-                        </Link>
-                      ))}
-                    </div>
-
-                    {/* CTA */}
-                    <div className="flex w-[38%] flex-col justify-between p-5">
-                      <Link
-                        href="/contact"
-                        className="mt-4 block rounded-xl border border-gray-200 bg-gray-100 p-4 transition-colors hover:border-gold"
-                      >
-                        <p className="text-sm font-semibold text-[#081a42]">Not sure where to start?</p>
-                        <p className="mt-1 text-xs text-gray-500">Talk to an expert about your specific requirement.</p>
-                        <span className="mt-2 inline-flex items-center gap-1 text-xs font-semibold text-gold-dark">
-                          Get in touch <ArrowRight className="h-3 w-3" aria-hidden="true" />
-                        </span>
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              )}
-            </div>
-
             {/* INSIGHTS */}
             <div
               className="relative flex items-center"
@@ -356,22 +291,6 @@ export function Navbar() {
               })}
               <Link href="/contact" onClick={closeMobile} className="mt-4 block rounded-xl p-4 bg-blue">
                 <span className="block text-sm font-semibold text-white">Not sure which entity type fits?</span>
-                <span className="mt-1 inline-flex items-center gap-1 text-xs font-semibold text-yellow-400">Talk to an expert <ArrowRight className="h-3 w-3" aria-hidden="true" /></span>
-              </Link>
-            </MobileGroup>
-
-            <MobileGroup label="Services" open={mobileMenu === "services"} onToggle={() => setMobileMenu(mobileMenu === "services" ? null : "services")}>
-              {coreServiceLinks.map((item) => (
-                <Link key={item.label} href={item.href} onClick={closeMobile} className="flex items-start gap-3 py-2">
-                  <item.icon className="mt-0.5 h-4 w-4 shrink-0 text-[#081a42]" aria-hidden="true" />
-                  <span>
-                    <span className="block text-sm">{item.label}</span>
-                    <span className="block text-xs text-gray-500">{item.desc}</span>
-                  </span>
-                </Link>
-              ))}
-              <Link href="/contact" onClick={closeMobile} className="mt-4 block rounded-xl p-4 bg-blue">
-                <span className="block text-sm font-semibold text-white">Not sure where to start?</span>
                 <span className="mt-1 inline-flex items-center gap-1 text-xs font-semibold text-yellow-400">Talk to an expert <ArrowRight className="h-3 w-3" aria-hidden="true" /></span>
               </Link>
             </MobileGroup>

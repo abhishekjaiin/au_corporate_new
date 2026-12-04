@@ -28,7 +28,7 @@ const toc = [
   { id: "mistakes", label: "Six mistakes US companies make when setting up in India" },
   { id: "beyond", label: "Beyond setup: audit, disputes, contracts and restructuring" },
   { id: "treaties", label: "India-US tax treaty and social security for US expats" },
-  { id: "series", label: "The full guide series" },
+  { id: "series", label: "Our Services and Resources for US Companies" },
   { id: "help", label: "How AU Corporate can help" },
   { id: "faq", label: "Frequently asked questions" },
   { id: "sources", label: "Sources and how this page is maintained" },
@@ -114,9 +114,9 @@ export default function UsaToIndiaHubPage() {
         <GuideTOC items={toc} />
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          This guide is for US founders, CFOs and COOs deciding how to enter India. It explains the structure,
+          This page is for US founders, CFOs and COOs deciding how to enter India. It explains the structure,
           the process, the flow of money, tax, and the compliance an Indian subsidiary carries every year, in
-          plain terms and with the form names your advisers will use. Each section links to a deeper guide.
+          plain terms and with the form names your advisers will use. Each section links to the detailed page and to the AU Corporate service that handles it.
         </p>
 
         <h2 id="at-a-glance" className="text-2xl font-bold text-gray-900 mt-12 mb-4">India subsidiary at a glance</h2>
@@ -235,7 +235,7 @@ export default function UsaToIndiaHubPage() {
         </ul>
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          Related guides:{" "}
+          Related services and resources:{" "}
           <Link href="/usa-to-india/funding-fema-fc-gpr" className="text-blue-800 font-semibold hover:underline">Funding and FC-GPR</Link>,{" "}
           <Link href="/usa-to-india/share-valuation" className="text-blue-800 font-semibold hover:underline">Share valuation</Link>,{" "}
           <Link href="/usa-to-india/repatriating-profits" className="text-blue-800 font-semibold hover:underline">Repatriating profits</Link>.
@@ -258,7 +258,7 @@ export default function UsaToIndiaHubPage() {
         </ul>
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          Related guides:{" "}
+          Related services and resources:{" "}
           <Link href="/usa-to-india/transfer-pricing" className="text-blue-800 font-semibold hover:underline">Transfer pricing</Link>,{" "}
           <Link href="/usa-to-india/dtaa-pe-risk" className="text-blue-800 font-semibold hover:underline">Tax treaty and PE risk</Link>,{" "}
           <Link href="/usa-to-india/us-parent-obligations" className="text-blue-800 font-semibold hover:underline">US parent obligations</Link>.
@@ -310,7 +310,7 @@ export default function UsaToIndiaHubPage() {
 
         <div className="bg-secondary/40 border-l-4 border-blue-800 rounded-lg p-4 mb-4 text-sm text-gray-700">
           <strong>Note on the new tax law.</strong> The Income-tax Act, 2025 and the Income-tax Rules, 2026
-          apply from 1 April 2026 (tax year 2026-27 onward). This guide gives the new form and section names,
+          apply from 1 April 2026 (tax year 2026-27 onward). This page gives the new form and section names,
           with the earlier names under the Income-tax Act, 1961 in brackets. Returns and reports for earlier
           years still follow the 1961 Act and its old forms. Dates and form applicability should be confirmed
           each year.
@@ -336,7 +336,7 @@ export default function UsaToIndiaHubPage() {
         </ul>
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          Related guides:{" "}
+          Related services and resources:{" "}
           <Link href="/usa-to-india/eor-vs-subsidiary" className="text-blue-800 font-semibold hover:underline">EOR vs. subsidiary</Link>{" "}
           and{" "}
           <Link href="/usa-to-india/hiring-and-payroll" className="text-blue-800 font-semibold hover:underline">Hiring and payroll</Link>.
@@ -412,7 +412,7 @@ export default function UsaToIndiaHubPage() {
         </p>
 
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
-          <li><Link href="/usa-to-india/tax-and-social-security-treaties" className="text-blue-800 font-semibold hover:underline">India-US tax treaty and social security: the complete guide</Link></li>
+          <li><Link href="/usa-to-india/tax-and-social-security-treaties" className="text-blue-800 font-semibold hover:underline">India-US tax treaty and social security</Link></li>
           <li><Link href="/usa-to-india/tax-and-social-security-treaties/india-us-dtaa-guide" className="text-blue-800 font-semibold hover:underline">The India-US Tax Treaty (DTAA) Explained</Link></li>
           <li><Link href="/usa-to-india/tax-and-social-security-treaties/dtaa-withholding-rates" className="text-blue-800 font-semibold hover:underline">India-US DTAA Withholding Tax Rates</Link></li>
           <li><Link href="/usa-to-india/tax-and-social-security-treaties/treaty-benefits-documents" className="text-blue-800 font-semibold hover:underline">How to Claim India-US Treaty Benefits</Link></li>
@@ -423,7 +423,7 @@ export default function UsaToIndiaHubPage() {
           <li><Link href="/usa-to-india/tax-and-social-security-treaties/faq" className="text-blue-800 font-semibold hover:underline">Treaty and social security FAQs</Link></li>
         </ul>
 
-        <h2 id="series" className="text-2xl font-bold text-gray-900 mt-12 mb-6">The full guide series</h2>
+        <h2 id="series" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Our Services and Resources for US Companies</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={seriesCards} />
         </div>
@@ -495,7 +495,7 @@ export default function UsaToIndiaHubPage() {
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources and how this page is maintained</h2>
         <GuideSources
-          note="This guide is based on the Companies Act, 2013, the Foreign Exchange Management Act, 1999 and the Non-Debt Instruments Rules, 2019, the Consolidated FDI Policy, and guidance from the Ministry of Corporate Affairs and the Reserve Bank of India. Indian rules, forms and due dates change often. We review this page at least quarterly and after major budget or RBI changes, and show the date of the last review at the top. This page is general information, not legal or tax advice."
+          note="This page is based on the Companies Act, 2013, the Foreign Exchange Management Act, 1999 and the Non-Debt Instruments Rules, 2019, the Consolidated FDI Policy, and guidance from the Ministry of Corporate Affairs and the Reserve Bank of India. Indian rules, forms and due dates change often. We review this page at least quarterly and after major budget or RBI changes, and show the date of the last review at the top. This page is general information, not legal or tax advice."
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
             { label: "Reserve Bank of India: FEMA and FIRMS portal", href: "https://www.rbi.org.in" },

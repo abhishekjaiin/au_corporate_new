@@ -15,7 +15,7 @@ const PAGE_URL = "https://www.theaucorp.com/usa-to-india/tax-and-social-security
 const PARENT_URL = "https://www.theaucorp.com/usa-to-india"
 
 const toc = [
-  { id: "map", label: "What this guide covers" },
+  { id: "map", label: "What this page covers" },
   { id: "two", label: "Two systems, two different answers" },
   { id: "path", label: "A practical path for a US company" },
   { id: "who", label: "Who this is for" },
@@ -61,7 +61,7 @@ export default function TaxAndSocialSecurityTreatiesPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="India-US Tax Treaty and Social Security: The Complete Guide for US Companies and Expats"
+        headline="India-US Tax Treaty and Social Security for US Companies and Expats"
         description="The India-US tax treaty (DTAA) and social security for US expats: treaty rates, residency, EPF, FICA and the missing totalization agreement."
         datePublished="2026-10-14"
         dateModified="2026-10-14"
@@ -120,7 +120,7 @@ export default function TaxAndSocialSecurityTreatiesPage() {
           </table>
         </div>
 
-        <h2 id="map" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What this guide covers</h2>
+        <h2 id="map" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What this page covers</h2>
         <div className="overflow-x-auto mb-8">
           <table className="w-full border-collapse border border-gray-300 text-sm">
             <thead className="bg-[#081a42] text-white">
@@ -254,7 +254,7 @@ export default function TaxAndSocialSecurityTreatiesPage() {
           seeAllDescription="50 plain answers on the India-US tax treaty, withholding rates, expat tax and social security."
         />
 
-        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related guides</h2>
+        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={relatedCards2} />
         </div>

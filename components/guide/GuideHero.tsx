@@ -1,6 +1,7 @@
 import { AuthorLink } from "@/components/AuthorLink"
 import { InquiryTrigger } from "@/components/InquiryTrigger"
 import { GuideHeroFacts } from "@/components/guide/GuideHeroFacts"
+import { GuideServiceBand } from "@/components/guide/GuideServiceBand"
 
 /**
  * Hero for country pages and the other in-depth pages. It uses the same
@@ -21,6 +22,7 @@ export function GuideHero({
   updated: string
 }) {
   return (
+    <>
     <section className="bg-gradient-to-r from-[#081a42] to-[#0d2a5c] text-white py-14 md:py-16">
       <div className="max-w-6xl mx-auto px-4">
         <div className="flex flex-col lg:flex-row gap-10 lg:items-center">
@@ -50,5 +52,7 @@ export function GuideHero({
         </div>
       </div>
     </section>
+    <GuideServiceBand />
+    </>
   )
 }

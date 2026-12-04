@@ -49,7 +49,7 @@ const relatedCards = [
   { title: "Funding the Indian Subsidiary: FEMA Rules, Share Allotment and Form FC-GPR", desc: "How a US parent invests in an Indian subsidiary: equity, CCPS, ECB, the 60-day allotment rule, pricing, and RBI reporting through Form FC-GPR on FIRMS.", href: "/usa-to-india/funding-fema-fc-gpr" },
   { title: "Compliance Calendar for an Indian Subsidiary: What Is Due and When", desc: "The recurring compliance of an Indian subsidiary: monthly, quarterly, annual and event-based filings under company, tax, GST, FEMA and labour law.", href: "/usa-to-india/compliance-calendar" },
   { title: "Tax Notices and Disputes in India: What US Companies Should Do", desc: "What to do on receiving an Indian income tax, GST or transfer pricing notice: first steps, appeal routes, DRP, ITAT, MAP and Advance Pricing Agreements.", href: "/usa-to-india/tax-notices-and-litigation" },
-  { title: "India-US Tax Treaty and Social Security: The Complete Guide for US Companies and Expats", desc: "The India-US tax treaty (DTAA) and social security for US expats: treaty rates, residency, EPF, FICA and the missing totalization agreement.", href: "/usa-to-india/tax-and-social-security-treaties" },
+  { title: "India-US Tax Treaty and Social Security for US Companies and Expats", desc: "The India-US tax treaty (DTAA) and social security for US expats: treaty rates, residency, EPF, FICA and the missing totalization agreement.", href: "/usa-to-india/tax-and-social-security-treaties" },
 ]
 
 export default function CommonMistakesPage() {
@@ -213,7 +213,7 @@ export default function CommonMistakesPage() {
           seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
         />
 
-        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related guides</h2>
+        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={relatedCards} />
         </div>

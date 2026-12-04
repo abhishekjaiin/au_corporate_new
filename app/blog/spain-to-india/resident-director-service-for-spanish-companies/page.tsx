@@ -51,7 +51,7 @@ export default function ResidentDirectorServiceForSpanishCompaniesPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Resident Director for an Indian Subsidiary of a Spanish Company: The 182-Day Rule, Who Can Fill the Role, Duties, Liability and Alternatives"
-        description="Every Indian company needs a director who has lived in India for 182 days. This guide explains the rule, the four ways a Spanish group can meet it, the duties and personal liability that come with the seat, what a professional or nominee arrangement must and must not do, and a checklist for appointing one."
+        description="Every Indian company needs a director who has lived in India for 182 days. This page explains the rule, the four ways a Spanish group can meet it, the duties and personal liability that come with the seat, what a professional or nominee arrangement must and must not do, and a checklist for appointing one."
         datePublished="2026-11-02"
         dateModified="2026-11-02"
         isPartOfUrl={PARENT_URL}
@@ -259,7 +259,7 @@ export default function ResidentDirectorServiceForSpanishCompaniesPage() {
           seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
         />
 
-        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related guides</h2>
+        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={relatedCards} />
         </div>

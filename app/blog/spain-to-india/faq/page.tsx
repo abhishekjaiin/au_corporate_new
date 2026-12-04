@@ -61,7 +61,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "compliance-calendar",
     label: "Compliance Calendar for a Spanish-Owned Indian Company: Indian and Spanish Deadlines Side by Side",
-    readMore: { href: "/spain-to-india/compliance-calendar", label: "Read the full guide: Compliance Calendar for a Spanish-Owned Indian Company: Indian and Spanish Deadlines Side by Side" },
+    readMore: { href: "/spain-to-india/compliance-calendar", label: "Read more: Compliance Calendar for a Spanish-Owned Indian Company: Indian and Spanish Deadlines Side by Side" },
     items: [
       { n: 15, id: "when-is-the-annual-general-meeting-due", q: "When is the annual general meeting due?", a: "Within six months of the year end, so by 30 September for a March year end." },
       { n: 16, id: "when-must-aoc-4-and-mgt-7-be-filed", q: "When must AOC-4 and MGT-7 be filed?", a: "AOC-4 within 30 days and MGT-7 within 60 days of the annual general meeting." },
@@ -76,7 +76,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "contracts-courts-arbitration",
     label: "Contracts, Courts and Arbitration in India for Spanish Companies",
-    readMore: { href: "/spain-to-india/contracts-courts-arbitration", label: "Read the full guide: Contracts, Courts and Arbitration in India for Spanish Companies" },
+    readMore: { href: "/spain-to-india/contracts-courts-arbitration", label: "Read more: Contracts, Courts and Arbitration in India for Spanish Companies" },
     items: [
       { n: 23, id: "should-i-choose-arbitration-or-court-for-an-indian-contract", q: "Should I choose arbitration or court for an Indian contract?", a: "Arbitration is usually more reliable, because awards are enforceable under the New York Convention while foreign court judgments are hard to enforce." },
       { n: 24, id: "which-seat-is-common-for-spanish-groups", q: "Which seat is common for Spanish groups?", a: "Madrid, Singapore, London and Paris." },
@@ -92,7 +92,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "cost-of-setting-up-a-subsidiary-in-india-from-spain",
     label: "Cost of Setting Up a Subsidiary in India from Spain: Fee Framework and Budget Checklist",
-    readMore: { href: "/spain-to-india/cost-of-setting-up-a-subsidiary-in-india-from-spain", label: "Read the full guide: Cost of Setting Up a Subsidiary in India from Spain: Fee Framework and Budget Checklist" },
+    readMore: { href: "/spain-to-india/cost-of-setting-up-a-subsidiary-in-india-from-spain", label: "Read more: Cost of Setting Up a Subsidiary in India from Spain: Fee Framework and Budget Checklist" },
     items: [
       { n: 32, id: "how-much-does-it-cost-to-set-up-a-subsidiary-in-india-from-s", q: "How much does it cost to set up a subsidiary in India from Spain?", a: "AU Corporate's fee for the set-up is USD 750 to USD 1,000 for share capital up to ₹10 lakh. Government charges, stamp duty, bank charges, office, audit and compliance are separate, and the total depends on your plan." },
       { n: 33, id: "is-there-a-minimum-capital", q: "Is there a minimum capital?", a: "There is no statutory minimum for a private limited company. Size it to your 12 to 18 month plan and any sector rule." },
@@ -109,7 +109,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "data-protection-gdpr-dpdp",
     label: "GDPR and India's DPDP Act: Data Transfers Between a Spanish Parent and an Indian Subsidiary",
-    readMore: { href: "/spain-to-india/data-protection-gdpr-dpdp", label: "Read the full guide: GDPR and India's DPDP Act: Data Transfers Between a Spanish Parent and an Indian Subsidiary" },
+    readMore: { href: "/spain-to-india/data-protection-gdpr-dpdp", label: "Read more: GDPR and India's DPDP Act: Data Transfers Between a Spanish Parent and an Indian Subsidiary" },
     items: [
       { n: 42, id: "can-a-spanish-company-send-personal-data-to-india", q: "Can a Spanish company send personal data to India?", a: "Yes, using a GDPR transfer tool. India has no adequacy decision, so standard contractual clauses with a transfer impact assessment are the usual choice." },
       { n: 43, id: "is-there-an-eu-adequacy-decision-for-india", q: "Is there an EU adequacy decision for India?", a: "No, as far as we know. Check the European Commission's list before relying on this." },
@@ -125,7 +125,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "documents-apostille-and-sworn-translation",
     label: "Spanish Documents for India: Notary, Apostille and Sworn Translation",
-    readMore: { href: "/spain-to-india/documents-apostille-and-sworn-translation", label: "Read the full guide: Spanish Documents for India: Notary, Apostille and Sworn Translation" },
+    readMore: { href: "/spain-to-india/documents-apostille-and-sworn-translation", label: "Read more: Spanish Documents for India: Notary, Apostille and Sworn Translation" },
     items: [
       { n: 51, id: "does-india-accept-a-spanish-apostille", q: "Does India accept a Spanish apostille?", a: "Spain and India are both parties to the Apostille Convention, so an apostille from the competent Spanish authority is the normal route and consular legalisation is not usually needed." },
       { n: 52, id: "which-spanish-authority-issues-the-apostille", q: "Which Spanish authority issues the apostille?", a: "It depends on the document: notarial documents are generally apostilled through the notarial college, and other documents by the competent judicial or administrative body. Ask the notary." },
@@ -140,7 +140,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "eu-india-fta-and-spanish-exporters",
     label: "EU-India Trade Agreement and Spanish Exporters: What Is Concluded, What Is Pending",
-    readMore: { href: "/spain-to-india/eu-india-fta-and-spanish-exporters", label: "Read the full guide: EU-India Trade Agreement and Spanish Exporters: What Is Concluded, What Is Pending" },
+    readMore: { href: "/spain-to-india/eu-india-fta-and-spanish-exporters", label: "Read more: EU-India Trade Agreement and Spanish Exporters: What Is Concluded, What Is Pending" },
     items: [
       { n: 59, id: "has-the-eu-india-trade-agreement-been-concluded", q: "Has the EU-India trade agreement been concluded?", a: "Negotiations were concluded on 27 January 2026 at the 16th India-EU Summit, according to reports. Signature and ratification are still to come." },
       { n: 60, id: "when-will-it-be-signed", q: "When will it be signed?", a: "Reported as expected in December 2026, after the Commission asked the Council on 11 September 2026 to authorise signing." },
@@ -156,7 +156,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "exit-and-restructuring",
     label: "Exit and Restructuring from India for Spanish Groups: Share Sale, Buyback, Liquidation and Merger",
-    readMore: { href: "/spain-to-india/exit-and-restructuring", label: "Read the full guide: Exit and Restructuring from India for Spanish Groups: Share Sale, Buyback, Liquidation and Merger" },
+    readMore: { href: "/spain-to-india/exit-and-restructuring", label: "Read more: Exit and Restructuring from India for Spanish Groups: Share Sale, Buyback, Liquidation and Merger" },
     items: [
       { n: 68, id: "how-can-a-spanish-parent-exit-an-indian-subsidiary", q: "How can a Spanish parent exit an Indian subsidiary?", a: "By selling the shares, a buyback, voluntary liquidation or strike-off, or a merger or conversion." },
       { n: 69, id: "how-is-a-gain-on-shares-taxed-in-india", q: "How is a gain on shares taxed in India?", a: "Long-term gains on unlisted shares held more than 24 months are taxed at 12.5%, and the treaty lets India tax a Spanish seller who holds at least 10%." },
@@ -172,7 +172,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "funding-and-fema",
     label: "Funding an Indian Subsidiary from Spain: Equity, Loans, FEMA Pricing and Filings",
-    readMore: { href: "/spain-to-india/funding-and-fema", label: "Read the full guide: Funding an Indian Subsidiary from Spain: Equity, Loans, FEMA Pricing and Filings" },
+    readMore: { href: "/spain-to-india/funding-and-fema", label: "Read more: Funding an Indian Subsidiary from Spain: Equity, Loans, FEMA Pricing and Filings" },
     items: [
       { n: 77, id: "how-should-a-spanish-parent-fund-an-indian-subsidiary", q: "How should a Spanish parent fund an Indian subsidiary?", a: "Usually with equity shares under the Automatic Route, issued at or above fair value, with the money sent through an authorised dealer bank." },
       { n: 78, id: "by-when-must-shares-be-allotted-after-the-money-arrives", q: "By when must shares be allotted after the money arrives?", a: "Within 60 days. After that the money may have to be refunded or regularised." },
@@ -188,7 +188,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "hiring-in-india",
     label: "Hiring in India for Spanish Companies: Contracts, Payroll, Labour Codes and Employer of Record",
-    readMore: { href: "/spain-to-india/hiring-in-india", label: "Read the full guide: Hiring in India for Spanish Companies: Contracts, Payroll, Labour Codes and Employer of Record" },
+    readMore: { href: "/spain-to-india/hiring-in-india", label: "Read more: Hiring in India for Spanish Companies: Contracts, Payroll, Labour Codes and Employer of Record" },
     items: [
       { n: 86, id: "can-a-spanish-company-hire-in-india-without-a-subsidiary", q: "Can a Spanish company hire in India without a subsidiary?", a: "Yes, through an employer of record or as contractors, but the employer-of-record fee and the permanent establishment risk need to be managed." },
       { n: 87, id: "what-deductions-does-an-indian-employer-make", q: "What deductions does an Indian employer make?", a: "Tax on salary, provident fund, state insurance for lower wages and professional tax in some states." },
@@ -204,7 +204,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "how-long-it-takes-to-set-up-from-spain",
     label: "How Long It Takes to Set Up an Indian Subsidiary from Spain: Week-by-Week Timeline",
-    readMore: { href: "/spain-to-india/how-long-it-takes-to-set-up-from-spain", label: "Read the full guide: How Long It Takes to Set Up an Indian Subsidiary from Spain: Week-by-Week Timeline" },
+    readMore: { href: "/spain-to-india/how-long-it-takes-to-set-up-from-spain", label: "Read more: How Long It Takes to Set Up an Indian Subsidiary from Spain: Week-by-Week Timeline" },
     items: [
       { n: 95, id: "what-is-the-slowest-step", q: "What is the slowest step?", a: "Usually the bank account and the first remittance, followed by the Spanish apostille and translation." },
       { n: 96, id: "by-when-must-shares-be-allotted", q: "By when must shares be allotted?", a: "Within 60 days of receiving the money from the Spanish parent." },
@@ -219,7 +219,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "incorporation-steps",
     label: "Incorporation Steps for a Spanish Company in India: SPICe+, DIN, PAN and the Bank",
-    readMore: { href: "/spain-to-india/incorporation-steps", label: "Read the full guide: Incorporation Steps for a Spanish Company in India: SPICe+, DIN, PAN and the Bank" },
+    readMore: { href: "/spain-to-india/incorporation-steps", label: "Read more: Incorporation Steps for a Spanish Company in India: SPICe+, DIN, PAN and the Bank" },
     items: [
       { n: 103, id: "how-many-directors-and-shareholders-does-a-private-company-n", q: "How many directors and shareholders does a private company need?", a: "Two shareholders and two directors, with at least one Resident Director." },
       { n: 104, id: "can-a-spanish-company-be-the-shareholder", q: "Can a Spanish company be the shareholder?", a: "Yes. A foreign company may subscribe to shares, provided the sector allows foreign investment. Documents are apostilled and translated." },
@@ -233,7 +233,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "india-spain-dtaa",
     label: "India-Spain DTAA: Article-by-Article Guide with Tax Rates, PE, Share Gains and Anti-Abuse Rules",
-    readMore: { href: "/spain-to-india/india-spain-dtaa", label: "Read the full guide: India-Spain DTAA: Article-by-Article Guide with Tax Rates, PE, Share Gains and Anti-Abuse Rules" },
+    readMore: { href: "/spain-to-india/india-spain-dtaa", label: "Read more: India-Spain DTAA: Article-by-Article Guide with Tax Rates, PE, Share Gains and Anti-Abuse Rules" },
     items: [
       { n: 110, id: "what-is-the-indian-withholding-tax-on-dividends-paid-to-a-sp", q: "What is the Indian withholding tax on dividends paid to a Spanish parent?", a: "15% of the gross amount under the treaty, flat, if the Spanish company is the beneficial owner and holds the paperwork on the payment date. The domestic rate is about 20% plus surcharge and cess." },
       { n: 111, id: "why-is-the-royalty-and-technical-fee-rate-10-when-the-treaty", q: "Why is the royalty and technical fee rate 10% when the treaty text says otherwise?", a: "The 10% comes through the most-favoured-nation clause, which imports the lower India-Germany rate. India gave effect to it by Notification 33/2024, applying from assessment year 2024-25. Keep a copy of the notification." },
@@ -249,7 +249,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "relocate-spanish-staff",
     label: "Relocating Spanish Staff to India: Visa, FRRO Registration, Tax Residency and Family Practicalities",
-    readMore: { href: "/spain-to-india/relocate-spanish-staff", label: "Read the full guide: Relocating Spanish Staff to India: Visa, FRRO Registration, Tax Residency and Family Practicalities" },
+    readMore: { href: "/spain-to-india/relocate-spanish-staff", label: "Read more: Relocating Spanish Staff to India: Visa, FRRO Registration, Tax Residency and Family Practicalities" },
     items: [
       { n: 119, id: "what-visa-does-a-spanish-employee-need-to-work-in-india", q: "What visa does a Spanish employee need to work in India?", a: "An employment visa, applied for with an offer or employment letter and documents about the Indian company. Productive work on a business visa is not permitted." },
       { n: 120, id: "is-there-a-salary-floor", q: "Is there a salary floor?", a: "A minimum annual salary of USD 25,000 applies to the main employment category. Confirm exceptions." },
@@ -265,7 +265,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "repatriating-profits",
     label: "Repatriating Profits from India to Spain: Dividends, Fees, Royalties, Loans and Tax Cost",
-    readMore: { href: "/spain-to-india/repatriating-profits", label: "Read the full guide: Repatriating Profits from India to Spain: Dividends, Fees, Royalties, Loans and Tax Cost" },
+    readMore: { href: "/spain-to-india/repatriating-profits", label: "Read more: Repatriating Profits from India to Spain: Dividends, Fees, Royalties, Loans and Tax Cost" },
     items: [
       { n: 128, id: "how-can-a-spanish-parent-take-money-out-of-an-indian-subsidi", q: "How can a Spanish parent take money out of an Indian subsidiary?", a: "Through dividends, service fees, royalties, loan interest and repayment, or a buyback or capital reduction. Each has a different tax and documentation profile." },
       { n: 129, id: "what-is-the-withholding-tax-on-dividends-to-spain", q: "What is the withholding tax on dividends to Spain?", a: "15% under the treaty, if the documents are in place on the payment date." },
@@ -281,7 +281,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "resident-director-service-for-spanish-companies",
     label: "Resident Director in India for Spanish Companies: Rules, Options and Liability",
-    readMore: { href: "/spain-to-india/resident-director-service-for-spanish-companies", label: "Read the full guide: Resident Director in India for Spanish Companies: Rules, Options and Liability" },
+    readMore: { href: "/spain-to-india/resident-director-service-for-spanish-companies", label: "Read more: Resident Director in India for Spanish Companies: Rules, Options and Liability" },
     items: [
       { n: 137, id: "who-is-a-resident-director-in-india", q: "Who is a Resident Director in India?", a: "A director who has stayed in India for 182 days or more in the financial year. Every Indian company must have at least one." },
       { n: 138, id: "can-a-spanish-citizen-be-the-resident-director", q: "Can a Spanish citizen be the Resident Director?", a: "Yes, if the person stays in India long enough and holds a DIN and a Digital Signature Certificate, and has the right visa. A Spanish citizen resident in India for 182 days qualifies." },
@@ -297,7 +297,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "spanish-employees-in-india",
     label: "Spanish Employees in India: Income Tax, the Spanish Foreign-Work Exemption and Provident Fund",
-    readMore: { href: "/spain-to-india/spanish-employees-in-india", label: "Read the full guide: Spanish Employees in India: Income Tax, the Spanish Foreign-Work Exemption and Provident Fund" },
+    readMore: { href: "/spain-to-india/spanish-employees-in-india", label: "Read more: Spanish Employees in India: Income Tax, the Spanish Foreign-Work Exemption and Provident Fund" },
     items: [
       { n: 146, id: "is-there-a-social-security-agreement-between-india-and-spain", q: "Is there a social security agreement between India and Spain?", a: "Not in the 2022 list of operating Indian agreements, so a certificate of coverage is not available. Spanish staff in India are generally covered by the Indian provident fund rules for international workers from the first day." },
       { n: 147, id: "is-a-spanish-employee-s-salary-for-work-in-india-taxable-in-", q: "Is a Spanish employee's salary for work in India taxable in India?", a: "Yes, unless the treaty's employment article conditions are met, which a secondee whose cost is borne by the Indian subsidiary normally does not meet." },
@@ -312,7 +312,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "spanish-parent-obligations",
     label: "Spanish Parent Obligations: Foreign Investment Declarations, Tax Treatment and Reporting",
-    readMore: { href: "/spain-to-india/spanish-parent-obligations", label: "Read the full guide: Spanish Parent Obligations: Foreign Investment Declarations, Tax Treatment and Reporting" },
+    readMore: { href: "/spain-to-india/spanish-parent-obligations", label: "Read more: Spanish Parent Obligations: Foreign Investment Declarations, Tax Treatment and Reporting" },
     items: [
       { n: 154, id: "does-a-spanish-company-need-permission-to-invest-in-india", q: "Does a Spanish company need permission to invest in India?", a: "The official guide to Spanish investment abroad describes no prior authorisation for ordinary investments. A declaration to the Registro de Inversiones Exteriores is required after the investment." },
       { n: 155, id: "when-must-the-spanish-investment-be-declared", q: "When must the Spanish investment be declared?", a: "Within one month of the transaction for acquisitions of 10% or more, on form D-5A, and disposals on D-5B." },
@@ -327,7 +327,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "structure-options",
     label: "Structure Options for Spanish Companies in India: Subsidiary, LLP, Branch, Liaison or JV",
-    readMore: { href: "/spain-to-india/structure-options", label: "Read the full guide: Structure Options for Spanish Companies in India: Subsidiary, LLP, Branch, Liaison or JV" },
+    readMore: { href: "/spain-to-india/structure-options", label: "Read more: Structure Options for Spanish Companies in India: Subsidiary, LLP, Branch, Liaison or JV" },
     items: [
       { n: 162, id: "which-structure-do-most-spanish-companies-use-in-india", q: "Which structure do most Spanish companies use in India?", a: "A private limited company, wholly owned or in a joint venture. It limits liability and allows the full range of activity." },
       { n: 163, id: "can-a-spanish-company-own-100-of-an-indian-company", q: "Can a Spanish company own 100% of an Indian company?", a: "Yes in sectors under the Automatic Route. Caps and conditions apply in retail, insurance, defence, media and some other sectors." },
@@ -343,7 +343,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "transfer-pricing",
     label: "Transfer Pricing for Spanish Groups in India: Documentation, Form 3CEB and Benchmarking",
-    readMore: { href: "/spain-to-india/transfer-pricing", label: "Read the full guide: Transfer Pricing for Spanish Groups in India: Documentation, Form 3CEB and Benchmarking" },
+    readMore: { href: "/spain-to-india/transfer-pricing", label: "Read more: Transfer Pricing for Spanish Groups in India: Documentation, Form 3CEB and Benchmarking" },
     items: [
       { n: 171, id: "what-is-transfer-pricing", q: "What is transfer pricing?", a: "The rules that require prices between related companies to be what independent parties would agree. India and Spain both apply them." },
       { n: 172, id: "what-is-form-3ceb", q: "What is Form 3CEB?", a: "An accountant's report on international transactions with associated enterprises, filed with the Indian tax return." },

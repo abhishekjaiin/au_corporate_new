@@ -82,7 +82,7 @@ export default function TransferPricingPage() {
           groups prepare a master file, a local file and country-by-country reporting. The Indian tax officer
           will look first at service fees, royalties, loans and the price of goods, because these are the routes
           for moving profit. A consistent approach in both countries, a written agreement for each flow, and a
-          benchmarking study updated each year are the best protection. This guide is a map for the finance
+          benchmarking study updated each year are the best protection. This page is a map for the finance
           team; your transfer pricing adviser sets the actual method and margins.
         </GuideAnswerBox>
 
@@ -234,7 +234,7 @@ export default function TransferPricingPage() {
           seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
         />
 
-        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related guides</h2>
+        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={relatedCards} />
         </div>

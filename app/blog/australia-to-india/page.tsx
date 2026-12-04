@@ -36,7 +36,7 @@ const toc = [
   { id: "steps", label: "Incorporation from Australia, step by step" },
   { id: "payroll", label: "Payroll for an Indian team" },
   { id: "parent-reporting", label: "What the Australian parent reports at home" },
-  { id: "series", label: "The full guide series" },
+  { id: "series", label: "Our Services and Resources for Australian Companies" },
   { id: "australian-subsidiary-year-one", label: "Your subsidiary's first year, month by month" },
   { id: "help", label: "How AU Corporate works with Australian groups" },
   { id: "faq", label: "Frequently asked questions" },
@@ -124,10 +124,10 @@ export default function AustraliaToIndiaHubPage() {
         <GuideTOC items={toc} />
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          This guide is written for Australian founders, CFOs and boards. It works through the decisions in the
+          This page is written for Australian founders, CFOs and boards. It works through the decisions in the
           order an Australian company usually meets them, from the board paper to the first dividend, and
           points out where Australian tax rules, superannuation, Fair Work habits and the 30 June year end
-          interact with Indian law. Each section links to a deeper guide.
+          interact with Indian law. Each section links to the detailed page and to the AU Corporate service that handles it.
         </p>
 
         <h2 id="snapshot" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Australia to India in one table</h2>
@@ -453,7 +453,7 @@ export default function AustraliaToIndiaHubPage() {
           <Link href="/australia-to-india/australian-parent-obligations" className="text-blue-800 font-semibold hover:underline">Australian parent obligations</Link>.
         </p>
 
-        <h2 id="series" className="text-2xl font-bold text-gray-900 mt-12 mb-6">The full guide series</h2>
+        <h2 id="series" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Our Services and Resources for Australian Companies</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={seriesCards} />
         </div>
@@ -544,7 +544,7 @@ export default function AustraliaToIndiaHubPage() {
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources and how this page is maintained</h2>
         <GuideSources
-          note="This guide is based on the Companies Act, 2013, the Foreign Exchange Management Act, 1999 and the Non-Debt Instruments Rules, 2019, the Consolidated FDI Policy, and guidance from the Ministry of Corporate Affairs and the Reserve Bank of India. Indian and Australian rules, forms and due dates change often. We review this page at least quarterly and after major budget or RBI changes, and show the date of the last review at the top. This page is general information, not legal or tax advice."
+          note="This page is based on the Companies Act, 2013, the Foreign Exchange Management Act, 1999 and the Non-Debt Instruments Rules, 2019, the Consolidated FDI Policy, and guidance from the Ministry of Corporate Affairs and the Reserve Bank of India. Indian and Australian rules, forms and due dates change often. We review this page at least quarterly and after major budget or RBI changes, and show the date of the last review at the top. This page is general information, not legal or tax advice."
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
             { label: "Reserve Bank of India: FEMA and FIRMS portal", href: "https://www.rbi.org.in" },

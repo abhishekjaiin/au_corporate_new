@@ -56,7 +56,7 @@ const faqGroups: FaqGroup[] = [
       { n: 12, id: "does-an-indian-subsidiary-need-an-audit", q: "Does an Indian subsidiary need an audit?", a: "Yes. Every company must have its accounts audited by a Chartered Accountant firm each year, whatever its size, and appoint the auditor within 30 days of incorporation." },
       { n: 13, id: "what-corporate-tax-rate-does-an-indian-subsidiary-pay", q: "What corporate tax rate does an Indian subsidiary pay?", a: "Under the concessional regime without incentives, a domestic company pays 22% plus surcharge and cess, about 25.17%. Other regimes and rates apply to specific cases." },
       { n: 14, id: "must-the-indian-subsidiary-register-for-gst", q: "Must the Indian subsidiary register for GST?", a: "Registration is required above turnover thresholds and in some other cases, such as interstate supplies and reverse-charge liabilities. Services exported to the German parent can be zero-rated where the conditions are met." },
-      { n: 15, id: "can-the-indian-subsidiary-send-profits-to-germany-freely", q: "Can the Indian subsidiary send profits to Germany freely?", a: "Yes, through dividends, fees, royalties and loan repayments, with the tax and RBI formalities for each route. See the guide on getting money out of India." },
+      { n: 15, id: "can-the-indian-subsidiary-send-profits-to-germany-freely", q: "Can the Indian subsidiary send profits to Germany freely?", a: "Yes, through dividends, fees, royalties and loan repayments, with the tax and RBI formalities for each route. See our page on getting money out of India." },
       { n: 16, id: "is-there-a-tax-treaty-between-india-and-germany", q: "Is there a tax treaty between India and Germany?", a: "Yes, the India-Germany double taxation agreement signed on 19 June 1995 and in force since 26 October 1996. It sets a flat 10% rate on dividends, interest, royalties and fees for technical services. Confirm the current text and any protocol with your adviser." },
       { n: 17, id: "is-there-a-social-security-agreement-between-india-and-germa", q: "Is there a social security agreement between India and Germany?", a: "Yes. It was signed on 8 October 2008 and in force from 1 October 2009. A detached employee can stay in the home system for up to 48 months, with a 12-month extension, on a certificate of coverage." },
       { n: 18, id: "does-the-india-eu-free-trade-agreement-change-how-i-set-up", q: "Does the India-EU free trade agreement change how I set up?", a: "Not yet. It was concluded on 27 January 2026 but is not in force, and it has no investment protection chapter. Company law, FEMA and tax rules for the subsidiary are unchanged." },
@@ -71,7 +71,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "common-mistakes",
     label: "Common Mistakes German Companies Make When Entering India",
-    readMore: { href: "/germany-to-india/common-mistakes", label: "Read the full guide: Common Mistakes German Companies Make When Entering India" },
+    readMore: { href: "/germany-to-india/common-mistakes", label: "Read more: Common Mistakes German Companies Make When Entering India" },
     items: [
       { n: 25, id: "what-is-the-most-common-mistake-german-companies-make-in-ind", q: "What is the most common mistake German companies make in India?", a: "Missing FEMA timelines: allotting shares more than 60 days after receipt of funds or filing FC-GPR more than 30 days after allotment." },
       { n: 26, id: "do-german-documents-need-an-apostille-for-india", q: "Do German documents need an apostille for India?", a: "Public documents generally need an apostille from the competent German authority, usually the Landgericht for court and register documents, plus a sworn translation where the document is not in English." },
@@ -84,7 +84,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "compliance-calendar",
     label: "Compliance Calendar for an Indian Subsidiary of a German Company",
-    readMore: { href: "/germany-to-india/compliance-calendar", label: "Read the full guide: Compliance Calendar for an Indian Subsidiary of a German Company" },
+    readMore: { href: "/germany-to-india/compliance-calendar", label: "Read more: Compliance Calendar for an Indian Subsidiary of a German Company" },
     items: [
       { n: 31, id: "when-is-the-agm-of-an-indian-subsidiary-due", q: "When is the AGM of an Indian subsidiary due?", a: "Within six months of the 31 March year end, which is by 30 September in most cases." },
       { n: 32, id: "what-is-due-after-the-agm", q: "What is due after the AGM?", a: "AOC-4 (financial statements) within 30 days and MGT-7 (annual return) within 60 days of the AGM." },
@@ -98,7 +98,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "contracts-courts-arbitration",
     label: "Contracts, Courts and Arbitration: Protecting a German Parent and Enforcing in India",
-    readMore: { href: "/germany-to-india/contracts-courts-arbitration", label: "Read the full guide: Contracts, Courts and Arbitration: Protecting a German Parent and Enforcing in India" },
+    readMore: { href: "/germany-to-india/contracts-courts-arbitration", label: "Read more: Contracts, Courts and Arbitration: Protecting a German Parent and Enforcing in India" },
     items: [
       { n: 38, id: "can-a-german-arbitral-award-be-enforced-in-india", q: "Can a German arbitral award be enforced in India?", a: "Generally yes, as a foreign award under Part II of the Arbitration and Conciliation Act, 1996, on narrow grounds, if Germany is a notified New York Convention territory. Have Indian counsel confirm the current notification." },
       { n: 39, id: "can-i-enforce-a-german-court-judgment-in-india", q: "Can I enforce a German court judgment in India?", a: "Not directly. Germany is not among India's reciprocating territories, so the judgment is the basis for a fresh suit in an Indian court, normally within three years." },
@@ -111,7 +111,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "data-protection-gdpr-dpdp",
     label: "Data Protection for German Companies in India: GDPR Transfers and India's DPDP Act",
-    readMore: { href: "/germany-to-india/data-protection-gdpr-dpdp", label: "Read the full guide: Data Protection for German Companies in India: GDPR Transfers and India's DPDP Act" },
+    readMore: { href: "/germany-to-india/data-protection-gdpr-dpdp", label: "Read more: Data Protection for German Companies in India: GDPR Transfers and India's DPDP Act" },
     items: [
       { n: 44, id: "can-a-german-company-send-personal-data-to-its-indian-subsid", q: "Can a German company send personal data to its Indian subsidiary?", a: "Yes, with a transfer mechanism such as the 2021 standard contractual clauses and a transfer impact assessment, because India has no EU adequacy decision." },
       { n: 45, id: "does-the-gdpr-apply-when-indian-staff-only-view-data-remotel", q: "Does the GDPR apply when Indian staff only view data remotely?", a: "Yes. Remote access from India to data held in Germany is a transfer, so it needs a mechanism." },
@@ -125,7 +125,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "documents-handelsregister-apostille",
     label: "Documents for an Indian Subsidiary: Handelsregister Extract, Notary and Apostille from Germany",
-    readMore: { href: "/germany-to-india/documents-handelsregister-apostille", label: "Read the full guide: Documents for an Indian Subsidiary: Handelsregister Extract, Notary and Apostille from Germany" },
+    readMore: { href: "/germany-to-india/documents-handelsregister-apostille", label: "Read more: Documents for an Indian Subsidiary: Handelsregister Extract, Notary and Apostille from Germany" },
     items: [
       { n: 51, id: "what-documents-does-a-german-company-need-to-incorporate-a-s", q: "What documents does a German company need to incorporate a subsidiary in India?", a: "A current Handelsregister extract, the articles of association, a resolution approving the investment and the director appointments, a certificate of representation and identity and address proof for foreign directors, notarised, apostilled and translated into English." },
       { n: 52, id: "which-german-documents-need-an-apostille-and-who-issues-it", q: "Which German documents need an apostille for an Indian subsidiary, and who issues it?", a: "The German parent's Handelsregister extract, its articles of association, the resolution approving the investment, and the notarised passports and address proofs of its directors and authorised signatory all need an apostille. Germany has no central apostille office: the Landgericht for the notary's district apostilles notarised documents, and the Landgericht of the register court apostilles Handelsregister extracts. Each document then needs a sworn English translation, and India and Germany are both parties to the Apostille Convention, so no Indian embassy legalisation is needed." },
@@ -138,7 +138,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "exit-and-restructuring",
     label: "Exit and Restructuring: Selling, Winding Up or Reorganising an Indian Subsidiary",
-    readMore: { href: "/germany-to-india/exit-and-restructuring", label: "Read the full guide: Exit and Restructuring: Selling, Winding Up or Reorganising an Indian Subsidiary" },
+    readMore: { href: "/germany-to-india/exit-and-restructuring", label: "Read more: Exit and Restructuring: Selling, Winding Up or Reorganising an Indian Subsidiary" },
     items: [
       { n: 57, id: "how-can-a-german-parent-exit-an-indian-subsidiary", q: "How can a German parent exit an Indian subsidiary?", a: "By selling the shares, buyback, voluntary liquidation or, for a dormant company, strike off. The sale route is the most common." },
       { n: 58, id: "what-pricing-rules-apply-to-a-share-sale", q: "What pricing rules apply to a share sale?", a: "A transfer from a non-resident to a resident must be at or above fair value; a transfer from a resident to a non-resident at or below it, supported by a valuation." },
@@ -151,7 +151,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "funding-and-fema",
     label: "Funding an Indian Subsidiary from Germany: Equity, ECB, Hermes-Covered Loans and FEMA Reporting",
-    readMore: { href: "/germany-to-india/funding-and-fema", label: "Read the full guide: Funding an Indian Subsidiary from Germany: Equity, ECB, Hermes-Covered Loans and FEMA Reporting" },
+    readMore: { href: "/germany-to-india/funding-and-fema", label: "Read more: Funding an Indian Subsidiary from Germany: Equity, ECB, Hermes-Covered Loans and FEMA Reporting" },
     items: [
       { n: 63, id: "how-should-a-german-parent-fund-its-indian-subsidiary", q: "How should a German parent fund its Indian subsidiary?", a: "Usually through equity or compulsorily convertible instruments, which are FDI. Loans from the parent or a bank are ECB and follow separate rules. A mix is common." },
       { n: 64, id: "what-is-the-deadline-to-allot-shares-after-funds-arrive", q: "What is the deadline to allot shares after funds arrive?", a: "Within 60 days of receiving the money. If shares are not allotted, the funds must be refunded." },
@@ -165,7 +165,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "gcc-for-german-companies",
     label: "Global Capability Centres in India for German Companies: Engineering, IT and Shared Services",
-    readMore: { href: "/germany-to-india/gcc-for-german-companies", label: "Read the full guide: Global Capability Centres in India for German Companies: Engineering, IT and Shared Services" },
+    readMore: { href: "/germany-to-india/gcc-for-german-companies", label: "Read more: Global Capability Centres in India for German Companies: Engineering, IT and Shared Services" },
     items: [
       { n: 70, id: "why-do-german-companies-set-up-captive-centres-in-india", q: "Why do German companies set up captive centres in India?", a: "For engineering and IT talent, time-zone cover and scalable teams, usually serving the German group at cost plus a mark-up." },
       { n: 71, id: "does-shifting-work-from-germany-to-india-involve-the-works-c", q: "Does shifting work from Germany to India involve the works council?", a: "Often yes. A move of operations abroad can be a change in operations that requires information and consultation, and sometimes a social plan. Speak to German labour counsel early." },
@@ -178,7 +178,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "german-employees-in-india-ssa",
     label: "German Employees in India: Treaty, Social Security Agreement and Certificate of Coverage",
-    readMore: { href: "/germany-to-india/german-employees-in-india-ssa", label: "Read the full guide: German Employees in India: Treaty, Social Security Agreement and Certificate of Coverage" },
+    readMore: { href: "/germany-to-india/german-employees-in-india-ssa", label: "Read more: German Employees in India: Treaty, Social Security Agreement and Certificate of Coverage" },
     items: [
       { n: 76, id: "does-the-india-germany-social-security-agreement-apply-to-my", q: "Does the India-Germany social security agreement apply to my employee in India?", a: "It applies to workers posted from a German employer to an Indian branch or subsidiary for up to 48 months, extendable by 12, if the certificate of coverage is obtained before the posting begins." },
       { n: 77, id: "who-issues-the-german-certificate-of-coverage", q: "Who issues the German certificate of coverage?", a: "The implementing body in Germany is the DVKA, and the employer applies through the social insurer. In India the EPFO receives the certificate to grant exemption." },
@@ -192,7 +192,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "german-parent-obligations",
     label: "German Parent Obligations: Tax, Reporting and Law for a Company with an Indian Subsidiary",
-    readMore: { href: "/germany-to-india/german-parent-obligations", label: "Read the full guide: German Parent Obligations: Tax, Reporting and Law for a Company with an Indian Subsidiary" },
+    readMore: { href: "/germany-to-india/german-parent-obligations", label: "Read more: German Parent Obligations: Tax, Reporting and Law for a Company with an Indian Subsidiary" },
     items: [
       { n: 83, id: "is-a-dividend-from-an-indian-subsidiary-taxable-in-germany", q: "Is a dividend from an Indian subsidiary taxable in Germany?", a: "For a corporation holding at least 10% at the start of the calendar year, 95% of the dividend is exempt and 5% is treated as non-deductible expense, which comes to roughly 1.5% effective tax. Confirm with your German adviser." },
       { n: 84, id: "does-a-german-parent-have-to-notify-the-tax-office-of-an-ind", q: "Does a German parent have to notify the tax office of an Indian subsidiary?", a: "Yes. Acquiring a foreign participation of the stated size must be notified under Section 138 of the Fiscal Code. Confirm the form and timing for your year." },
@@ -205,7 +205,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "hiring-in-india",
     label: "Hiring in India for a German Company: Contracts, Provident Fund, Labour Codes and Share Plans",
-    readMore: { href: "/germany-to-india/hiring-in-india", label: "Read the full guide: Hiring in India for a German Company: Contracts, Provident Fund, Labour Codes and Share Plans" },
+    readMore: { href: "/germany-to-india/hiring-in-india", label: "Read more: Hiring in India for a German Company: Contracts, Provident Fund, Labour Codes and Share Plans" },
     items: [
       { n: 89, id: "what-is-the-difference-between-german-social-insurance-and-i", q: "What is the difference between German social insurance and India's provident fund?", a: "Germany has several statutory insurance branches. India's EPF is a retirement and pension scheme for covered employees, with ESI for health cover below a wage ceiling and gratuity paid on exit." },
       { n: 90, id: "does-an-indian-subsidiary-need-a-works-council", q: "Does an Indian subsidiary need a works council?", a: "No. India has no statutory works council. Trade unions, grievance processes and state inspections take its place, and larger establishments have extra duties." },
@@ -219,7 +219,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "incorporation-steps",
     label: "Incorporating an Indian Subsidiary from Germany: Who Does What, and When",
-    readMore: { href: "/germany-to-india/incorporation-steps", label: "Read the full guide: Incorporating an Indian Subsidiary from Germany: Who Does What, and When" },
+    readMore: { href: "/germany-to-india/incorporation-steps", label: "Read more: Incorporating an Indian Subsidiary from Germany: Who Does What, and When" },
     items: [
       { n: 96, id: "do-german-directors-need-to-visit-india-to-incorporate-the-s", q: "Do German directors need to visit India to incorporate the subsidiary?", a: "No. The filing is online. Directors need digital signatures and notarised identity documents, and the time difference is only three and a half to four and a half hours." },
       { n: 97, id: "what-are-the-two-rbi-deadlines-after-the-capital-arrives", q: "What are the two RBI deadlines after the capital arrives?", a: "Allot the shares within 60 days of receiving the funds, then file Form FC-GPR within 30 days of allotment." },
@@ -232,7 +232,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "india-eu-fta-and-germany",
     label: "India-EU Free Trade Agreement: What It Means for German Companies Entering India",
-    readMore: { href: "/germany-to-india/india-eu-fta-and-germany", label: "Read the full guide: India-EU Free Trade Agreement: What It Means for German Companies Entering India" },
+    readMore: { href: "/germany-to-india/india-eu-fta-and-germany", label: "Read more: India-EU Free Trade Agreement: What It Means for German Companies Entering India" },
     items: [
       { n: 102, id: "is-the-india-eu-free-trade-agreement-in-force", q: "Is the India-EU free trade agreement in force?", a: "Not yet. It was concluded on 27 January 2026. The Commission asked the Council on 11 September 2026 to authorise signing, signature is being reported for December 2026, and entry into force is targeted for early 2027." },
       { n: 103, id: "does-the-india-eu-fta-change-how-a-german-company-sets-up-an", q: "Does the India-EU FTA change how a German company sets up an Indian subsidiary?", a: "No. Company law, FEMA, the FDI Policy and tax rules for the subsidiary are unchanged. The FTA affects tariffs, services access and staff mobility." },
@@ -244,7 +244,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "india-germany-dtaa",
     label: "India-Germany DTAA: Article-by-Article Guide to the Tax Treaty for German Companies",
-    readMore: { href: "/germany-to-india/india-germany-dtaa", label: "Read the full guide: India-Germany DTAA: Article-by-Article Guide to the Tax Treaty for German Companies" },
+    readMore: { href: "/germany-to-india/india-germany-dtaa", label: "Read more: India-Germany DTAA: Article-by-Article Guide to the Tax Treaty for German Companies" },
     items: [
       { n: 107, id: "what-is-the-withholding-rate-on-dividends-from-india-to-germ", q: "What is the withholding rate on dividends from India to Germany?", a: "Under the treaty, 10% of the gross amount, with no shareholding tiers. The Indian payer applies it under Section 393 on receipt of the German certificate of residence and Form 41." },
       { n: 108, id: "does-the-india-germany-treaty-have-a-services-permanent-esta", q: "Does the India-Germany treaty have a services permanent establishment clause?", a: "The summaries we checked say it does not. Fixed-place and dependent-agent PE risk still applies, so track days and authority anyway." },
@@ -260,7 +260,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "relocate-german-staff",
     label: "Sending German Employees to India: Visas, Tax, Social Security and Permanent Establishment",
-    readMore: { href: "/germany-to-india/relocate-german-staff", label: "Read the full guide: Sending German Employees to India: Visas, Tax, Social Security and Permanent Establishment" },
+    readMore: { href: "/germany-to-india/relocate-german-staff", label: "Read more: Sending German Employees to India: Visas, Tax, Social Security and Permanent Establishment" },
     items: [
       { n: 116, id: "what-visa-does-a-german-employee-need-to-work-in-india", q: "What visa does a German employee need to work in India?", a: "An employment visa for a skilled role with a contract and a salary floor of USD 25,000 a year, with exceptions. A business visa is for meetings, not for productive work." },
       { n: 117, id: "is-frro-registration-needed", q: "Is FRRO registration needed?", a: "Yes, within 14 days of arrival for stays of more than 180 days." },
@@ -273,7 +273,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "repatriating-profits",
     label: "Repatriating Profits from India to Germany: Dividends, Fees, Royalties and Loans",
-    readMore: { href: "/germany-to-india/repatriating-profits", label: "Read the full guide: Repatriating Profits from India to Germany: Dividends, Fees, Royalties and Loans" },
+    readMore: { href: "/germany-to-india/repatriating-profits", label: "Read more: Repatriating Profits from India to Germany: Dividends, Fees, Royalties and Loans" },
     items: [
       { n: 122, id: "how-is-a-dividend-from-india-taxed-on-its-way-to-a-german-pa", q: "How is a dividend from India taxed on its way to a German parent?", a: "India withholds 10% under the treaty, on receipt of the German certificate of residence and Form 41. In Germany, 95% of a qualifying dividend is exempt, so the effective German cost is about 1.5%." },
       { n: 123, id: "what-forms-are-needed-to-send-money-from-india-to-germany", q: "What forms are needed to send money from India to Germany?", a: "Form 145 (previously 15CA) and, where required, Form 146 (previously 15CB) for the remittance, plus the treaty documents." },
@@ -287,7 +287,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "structure-options",
     label: "Choosing an Indian Structure from Germany: Subsidiary, Joint Venture, Branch, LLP or EOR",
-    readMore: { href: "/germany-to-india/structure-options", label: "Read the full guide: Choosing an Indian Structure from Germany: Subsidiary, Joint Venture, Branch, LLP or EOR" },
+    readMore: { href: "/germany-to-india/structure-options", label: "Read more: Choosing an Indian Structure from Germany: Subsidiary, Joint Venture, Branch, LLP or EOR" },
     items: [
       { n: 129, id: "what-is-the-best-way-for-a-german-company-to-enter-india", q: "What is the best way for a German company to enter India?", a: "For most, a wholly owned private limited company. A joint venture suits partner-led entry, a project office suits a single contract, and branches and liaison offices need RBI approval and track records." },
       { n: 130, id: "what-net-worth-does-a-german-company-need-for-an-indian-bran", q: "What net worth does a German company need for an Indian branch office?", a: "A net worth of at least USD 100,000 and a profit record in each of the last five years. For a liaison office the tests are USD 50,000 and three years." },
@@ -300,7 +300,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "supply-chain-and-esg-duties",
     label: "Supply Chain, ESG and Customs: What German Rules Mean for Your Indian Operations",
-    readMore: { href: "/germany-to-india/supply-chain-and-esg-duties", label: "Read the full guide: Supply Chain, ESG and Customs: What German Rules Mean for Your Indian Operations" },
+    readMore: { href: "/germany-to-india/supply-chain-and-esg-duties", label: "Read more: Supply Chain, ESG and Customs: What German Rules Mean for Your Indian Operations" },
     items: [
       { n: 135, id: "does-the-german-supply-chain-act-apply-to-my-indian-subsidia", q: "Does the German Supply Chain Act apply to my Indian subsidiary?", a: "If your German group has 1,000 or more employees in Germany, the Indian subsidiary is part of the group's own business area for the risk analysis. A smaller group is not directly covered but may receive duties through customer contracts." },
       { n: 136, id: "has-the-german-supply-chain-act-changed", q: "Has the German Supply Chain Act changed?", a: "A cabinet draft of 3 September 2025 proposes to abolish the reporting duty and limit fines. Confirm the current status before building your programme." },
@@ -313,7 +313,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "transfer-pricing",
     label: "Transfer Pricing Between Germany and India: Form 48, Documentation and Function Transfers",
-    readMore: { href: "/germany-to-india/transfer-pricing", label: "Read the full guide: Transfer Pricing Between Germany and India: Form 48, Documentation and Function Transfers" },
+    readMore: { href: "/germany-to-india/transfer-pricing", label: "Read more: Transfer Pricing Between Germany and India: Form 48, Documentation and Function Transfers" },
     items: [
       { n: 141, id: "does-india-have-a-small-company-exemption-from-transfer-pric", q: "Does India have a small-company exemption from transfer pricing?", a: "No. Form 48 is needed for any international transaction with an associated enterprise, whatever the value. Detailed documentation is required above prescribed value thresholds, which your Indian adviser should confirm each year." },
       { n: 142, id: "what-is-form-48", q: "What is Form 48?", a: "The accountant's report on international transactions, previously Form 3CEB, filed with the tax return under the Income-tax Act, 2025." },

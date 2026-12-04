@@ -158,7 +158,7 @@ export default function TaxAndSocialSecurityTreatiesFaqPage() {
         <GuideAnswerBox title="How to use this page">
           These are the questions Japanese companies and expats ask about the India-Japan tax treaty and the
           Japan-India Social Security Agreement, grouped by topic. Each answer is short; the{" "}
-          <Link href="/japan-to-india/tax-and-social-security-treaties" className="text-blue-800 font-semibold hover:underline">complete guide</Link>{" "}
+          <Link href="/japan-to-india/tax-and-social-security-treaties" className="text-blue-800 font-semibold hover:underline">treaty and social security page</Link>{" "}
           explains each topic in depth.
         </GuideAnswerBox>
 
@@ -220,7 +220,7 @@ export default function TaxAndSocialSecurityTreatiesFaqPage() {
 
         <p className="mt-6">
           <Link href="/japan-to-india/tax-and-social-security-treaties" className="text-blue-800 font-semibold hover:underline">
-            &larr; Back to India-Japan tax treaty and social security: the complete guide
+            &larr; Back to India-Japan tax treaty and social security
           </Link>
         </p>
 

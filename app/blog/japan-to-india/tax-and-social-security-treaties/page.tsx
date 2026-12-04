@@ -15,7 +15,7 @@ const PAGE_URL = "https://www.theaucorp.com/japan-to-india/tax-and-social-securi
 const PARENT_URL = "https://www.theaucorp.com/japan-to-india"
 
 const toc = [
-  { id: "map", label: "What this guide covers" },
+  { id: "map", label: "What this page covers" },
   { id: "two", label: "Two instruments, two sets of conditions" },
   { id: "path", label: "A practical path for a Japanese company" },
   { id: "who", label: "Who this is for" },
@@ -122,7 +122,7 @@ export default function TaxAndSocialSecurityTreatiesPage() {
           </table>
         </div>
 
-        <h2 id="map" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What this guide covers</h2>
+        <h2 id="map" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What this page covers</h2>
         <div className="overflow-x-auto mb-8">
           <table className="w-full border-collapse border border-gray-300 text-sm">
             <thead className="bg-[#081a42] text-white">
@@ -261,7 +261,7 @@ export default function TaxAndSocialSecurityTreatiesPage() {
           seeAllDescription="50 plain answers on the India-Japan tax treaty, withholding rates, expat tax and the social security agreement."
         />
 
-        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related guides</h2>
+        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={relatedCards2} />
         </div>

@@ -318,7 +318,7 @@ export default function IndiaSpainDtaaPage() {
           been 25%, and the foreign-source dividends and gains discussed above are largely exempt. Spain also
           has controlled foreign company rules, rules on documentation of related-party transactions and the EU
           minimum tax regime for large groups. None of these changes the Indian figures on this page, but they
-          decide the net result. Your Spanish adviser, not this guide, should confirm the position.
+          decide the net result. Your Spanish adviser, not this page, should confirm the position.
         </p>
 
         <h2 id="map" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Disputes, information exchange and the MFN clause</h2>
@@ -358,7 +358,7 @@ export default function IndiaSpainDtaaPage() {
           seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
         />
 
-        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related guides</h2>
+        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={relatedCards} />
         </div>

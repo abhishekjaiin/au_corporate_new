@@ -55,7 +55,7 @@ export const GUIDE_SERVICES: Record<GuideServiceKey, GuideService> = {
     name: "Corporate Tax, GST and Transfer Pricing",
     path: "/corporate-tax-gst-transfer-pricing",
     blurb:
-      "We run the subsidiary's tax: income tax and TDS returns, GST registration and filing, treaty relief and withholding on payments abroad, the transfer pricing report and Form 3CEB, and replies to tax and GST notices.",
+      "We run the subsidiary's tax: income tax and TDS returns, GST registration and filing, treaty relief and withholding on payments abroad, the transfer pricing report and the accountant's report in Form 48 (formerly Form 3CEB), and replies to tax and GST notices.",
     caseStudy: CASE_CAPTIVE,
   },
   payroll: {

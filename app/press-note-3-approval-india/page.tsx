@@ -47,8 +47,8 @@ const faqs = [
 ]
 
 const relatedCards = [
-  { title: "China to India", desc: "The complete guide for Chinese companies.", href: "/china-to-india" },
-  { title: "Hong Kong to India", desc: "The complete guide for Hong Kong companies.", href: "/hong-kong-to-india" },
+  { title: "China to India", desc: "Our services and resources for Chinese companies.", href: "/china-to-india" },
+  { title: "Hong Kong to India", desc: "Our services and resources for Hong Kong companies.", href: "/hong-kong-to-india" },
   { title: "FEMA compounding case study", desc: "Regularising a Chinese-owned company's FEMA position.", href: "/case-studies/china-subsidiary-fema-compounding" },
   { title: "FEMA and RBI compliance", desc: "FC-GPR and FLA filings.", href: "/fema-rbi-compliance" },
 ]
@@ -232,7 +232,7 @@ export default function PressNote3ApprovalIndiaPage() {
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
         <GuideFaqList faqs={faqs} />
 
-        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related guides</h2>
+        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={relatedCards} />
         </div>

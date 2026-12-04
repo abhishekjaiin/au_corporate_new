@@ -31,7 +31,7 @@ const toc = [
   { id: "ceca-table", label: "CECA, the tax treaty and company law" },
   { id: "holdco", label: "Using a Singapore holding company for India" },
   { id: "siac", label: "SIAC arbitration and enforcement in India" },
-  { id: "series", label: "The full guide series" },
+  { id: "series", label: "Our Services and Resources for Singapore Companies" },
   { id: "singapore-subsidiary-calendar", label: "The subsidiary's first-year calendar" },
   { id: "help", label: "How AU Corporate can help" },
   { id: "faq", label: "Frequently asked questions" },
@@ -115,9 +115,9 @@ export default function SingaporeToIndiaHubPage() {
         <GuideTOC items={toc} />
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          This guide is written for the founders, finance directors and operations leads of Singapore companies
+          This page is written for the founders, finance directors and operations leads of Singapore companies
           deciding how to enter India. It follows the order of the decisions: structure, set-up, money, tax,
-          Singapore-side duties, compliance and people. Each section links to a deeper guide. Indian tax law
+          Singapore-side duties, compliance and people. Each section links to the detailed page and to the AU Corporate service that handles it. Indian tax law
           changed on 1 April 2026, when the Income-tax Act, 2025 replaced the 1961 Act; where a form has a new
           name, we show the new name with the earlier one in brackets.
         </p>
@@ -248,7 +248,7 @@ export default function SingaporeToIndiaHubPage() {
         </ul>
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          Related guides:{" "}
+          Related services and resources:{" "}
           <Link href="/singapore-to-india/funding-and-fema" className="text-blue-800 font-semibold hover:underline">Funding and FEMA</Link>{" "}
           and{" "}
           <Link href="/singapore-to-india/repatriating-profits" className="text-blue-800 font-semibold hover:underline">Getting money out of India</Link>.
@@ -308,7 +308,7 @@ export default function SingaporeToIndiaHubPage() {
         </ul>
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          Related guides:{" "}
+          Related services and resources:{" "}
           <Link href="/singapore-to-india/transfer-pricing" className="text-blue-800 font-semibold hover:underline">Transfer pricing</Link>,{" "}
           <Link href="/singapore-to-india/india-singapore-dtaa" className="text-blue-800 font-semibold hover:underline">India-Singapore tax treaty, article by article</Link>{" "}
           and{" "}
@@ -506,7 +506,7 @@ export default function SingaporeToIndiaHubPage() {
           <Link href="/singapore-to-india/contracts-courts-siac" className="text-blue-800 font-semibold hover:underline">contracts, courts and SIAC</Link>.
         </p>
 
-        <h2 id="series" className="text-2xl font-bold text-gray-900 mt-12 mb-6">The full guide series</h2>
+        <h2 id="series" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Our Services and Resources for Singapore Companies</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={seriesCards} />
         </div>
@@ -583,7 +583,7 @@ export default function SingaporeToIndiaHubPage() {
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources and how this page is maintained</h2>
         <GuideSources
-          note="This guide is based on the Companies Act, 2013, FEMA and the Non-Debt Instruments Rules, 2019, the Consolidated FDI Policy, the Income-tax Act, 2025, the 1994 India-Singapore tax agreement and its protocols (IRAS), the India-Singapore CECA materials of the Singapore Government, and India's Digital Personal Data Protection Rules, 2025. Rules change often. We review this page at least quarterly and show the review date at the top."
+          note="This page is based on the Companies Act, 2013, FEMA and the Non-Debt Instruments Rules, 2019, the Consolidated FDI Policy, the Income-tax Act, 2025, the 1994 India-Singapore tax agreement and its protocols (IRAS), the India-Singapore CECA materials of the Singapore Government, and India's Digital Personal Data Protection Rules, 2025. Rules change often. We review this page at least quarterly and show the review date at the top."
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
             { label: "Reserve Bank of India", href: "https://www.rbi.org.in" },

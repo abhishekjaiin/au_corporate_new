@@ -33,7 +33,7 @@ const toc = [
   { id: "sectors", label: "Sector notes for Spanish investors" },
   { id: "banking", label: "Banking and onboarding: the step that decides the timetable" },
   { id: "board", label: "Questions a Spanish board usually asks" },
-  { id: "series", label: "The full guide series" },
+  { id: "series", label: "Our Services and Resources for Spanish Companies" },
   { id: "help", label: "How AU Corporate can help" },
   { id: "faq", label: "Frequently asked questions" },
   { id: "sources", label: "Sources and how this page is maintained" },
@@ -121,11 +121,11 @@ export default function SpainToIndiaHubPage() {
         <GuideTOC items={toc} />
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          This guide is written for the founders, finance directors and operations leads of Spanish companies
+          This page is written for the founders, finance directors and operations leads of Spanish companies
           deciding how to enter India, including groups in renewable energy, infrastructure, auto components,
           industrial engineering, ceramics, fashion and retail, and technology. It follows the order of the
           decisions: the investment route, the structure, the incorporation, the money, the tax treaty, the
-          Spanish-side duties, annual compliance and people. Each section links to a deeper guide. Indian tax
+          Spanish-side duties, annual compliance and people. Each section links to the detailed page and to the AU Corporate service that handles it. Indian tax
           law changed on 1 April 2026, when the Income-tax Act, 2025 replaced the 1961 Act, so where a form has
           a new name we show the new name with the earlier one in brackets.
         </p>
@@ -366,7 +366,7 @@ export default function SpainToIndiaHubPage() {
           certificate from the Agencia Tributaria, Form 41, a beneficial ownership declaration and a declaration
           of no permanent establishment in India. Spain relieves double taxation by credit, and its
           participation exemption usually removes the dividend and exit gain from Spanish tax for a qualifying
-          holding. The treaty figures in this guide come from secondary summaries of the treaty and its
+          holding. The treaty figures in this page come from secondary summaries of the treaty and its
           notifications; confirm them against the treaty text before you rely on them. The full
           article-by-article guide is{" "}
           <Link href="/spain-to-india/india-spain-dtaa" className="text-blue-800 font-semibold hover:underline">India-Spain tax treaty, article by article</Link>.
@@ -599,7 +599,7 @@ export default function SpainToIndiaHubPage() {
           <li><strong>What if it does not work?</strong> A solvent company can be sold, bought back, merged or wound up, each with tax and pricing rules. The exit routes are set out in <Link href="/spain-to-india/exit-and-restructuring" className="text-blue-800 font-semibold hover:underline">Exit and restructuring</Link>.</li>
         </ol>
 
-        <h2 id="series" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The full guide series</h2>
+        <h2 id="series" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Our Services and Resources for Spanish Companies</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           Each guide stands alone and links to the others. Start with the one that matches your next decision.
         </p>
@@ -676,7 +676,7 @@ export default function SpainToIndiaHubPage() {
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources and how this page is maintained</h2>
         <GuideSources
-          note="This guide is based on Press Note 3 (2020), the Companies Act, 2013, FEMA and the Non-Debt Instruments Rules, 2019, the Consolidated FDI Policy, the Income-tax Act, 2025, the India-Spain tax treaty and the MLI as reported by secondary sources, the Spanish Ministry of Economy's guide to foreign investment declarations, the EPFO list of social security agreements, and India's Digital Personal Data Protection Rules, 2025. Rules change often. We review this page at least quarterly and show the review date at the top."
+          note="This page is based on Press Note 3 (2020), the Companies Act, 2013, FEMA and the Non-Debt Instruments Rules, 2019, the Consolidated FDI Policy, the Income-tax Act, 2025, the India-Spain tax treaty and the MLI as reported by secondary sources, the Spanish Ministry of Economy's guide to foreign investment declarations, the EPFO list of social security agreements, and India's Digital Personal Data Protection Rules, 2025. Rules change often. We review this page at least quarterly and show the review date at the top."
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
             { label: "Reserve Bank of India", href: "https://www.rbi.org.in" },

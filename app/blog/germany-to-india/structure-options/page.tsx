@@ -147,7 +147,7 @@ export default function StructureOptionsPage() {
         <h2 id="choose" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Choosing by business model</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
           <li><strong>Sell machines, components or software to Indian customers:</strong> a subsidiary. Customers expect an Indian invoice with GST, local service and spares, and an Indian entity can hold licences and sign contracts.</li>
-          <li><strong>Make in India:</strong> a subsidiary, often with a land or lease decision and state incentives. Land, environmental and state-incentive approvals sit outside this guide.</li>
+          <li><strong>Make in India:</strong> a subsidiary, often with a land or lease decision and state incentives. Land, environmental and state-incentive approvals sit outside this page.</li>
           <li><strong>Deliver engineering or IT work to Germany from India:</strong> a subsidiary paid cost plus a mark-up. See <Link href="/germany-to-india/gcc-for-german-companies" className="text-blue-800 font-semibold hover:underline">Global Capability Centres</Link>.</li>
           <li><strong>Install a plant or system once:</strong> consider a project office, and watch the six-month PE test in <Link href="/germany-to-india/india-germany-dtaa" className="text-blue-800 font-semibold hover:underline">the tax treaty guide</Link>.</li>
           <li><strong>Enter with a partner:</strong> a joint venture, with a shareholder agreement that you test against Indian law and FEMA before signing.</li>
@@ -237,7 +237,7 @@ export default function StructureOptionsPage() {
           seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
         />
 
-        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related guides</h2>
+        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={relatedCards} />
         </div>

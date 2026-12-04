@@ -151,7 +151,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "incorporation-process",
     label: "Incorporation Process for an Indian Subsidiary, Step by Step",
-    readMore: { href: "/australia-to-india/incorporation-process", label: "Read the full guide: Incorporation Process for an Indian Subsidiary, Step by Step" },
+    readMore: { href: "/australia-to-india/incorporation-process", label: "Read more: Incorporation Process for an Indian Subsidiary, Step by Step" },
     items: [
       { n: 66, id: "how-long-does-incorporation-take-from-australia", q: "How long does incorporation take from Australia?", a: "Usually 4 to 6 weeks from receipt of the apostilled documents in India." },
       { n: 67, id: "who-apostilles-australian-documents", q: "Who apostilles Australian documents?", a: "The Department of Foreign Affairs and Trade, through one federal process." },
@@ -166,7 +166,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "subsidiary-vs-branch-vs-liaison-office-vs-llp",
     label: "Subsidiary vs Branch vs Liaison Office vs LLP in India",
-    readMore: { href: "/australia-to-india/subsidiary-vs-branch-vs-liaison-office-vs-llp", label: "Read the full guide: Subsidiary vs Branch vs Liaison Office vs LLP in India" },
+    readMore: { href: "/australia-to-india/subsidiary-vs-branch-vs-liaison-office-vs-llp", label: "Read more: Subsidiary vs Branch vs Liaison Office vs LLP in India" },
     items: [
       { n: 74, id: "what-structure-do-most-australian-companies-use-in-india", q: "What structure do most Australian companies use in India?", a: "A private limited subsidiary, wholly owned or as a joint venture." },
       { n: 75, id: "are-indian-branch-profits-taxed-in-australia", q: "Are Indian branch profits taxed in Australia?", a: "They may be non-assessable under section 23AH, subject to conditions, but they are taxed in India at the foreign company rate." },
@@ -181,7 +181,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "resident-director",
     label: "Resident Director Requirement for an Indian Company",
-    readMore: { href: "/australia-to-india/resident-director", label: "Read the full guide: Resident Director Requirement for an Indian Company" },
+    readMore: { href: "/australia-to-india/resident-director", label: "Read more: Resident Director Requirement for an Indian Company" },
     items: [
       { n: 82, id: "can-an-australian-be-the-resident-director", q: "Can an Australian be the resident director?", a: "Yes, if he or she is in India for 182 days or more in the Indian financial year." },
       { n: 83, id: "which-year-is-the-182-day-test-counted-over", q: "Which year is the 182-day test counted over?", a: "The Indian financial year, 1 April to 31 March." },
@@ -196,7 +196,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "funding-fema-fc-gpr",
     label: "Funding an Indian Subsidiary: FEMA and Form FC-GPR",
-    readMore: { href: "/australia-to-india/funding-fema-fc-gpr", label: "Read the full guide: Funding an Indian Subsidiary: FEMA and Form FC-GPR" },
+    readMore: { href: "/australia-to-india/funding-fema-fc-gpr", label: "Read more: Funding an Indian Subsidiary: FEMA and Form FC-GPR" },
     items: [
       { n: 90, id: "can-the-australian-parent-send-australian-dollars", q: "Can the Australian parent send Australian dollars?", a: "Yes. The Indian bank converts Australian or US dollars into rupees and issues the foreign inward remittance certificate." },
       { n: 91, id: "how-long-does-the-indian-company-have-to-allot-shares", q: "How long does the Indian company have to allot shares?", a: "60 days from the date the money is credited; otherwise it must be refunded to Australia within the following 15 days." },
@@ -211,7 +211,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "share-valuation",
     label: "Share Valuation for Foreign Investment in India",
-    readMore: { href: "/australia-to-india/share-valuation", label: "Read the full guide: Share Valuation for Foreign Investment in India" },
+    readMore: { href: "/australia-to-india/share-valuation", label: "Read more: Share Valuation for Foreign Investment in India" },
     items: [
       { n: 98, id: "who-values-shares-issued-to-an-australian-parent", q: "Who values shares issued to an Australian parent?", a: "A Chartered Accountant or a SEBI-registered merchant banker." },
       { n: 99, id: "can-the-first-shares-be-issued-at-face-value", q: "Can the first shares be issued at face value?", a: "Usually yes at incorporation, because face value equals fair value for a new company." },
@@ -226,7 +226,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "eor-vs-subsidiary",
     label: "EOR vs Subsidiary in India: Which Is Right for an Australian Company?",
-    readMore: { href: "/australia-to-india/eor-vs-subsidiary", label: "Read the full guide: EOR vs Subsidiary in India: Which Is Right for an Australian Company?" },
+    readMore: { href: "/australia-to-india/eor-vs-subsidiary", label: "Read more: EOR vs Subsidiary in India: Which Is Right for an Australian Company?" },
     items: [
       { n: 106, id: "is-an-eor-a-good-way-for-an-australian-company-to-start-in-i", q: "Is an EOR a good way for an Australian company to start in India?", a: "Yes for a small first team; it allows hiring within days without an entity." },
       { n: 107, id: "does-fair-work-apply-to-staff-employed-through-an-indian-eor", q: "Does Fair Work apply to staff employed through an Indian EOR?", a: "No. Indian labour law applies." },
@@ -241,7 +241,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "hiring-and-payroll",
     label: "Hiring in India: Contracts, Payroll and Statutory Compliance",
-    readMore: { href: "/australia-to-india/hiring-and-payroll", label: "Read the full guide: Hiring in India: Contracts, Payroll and Statutory Compliance" },
+    readMore: { href: "/australia-to-india/hiring-and-payroll", label: "Read more: Hiring in India: Contracts, Payroll and Statutory Compliance" },
     items: [
       { n: 114, id: "does-superannuation-apply-to-indian-employees", q: "Does superannuation apply to Indian employees?", a: "No. Indian employees join the provident fund instead." },
       { n: 115, id: "do-modern-awards-apply-in-india", q: "Do modern awards apply in India?", a: "No. The labour codes and state rules set minimum terms." },
@@ -256,7 +256,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "expat-visa",
     label: "Sending an Australian Executive to India: Visa, Housing and Tax",
-    readMore: { href: "/australia-to-india/expat-visa", label: "Read the full guide: Sending an Australian Executive to India: Visa, Housing and Tax" },
+    readMore: { href: "/australia-to-india/expat-visa", label: "Read more: Sending an Australian Executive to India: Visa, Housing and Tax" },
     items: [
       { n: 122, id: "what-visa-does-an-australian-executive-need", q: "What visa does an Australian executive need?", a: "An Employment Visa sponsored by the Indian company." },
       { n: 123, id: "when-is-frro-registration-required", q: "When is FRRO registration required?", a: "Within 14 days of arrival, for stays longer than 180 days." },
@@ -271,7 +271,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "esop",
     label: "ESOPs for Indian Employees of an Australian Parent Company",
-    readMore: { href: "/australia-to-india/esop", label: "Read the full guide: ESOPs for Indian Employees of an Australian Parent Company" },
+    readMore: { href: "/australia-to-india/esop", label: "Read more: ESOPs for Indian Employees of an Australian Parent Company" },
     items: [
       { n: 130, id: "when-are-indian-employees-taxed-on-australian-share-rights", q: "When are Indian employees taxed on Australian share rights?", a: "At vesting or exercise, on the value less any amount paid, as salary income." },
       { n: 131, id: "how-are-asx-share-values-converted-for-indian-tax", q: "How are ASX share values converted for Indian tax?", a: "At the SBI telegraphic transfer buying rate prescribed by the Indian rules." },
@@ -286,7 +286,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "transfer-pricing",
     label: "Transfer Pricing in India for Australian-Owned Subsidiaries",
-    readMore: { href: "/australia-to-india/transfer-pricing", label: "Read the full guide: Transfer Pricing in India for Australian-Owned Subsidiaries" },
+    readMore: { href: "/australia-to-india/transfer-pricing", label: "Read more: Transfer Pricing in India for Australian-Owned Subsidiaries" },
     items: [
       { n: 138, id: "which-australian-rules-apply-to-transfer-pricing", q: "Which Australian rules apply to transfer pricing?", a: "Division 815 of the Income Tax Assessment Act 1997." },
       { n: 139, id: "what-is-the-indian-transfer-pricing-report", q: "What is the Indian transfer pricing report?", a: "Form 48, previously Form 3CEB, certified by a Chartered Accountant." },
@@ -301,7 +301,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "repatriating-profits",
     label: "Repatriating Profits from India to Australia: Forms and Tax",
-    readMore: { href: "/australia-to-india/repatriating-profits", label: "Read the full guide: Repatriating Profits from India to Australia: Forms and Tax" },
+    readMore: { href: "/australia-to-india/repatriating-profits", label: "Read more: Repatriating Profits from India to Australia: Forms and Tax" },
     items: [
       { n: 146, id: "what-is-the-indian-tax-on-dividends-to-an-australian-parent", q: "What is the Indian tax on dividends to an Australian parent?", a: "Up to 15% under the India-Australia treaty, with an ATO certificate of residency and Form 41." },
       { n: 147, id: "are-indian-dividends-taxed-in-australia", q: "Are Indian dividends taxed in Australia?", a: "Generally not for an Australian company with at least a 10% voting interest; they are non-assessable non-exempt income." },
@@ -316,7 +316,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "compliance-calendar",
     label: "India Subsidiary Compliance Calendar for Australian Companies",
-    readMore: { href: "/australia-to-india/compliance-calendar", label: "Read the full guide: India Subsidiary Compliance Calendar for Australian Companies" },
+    readMore: { href: "/australia-to-india/compliance-calendar", label: "Read more: India Subsidiary Compliance Calendar for Australian Companies" },
     items: [
       { n: 154, id: "can-the-indian-subsidiary-use-a-30-june-year-end", q: "Can the Indian subsidiary use a 30 June year end?", a: "No. Indian companies generally use the 1 April to 31 March financial year." },
       { n: 155, id: "when-is-the-indian-agm-due", q: "When is the Indian AGM due?", a: "By 30 September for a 31 March year end." },
@@ -331,7 +331,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "audit-icofr",
     label: "Audit and Internal Controls (ICOFR) for Indian Subsidiaries of Australian Companies",
-    readMore: { href: "/australia-to-india/audit-icofr", label: "Read the full guide: Audit and Internal Controls (ICOFR) for Indian Subsidiaries of Australian Companies" },
+    readMore: { href: "/australia-to-india/audit-icofr", label: "Read more: Audit and Internal Controls (ICOFR) for Indian Subsidiaries of Australian Companies" },
     items: [
       { n: 162, id: "can-the-australian-group-auditor-sign-the-indian-statutory-a", q: "Can the Australian group auditor sign the Indian statutory audit?", a: "Only through an Indian Chartered Accountant; the Indian report must be signed by one." },
       { n: 163, id: "what-is-asa-600", q: "What is ASA 600?", a: "The Australian auditing standard on group audits, under which the group auditor directs component auditors." },
@@ -346,7 +346,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "tax-notices-and-litigation",
     label: "Handling Indian Tax Notices and Disputes for an Australian-Owned Subsidiary",
-    readMore: { href: "/australia-to-india/tax-notices-and-litigation", label: "Read the full guide: Handling Indian Tax Notices and Disputes for an Australian-Owned Subsidiary" },
+    readMore: { href: "/australia-to-india/tax-notices-and-litigation", label: "Read more: Handling Indian Tax Notices and Disputes for an Australian-Owned Subsidiary" },
     items: [
       { n: 170, id: "how-long-is-there-to-reply-to-an-indian-tax-notice", q: "How long is there to reply to an Indian tax notice?", a: "Often between 7 and 30 days, depending on the notice." },
       { n: 171, id: "why-do-queries-arise-on-royalties-paid-to-australia", q: "Why do queries arise on royalties paid to Australia?", a: "Usually because the treaty rate was applied without an ATO certificate of residency and Form 41." },
@@ -361,7 +361,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "contracts-and-arbitration",
     label: "Contracts and Arbitration in India for Australian Companies",
-    readMore: { href: "/australia-to-india/contracts-and-arbitration", label: "Read the full guide: Contracts and Arbitration in India for Australian Companies" },
+    readMore: { href: "/australia-to-india/contracts-and-arbitration", label: "Read more: Contracts and Arbitration in India for Australian Companies" },
     items: [
       { n: 178, id: "can-an-australian-court-judgment-be-enforced-in-india", q: "Can an Australian court judgment be enforced in India?", a: "Not directly. Australia is not a reciprocating territory under Section 44A, so a fresh suit is needed in India." },
       { n: 179, id: "are-arbitration-awards-from-australia-enforceable-in-india", q: "Are arbitration awards from Australia enforceable in India?", a: "Yes, if the seat country is notified by India under the New York Convention framework; confirm the notification for your seat." },
@@ -376,7 +376,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "restructuring-and-exit",
     label: "Restructuring, Mergers and Exit for an Indian Subsidiary",
-    readMore: { href: "/australia-to-india/restructuring-and-exit", label: "Read the full guide: Restructuring, Mergers and Exit for an Indian Subsidiary" },
+    readMore: { href: "/australia-to-india/restructuring-and-exit", label: "Read more: Restructuring, Mergers and Exit for an Indian Subsidiary" },
     items: [
       { n: 186, id: "is-a-sale-of-indian-shares-by-an-australian-company-taxed-in", q: "Is a sale of Indian shares by an Australian company taxed in India?", a: "Generally yes. Long-term gains on unlisted shares held over 24 months are taxed at 12.5% plus surcharge and cess, subject to the treaty." },
       { n: 187, id: "can-australian-tax-on-the-gain-be-reduced", q: "Can Australian tax on the gain be reduced?", a: "Possibly, under the active foreign business asset reduction in Subdivision 768-G, if the Indian company is an active foreign company." },
@@ -391,7 +391,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "common-mistakes",
     label: "13 Common Mistakes Australian Companies Make Setting Up in India",
-    readMore: { href: "/australia-to-india/common-mistakes", label: "Read the full guide: 13 Common Mistakes Australian Companies Make Setting Up in India" },
+    readMore: { href: "/australia-to-india/common-mistakes", label: "Read more: 13 Common Mistakes Australian Companies Make Setting Up in India" },
     items: [
       { n: 194, id: "what-is-the-most-common-mistake-australian-companies-make-in", q: "What is the most common mistake Australian companies make in India?", a: "Running Indian deadlines from the Australian 30 June year end instead of India's 31 March." },
       { n: 195, id: "does-superannuation-replace-the-indian-provident-fund", q: "Does superannuation replace the Indian provident fund?", a: "Only with an ATO certificate of coverage under the India-Australia Social Security Agreement." },
@@ -406,7 +406,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "documents-and-apostille",
     label: "Documents and Apostille for an India Subsidiary (Australian Parent)",
-    readMore: { href: "/australia-to-india/documents-and-apostille", label: "Read the full guide: Documents and Apostille for an India Subsidiary (Australian Parent)" },
+    readMore: { href: "/australia-to-india/documents-and-apostille", label: "Read more: Documents and Apostille for an India Subsidiary (Australian Parent)" },
     items: [
       { n: 202, id: "which-australian-documents-need-an-apostille-for-an-indian-s", q: "Which Australian documents need an apostille for an Indian subsidiary, and who issues it?", a: "The Australian parent's ASIC company extract or certificate of registration, its constitution, the directors' resolution approving the Indian subsidiary, and the notarised passports and address proofs of its directors and authorised signatory all need an apostille. In Australia the Department of Foreign Affairs and Trade (DFAT) issues apostilles, through one national process whichever state the company is registered in. Private documents are signed before an Australian notary public first, and no Indian High Commission legalisation is needed." },
       { n: 203, id: "can-documents-be-signed-and-apostilled-electronically", q: "Can documents be signed and apostilled electronically?", a: "Notarisation practice varies by state and territory, and not every document can be notarised or apostilled electronically. Acceptance of electronic versions in India also varies, so the format the Indian filing will accept should be confirmed before notarisation to avoid repeating the process." },
@@ -422,7 +422,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "dtaa-pe-risk",
     label: "India-Australia Tax Treaty (DTAA) and Permanent Establishment Risk",
-    readMore: { href: "/australia-to-india/dtaa-pe-risk", label: "Read the full guide: India-Australia Tax Treaty (DTAA) and Permanent Establishment Risk" },
+    readMore: { href: "/australia-to-india/dtaa-pe-risk", label: "Read more: India-Australia Tax Treaty (DTAA) and Permanent Establishment Risk" },
     items: [
       { n: 211, id: "what-is-a-dtaa", q: "What is a DTAA?", a: "A double taxation avoidance agreement. It allocates taxing rights between two countries and can reduce Withholding Tax on cross-border payments." },
       { n: 212, id: "what-does-the-parent-need-to-claim-treaty-rates", q: "What does the parent need to claim treaty rates?", a: "An Australian certificate of residency from the ATO (the Tax Residency Certificate), Form 41 (previously Form 10F) and, where asked, a declaration of no permanent establishment in India." },
@@ -437,7 +437,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "india-australia-dtaa",
     label: "India-Australia DTAA: A Guide to the Tax Treaty for Australian Companies",
-    readMore: { href: "/australia-to-india/india-australia-dtaa", label: "Read the full guide: India-Australia DTAA: A Guide to the Tax Treaty for Australian Companies" },
+    readMore: { href: "/australia-to-india/india-australia-dtaa", label: "Read more: India-Australia DTAA: A Guide to the Tax Treaty for Australian Companies" },
     items: [
       { n: 219, id: "what-are-the-india-australia-dtaa-withholding-rates", q: "What are the India-Australia DTAA withholding rates?", a: "The India-Australia DTAA caps Indian withholding at 15% on dividends, 15% on interest, and 15% on royalties and fees for services that make technical knowledge available, with 10% for equipment royalties. The domestic rate for non-residents is 20% plus surcharge and cess. The treaty rate applies only with an ATO certificate of residency and Form 41 (previously Form 10F)." },
       { n: 220, id: "is-dividend-income-from-an-indian-subsidiary-taxed-again-in", q: "Is dividend income from an Indian subsidiary taxed again in Australia?", a: "Dividends from a wholly owned Indian subsidiary are generally exempt in Australia for a company with a direct voting interest of at least 10% (section 768-5, Income Tax Assessment Act 1997). The 15% Indian Withholding Tax is therefore usually a final cost, and no foreign income tax offset is available for it." },
@@ -456,7 +456,7 @@ const faqGroups: FaqGroup[] = [
       { n: 233, id: "what-is-the-royalty-rate-under-the-india-australia-dtaa", q: "What is the royalty rate under the India-Australia DTAA?", a: "Up to 10% for royalties for the use of industrial, commercial or scientific equipment and ancillary services, and up to 15% for other royalties, including fees for services that make technical knowledge available. Service fees where no knowledge is made available are business profits and are not taxable in India without a permanent establishment." },
       { n: 234, id: "is-interest-paid-to-an-australian-parent-taxed-in-india", q: "Is interest paid to an Australian parent taxed in India?", a: "Yes. India may tax interest on a loan from the Australian parent at up to 15% of the gross amount under Article 11, against the higher domestic rate. The parent needs its ATO certificate of residency and Form 41, and the interest must be at arm's length. Australia taxes the interest and gives a foreign income tax offset for the Indian tax." },
       { n: 235, id: "which-article-of-the-india-australia-dtaa-covers-capital-gai", q: "Which article of the India-Australia DTAA covers capital gains?", a: "Article 13. India may tax gains on Indian immovable property, business property of an Indian PE and shares of an Indian company, including the subsidiary, as the state where the company is resident. Each country otherwise applies its own law, and Australia can reduce the gain on a sale of a foreign subsidiary through the CGT participation exemption." },
-      { n: 236, id: "does-the-india-australia-dtaa-cover-employees-and-directors", q: "Does the India-Australia DTAA cover employees and directors?", a: "Yes. Article 15 covers employees (salary for work in India is exempt in India for a short visit of up to 183 days if the employer is Australian and no Indian entity bears the cost), Article 14 covers independent consultants, and Article 16 lets India tax directors fees paid by an Indian company. See the guide on treaty and social security for foreign employees." },
+      { n: 236, id: "does-the-india-australia-dtaa-cover-employees-and-directors", q: "Does the India-Australia DTAA cover employees and directors?", a: "Yes. Article 15 covers employees (salary for work in India is exempt in India for a short visit of up to 183 days if the employer is Australian and no Indian entity bears the cost), Article 14 covers independent consultants, and Article 16 lets India tax directors fees paid by an Indian company. See our page on treaty and social security for foreign employees." },
       { n: 237, id: "is-there-a-limitation-on-benefits-clause-in-the-india-austra", q: "Is there a limitation on benefits clause in the India-Australia treaty?", a: "No separate clause. Instead the principal purpose test from the Multilateral Instrument, which both countries have signed, denies a treaty benefit where obtaining it was one of the principal purposes of an arrangement, unless granting it is in line with the purpose of the treaty." },
       { n: 238, id: "can-either-country-end-the-india-australia-dtaa", q: "Can either country end the India-Australia DTAA?", a: "Yes. The treaty has no end date, but either country can end it by written notice given on or before 30 June in any calendar year, effective from 1 July (Australia) or 1 April (India) of the following year." },
       { n: 239, id: "is-australian-gst-or-indian-gst-covered-by-the-india-austral", q: "Is Australian GST or Indian GST covered by the India-Australia DTAA?", a: "No. Article 2 covers income taxes only. Indian GST, Australian GST and stamp duty follow domestic law." },
@@ -465,7 +465,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "foreign-employee-treaty-ssa",
     label: "Treaty and Social Security for Foreign Employees in India: DTAA Article 15 and the India-Australia SSA",
-    readMore: { href: "/australia-to-india/foreign-employee-treaty-ssa", label: "Read the full guide: Treaty and Social Security for Foreign Employees in India: DTAA Article 15 and the India-Australia SSA" },
+    readMore: { href: "/australia-to-india/foreign-employee-treaty-ssa", label: "Read more: Treaty and Social Security for Foreign Employees in India: DTAA Article 15 and the India-Australia SSA" },
     items: [
       { n: 240, id: "is-there-a-social-security-agreement-between-india-and-austr", q: "Is there a social security agreement between India and Australia?", a: "Yes. The India-Australia Social Security Agreement came into force on 1 January 2016. It prevents double coverage for employees on temporary assignment, with a certificate of coverage valid for up to five years, and it protects pension rights across the two countries." },
       { n: 241, id: "who-issues-the-certificate-of-coverage-for-an-australian-emp", q: "Who issues the certificate of coverage for an Australian employee going to India?", a: "The Australian Taxation Office issues it to the Australian employer, which applies for it before or as the assignment starts. The Indian subsidiary keeps a copy to show that the employee is excluded from provident fund." },
@@ -484,7 +484,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "australian-parent-obligations",
     label: "Australian Parent Reporting for an Indian Subsidiary: CFC Rules, IDS and More",
-    readMore: { href: "/australia-to-india/australian-parent-obligations", label: "Read the full guide: Australian Parent Reporting for an Indian Subsidiary: CFC Rules, IDS and More" },
+    readMore: { href: "/australia-to-india/australian-parent-obligations", label: "Read more: Australian Parent Reporting for an Indian Subsidiary: CFC Rules, IDS and More" },
     items: [
       { n: 252, id: "does-an-australian-company-have-to-report-its-indian-subsidi", q: "Does an Australian company have to report its Indian subsidiary to the ATO?", a: "An Australian company that owns an Indian subsidiary has to consider the controlled foreign company (CFC) rules in Part X of the Income Tax Assessment Act 1936, report international related-party dealings in the International Dealings Schedule where thresholds are met, and include any attributable or assessable foreign income in its company tax return. This should be confirmed with an Australian tax adviser." },
       { n: 253, id: "will-the-indian-financial-year-cause-problems", q: "Will the Indian financial year cause problems?", a: "The Indian financial year needs planning, because the Indian year ends 31 March while most Australian companies report to 30 June. A reporting bridge solves this." },
@@ -499,7 +499,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "global-vat",
     label: "Global VAT and GST for Australian Companies Selling Abroad",
-    readMore: { href: "/australia-to-india/global-vat", label: "Read the full guide: Global VAT and GST for Australian Companies Selling Abroad" },
+    readMore: { href: "/australia-to-india/global-vat", label: "Read more: Global VAT and GST for Australian Companies Selling Abroad" },
     items: [
       { n: 260, id: "does-an-australian-company-without-an-overseas-office-need-t", q: "Does an Australian company without an overseas office need to register for VAT?", a: "An Australian company without an overseas office may still need to register for VAT or GST in the countries where its customers are, especially for sales to consumers. Registration thresholds and rules differ by country and by whether the seller is established there, so the position should be checked for each market before the first sale." },
       { n: 261, id: "what-is-the-reverse-charge", q: "What is the reverse charge?", a: "The reverse charge shifts the duty to account for VAT or GST from the supplier to the business customer. The supplier invoices without local tax and the customer reports and, where eligible, recovers the tax in its own return. It commonly applies to cross-border business-to-business services." },

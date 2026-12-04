@@ -237,7 +237,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "audit-icofr",
     label: "Audit of a US Company's Indian Subsidiary and ICOFR",
-    readMore: { href: "/usa-to-india/audit-icofr", label: "Read the full guide: Audit of a US Company's Indian Subsidiary and ICOFR" },
+    readMore: { href: "/usa-to-india/audit-icofr", label: "Read more: Audit of a US Company's Indian Subsidiary and ICOFR" },
     items: [
       { n: 106, id: "is-audit-mandatory-for-a-small-indian-subsidiary", q: "Is audit mandatory for a small Indian subsidiary?", a: "Audit is mandatory for a small Indian subsidiary, because every company must have its financial statements audited each year, whatever its size (Section 139 of the Companies Act, 2013)." },
       { n: 107, id: "does-india-require-internal-controls-reporting", q: "Does India require internal controls reporting?", a: "India requires internal controls reporting: the Auditor of the company reports on internal financial controls for most companies (Section 143(3)(i) of the Companies Act, 2013). A US parent's ICOFR requirement under the Sarbanes-Oxley Act is separate." },
@@ -250,7 +250,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "common-mistakes",
     label: "10 Common Mistakes US Companies Make Setting Up in India",
-    readMore: { href: "/usa-to-india/common-mistakes", label: "Read the full guide: 10 Common Mistakes US Companies Make Setting Up in India" },
+    readMore: { href: "/usa-to-india/common-mistakes", label: "Read more: 10 Common Mistakes US Companies Make Setting Up in India" },
     items: [
       { n: 112, id: "what-is-the-most-expensive-mistake", q: "What is the most expensive mistake?", a: "Missing the FEMA timelines for allotment and reporting, because regularization takes time and can involve compounding." },
       { n: 113, id: "can-mistakes-be-fixed-later", q: "Can mistakes be fixed later?", a: "Many mistakes in Indian compliance can be fixed later through late filing, regularization or compounding, but at extra cost and effort. Prevention is cheaper." },
@@ -265,7 +265,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "compliance-calendar",
     label: "India Subsidiary Compliance Calendar for US Companies",
-    readMore: { href: "/usa-to-india/compliance-calendar", label: "Read the full guide: India Subsidiary Compliance Calendar for US Companies" },
+    readMore: { href: "/usa-to-india/compliance-calendar", label: "Read more: India Subsidiary Compliance Calendar for US Companies" },
     items: [
       { n: 120, id: "what-is-the-first-compliance-after-incorporation", q: "What is the first compliance after incorporation?", a: "Appointing the first Auditor within 30 days, filing the commencement declaration (INC-20A) within 180 days, and reporting the received funds (FC-GPR) within 30 days of allotment." },
       { n: 121, id: "when-is-the-annual-return-due", q: "When is the annual return due?", a: "Form MGT-7 is due within 60 days of the AGM. Form AOC-4 for financial statements is due within 30 days of the AGM." },
@@ -278,7 +278,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "contracts-and-arbitration",
     label: "Contracts and Arbitration in India for US Companies",
-    readMore: { href: "/usa-to-india/contracts-and-arbitration", label: "Read the full guide: Contracts and Arbitration in India for US Companies" },
+    readMore: { href: "/usa-to-india/contracts-and-arbitration", label: "Read more: Contracts and Arbitration in India for US Companies" },
     items: [
       { n: 126, id: "are-foreign-arbitral-awards-enforceable-in-india", q: "Are foreign arbitral awards enforceable in India?", a: "Awards from notified reciprocating countries can be enforced under the New York Convention framework, subject to the conditions in Indian law." },
       { n: 127, id: "what-is-section-34", q: "What is Section 34?", a: "The section of the Arbitration and Conciliation Act that allows an award made in India to be challenged on limited grounds." },
@@ -291,7 +291,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "documents-and-apostille",
     label: "Documents and Apostille for an India Subsidiary (US Parent)",
-    readMore: { href: "/usa-to-india/documents-and-apostille", label: "Read the full guide: Documents and Apostille for an India Subsidiary (US Parent)" },
+    readMore: { href: "/usa-to-india/documents-and-apostille", label: "Read more: Documents and Apostille for an India Subsidiary (US Parent)" },
     items: [
       { n: 132, id: "which-us-documents-need-an-apostille-and-who-issues-it", q: "Which US documents need an apostille for an Indian subsidiary, and who issues it?", a: "The US parent's Certificate of Incorporation, Certificate of Good Standing, board resolution and charter documents, and the notarized passports and address proofs of its directors and authorized signatory, all need an apostille before they are used in India. The Secretary of State of the state that issued the document, or of the state where the notary is commissioned, issues the apostille, and the US Department of State apostilles federal documents. India and the US are both Hague Convention members, so no Indian embassy legalization is needed." },
       { n: 133, id: "are-india-and-the-us-both-members-of-the-hague-apostille-con", q: "Are India and the US both members of the Hague Apostille Convention?", a: "India and the US are both members of the Hague Apostille Convention. Documents apostilled in the US are accepted in India without further consular legalization." },
@@ -302,7 +302,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "dtaa-pe-risk",
     label: "India-US Tax Treaty and Permanent Establishment Risk",
-    readMore: { href: "/usa-to-india/dtaa-pe-risk", label: "Read the full guide: India-US Tax Treaty and Permanent Establishment Risk" },
+    readMore: { href: "/usa-to-india/dtaa-pe-risk", label: "Read more: India-US Tax Treaty and Permanent Establishment Risk" },
     items: [
       { n: 136, id: "what-is-a-dtaa", q: "What is a DTAA?", a: "A double taxation avoidance agreement. It allocates taxing rights between two countries and can reduce Withholding Tax on cross-border payments." },
       { n: 137, id: "what-does-the-parent-need-to-claim-treaty-rates", q: "What does the parent need to claim treaty rates?", a: "A US Tax Residency Certificate, Form 41 (previously Form 10F) and, where asked, a declaration of no permanent establishment in India." },
@@ -316,7 +316,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "eor-vs-subsidiary",
     label: "EOR vs Subsidiary in India: Which Is Right for a US Company?",
-    readMore: { href: "/usa-to-india/eor-vs-subsidiary", label: "Read the full guide: EOR vs Subsidiary in India: Which Is Right for a US Company?" },
+    readMore: { href: "/usa-to-india/eor-vs-subsidiary", label: "Read more: EOR vs Subsidiary in India: Which Is Right for a US Company?" },
     items: [
       { n: 143, id: "does-an-eor-remove-tax-risk-for-the-us-company", q: "Does an EOR remove tax risk for the US company?", a: "An Employer of Record does not remove tax risk for the US company. An EOR handles employment compliance, but a permanent establishment can still arise if staff in India conclude contracts or act as the company's fixed place of business." },
       { n: 144, id: "how-quickly-can-a-us-company-hire-through-an-eor", q: "How quickly can a US company hire through an EOR?", a: "Usually within weeks, because no company needs to be incorporated first. The timing depends on the EOR's onboarding and the candidate's notice period with their current employer." },
@@ -327,7 +327,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "ESOP",
     label: "ESOPs for Indian Employees of a US Parent Company",
-    readMore: { href: "/usa-to-india/esop", label: "Read the full guide: ESOPs for Indian Employees of a US Parent Company" },
+    readMore: { href: "/usa-to-india/esop", label: "Read more: ESOPs for Indian Employees of a US Parent Company" },
     items: [
       { n: 147, id: "can-indian-employees-receive-us-parent-shares", q: "Can Indian employees receive US parent shares?", a: "Indian employees can receive US parent shares under the parent's plan, subject to FEMA overseas investment rules and reporting. The tax and withholding treatment needs to be set up in advance." },
       { n: 148, id: "when-are-esops-taxed-in-india", q: "When are ESOPs taxed in India?", a: "Twice. The benefit is taxed as salary at exercise or vesting, and capital gains tax applies when the shares are sold." },
@@ -337,7 +337,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "expat-visa",
     label: "Sending a US Executive to India: Visa, Housing and Tax",
-    readMore: { href: "/usa-to-india/expat-visa", label: "Read the full guide: Sending a US Executive to India: Visa, Housing and Tax" },
+    readMore: { href: "/usa-to-india/expat-visa", label: "Read more: Sending a US Executive to India: Visa, Housing and Tax" },
     items: [
       { n: 150, id: "can-a-us-executive-work-on-a-business-visa", q: "Can a US executive work on a business visa?", a: "A US executive cannot work in India on a business visa. A business visa is for meetings and similar activities, and working for an Indian company needs an employment visa." },
       { n: 151, id: "who-sponsors-the-visa", q: "Who sponsors the visa?", a: "The Indian company that will employ or host the executive sponsors the application. Conditions such as minimum salary can apply." },
@@ -349,7 +349,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "funding-fema-fc-gpr",
     label: "Funding an Indian Subsidiary: FEMA and Form FC-GPR",
-    readMore: { href: "/usa-to-india/funding-fema-fc-gpr", label: "Read the full guide: Funding an Indian Subsidiary: FEMA and Form FC-GPR" },
+    readMore: { href: "/usa-to-india/funding-fema-fc-gpr", label: "Read more: Funding an Indian Subsidiary: FEMA and Form FC-GPR" },
     items: [
       { n: 155, id: "what-is-form-fc-gpr", q: "What is Form FC-GPR?", a: "The report an Indian company files with the RBI after issuing shares to a foreign investor, within 30 days of the allotment, through the FIRMS portal." },
       { n: 156, id: "what-if-shares-are-not-allotted-within-60-days", q: "What if shares are not allotted within 60 days?", a: "The money must be refunded to the investor within the prescribed period, unless approval to retain it is obtained." },
@@ -360,7 +360,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "global-vat",
     label: "Global VAT for US Companies Selling Abroad",
-    readMore: { href: "/usa-to-india/global-vat", label: "Read the full guide: Global VAT for US Companies Selling Abroad" },
+    readMore: { href: "/usa-to-india/global-vat", label: "Read more: Global VAT for US Companies Selling Abroad" },
     items: [
       { n: 159, id: "does-a-us-company-without-an-overseas-office-need-to-registe", q: "Does a US company without an overseas office need to register for VAT?", a: "A US company without an overseas office often needs to register for VAT if it supplies taxable goods or services to customers there. The rules and thresholds vary by country." },
       { n: 160, id: "what-is-the-reverse-charge", q: "What is the reverse charge?", a: "A mechanism where the business customer, not the seller, accounts for VAT on a cross-border supply." },
@@ -372,7 +372,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "hiring-and-payroll",
     label: "Hiring in India: Contracts, Payroll and Statutory Compliance",
-    readMore: { href: "/usa-to-india/hiring-and-payroll", label: "Read the full guide: Hiring in India: Contracts, Payroll and Statutory Compliance" },
+    readMore: { href: "/usa-to-india/hiring-and-payroll", label: "Read more: Hiring in India: Contracts, Payroll and Statutory Compliance" },
     items: [
       { n: 164, id: "what-is-the-notice-period-in-india", q: "What is the notice period in India?", a: "The notice period in India is set by the employment contract, commonly one to three months for professional roles. State and statutory rules also apply, so it should be written clearly into each contract." },
       { n: 165, id: "what-is-gratuity", q: "What is gratuity?", a: "A lump sum paid to an employee on leaving after the qualifying period of service, typically five years. The rules are being consolidated in the labour codes, so confirm the current position." },
@@ -384,7 +384,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "incorporation-process",
     label: "Incorporation Process for an Indian Subsidiary, Step by Step",
-    readMore: { href: "/usa-to-india/incorporation-process", label: "Read the full guide: Incorporation Process for an Indian Subsidiary, Step by Step" },
+    readMore: { href: "/usa-to-india/incorporation-process", label: "Read more: Incorporation Process for an Indian Subsidiary, Step by Step" },
     items: [
       { n: 169, id: "how-long-does-incorporation-take", q: "How long does incorporation take?", a: "Incorporation of an Indian subsidiary typically takes 4 to 6 weeks from receipt of complete documents. The main variable is how quickly the apostilled US documents are ready." },
       { n: 170, id: "what-happens-right-after-the-certificate-of-incorporation", q: "What happens right after the Certificate of Incorporation?", a: "You open the bank account, transfer the funds for share capital, allot shares, file FC-GPR with the RBI, and complete the commencement and registration steps." },
@@ -397,7 +397,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "repatriating-profits",
     label: "Repatriating Profits from India to the US: Forms and Tax",
-    readMore: { href: "/usa-to-india/repatriating-profits", label: "Read the full guide: Repatriating Profits from India to the US: Forms and Tax" },
+    readMore: { href: "/usa-to-india/repatriating-profits", label: "Read more: Repatriating Profits from India to the US: Forms and Tax" },
     items: [
       { n: 175, id: "can-dividends-be-sent-freely-to-the-us", q: "Can dividends be sent freely to the US?", a: "Dividends can be remitted through the authorized dealer bank from distributable profits after tax, with the Withholding Tax and documentation in place." },
       { n: 176, id: "does-the-treaty-reduce-withholding-tax", q: "Does the treaty reduce Withholding Tax?", a: "The India-US tax treaty can reduce Withholding Tax if the parent is a US tax resident and satisfies the conditions, which requires a Tax Residency Certificate and treaty details in Form 41 (previously Form 10F)." },
@@ -406,7 +406,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "resident-director",
     label: "Resident Director Requirement for an Indian Company",
-    readMore: { href: "/usa-to-india/resident-director", label: "Read the full guide: Resident Director Requirement for an Indian Company" },
+    readMore: { href: "/usa-to-india/resident-director", label: "Read more: Resident Director Requirement for an Indian Company" },
     items: [
       { n: 177, id: "can-a-foreign-national-be-the-resident-director", q: "Can a foreign national be the Resident Director?", a: "A foreign national can be the Resident Director if they have stayed in India for at least 182 days in the financial year (Section 149(3) of the Companies Act, 2013). Citizenship is not the test." },
       { n: 178, id: "how-many-directors-does-a-private-company-need", q: "How many directors does a private company need?", a: "At least two, and at least one must be resident in India." },
@@ -417,7 +417,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "restructuring-and-exit",
     label: "Restructuring, Mergers and Exit for an Indian Subsidiary",
-    readMore: { href: "/usa-to-india/restructuring-and-exit", label: "Read the full guide: Restructuring, Mergers and Exit for an Indian Subsidiary" },
+    readMore: { href: "/usa-to-india/restructuring-and-exit", label: "Read more: Restructuring, Mergers and Exit for an Indian Subsidiary" },
     items: [
       { n: 181, id: "how-is-a-dormant-indian-company-closed", q: "How is a dormant Indian company closed?", a: "A dormant Indian company is closed by applying to the Registrar for strike-off under Section 248 of the Companies Act, 2013, after clearing dues and filing pending returns, if the company has not carried on business for the relevant period." },
       { n: 182, id: "can-the-indian-subsidiary-be-merged-into-another-group-compa", q: "Can the Indian subsidiary be merged into another group company?", a: "The Indian subsidiary can be merged into another group company through a scheme, and a fast-track route exists for a holding company and its wholly owned subsidiary (Section 233 of the Companies Act, 2013)." },
@@ -428,7 +428,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "share-valuation",
     label: "Share Valuation for Foreign Investment in India",
-    readMore: { href: "/usa-to-india/share-valuation", label: "Read the full guide: Share Valuation for Foreign Investment in India" },
+    readMore: { href: "/usa-to-india/share-valuation", label: "Read more: Share Valuation for Foreign Investment in India" },
     items: [
       { n: 185, id: "who-can-issue-the-valuation-certificate", q: "Who can issue the valuation certificate?", a: "An eligible professional as defined in the FEMA rules, such as a Chartered Accountant or a merchant banker, depending on the transaction." },
       { n: 186, id: "is-a-valuation-needed-for-a-wholly-owned-subsidiary-at-incor", q: "Is a valuation needed for a wholly owned subsidiary at incorporation?", a: "A valuation is needed for a wholly owned subsidiary at incorporation for shares issued to the foreign parent, because the pricing must comply with the valuation rules and the filing is supported by a certificate." },
@@ -440,7 +440,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "subsidiary-vs-branch-vs-liaison-office-vs-llp",
     label: "Subsidiary vs Branch vs Liaison Office vs LLP in India",
-    readMore: { href: "/usa-to-india/subsidiary-vs-branch-vs-liaison-office-vs-llp", label: "Read the full guide: Subsidiary vs Branch vs Liaison Office vs LLP in India" },
+    readMore: { href: "/usa-to-india/subsidiary-vs-branch-vs-liaison-office-vs-llp", label: "Read more: Subsidiary vs Branch vs Liaison Office vs LLP in India" },
     items: [
       { n: 190, id: "can-a-liaison-office-earn-revenue", q: "Can a liaison office earn revenue?", a: "A liaison office cannot earn revenue. It can only represent the parent and coordinate with Indian parties, cannot undertake commercial activity or earn income, and its costs are met by remittances from abroad." },
       { n: 191, id: "can-a-branch-office-be-converted-into-a-subsidiary-later", q: "Can a branch office be converted into a subsidiary later?", a: "A business can be moved into a new Indian subsidiary, usually by transferring the activity and assets to the new company. The tax, FEMA and contract consequences should be planned in advance." },
@@ -455,7 +455,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "tax-notices-and-litigation",
     label: "Handling Indian Tax Notices for a US-Owned Subsidiary",
-    readMore: { href: "/usa-to-india/tax-notices-and-litigation", label: "Read the full guide: Handling Indian Tax Notices for a US-Owned Subsidiary" },
+    readMore: { href: "/usa-to-india/tax-notices-and-litigation", label: "Read more: Handling Indian Tax Notices for a US-Owned Subsidiary" },
     items: [
       { n: 198, id: "what-is-the-mutual-agreement-procedure", q: "What is the Mutual Agreement Procedure?", a: "A treaty process in which the Indian and US tax authorities resolve a double taxation case." },
       { n: 199, id: "what-should-be-done-first-on-getting-a-tax-notice", q: "What should be done first on getting a tax notice?", a: "On getting a tax notice, the deadline should be noted, the notice sent to the tax adviser the same day and the supporting records collected." },
@@ -468,7 +468,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "transfer-pricing",
     label: "Transfer Pricing in India for US-Owned Subsidiaries",
-    readMore: { href: "/usa-to-india/transfer-pricing", label: "Read the full guide: Transfer Pricing in India for US-Owned Subsidiaries" },
+    readMore: { href: "/usa-to-india/transfer-pricing", label: "Read more: Transfer Pricing in India for US-Owned Subsidiaries" },
     items: [
       { n: 204, id: "what-is-transfer-pricing-in-simple-terms", q: "What is transfer pricing in simple terms?", a: "Transfer pricing is the price charged between related companies. For a US parent and its Indian subsidiary, that price must be one that independent parties would have agreed." },
       { n: 205, id: "which-form-reports-transfer-pricing-transactions", q: "Which form reports transfer pricing transactions?", a: "Form 48 (previously Form 3CEB under the 1961 Act), certified by a Chartered Accountant." },
@@ -481,7 +481,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "us-parent-obligations",
     label: "US Reporting for an Indian Subsidiary: Form 5471, FBAR",
-    readMore: { href: "/usa-to-india/us-parent-obligations", label: "Read the full guide: US Reporting for an Indian Subsidiary: Form 5471, FBAR" },
+    readMore: { href: "/usa-to-india/us-parent-obligations", label: "Read more: US Reporting for an Indian Subsidiary: Form 5471, FBAR" },
     items: [
       { n: 210, id: "does-a-us-company-have-to-report-its-indian-subsidiary-to-th", q: "Does a US company have to report its Indian subsidiary to the IRS?", a: "A US company generally has to report its Indian subsidiary to the IRS, commonly on Form 5471 under Section 6038 of the Internal Revenue Code, filed with the US tax return. This should be confirmed with a US CPA." },
       { n: 211, id: "will-the-indian-financial-year-cause-problems", q: "Will the Indian financial year cause problems?", a: "The Indian financial year needs planning, because the Indian year ends 31 March and a US parent often reports on a different year-end. A reporting bridge solves this." },
@@ -493,7 +493,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "esop",
     label: "More on ESOPs for Indian Employees of a US Parent Company",
-    readMore: { href: "/usa-to-india/esop", label: "Read the full guide: ESOPs for Indian Employees of a US Parent Company" },
+    readMore: { href: "/usa-to-india/esop", label: "Read more: ESOPs for Indian Employees of a US Parent Company" },
     items: [
       { n: 215, id: "how-is-an-esop-taxed-for-employees-in-india", q: "How is an ESOP taxed for employees in India?", a: "An Indian employee is taxed on ESOP shares twice: as salary on the fair market value at exercise less the exercise price (for RSUs, at vesting), with tax withheld by the employer, and as capital gains on sale, where the long-term rate is 12.5% for shares held more than 24 months. Employees must disclose foreign shares in Schedule FA and can claim foreign tax credit using Form 67." },
       { n: 216, id: "what-are-the-companies-act-conditions-for-esops-in-india", q: "What are the Companies Act conditions for ESOPs in India?", a: "An Indian company issues ESOPs under Section 62(1)(b) of the Companies Act, 2013 and Rule 12 of the Companies (Share Capital and Debentures) Rules, 2014, which require a special resolution of shareholders (filed in Form MGT-14 within 30 days) and a minimum of one year between grant and vesting." },
@@ -502,7 +502,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "choosing-an-indian-state-and-city-for-us-companies",
     label: "Choosing an Indian State and City for a US Company: Talent, Cost, Rules and Incentives",
-    readMore: { href: "/usa-to-india/choosing-an-indian-state-and-city-for-us-companies", label: "Read the full guide: Choosing an Indian State and City for a US Company: Talent, Cost, Rules and Incentives" },
+    readMore: { href: "/usa-to-india/choosing-an-indian-state-and-city-for-us-companies", label: "Read more: Choosing an Indian State and City for a US Company: Talent, Cost, Rules and Incentives" },
     items: [
       { n: 217, id: "which-indian-state-is-best-for-a-us-company", q: "Which Indian state is best for a US company?", a: "There is no single best. Choose by function and talent first, then compare cost and state rules." },
       { n: 218, id: "can-i-change-the-registered-office-state-later", q: "Can I change the registered office state later?", a: "Yes, but it needs shareholder and regulatory steps, so decide with care at the start." },
@@ -518,7 +518,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "cost-of-setting-up-a-subsidiary-in-india-from-the-us",
     label: "Cost of Setting Up a Subsidiary in India from the US: Budget Framework and Fee Questions",
-    readMore: { href: "/usa-to-india/cost-of-setting-up-a-subsidiary-in-india-from-the-us", label: "Read the full guide: Cost of Setting Up a Subsidiary in India from the US: Budget Framework and Fee Questions" },
+    readMore: { href: "/usa-to-india/cost-of-setting-up-a-subsidiary-in-india-from-the-us", label: "Read more: Cost of Setting Up a Subsidiary in India from the US: Budget Framework and Fee Questions" },
     items: [
       { n: 226, id: "how-much-does-it-cost-to-set-up-a-subsidiary-in-india-from-t", q: "How much does it cost to set up a subsidiary in India from the US?", a: "AU Corporate's fee is USD 750 to USD 1,000 for share capital up to ₹10 lakh, for the incorporation work only. Government charges, bank charges, office, audit and compliance are separate." },
       { n: 227, id: "what-is-10-lakh-in-dollars", q: "What is ₹10 lakh in dollars?", a: "₹10 lakh is roughly USD 10,500 at an indicative ₹95 per dollar (late-2026 level; check the live rate before remitting)." },
@@ -533,7 +533,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "fcpa-anti-bribery-and-export-controls-for-indian-subsidiaries",
     label: "FCPA, Indian Anti-Bribery Law and US Export Controls for an Indian Subsidiary",
-    readMore: { href: "/usa-to-india/fcpa-anti-bribery-and-export-controls-for-indian-subsidiaries", label: "Read the full guide: FCPA, Indian Anti-Bribery Law and US Export Controls for an Indian Subsidiary" },
+    readMore: { href: "/usa-to-india/fcpa-anti-bribery-and-export-controls-for-indian-subsidiaries", label: "Read more: FCPA, Indian Anti-Bribery Law and US Export Controls for an Indian Subsidiary" },
     items: [
       { n: 234, id: "does-the-fcpa-apply-to-an-indian-subsidiary", q: "Does the FCPA apply to an Indian subsidiary?", a: "Directly to US persons and agents, and indirectly to the subsidiary when a US person is involved or when its books are consolidated into a US issuer. Treat it as applicable." },
       { n: 235, id: "does-india-have-its-own-anti-bribery-law", q: "Does India have its own anti-bribery law?", a: "Yes. The Prevention of Corruption Act, 1988 as amended in 2018 punishes giving a bribe and makes a commercial organisation liable for bribery by an associated person, with an adequate-procedures defence." },
@@ -549,7 +549,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "gcc-for-us-companies",
     label: "Global Capability Centre in India for US Companies: Models, Transfer Pricing and Setup",
-    readMore: { href: "/usa-to-india/gcc-for-us-companies", label: "Read the full guide: Global Capability Centre in India for US Companies: Models, Transfer Pricing and Setup" },
+    readMore: { href: "/usa-to-india/gcc-for-us-companies", label: "Read more: Global Capability Centre in India for US Companies: Models, Transfer Pricing and Setup" },
     items: [
       { n: 243, id: "what-is-a-gcc", q: "What is a GCC?", a: "A global capability centre is an Indian entity owned by a foreign group that performs work for the group, such as engineering, analytics, finance or operations." },
       { n: 244, id: "what-models-can-a-us-company-use", q: "What models can a US company use?", a: "A wholly owned subsidiary, a build-operate-transfer arrangement with a partner, or a hybrid with a managed team while the entity is built." },
@@ -565,7 +565,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "how-long-it-takes-to-set-up-from-the-us",
     label: "How Long It Takes to Set Up an Indian Subsidiary from the US: Timeline and Time Zones",
-    readMore: { href: "/usa-to-india/how-long-it-takes-to-set-up-from-the-us", label: "Read the full guide: How Long It Takes to Set Up an Indian Subsidiary from the US: Timeline and Time Zones" },
+    readMore: { href: "/usa-to-india/how-long-it-takes-to-set-up-from-the-us", label: "Read more: How Long It Takes to Set Up an Indian Subsidiary from the US: Timeline and Time Zones" },
     items: [
       { n: 252, id: "how-long-does-it-take-a-us-company-to-set-up-in-india", q: "How long does it take a US company to set up in India?", a: "About two to three months from board decision to a company that can invoice. Incorporation takes two to three weeks from a complete file." },
       { n: 253, id: "what-is-the-slowest-step", q: "What is the slowest step?", a: "Usually the bank account and the first remittance, followed by the US notary and apostille." },
@@ -579,7 +579,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "indian-labour-codes-for-us-employers",
     label: "India's Labour Codes for US Employers: Wages, Notice, Termination and Working Hours",
-    readMore: { href: "/usa-to-india/indian-labour-codes-for-us-employers", label: "Read the full guide: India's Labour Codes for US Employers: Wages, Notice, Termination and Working Hours" },
+    readMore: { href: "/usa-to-india/indian-labour-codes-for-us-employers", label: "Read more: India's Labour Codes for US Employers: Wages, Notice, Termination and Working Hours" },
     items: [
       { n: 259, id: "is-there-at-will-employment-in-india", q: "Is there at-will employment in India?", a: "No. Notice, cause and, for larger establishments, formal procedure apply, depending on the contract, the role and the state." },
       { n: 260, id: "when-did-the-labour-codes-come-into-force", q: "When did the labour codes come into force?", a: "They were reported in force from 21 November 2025, with central and state rules still developing. Confirm the current position." },
@@ -594,7 +594,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "ip-ownership-and-copyright-assignment-for-indian-teams",
     label: "Who Owns the Work? IP Assignment, Copyright and Patent Filing Rules for Indian Teams of US Companies",
-    readMore: { href: "/usa-to-india/ip-ownership-and-copyright-assignment-for-indian-teams", label: "Read the full guide: Who Owns the Work? IP Assignment, Copyright and Patent Filing Rules for Indian Teams of US Companies" },
+    readMore: { href: "/usa-to-india/ip-ownership-and-copyright-assignment-for-indian-teams", label: "Read more: Who Owns the Work? IP Assignment, Copyright and Patent Filing Rules for Indian Teams of US Companies" },
     items: [
       { n: 267, id: "who-owns-software-written-by-employees-in-india", q: "Who owns software written by employees in India?", a: "The employer owns works made in the course of employment under a contract of service, but a written assignment from the Indian company to the US parent is still needed." },
       { n: 268, id: "what-are-the-default-terms-of-an-indian-copyright-assignment", q: "What are the default terms of an Indian copyright assignment?", a: "If the duration is not stated it is five years, and if the territory is not stated it is India. State both clearly." },
@@ -610,7 +610,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "nri-and-oci-founders-of-us-companies-investing-in-india",
     label: "NRI and OCI Founders of US Companies: FEMA Status, Investment Routes and Tax Residency",
-    readMore: { href: "/usa-to-india/nri-and-oci-founders-of-us-companies-investing-in-india", label: "Read the full guide: NRI and OCI Founders of US Companies: FEMA Status, Investment Routes and Tax Residency" },
+    readMore: { href: "/usa-to-india/nri-and-oci-founders-of-us-companies-investing-in-india", label: "Read more: NRI and OCI Founders of US Companies: FEMA Status, Investment Routes and Tax Residency" },
     items: [
       { n: 276, id: "is-an-oci-cardholder-treated-as-an-nri", q: "Is an OCI cardholder treated as an NRI?", a: "For most investment purposes, yes. An OCI cardholder is a foreign citizen of Indian origin and is generally treated like an NRI for foreign exchange investment rules." },
       { n: 277, id: "can-an-nri-invest-in-india-without-foreign-direct-investment", q: "Can an NRI invest in India without foreign direct investment conditions?", a: "On a non-repatriable basis, an NRI's investment is treated as a domestic investment. The repatriable basis follows the foreign direct investment route." },
@@ -626,7 +626,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "us-manufacturers-pli-sez-and-incentives",
     label: "US Manufacturers in India: PLI, Special Economic Zones, Customs Duty and Product Standards",
-    readMore: { href: "/usa-to-india/us-manufacturers-pli-sez-and-incentives", label: "Read the full guide: US Manufacturers in India: PLI, Special Economic Zones, Customs Duty and Product Standards" },
+    readMore: { href: "/usa-to-india/us-manufacturers-pli-sez-and-incentives", label: "Read more: US Manufacturers in India: PLI, Special Economic Zones, Customs Duty and Product Standards" },
     items: [
       { n: 285, id: "does-india-offer-incentives-for-us-manufacturers", q: "Does India offer incentives for US manufacturers?", a: "Yes, in the form of production-linked incentives for listed sectors, zone and export unit benefits, and state concessions, each with conditions." },
       { n: 286, id: "what-is-a-pli-scheme", q: "What is a PLI scheme?", a: "A scheme that pays a percentage of incremental sales of eligible products over a base year, for a limited period, subject to investment and sales thresholds." },
@@ -642,7 +642,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "us-privacy-hipaa-ccpa-and-dpdp",
     label: "US Privacy Law and India's DPDP Act: HIPAA, CCPA and Offshore Data Teams",
-    readMore: { href: "/usa-to-india/us-privacy-hipaa-ccpa-and-dpdp", label: "Read the full guide: US Privacy Law and India's DPDP Act: HIPAA, CCPA and Offshore Data Teams" },
+    readMore: { href: "/usa-to-india/us-privacy-hipaa-ccpa-and-dpdp", label: "Read more: US Privacy Law and India's DPDP Act: HIPAA, CCPA and Offshore Data Teams" },
     items: [
       { n: 294, id: "does-the-us-have-one-federal-privacy-law", q: "Does the US have one federal privacy law?", a: "No. Duties come from sector laws such as HIPAA and the Gramm-Leach-Bliley Act, state laws such as California's, and customer contracts." },
       { n: 295, id: "do-i-need-a-business-associate-agreement-with-my-indian-subs", q: "Do I need a business associate agreement with my Indian subsidiary?", a: "If it handles protected health information for a US covered entity or business associate, yes. It is a subcontractor business associate." },
@@ -658,7 +658,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "us-saas-and-digital-sales-into-india",
     label: "US SaaS and Digital Sales into India: GST on Online Services, Withholding and Treaty Issues",
-    readMore: { href: "/usa-to-india/us-saas-and-digital-sales-into-india", label: "Read the full guide: US SaaS and Digital Sales into India: GST on Online Services, Withholding and Treaty Issues" },
+    readMore: { href: "/usa-to-india/us-saas-and-digital-sales-into-india", label: "Read more: US SaaS and Digital Sales into India: GST on Online Services, Withholding and Treaty Issues" },
     items: [
       { n: 303, id: "does-a-us-saas-company-need-to-register-for-gst-in-india", q: "Does a US SaaS company need to register for GST in India?", a: "If it sells online services to non-taxable persons in India, yes, under the simplified OIDAR registration for foreign suppliers. For sales to GST-registered businesses, the customer pays under reverse charge." },
       { n: 304, id: "what-is-the-gst-rate-on-online-services", q: "What is the GST rate on online services?", a: "18%." },
@@ -674,7 +674,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "us-tax-on-indian-subsidiary-ncti-subpart-f-and-foreign-tax-credit",
     label: "US Tax on an Indian Subsidiary: NCTI (Formerly GILTI), Subpart F, Section 245A and Foreign Tax Credits",
-    readMore: { href: "/usa-to-india/us-tax-on-indian-subsidiary-ncti-subpart-f-and-foreign-tax-credit", label: "Read the full guide: US Tax on an Indian Subsidiary: NCTI (Formerly GILTI), Subpart F, Section 245A and Foreign Tax Credits" },
+    readMore: { href: "/usa-to-india/us-tax-on-indian-subsidiary-ncti-subpart-f-and-foreign-tax-credit", label: "Read more: US Tax on an Indian Subsidiary: NCTI (Formerly GILTI), Subpart F, Section 245A and Foreign Tax Credits" },
     items: [
       { n: 312, id: "does-the-us-tax-profits-of-an-indian-subsidiary-before-they-", q: "Does the US tax profits of an Indian subsidiary before they are paid?", a: "In part. Subpart F income and net CFC tested income (formerly GILTI) are included in the US shareholder's income each year, whether or not cash is distributed." },
       { n: 313, id: "what-was-gilti-renamed", q: "What was GILTI renamed?", a: "Net CFC tested income, or NCTI, for tax years beginning after 2025 under the July 2025 tax act. Confirm the current deduction and credit percentages with a US adviser." },

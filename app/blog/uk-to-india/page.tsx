@@ -33,7 +33,7 @@ const toc = [
   { id: "contracts", label: "Contracts and enforcement: a UK advantage" },
   { id: "gcc", label: "Captive centres for UK groups" },
   { id: "exit", label: "Leaving or restructuring later" },
-  { id: "series", label: "The full guide series" },
+  { id: "series", label: "Our Services and Resources for UK Companies" },
   { id: "uk-subsidiary-governance", label: "Governing the subsidiary from the UK" },
   { id: "help", label: "How AU Corporate can help" },
   { id: "faq", label: "Frequently asked questions" },
@@ -114,9 +114,9 @@ export default function UkToIndiaHubPage() {
         <GuideTOC items={toc} />
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          This guide is written for the founders, finance directors and operations leads of UK companies
+          This page is written for the founders, finance directors and operations leads of UK companies
           deciding how to enter India. It follows the order of the decisions: structure, set-up, money, tax,
-          UK-side duties, compliance and people. Each section links to a deeper guide. Indian tax law changed on
+          UK-side duties, compliance and people. Each section links to the detailed page and to the AU Corporate service that handles it. Indian tax law changed on
           1 April 2026, when the Income-tax Act, 2025 replaced the 1961 Act; where a form has a new name, we
           show the new name with the earlier one in brackets.
         </p>
@@ -245,7 +245,7 @@ export default function UkToIndiaHubPage() {
         </ul>
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          Related guides:{" "}
+          Related services and resources:{" "}
           <Link href="/uk-to-india/funding-and-fema" className="text-blue-800 font-semibold hover:underline">Funding and FEMA</Link>{" "}
           and{" "}
           <Link href="/uk-to-india/repatriating-profits" className="text-blue-800 font-semibold hover:underline">Getting money out of India</Link>.
@@ -305,7 +305,7 @@ export default function UkToIndiaHubPage() {
         </ul>
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          Related guides:{" "}
+          Related services and resources:{" "}
           <Link href="/uk-to-india/transfer-pricing" className="text-blue-800 font-semibold hover:underline">Transfer pricing</Link>,{" "}
           <Link href="/uk-to-india/india-uk-dtaa" className="text-blue-800 font-semibold hover:underline">India-UK tax treaty, article by article</Link>{" "}
           and{" "}
@@ -502,7 +502,7 @@ export default function UkToIndiaHubPage() {
           <Link href="/uk-to-india/exit-and-restructuring" className="text-blue-800 font-semibold hover:underline">exit and restructuring for UK parents</Link>.
         </p>
 
-        <h2 id="series" className="text-2xl font-bold text-gray-900 mt-12 mb-6">The full guide series</h2>
+        <h2 id="series" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Our Services and Resources for UK Companies</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={seriesCards} />
         </div>
@@ -580,7 +580,7 @@ export default function UkToIndiaHubPage() {
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources and how this page is maintained</h2>
         <GuideSources
-          note="This guide is based on the Companies Act, 2013, FEMA and the Non-Debt Instruments Rules, 2019, the Consolidated FDI Policy, the Income-tax Act, 2025, the 1993 India-UK tax convention (HMRC consolidated text), the India-UK CETA and Double Contributions Convention announcements, and India's Digital Personal Data Protection Rules, 2025. Rules change often. We review this page at least quarterly and show the review date at the top."
+          note="This page is based on the Companies Act, 2013, FEMA and the Non-Debt Instruments Rules, 2019, the Consolidated FDI Policy, the Income-tax Act, 2025, the 1993 India-UK tax convention (HMRC consolidated text), the India-UK CETA and Double Contributions Convention announcements, and India's Digital Personal Data Protection Rules, 2025. Rules change often. We review this page at least quarterly and show the review date at the top."
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
             { label: "Reserve Bank of India", href: "https://www.rbi.org.in" },

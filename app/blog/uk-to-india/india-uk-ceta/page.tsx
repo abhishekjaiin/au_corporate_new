@@ -116,7 +116,7 @@ export default function IndiaUkCetaPage() {
         <p className="text-gray-600 leading-relaxed mb-10">
           CETA&apos;s headline gains run in India&apos;s favour on goods: duty-free entry to the UK for almost
           all Indian exports by value. For a UK company entering India the useful parts are on the services and
-          mobility side, which is why this guide concentrates there.
+          mobility side, which is why this page concentrates there.
         </p>
 
         <h2 id="services" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Services: where a UK company gains certainty</h2>
@@ -205,7 +205,7 @@ export default function IndiaUkCetaPage() {
           seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
         />
 
-        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related guides</h2>
+        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={relatedCards} />
         </div>

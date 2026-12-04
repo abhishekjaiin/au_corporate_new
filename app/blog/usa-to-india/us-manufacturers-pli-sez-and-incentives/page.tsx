@@ -83,7 +83,7 @@ export default function UsManufacturersPliSezAndIncentivesPage() {
           deadlines, and income-tax holidays that once attracted investors have largely lapsed. Beyond
           incentives, the work is practical: customs duty and goods and services tax on machinery, product
           standards and quality control orders that restrict imports of components, land and power, and a
-          skilled workforce. This guide is a checklist for those questions. We state scheme features from public
+          skilled workforce. This page is a checklist for those questions. We state scheme features from public
           descriptions; the terms change often, so confirm them with the administering ministry before relying
           on any.
         </GuideAnswerBox>
@@ -235,7 +235,7 @@ export default function UsManufacturersPliSezAndIncentivesPage() {
           seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
         />
 
-        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related guides</h2>
+        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={relatedCards} />
         </div>

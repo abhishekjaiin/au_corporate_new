@@ -37,7 +37,7 @@ const toc = [
   { id: "fta", label: "The India-EU trade agreement" },
   { id: "secondees", label: "Sending German staff to India: four questions to settle" },
   { id: "parent-reporting", label: "What the German parent reports at home" },
-  { id: "series", label: "The full guide series" },
+  { id: "series", label: "Our Services and Resources for German Companies" },
   { id: "german-subsidiary-first-year", label: "Running the subsidiary in its first year" },
   { id: "help", label: "How AU Corporate works with German groups" },
   { id: "faq", label: "Frequently asked questions" },
@@ -119,10 +119,10 @@ export default function GermanyToIndiaHubPage() {
         <GuideTOC items={toc} />
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          This guide is for German Geschäftsführer, CFOs and heads of international business. It follows the
+          This page is for German Geschäftsführer, CFOs and heads of international business. It follows the
           way a German group usually plans India, from the board decision and the Handelsregister papers to
           the first dividend, and highlights where German tax, social security and EU rules interact with
-          Indian law. Each section links to a deeper guide.
+          Indian law. Each section links to the detailed page and to the AU Corporate service that handles it.
         </p>
 
         <h2 id="overview" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Germany to India at a glance</h2>
@@ -488,7 +488,7 @@ export default function GermanyToIndiaHubPage() {
           <Link href="/germany-to-india/german-parent-obligations" className="text-blue-800 font-semibold hover:underline">obligations of the German parent</Link>.
         </p>
 
-        <h2 id="series" className="text-2xl font-bold text-gray-900 mt-12 mb-6">The full guide series</h2>
+        <h2 id="series" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Our Services and Resources for German Companies</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={seriesCards} />
         </div>
@@ -583,7 +583,7 @@ export default function GermanyToIndiaHubPage() {
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources and how this page is maintained</h2>
         <GuideSources
-          note="This guide is based on the Companies Act, 2013, FEMA and the Non-Debt Instruments Rules, 2019, the Consolidated FDI Policy, the Income-tax Act, 2025, the India-Germany tax treaty and Social Security Agreement, public statements on the India-EU free trade agreement, and India's Digital Personal Data Protection Rules, 2025. Rules change often. We review this page at least quarterly and show the review date at the top."
+          note="This page is based on the Companies Act, 2013, FEMA and the Non-Debt Instruments Rules, 2019, the Consolidated FDI Policy, the Income-tax Act, 2025, the India-Germany tax treaty and Social Security Agreement, public statements on the India-EU free trade agreement, and India's Digital Personal Data Protection Rules, 2025. Rules change often. We review this page at least quarterly and show the review date at the top."
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
             { label: "Reserve Bank of India", href: "https://www.rbi.org.in" },

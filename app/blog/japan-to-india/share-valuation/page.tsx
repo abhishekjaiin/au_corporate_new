@@ -20,7 +20,7 @@ const toc = [
   { id: "rule", label: "The pricing rule" },
   { id: "methods", label: "Methods valuers use" },
   { id: "when", label: "When a new valuation is needed" },
-  { id: "yen", label: "Rupee valuation, yen accounting" },
+  { id: "yen", label: "Rupee pricing, yen accounting" },
   { id: "transfers", label: "Transfers between the parent and others" },
   { id: "two-rules", label: "FEMA pricing guidelines and Rule 11UA" },
   { id: "records", label: "Keeping records" },
@@ -154,7 +154,7 @@ export default function ShareValuationPage() {
           <li>Any transfer between a resident and the Japanese parent or another non-resident.</li>
           <li>A buyback or capital reduction involving the Japanese shareholder.</li>
         </ul>
-        <h2 id="yen" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Rupee valuation, yen accounting</h2>
+        <h2 id="yen" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Rupee pricing, yen accounting</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           The Indian price is fixed in rupees, while the parent records its investment in yen at the exchange rate when it pays. Over time the two diverge with the exchange rate. Group accounting under J-GAAP or IFRS may also require its own fair value or impairment review, which is a separate exercise from the FEMA certificate and can reach a different number.
         </p>
@@ -209,7 +209,7 @@ export default function ShareValuationPage() {
           seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Japanese parents."
         />
 
-        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related guides</h2>
+        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={relatedCards} />
         </div>

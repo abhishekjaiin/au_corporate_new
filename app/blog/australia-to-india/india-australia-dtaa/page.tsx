@@ -16,7 +16,7 @@ const HUB_URL = "https://www.theaucorp.com/australia-to-india"
 
 const toc = [
   { id: "what", label: "What the DTAA does and does not do" },
-  { id: "how-to-read", label: "How to read this guide: India as the source state, Australia as the residence state" },
+  { id: "how-to-read", label: "How to read this page: India as the source state, Australia as the residence state" },
   { id: "rates", label: "Tax rates under the DTAA, article by article (India as source state)" },
   { id: "art-1-3", label: "Articles 1 to 3: who and what the treaty covers" },
   { id: "residence", label: "Article 4: residence, beneficial ownership and the principal purpose test" },
@@ -55,7 +55,7 @@ const faqs = [
   { q: "What is the royalty rate under the India-Australia DTAA?", a: "Up to 10% for royalties for the use of industrial, commercial or scientific equipment and ancillary services, and up to 15% for other royalties, including fees for services that make technical knowledge available. Service fees where no knowledge is made available are business profits and are not taxable in India without a permanent establishment." },
   { q: "Is interest paid to an Australian parent taxed in India?", a: "Yes. India may tax interest on a loan from the Australian parent at up to 15% of the gross amount under Article 11, against the higher domestic rate. The parent needs its ATO certificate of residency and Form 41, and the interest must be at arm's length. Australia taxes the interest and gives a foreign income tax offset for the Indian tax." },
   { q: "Which article of the India-Australia DTAA covers capital gains?", a: "Article 13. India may tax gains on Indian immovable property, business property of an Indian PE and shares of an Indian company, including the subsidiary, as the state where the company is resident. Each country otherwise applies its own law, and Australia can reduce the gain on a sale of a foreign subsidiary through the CGT participation exemption." },
-  { q: "Does the India-Australia DTAA cover employees and directors?", a: "Yes. Article 15 covers employees (salary for work in India is exempt in India for a short visit of up to 183 days if the employer is Australian and no Indian entity bears the cost), Article 14 covers independent consultants, and Article 16 lets India tax directors fees paid by an Indian company. See the guide on treaty and social security for foreign employees." },
+  { q: "Does the India-Australia DTAA cover employees and directors?", a: "Yes. Article 15 covers employees (salary for work in India is exempt in India for a short visit of up to 183 days if the employer is Australian and no Indian entity bears the cost), Article 14 covers independent consultants, and Article 16 lets India tax directors fees paid by an Indian company. See our page on treaty and social security for foreign employees." },
   { q: "Is there a limitation on benefits clause in the India-Australia treaty?", a: "No separate clause. Instead the principal purpose test from the Multilateral Instrument, which both countries have signed, denies a treaty benefit where obtaining it was one of the principal purposes of an arrangement, unless granting it is in line with the purpose of the DTAA." },
   { q: "Can either country end the India-Australia DTAA?", a: "Yes. The DTAA has no end date, but either country can end it by written notice given on or before 30 June in any calendar year, effective from 1 July (Australia) or 1 April (India) of the following year." },
   { q: "Is Australian GST or Indian GST covered by the India-Australia DTAA?", a: "No. Article 2 covers income taxes only. Indian GST, Australian GST and stamp duty follow domestic law." },
@@ -151,11 +151,11 @@ export default function IndiaAustraliaDtaaPage() {
           required documents. If the documents are missing, the higher domestic rate is deducted.
         </p>
 
-        <h2 id="how-to-read" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How to read this guide: India as the source state, Australia as the residence state</h2>
+        <h2 id="how-to-read" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How to read this page: India as the source state, Australia as the residence state</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           Every treaty article is written from two points of view: the <strong>source state</strong>, where the
           income arises or the activity takes place, and the <strong>residence state</strong>, where the person
-          receiving it lives or is incorporated. This guide takes the point of view of an Australian company
+          receiving it lives or is incorporated. This page takes the point of view of an Australian company
           with a subsidiary, branch or personnel in India. So:
         </p>
 
@@ -546,7 +546,7 @@ export default function IndiaAustraliaDtaaPage() {
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
         <GuideFaqList faqs={faqs} seeAllHref="/australia-to-india/faq" seeAllCount={266} />
 
-        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related guides</h2>
+        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={relatedCards} />
         </div>

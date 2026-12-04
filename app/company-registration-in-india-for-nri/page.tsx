@@ -89,7 +89,7 @@ export default function CompanyRegistrationInIndiaForNriPage() {
           </table>
         </div>
         <p className="text-gray-600 leading-relaxed mb-4">
-          The rest of this guide focuses on NRIs and OCIs, with notes on where the position differs for foreign nationals. For a foreign company rather than an individual, see <Link href="/india-subsidiary-registration" className="text-blue-800 font-semibold hover:underline">India subsidiary registration</Link>.
+          The rest of this page focuses on NRIs and OCIs, with notes on where the position differs for foreign nationals. For a foreign company rather than an individual, see <Link href="/india-subsidiary-registration" className="text-blue-800 font-semibold hover:underline">India subsidiary registration</Link>.
         </p>
 
         <h2 id="structures" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Which structure: private limited company, OPC or LLP</h2>
@@ -234,7 +234,7 @@ export default function CompanyRegistrationInIndiaForNriPage() {
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
         <GuideFaqList faqs={faqs} />
 
-        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related guides</h2>
+        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={relatedCards} />
         </div>

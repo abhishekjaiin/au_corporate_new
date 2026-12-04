@@ -152,6 +152,21 @@ Changes made at the request of Nihon-bashi International Accounting Firm (Shoji,
 4. **Gurugram office:** the alliance page now lists the Gurugram office with New Delhi, matching the
    rest of the site. AU Corporate to confirm to Nihon-bashi that Gurugram is operating.
 
+## Country pages as services, navigation (4 December 2026)
+
+- **Country hubs:** each hub has "What We Do" (six service cards linking to the service pages) and
+  "How We Work" (five steps, consultation and quote buttons) straight after the header.
+- **Country posts and in-depth pages:** each has a "How AU Corporate helps" strip naming the service that
+  delivers what the page covers, with "View Service" and "Get a Fixed Quote" buttons.
+- **Wording:** blog-style wording is replaced with service wording across the country pages. "Related
+  guides" becomes "Related Services and Resources", "The full guide series" becomes "Our Services and
+  Resources for [Country] Companies", "Read the full guide" becomes "Read more", and "this guide" becomes
+  "this page". Search titles and descriptions are unchanged.
+- **Navigation:** the "Services" menu is removed from the navbar. Its only link, OIDAR GST registration, is
+  still in the footer and linked from the tax and country pages.
+- **Checks:** 0 hydration errors, every page complete without JavaScript, words 251 of 252, LSI 326 of 330,
+  density 193 rows in band, maximum similarity 44%, 0 duplicate H1s, titles or descriptions.
+
 ## To run locally
 
 ```bash

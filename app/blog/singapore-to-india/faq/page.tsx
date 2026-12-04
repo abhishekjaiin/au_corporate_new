@@ -56,7 +56,7 @@ const faqGroups: FaqGroup[] = [
       { n: 12, id: "does-an-indian-subsidiary-need-an-audit", q: "Does an Indian subsidiary need an audit?", a: "Yes. Every company must have its accounts audited by a Chartered Accountant firm each year, whatever its size, and appoint the auditor within 30 days of incorporation." },
       { n: 13, id: "what-corporate-tax-rate-does-an-indian-subsidiary-pay", q: "What corporate tax rate does an Indian subsidiary pay?", a: "Under the concessional regime without incentives, a domestic company pays 22% plus surcharge and cess, about 25.17%. Other regimes and rates apply to specific cases." },
       { n: 14, id: "must-the-indian-subsidiary-register-for-gst", q: "Must the Indian subsidiary register for GST?", a: "Registration is required above turnover thresholds and in some other cases, such as interstate supplies and reverse-charge liabilities. Services exported to the Singapore parent can be zero-rated where the conditions are met." },
-      { n: 15, id: "can-the-indian-subsidiary-send-profits-to-singapore-freely", q: "Can the Indian subsidiary send profits to Singapore freely?", a: "Yes, through dividends, fees, royalties and loan repayments, with the tax and RBI formalities for each route. See the guide on getting money out of India." },
+      { n: 15, id: "can-the-indian-subsidiary-send-profits-to-singapore-freely", q: "Can the Indian subsidiary send profits to Singapore freely?", a: "Yes, through dividends, fees, royalties and loan repayments, with the tax and RBI formalities for each route. See our page on getting money out of India." },
       { n: 16, id: "is-there-a-tax-treaty-between-india-and-singapore", q: "Is there a tax treaty between India and Singapore?", a: "Yes, the 1994 India-Singapore double taxation agreement, amended by protocols in 2005, 2011 and 2016 and by the Multilateral Instrument. It caps Indian withholding on dividends at 10% (25% holding) or 15%, and on interest at 10% for banks or 15%." },
       { n: 17, id: "does-the-india-singapore-ceca-change-how-i-set-up", q: "Does the India-Singapore CECA change how I set up?", a: "No. The CECA of 2005 covers trade, investment and movement of people, and it exempts Singapore citizens from India's EPF, but company law, FEMA and tax rules for the subsidiary are unchanged." },
       { n: 18, id: "can-the-indian-subsidiary-employ-singapore-nationals", q: "Can the Indian subsidiary employ Singapore nationals?", a: "Yes, with an employment visa (or an OCI card for people of Indian origin) and registration, and with attention to tax and provident fund. See the guides on relocating staff and the employees guide." },
@@ -70,7 +70,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "common-mistakes",
     label: "12 Common Mistakes Singapore Companies Make in India (and the Fix for Each)",
-    readMore: { href: "/singapore-to-india/common-mistakes", label: "Read the full guide: 12 Common Mistakes Singapore Companies Make in India (and the Fix for Each)" },
+    readMore: { href: "/singapore-to-india/common-mistakes", label: "Read more: 12 Common Mistakes Singapore Companies Make in India (and the Fix for Each)" },
     items: [
       { n: 24, id: "what-is-the-most-common-mistake-singapore-companies-make-in-", q: "What is the most common mistake Singapore companies make in India?", a: "Carrying Singapore assumptions into India: that gains are tax free, that a holding company without staff keeps its treaty benefit, and that Singapore's transfer pricing shortcuts apply." },
       { n: 25, id: "what-happens-if-i-forget-the-fc-gpr-filing", q: "What happens if I forget the FC-GPR filing?", a: "The filing is late and must be regularised with a late submission fee or compounding. Banks and auditors may also raise questions." },
@@ -83,7 +83,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "compliance-calendar",
     label: "Compliance Calendar for an Indian Subsidiary with a Singapore Parent",
-    readMore: { href: "/singapore-to-india/compliance-calendar", label: "Read the full guide: Compliance Calendar for an Indian Subsidiary with a Singapore Parent" },
+    readMore: { href: "/singapore-to-india/compliance-calendar", label: "Read more: Compliance Calendar for an Indian Subsidiary with a Singapore Parent" },
     items: [
       { n: 30, id: "what-are-the-main-indian-filing-dates-for-a-subsidiary", q: "What are the main Indian filing dates for a subsidiary?", a: "TDS by the 7th, provident fund and ESI by the 15th, GST on the 11th and 20th, advance tax on 15 June, 15 September, 15 December and 15 March, the AGM within six months, and the FLA return by 15 July." },
       { n: 31, id: "does-the-indian-subsidiary-need-to-follow-the-singapore-year", q: "Does the Indian subsidiary need to follow the Singapore year end?", a: "No. Indian companies generally use a 1 April to 31 March year. Prepare a reconciliation or a special-period pack for the parent's consolidation." },
@@ -96,7 +96,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "contracts-courts-siac",
     label: "Contracts, Courts and SIAC Arbitration: Enforcing Singapore Awards and Judgments in India",
-    readMore: { href: "/singapore-to-india/contracts-courts-siac", label: "Read the full guide: Contracts, Courts and SIAC Arbitration: Enforcing Singapore Awards and Judgments in India" },
+    readMore: { href: "/singapore-to-india/contracts-courts-siac", label: "Read more: Contracts, Courts and SIAC Arbitration: Enforcing Singapore Awards and Judgments in India" },
     items: [
       { n: 36, id: "can-a-singapore-seated-siac-award-be-enforced-in-india", q: "Can a Singapore-seated SIAC award be enforced in India?", a: "Yes. India notified Singapore as a New York Convention territory, so a SIAC award is enforced as a foreign award under Part II of the Arbitration and Conciliation Act, 1996, on narrow grounds." },
       { n: 37, id: "can-i-enforce-a-singapore-court-judgment-in-india", q: "Can I enforce a Singapore court judgment in India?", a: "A final money judgment of a court in a reciprocating territory can be executed as a decree under Section 44A. Singapore's Superior Courts have been treated as reciprocating, but check the notification for your court." },
@@ -109,7 +109,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "data-protection-pdpa-dpdp",
     label: "Data Protection for Singapore Companies in India: PDPA Transfers and India's DPDP Act",
-    readMore: { href: "/singapore-to-india/data-protection-pdpa-dpdp", label: "Read the full guide: Data Protection for Singapore Companies in India: PDPA Transfers and India's DPDP Act" },
+    readMore: { href: "/singapore-to-india/data-protection-pdpa-dpdp", label: "Read more: Data Protection for Singapore Companies in India: PDPA Transfers and India's DPDP Act" },
     items: [
       { n: 42, id: "can-a-singapore-company-send-personal-data-to-its-indian-sub", q: "Can a Singapore company send personal data to its Indian subsidiary?", a: "Yes, if it complies with the PDPA's Transfer Limitation Obligation, usually through a contract giving comparable protection." },
       { n: 43, id: "when-do-india-s-dpdp-duties-start", q: "When do India's DPDP duties start?", a: "The Rules were notified on 13 November 2025 and the main duties take effect on 13 May 2027." },
@@ -123,7 +123,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "documents-acra-apostille",
     label: "Documents for an Indian Subsidiary: ACRA Records, Notary and Apostille from Singapore",
-    readMore: { href: "/singapore-to-india/documents-acra-apostille", label: "Read the full guide: Documents for an Indian Subsidiary: ACRA Records, Notary and Apostille from Singapore" },
+    readMore: { href: "/singapore-to-india/documents-acra-apostille", label: "Read more: Documents for an Indian Subsidiary: ACRA Records, Notary and Apostille from Singapore" },
     items: [
       { n: 49, id: "what-documents-does-a-singapore-company-need-to-incorporate-", q: "What documents does a Singapore company need to incorporate a subsidiary in India?", a: "ACRA business profile and certificate of incorporation, the constitution, a board resolution approving the investment and the director appointments, and identity and address proof for each foreign director, notarised and apostilled." },
       { n: 50, id: "which-singapore-documents-need-an-apostille-and-who-issues-it", q: "Which Singapore documents need an apostille for an Indian subsidiary, and who issues it?", a: "The Singapore parent's ACRA business profile and certificate of incorporation, its constitution, the board resolution approving the investment, and the notarised passports and address proofs of its directors and authorised signatory all need an apostille. The Singapore Academy of Law issues apostilles under the Apostille Act 2020, after a Singapore notary public has signed the private documents. The Apostille Convention has applied to Singapore since 16 September 2021, so no Indian High Commission legalisation is needed." },
@@ -136,7 +136,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "exit-and-restructuring",
     label: "Selling, Restructuring or Closing an Indian Subsidiary Owned from Singapore",
-    readMore: { href: "/singapore-to-india/exit-and-restructuring", label: "Read the full guide: Selling, Restructuring or Closing an Indian Subsidiary Owned from Singapore" },
+    readMore: { href: "/singapore-to-india/exit-and-restructuring", label: "Read more: Selling, Restructuring or Closing an Indian Subsidiary Owned from Singapore" },
     items: [
       { n: 55, id: "how-is-the-sale-of-an-indian-subsidiary-taxed-for-a-singapor", q: "How is the sale of an Indian subsidiary taxed for a Singapore parent?", a: "India taxes the gain on shares acquired on or after 1 April 2017, at 12.5% plus surcharge and cess for unlisted shares held more than 24 months. Shares acquired earlier remain taxable only in Singapore under the treaty if the seller is not a shell company." },
       { n: 56, id: "does-singapore-tax-the-gain", q: "Does Singapore tax the gain?", a: "Singapore has no capital gains tax, but gains of an income nature, such as share trading, can be taxed." },
@@ -150,7 +150,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "funding-and-fema",
     label: "Funding an Indian Subsidiary from Singapore: Equity, ECB and FEMA Reporting",
-    readMore: { href: "/singapore-to-india/funding-and-fema", label: "Read the full guide: Funding an Indian Subsidiary from Singapore: Equity, ECB and FEMA Reporting" },
+    readMore: { href: "/singapore-to-india/funding-and-fema", label: "Read more: Funding an Indian Subsidiary from Singapore: Equity, ECB and FEMA Reporting" },
     items: [
       { n: 62, id: "how-should-a-singapore-parent-fund-its-indian-subsidiary", q: "How should a Singapore parent fund its Indian subsidiary?", a: "Usually through equity or compulsorily convertible instruments, which are FDI. Loans from the parent are ECB and follow separate rules. A mix is common." },
       { n: 63, id: "what-is-the-deadline-to-allot-shares-after-funds-arrive", q: "What is the deadline to allot shares after funds arrive?", a: "Within 60 days of receiving the money. If shares are not allotted, the funds must be refunded." },
@@ -164,7 +164,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "gcc-for-singapore-companies",
     label: "Global Capability Centres in India for Singapore Companies: Models, Pricing and Tax",
-    readMore: { href: "/singapore-to-india/gcc-for-singapore-companies", label: "Read the full guide: Global Capability Centres in India for Singapore Companies: Models, Pricing and Tax" },
+    readMore: { href: "/singapore-to-india/gcc-for-singapore-companies", label: "Read more: Global Capability Centres in India for Singapore Companies: Models, Pricing and Tax" },
     items: [
       { n: 69, id: "what-is-a-global-capability-centre", q: "What is a Global Capability Centre?", a: "A captive team in India that performs technology, finance, analytics or operations work for the parent group. The usual form is an Indian subsidiary paid cost plus a mark-up." },
       { n: 70, id: "how-is-a-gcc-priced-for-tax", q: "How is a GCC priced for tax?", a: "Normally cost plus a mark-up from a benchmarking study, under a services agreement with the Singapore entity, and reviewed each year." },
@@ -177,7 +177,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "hiring-in-india",
     label: "Hiring in India for a Singapore Company: Contracts, Provident Fund, Labour Codes and Share Plans",
-    readMore: { href: "/singapore-to-india/hiring-in-india", label: "Read the full guide: Hiring in India for a Singapore Company: Contracts, Provident Fund, Labour Codes and Share Plans" },
+    readMore: { href: "/singapore-to-india/hiring-in-india", label: "Read more: Hiring in India for a Singapore Company: Contracts, Provident Fund, Labour Codes and Share Plans" },
     items: [
       { n: 75, id: "what-is-the-difference-between-cpf-and-india-s-provident-fun", q: "What is the difference between CPF and India's provident fund?", a: "CPF is a Singapore scheme for citizens and PRs. India's EPF is a separate scheme for covered employees in India. Singapore citizens working in India are exempt from EPF under CECA." },
       { n: 76, id: "do-i-need-a-written-employment-contract-in-india", q: "Do I need a written employment contract in India?", a: "Yes. Issue a written appointment letter covering role, pay structure, notice, confidentiality and termination, and check state shops and establishment rules." },
@@ -191,7 +191,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "incorporation-steps",
     label: "Incorporating an Indian Subsidiary from Singapore: Who Does What, and When",
-    readMore: { href: "/singapore-to-india/incorporation-steps", label: "Read the full guide: Incorporating an Indian Subsidiary from Singapore: Who Does What, and When" },
+    readMore: { href: "/singapore-to-india/incorporation-steps", label: "Read more: Incorporating an Indian Subsidiary from Singapore: Who Does What, and When" },
     items: [
       { n: 82, id: "do-singapore-directors-need-to-visit-india-to-incorporate-th", q: "Do Singapore directors need to visit India to incorporate the subsidiary?", a: "No. The filing is online. Directors need digital signatures and notarised identity documents, and the time difference is only two and a half hours." },
       { n: 83, id: "what-are-the-two-rbi-deadlines-after-the-capital-arrives", q: "What are the two RBI deadlines after the capital arrives?", a: "Allot the shares within 60 days of receiving the funds, then file Form FC-GPR within 30 days of allotment." },
@@ -204,7 +204,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "india-singapore-ceca",
     label: "India-Singapore CECA: What the 2005 Trade Agreement Means for Singapore Companies in India",
-    readMore: { href: "/singapore-to-india/india-singapore-ceca", label: "Read the full guide: India-Singapore CECA: What the 2005 Trade Agreement Means for Singapore Companies in India" },
+    readMore: { href: "/singapore-to-india/india-singapore-ceca", label: "Read more: India-Singapore CECA: What the 2005 Trade Agreement Means for Singapore Companies in India" },
     items: [
       { n: 88, id: "does-ceca-exempt-singapore-employees-from-india-s-employees-", q: "Does CECA exempt Singapore employees from India's Employees' Provident Fund?", a: "Singapore citizens working in India are exempt from the EPF under CECA, as explained by the Singapore Mission in Mumbai and reinforced by an EPFO circular of 14 March 2017. Singapore permanent residents and other nationalities are not mentioned in the guidance, so assume they must contribute." },
       { n: 89, id: "does-the-ceca-reduce-indian-tax-on-dividends-paid-to-a-singa", q: "Does the CECA reduce Indian tax on dividends paid to a Singapore parent?", a: "No. CECA is a trade and investment agreement. Withholding Tax on dividends, interest, royalties and fees follows the Income-tax Act, 2025 and the 1994 India-Singapore tax treaty." },
@@ -216,7 +216,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "india-singapore-dtaa",
     label: "India-Singapore DTAA: Article-by-Article Guide to the Tax Treaty for Singapore Companies",
-    readMore: { href: "/singapore-to-india/india-singapore-dtaa", label: "Read the full guide: India-Singapore DTAA: Article-by-Article Guide to the Tax Treaty for Singapore Companies" },
+    readMore: { href: "/singapore-to-india/india-singapore-dtaa", label: "Read more: India-Singapore DTAA: Article-by-Article Guide to the Tax Treaty for Singapore Companies" },
     items: [
       { n: 93, id: "what-is-the-withholding-rate-on-dividends-from-india-to-sing", q: "What is the withholding rate on dividends from India to Singapore?", a: "Under the treaty, 10% if the Singapore company holds at least 25% of the Indian company's capital and 15% otherwise. Singapore adds no tax withholding on its side. The Indian payer applies it under Section 393 on receipt of the residency certificate and Form 41." },
       { n: 94, id: "what-documents-does-a-singapore-company-need-to-claim-india-", q: "What documents does a Singapore company need to claim India-Singapore treaty benefits?", a: "An IRAS tax residency certificate, Form 41 (previously Form 10F), a no-PE declaration and a beneficial-ownership declaration, given to the Indian payer before payment." },
@@ -232,7 +232,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "relocate-singapore-staff",
     label: "Relocating Singapore Staff to India: Visas, OCI, FRRO and Day-Count Controls",
-    readMore: { href: "/singapore-to-india/relocate-singapore-staff", label: "Read the full guide: Relocating Singapore Staff to India: Visas, OCI, FRRO and Day-Count Controls" },
+    readMore: { href: "/singapore-to-india/relocate-singapore-staff", label: "Read more: Relocating Singapore Staff to India: Visas, OCI, FRRO and Day-Count Controls" },
     items: [
       { n: 102, id: "what-visa-does-a-singapore-employee-need-to-work-in-india", q: "What visa does a Singapore employee need to work in India?", a: "An employment visa, sponsored by the Indian entity, with a general salary floor of USD 25,000 a year. Short meetings can use an e-Business visa. People of Indian origin with a foreign passport can use an OCI card." },
       { n: 103, id: "can-a-singaporean-of-indian-origin-work-in-india-without-a-v", q: "Can a Singaporean of Indian origin work in India without a visa?", a: "Yes, if they hold an Overseas Citizen of India card, which gives lifelong multiple-entry and work rights without an employment visa." },
@@ -245,7 +245,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "repatriating-profits",
     label: "Repatriating Profits from India to Singapore: Dividends, Fees, Royalties and Loans",
-    readMore: { href: "/singapore-to-india/repatriating-profits", label: "Read the full guide: Repatriating Profits from India to Singapore: Dividends, Fees, Royalties and Loans" },
+    readMore: { href: "/singapore-to-india/repatriating-profits", label: "Read more: Repatriating Profits from India to Singapore: Dividends, Fees, Royalties and Loans" },
     items: [
       { n: 108, id: "how-is-a-dividend-from-india-taxed-on-its-way-to-a-singapore", q: "How is a dividend from India taxed on its way to a Singapore parent?", a: "India withholds tax at the treaty rate, 10% if the parent holds 25% or more and 15% otherwise, provided the residency certificate and Form 41 are given. Singapore can exempt the dividend under the foreign-sourced income exemption." },
       { n: 109, id: "what-forms-are-needed-to-send-money-from-india-to-singapore", q: "What forms are needed to send money from India to Singapore?", a: "Form 145 (previously 15CA) and, where required, Form 146 (previously 15CB) for the remittance, plus the treaty documents." },
@@ -258,7 +258,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "singapore-employees-in-india-epf-cpf",
     label: "Singapore Employees in India: Treaty, EPF Exemption and CPF",
-    readMore: { href: "/singapore-to-india/singapore-employees-in-india-epf-cpf", label: "Read the full guide: Singapore Employees in India: Treaty, EPF Exemption and CPF" },
+    readMore: { href: "/singapore-to-india/singapore-employees-in-india-epf-cpf", label: "Read more: Singapore Employees in India: Treaty, EPF Exemption and CPF" },
     items: [
       { n: 114, id: "are-singapore-citizens-exempt-from-epf-in-india", q: "Are Singapore citizens exempt from EPF in India?", a: "Yes, under the CECA, as explained by the Singapore Mission in Mumbai and an EPFO circular of 14 March 2017. No form is required, but the employer should keep a copy of the passport." },
       { n: 115, id: "do-singapore-permanent-residents-have-to-pay-into-india-s-ep", q: "Do Singapore permanent residents have to pay into India's EPF?", a: "The published exemption speaks only of Singapore citizens. Assume a Singapore PR working in India must contribute as an international worker unless the EPFO confirms otherwise." },
@@ -272,7 +272,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "singapore-holdco-for-india",
     label: "Using a Singapore Holding Company for India: Treaty Benefits, Substance and Limits",
-    readMore: { href: "/singapore-to-india/singapore-holdco-for-india", label: "Read the full guide: Using a Singapore Holding Company for India: Treaty Benefits, Substance and Limits" },
+    readMore: { href: "/singapore-to-india/singapore-holdco-for-india", label: "Read more: Using a Singapore Holding Company for India: Treaty Benefits, Substance and Limits" },
     items: [
       { n: 121, id: "is-a-singapore-holding-company-still-useful-for-india-after-", q: "Is a Singapore holding company still useful for India after 2017?", a: "Yes, for dividends, financing, neutrality and arbitration. It no longer protects gains on shares acquired on or after 1 April 2017, which India can tax at domestic rates." },
       { n: 122, id: "what-is-a-shell-company-under-the-india-singapore-treaty", q: "What is a shell company under the India-Singapore treaty?", a: "One whose annual operating expenditure in its home state is below SGD 200,000 (Singapore) or INR 5,000,000 (India) over the preceding 24 months. Listed companies are deemed not to be shells." },
@@ -285,7 +285,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "singapore-parent-obligations",
     label: "Singapore Parent Obligations: Tax, ACRA and Law for a Company with an Indian Subsidiary",
-    readMore: { href: "/singapore-to-india/singapore-parent-obligations", label: "Read the full guide: Singapore Parent Obligations: Tax, ACRA and Law for a Company with an Indian Subsidiary" },
+    readMore: { href: "/singapore-to-india/singapore-parent-obligations", label: "Read more: Singapore Parent Obligations: Tax, ACRA and Law for a Company with an Indian Subsidiary" },
     items: [
       { n: 127, id: "is-a-dividend-from-an-indian-subsidiary-taxable-in-singapore", q: "Is a dividend from an Indian subsidiary taxable in Singapore?", a: "A foreign dividend received in Singapore can be exempt under the foreign-sourced income exemption if it was subject to tax in India, India's highest corporate rate is at least 15%, and the Comptroller is satisfied. Check with your Singapore tax adviser." },
       { n: 128, id: "does-singapore-tax-the-sale-of-an-indian-subsidiary", q: "Does Singapore tax the sale of an Indian subsidiary?", a: "Singapore does not tax capital gains, but India taxes gains on shares acquired on or after 1 April 2017. Gains of an income nature, such as for a share trader, can be taxed in Singapore." },
@@ -297,7 +297,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "structure-options",
     label: "Choosing an Indian Structure from Singapore: Subsidiary, Branch, LLP, GIFT City or EOR",
-    readMore: { href: "/singapore-to-india/structure-options", label: "Read the full guide: Choosing an Indian Structure from Singapore: Subsidiary, Branch, LLP, GIFT City or EOR" },
+    readMore: { href: "/singapore-to-india/structure-options", label: "Read more: Choosing an Indian Structure from Singapore: Subsidiary, Branch, LLP, GIFT City or EOR" },
     items: [
       { n: 132, id: "what-is-the-best-way-for-a-singapore-company-to-enter-india", q: "What is the best way for a Singapore company to enter India?", a: "For most, a wholly owned private limited company. Branches and liaison offices need RBI approval and track records. An EOR suits a first hire, and a GIFT City unit suits financial services." },
       { n: 133, id: "what-net-worth-does-a-singapore-company-need-for-an-indian-b", q: "What net worth does a Singapore company need for an Indian branch office?", a: "A net worth of at least USD 100,000 and a profit record in each of the last five years. For a liaison office the tests are USD 50,000 and three years." },
@@ -310,7 +310,7 @@ const faqGroups: FaqGroup[] = [
   {
     id: "transfer-pricing",
     label: "Transfer Pricing Between Singapore and India: Form 48, Benchmarking and IRAS Differences",
-    readMore: { href: "/singapore-to-india/transfer-pricing", label: "Read the full guide: Transfer Pricing Between Singapore and India: Form 48, Benchmarking and IRAS Differences" },
+    readMore: { href: "/singapore-to-india/transfer-pricing", label: "Read more: Transfer Pricing Between Singapore and India: Form 48, Benchmarking and IRAS Differences" },
     items: [
       { n: 138, id: "does-india-have-a-small-company-exemption-from-transfer-pric", q: "Does India have a small-company exemption from transfer pricing?", a: "No. Form 48 is needed for any international transaction with an associated enterprise, whatever the value. Detailed documentation is required above prescribed value thresholds, which your Indian adviser should confirm each year." },
       { n: 139, id: "does-singapore-s-routine-support-services-mark-up-work-in-in", q: "Does Singapore's routine support services mark-up work in India?", a: "Not automatically. IRAS accepts a defined mark-up for routine support services, but India needs its own benchmarking of the Indian entity's margin." },

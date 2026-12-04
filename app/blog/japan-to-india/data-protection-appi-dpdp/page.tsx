@@ -107,7 +107,7 @@ export default function DataProtectionAppiDpdpPage() {
           <li>Review the arrangement each year.</li>
         </ol>
         <p className="text-gray-600 leading-relaxed mb-4">
-          See <Link href="/japan-to-india/gcc-for-japanese-companies" className="text-blue-800 font-semibold hover:underline">GCC setup for Japanese companies</Link> and the <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">complete guide for Japanese companies</Link>.
+          See <Link href="/japan-to-india/gcc-for-japanese-companies" className="text-blue-800 font-semibold hover:underline">GCC setup for Japanese companies</Link> and the <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">India entry services for Japanese companies</Link>.
         </p>
         <h2 id="employee-data" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Employee data in both directions</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -130,7 +130,7 @@ export default function DataProtectionAppiDpdpPage() {
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
         <GuideFaqList faqs={faqs} seeAllHref="/japan-to-india/faq" seeAllLabel="See all the FAQs" seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit." />
 
-        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related guides</h2>
+        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={relatedCards} />
         </div>

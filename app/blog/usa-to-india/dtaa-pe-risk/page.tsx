@@ -50,7 +50,7 @@ const relatedCards = [
   { title: "Tax Notices and Disputes in India: What US Companies Should Do", desc: "What to do on receiving an Indian income tax, GST or transfer pricing notice: first steps, appeal routes, DRP, ITAT, MAP and Advance Pricing Agreements.", href: "/usa-to-india/tax-notices-and-litigation" },
   { title: "India-US DTAA Withholding Tax Rates: Dividends, Interest, Royalties and Fees for Included Services", desc: "Treaty rates for payments from India to the US: dividends 15% or 25%, interest 10% or 15%, royalties and fees 10% or 15%. Conditions and how to apply them.", href: "/usa-to-india/tax-and-social-security-treaties/dtaa-withholding-rates" },
   { title: "How to Claim India-US Treaty Benefits: Form 6166, Form 41 and Beneficial Ownership", desc: "Documents needed to claim India-US treaty rates: IRS Form 6166, Form 41 (previously Form 10F), no-PE declaration and beneficial ownership.", href: "/usa-to-india/tax-and-social-security-treaties/treaty-benefits-documents" },
-  { title: "India-US Tax Treaty and Social Security: The Complete Guide for US Companies and Expats", desc: "The India-US tax treaty (DTAA) and social security for US expats: treaty rates, residency, EPF, FICA and the missing totalization agreement.", href: "/usa-to-india/tax-and-social-security-treaties" },
+  { title: "India-US Tax Treaty and Social Security for US Companies and Expats", desc: "The India-US tax treaty (DTAA) and social security for US expats: treaty rates, residency, EPF, FICA and the missing totalization agreement.", href: "/usa-to-india/tax-and-social-security-treaties" },
 ]
 
 export default function DtaaPeRiskPage() {
@@ -245,7 +245,7 @@ export default function DtaaPeRiskPage() {
           seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
         />
 
-        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related guides</h2>
+        <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
           <GuideRelatedCards cards={relatedCards} />
         </div>
