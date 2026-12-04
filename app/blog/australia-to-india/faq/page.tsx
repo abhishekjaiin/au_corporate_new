@@ -61,7 +61,7 @@ const faqGroups: FaqGroup[] = [
       { n: 7, id: "is-there-a-ceca-between-india-and-australia", q: "Is there a CECA between India and Australia?", a: "A broader Comprehensive Economic Cooperation Agreement has been under negotiation to build on the ECTA." },
       { n: 8, id: "can-an-australian-trust-or-partnership-invest-in-india", q: "Can an Australian trust or partnership invest in India?", a: "It can, but the investor's legal form affects FEMA reporting and treaty access, so confirm the structure first." },
       { n: 9, id: "do-indian-filings-need-to-be-in-english", q: "Do Indian filings need to be in English?", a: "Yes. Indian company filings are in English, which suits Australian documents." },
-      { n: 10, id: "can-an-australian-start-up-set-up-in-india", q: "Can an Australian start-up set up in India?", a: "Yes. There is no minimum capital, and an indicative incorporation fee of USD 750 to USD 1,000 applies for capital up to ₹10 lakh." },
+      { n: 10, id: "can-an-australian-start-up-set-up-in-india", q: "Can an Australian start-up set up in India?", a: "Yes. There is no minimum capital, and an all-inclusive incorporation fee of USD 750 to USD 1,000 (covering Indian government fees) applies for capital up to ₹10 lakh." },
       { n: 11, id: "what-should-the-australian-board-decide-first", q: "What should the Australian board decide first?", a: "The Indian company's activity, who will be the resident director, the first capital, and how profits will return to Australia." },
     ],
   },

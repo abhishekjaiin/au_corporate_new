@@ -29,7 +29,7 @@ const faqs = [
   { q: "Can a foreign company register a company in Bengaluru?", a: "Yes. It incorporates a private limited company with its registered office in Bengaluru, usually wholly owned under the Automatic Route." },
   { q: "Which Registrar does a Bengaluru company report to?", a: "The Registrar of Companies for Karnataka at Bengaluru." },
   { q: "Is professional tax payable in Bengaluru?", a: "Registers for Karnataka professional tax, which the state levies on salaries above a threshold and the employer deducts monthly." },
-  { q: "How long does company registration in Bengaluru take?", a: "About 4 to 6 weeks from complete documents, plus time for the bank account." },
+  { q: "How long does company registration in Bengaluru take?", a: "About 4 to 6 weeks from complete documents, including bank account opening." },
   { q: "Do directors need to travel to India?", a: "No. Documents are signed and authenticated abroad and the filings are online." },
   { q: "Is Bengaluru good for a GCC?", a: "Yes. It has India's largest concentration of capability centres and technology talent, at higher salary and rent levels than most cities." },
 ]

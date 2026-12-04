@@ -31,7 +31,7 @@ const facts: [string, React.ReactNode][] = [
   ],
   ["Subsidiary registration fee", "USD 750 to 1,000, all-inclusive, with a fixed quote before work starts"],
   ["Monthly accounting", "From USD 240 per month"],
-  ["Typical incorporation time", "4 to 6 weeks from signed documents to the FC-GPR filing"],
+  ["Typical incorporation time", "4 to 6 weeks from signed documents to bank account opening"],
   ["Contact", "+91-9999010513 · partner@theaucorp.com"],
 ]
 

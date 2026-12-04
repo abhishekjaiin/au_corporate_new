@@ -38,7 +38,7 @@ const faqs = [
   { q: "Can an NRI form a One Person Company?", a: "Yes. NRIs have been allowed to incorporate One Person Companies since 2021." },
   { q: "What is the difference between repatriation and non-repatriation investment?", a: "Repatriation-basis investment is foreign investment reported to the RBI and can be taken abroad; non-repatriation investment is treated as domestic and its proceeds stay largely in India." },
   { q: "Which bank account should an NRI use to invest?", a: "An NRE account or a direct remittance from abroad for a repatriation-basis investment; an NRO account for a non-repatriation investment." },
-  { q: "How long does company registration take for an NRI?", a: "About 4 to 6 weeks from complete documents, plus time for bank onboarding." },
+  { q: "How long does company registration take for an NRI?", a: "About 4 to 6 weeks from complete documents, including bank account opening." },
   { q: "How is a dividend to an NRI taxed?", a: "In India at about 20% plus surcharge and cess, or the lower tax treaty rate with a tax residency certificate and Form 41." },
   { q: "How much does company registration cost?", a: "AU Corporate offers the best pricing with better work support, and the first consultation is free." },
   { q: "Can an NRI change from non-repatriation to repatriation basis later?", a: "Not simply by declaration; the treatment follows how the investment was made and funded, so choose the basis at the start and take advice before any later restructuring." },

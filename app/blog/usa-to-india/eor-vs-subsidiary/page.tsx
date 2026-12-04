@@ -127,7 +127,7 @@ export default function EorVsSubsidiaryPage() {
             </thead>
             <tbody>
               {[
-                ["Time to first hire", "Weeks", "After incorporation (4 to 6 weeks from complete documents), the bank account and payroll registrations"],
+                ["Time to first hire", "Weeks", "4 to 6 weeks from complete documents to incorporation and bank account opening, then payroll registrations"],
                 ["Legal employer", "The EOR", "Your Indian company"],
                 ["Payroll and statutory filings", "Handled by the EOR", "Handled by the company, usually with an adviser"],
                 ["Customer contracts, assets and IP in India", "Not held by the EOR for you", "Held by the subsidiary"],

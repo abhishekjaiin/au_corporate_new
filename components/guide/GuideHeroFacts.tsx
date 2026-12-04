@@ -19,7 +19,7 @@ export function GuideHeroFacts() {
 
   const facts = [
     service.key === "subsidiary"
-      ? { title: "Fixed Fee", body: "USD 750–1,000 for incorporation (share capital up to ₹10 lakh)" }
+      ? { title: "Fixed Fee", body: "USD 750–1,000 all-inclusive (share capital up to ₹10 lakh)" }
       : { title: service.name, body: "Handled end to end by our Chartered Accountants" },
     { title: "Free First Consultation", body: "A Chartered Accountant reviews your plan" },
     { title: "Fixed Written Quote", body: "Agreed before any work starts" },

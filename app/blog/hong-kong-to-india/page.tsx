@@ -65,7 +65,7 @@ const faqs = [
   { q: "Did the 2026 changes remove the need for approval for Hong Kong investors?", a: "No, as reported. After the March 2026 Cabinet decision a DPIIT official was reported to say that firms registered in China and Hong Kong still need prior approval. The 10% passive-ownership easing is for investors from non-land-border countries." },
   { q: "Does a Hong Kong company need to send anyone to India to set up a subsidiary?", a: "No. Filing is online. Directors need Digital Signature Certificates, and Hong Kong documents are notarised and apostilled or legalised. A director who is a land-border country citizen needs Ministry of Home Affairs clearance first." },
   { q: "How long does it take to set up an Indian subsidiary from Hong Kong?", a: "Incorporation takes two to three weeks from complete documents, but the Press Note 3 approval comes first and can take months, except for a reported 60-day target in specified manufacturing sectors." },
-  { q: "What does it cost to set up a subsidiary in India?", a: "AU Corporate's fee for setting up the subsidiary is USD 750 to USD 1,000 for share capital up to ₹10 lakh (about HK$83,000 at an indicative ₹12.07 per Hong Kong dollar, 15 October 2026 rate). The costing depends on your plan, and it does not include the Press Note 3 approval work, which depends on the sector and structure." },
+  { q: "What does it cost to set up a subsidiary in India?", a: "AU Corporate's fee for setting up the subsidiary is USD 750 to USD 1,000, all-inclusive, for share capital up to ₹10 lakh (about HK$83,000 at an indicative ₹12.07 per Hong Kong dollar, 15 October 2026 rate). The costing depends on your plan, and it does not include the Press Note 3 approval work, which depends on the sector and structure." },
   { q: "My Hong Kong company is owned by non-Chinese shareholders. Do I still need approval?", a: "The reported government position is that Hong Kong-registered firms need approval. Take written advice from Indian counsel on your facts before assuming otherwise." },
   { q: "Is there a tax treaty between India and Hong Kong?", a: "Yes. It was signed on 19 March 2018, entered into force on 30 November 2018 and applies in India from 1 April 2019." },
   { q: "What are the treaty rates on interest, royalties and technical fees?", a: "10% of the gross amount for each, with 0% on interest paid to the government, the RBI and designated bodies such as the HKMA." },
@@ -429,13 +429,13 @@ export default function HongKongToIndiaHubPage() {
         </GuideAnswerBox>
 
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
-          <li><strong>One-time:</strong> government fees and stamp duty (by state and authorised capital), professional fees, the valuation, Hong Kong document authentication, and the approval application.</li>
+          <li><strong>One-time:</strong> AU Corporate&apos;s all-inclusive set-up fee (USD 750–1,000 for share capital up to ₹10 lakh, covering government fees, stamp duty and professional fees), the valuation, Hong Kong document authentication, and the approval application.</li>
           <li><strong>Recurring:</strong> accounting, statutory audit, GST, TDS, payroll and ROC filings.</li>
           <li><strong>Variable:</strong> transfer pricing documentation, tax notices, secondments, visas and legal work.</li>
         </ul>
 
         <p className="text-gray-600 leading-relaxed mb-4">
-          <strong>Indicative setup fee:</strong> AU Corporate&apos;s fee for setting up the subsidiary is USD
+          <strong>Setup fee (all-inclusive):</strong> AU Corporate&apos;s fee for setting up the subsidiary is USD
           750 to USD 1,000 for share capital up to ₹10 lakh (about HK$83,000 at an indicative ₹12.07 per Hong
           Kong dollar, 15 October 2026 rate). The costing depends on your plan, and it does not include the
           Press Note 3 approval work, which depends on the sector and structure. You get the best pricing, better work support and a free first consultation.

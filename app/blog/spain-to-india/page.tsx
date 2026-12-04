@@ -67,7 +67,7 @@ const faqs = [
   { q: "Does a Spanish company need Indian government approval to invest?", a: "Not because it is Spanish. Approval is needed only in sectors or above caps that require it for any foreign investor, or if a beneficial owner is from a land-border country." },
   { q: "Does a Spanish company need Spanish permission to invest in India?", a: "The official guide to Spanish investment abroad describes no prior authorisation for ordinary investments, but a declaration to the Registro de Inversiones Exteriores is required afterwards." },
   { q: "How long does it take to set up an Indian subsidiary from Spain?", a: "About two to three months from board decision to a company that can bill. Incorporation itself takes two to three weeks from a complete file; Spanish documents and the bank account take longer." },
-  { q: "What does it cost to set up a subsidiary in India?", a: "AU Corporate's fee for setting up the subsidiary is USD 750 to USD 1,000 for share capital up to ₹10 lakh (₹10 lakh is about EUR 9,400 at an indicative ₹106 per euro (2 November 2026 market rate; check the live rate before remitting)). It covers the incorporation work only; the total depends on your structure, sector and plan." },
+  { q: "What does it cost to set up a subsidiary in India?", a: "AU Corporate's fee for setting up the subsidiary is USD 750 to USD 1,000, all-inclusive, for share capital up to ₹10 lakh (₹10 lakh is about EUR 9,400 at an indicative ₹106 per euro (2 November 2026 market rate; check the live rate before remitting)). It is all-inclusive of the Indian government fees, stamp duty and our professional work; ongoing compliance is quoted separately." },
   { q: "Is there a tax treaty between India and Spain?", a: "Yes. It was signed on 8 February 1993 and entered into force on 12 January 1995, was amended by a 2012 Protocol, and is modified by the Multilateral Instrument." },
   { q: "Why is the royalty and technical fee rate 10% when the treaty text says otherwise?", a: "The 10% comes through the most-favoured-nation clause, which imports the lower India-Germany rate. India gave effect to it by Notification 33/2024, applying from assessment year 2024-25. Keep a copy of the notification." },
   { q: "Does India accept a Spanish apostille?", a: "Spain and India are both parties to the Apostille Convention, so an apostille from the competent Spanish authority is the normal route and consular legalisation is not usually needed." },
@@ -151,7 +151,7 @@ export default function SpainToIndiaHubPage() {
                 ["Spanish declarations", "Form D-5A within one month for 10% or more; D-8 annual report where thresholds are met"],
                 ["Indian financial year", "1 April to 31 March"],
                 ["Typical timeline", "Two to three months from board decision to a company that can bill"],
-                ["Set-up fee (AU Corporate)", "USD 750 to USD 1,000 for share capital up to ₹10 lakh; incorporation work only"],
+                ["Set-up fee (AU Corporate)", "USD 750 to USD 1,000 for share capital up to ₹10 lakh; all-inclusive (Indian government fees, stamp duty and professional work)"],
               ].map((row, i) => (
                 <tr key={row[0]} className={i % 2 === 1 ? "bg-gray-50" : undefined}>
                   <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">{row[0]}</th>
@@ -478,7 +478,7 @@ export default function SpainToIndiaHubPage() {
         </p>
 
         <p className="text-gray-600 leading-relaxed mb-4">
-          <strong>Indicative set-up fee:</strong> AU Corporate&apos;s fee for setting up the subsidiary is USD
+          <strong>Set-up fee (all-inclusive):</strong> AU Corporate&apos;s fee for setting up the subsidiary is USD
           750 to USD 1,000 for share capital up to ₹10 lakh (₹10 lakh is about EUR 9,400 at an indicative ₹106
           per euro (2 November 2026 market rate; check the live rate before remitting)). It covers incorporation
           only. We quote the other lines against your plan, so please ask for a costing and not a rate card.

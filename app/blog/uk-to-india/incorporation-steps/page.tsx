@@ -25,7 +25,7 @@ const toc = [
 ]
 
 const faqs = [
-  { q: "How long does it take to incorporate an Indian subsidiary from the UK?", a: "About 4 to 6 weeks from complete documents, mostly depending on name approval and the Registrar. The overall project to a working bank account, payroll and first filings usually takes around 12 weeks." },
+  { q: "How long does it take to incorporate an Indian subsidiary from the UK?", a: "About 4 to 6 weeks from complete documents, mostly depending on name approval and the Registrar. The bank account is usually open within those 4 to 6 weeks; payroll and the first filings are usually in place by around 12 weeks." },
   { q: "Do UK directors have to travel to India to incorporate?", a: "No. The incorporation runs online. Directors need Digital Signature Certificates and identity papers that are notarised and apostilled, but nobody has to travel." },
   { q: "How many directors and shareholders does an Indian private company need?", a: "At least two directors, one of whom must be resident in India, and at least two shareholders. In a wholly owned subsidiary the second shareholder is usually a nominee or group company." },
   { q: "How soon must shares be allotted after funds arrive from the UK?", a: "Within 60 days of receiving the money, otherwise the funds generally have to be refunded and a delay needs RBI approval. Form FC-GPR is due within 30 days of allotment." },
@@ -97,7 +97,7 @@ export default function IncorporationStepsPage() {
                 ["Travel", "Not needed: the process runs online with apostilled documents and digital signatures"],
                 ["RBI", "Shares allotted within 60 days of receiving funds; Form FC-GPR within 30 days of allotment"],
                 ["Commencement", "Declaration of commencement (INC-20A) within 180 days of incorporation"],
-                ["Typical timeline", "4 to 6 weeks to incorporate from complete documents; about 12 weeks to bank, payroll and first filings"],
+                ["Typical timeline", "4 to 6 weeks from complete documents to incorporation and bank account opening; about 12 weeks to payroll and first filings"],
               ].map(([k, v]) => (
                 <tr key={k} className="odd:bg-secondary/30">
                   <th scope="row" className="border border-gray-300 p-3 text-left font-semibold text-[#081a42] w-1/3 align-top">{k}</th>
@@ -166,14 +166,13 @@ export default function IncorporationStepsPage() {
         <p className="text-gray-600 leading-relaxed mb-4">
           Cost has three parts: government fees and stamp duty (these vary by state and authorised capital),
           professional fees for the incorporation and filings, and the ongoing cost of accounting, audit and
-          compliance. AU Corporate&apos;s indicative setup fee for share capital up to ₹10 lakh (about £7,900 at
-          an indicative ₹126.9 per pound in mid-October 2026) is USD 750 to 1,000, and the full costing depends
-          on your plan. Delay almost always comes from three things: UK documents started late, mismatched names
+          compliance. AU Corporate&apos;s setup fee for share capital up to ₹10 lakh (about £7,900 at
+          an indicative ₹126.9 per pound in mid-October 2026) is USD 750 to 1,000, all-inclusive of those government fees, stamp duty and professional fees; ongoing accounting, audit and compliance are quoted separately. Delay almost always comes from three things: UK documents started late, mismatched names
           across papers, and funds sent before the bank account and board resolution are ready.
         </p>
 
         <div className="bg-secondary/40 border-l-4 border-blue-800 rounded-lg p-4 mb-10 text-sm text-gray-700">
-          Rates and the indicative setup fee change; confirm the current costing with us before you commit.
+          Exchange rates and fees change; we confirm your fixed, all-inclusive quote in writing before you commit.
         </div>
 
         <h2 id="uk-documents-tips" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Getting the UK documents right first time</h2>

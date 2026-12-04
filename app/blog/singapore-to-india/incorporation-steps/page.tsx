@@ -26,12 +26,12 @@ const toc = [
 ]
 
 const faqs = [
-  { q: "How long does it take to set up an Indian subsidiary from Singapore?", a: "Usually four to six weeks from complete documents to incorporation, and about twelve weeks to a working bank account, payroll and first filings." },
+  { q: "How long does it take to set up an Indian subsidiary from Singapore?", a: "Usually four to six weeks from complete documents to incorporation and bank account opening, and about twelve weeks to payroll and the first filings." },
   { q: "Do Singapore directors need to visit India to incorporate the subsidiary?", a: "No. The filing is online. Directors need digital signatures and notarised identity documents, and the time difference is only two and a half hours." },
   { q: "What are the two RBI deadlines after the capital arrives?", a: "Allot the shares within 60 days of receiving the funds, then file Form FC-GPR within 30 days of allotment." },
   { q: "When must the Indian subsidiary file INC-20A?", a: "Within 180 days of incorporation, confirming that the subscribers have paid for their shares." },
   { q: "Can the Singapore parent be the only shareholder of the Indian company?", a: "A private limited company needs at least two shareholders, so a wholly owned subsidiary uses a nominee or a group company as the second, holding one share." },
-  { q: "What is the fee for setting up an Indian subsidiary?", a: "AU Corporate's fee is USD 750 to USD 1,000 for share capital up to ₹10 lakh (about S$13,500 at an indicative ₹74.0 per Singapore dollar). The costing depends on your plan." },
+  { q: "What is the fee for setting up an Indian subsidiary?", a: "AU Corporate's fee is USD 750 to USD 1,000, all-inclusive, for share capital up to ₹10 lakh (about S$13,500 at an indicative ₹74.0 per Singapore dollar). The costing depends on your plan." },
   { q: "Does the capital have to come from the parent's own bank account?", a: "Yes. Remit from the account of the foreign investor through the banking channel. A payment from a third party can cause the bank to reject the receipt for FEMA purposes." },
 ]
 
@@ -93,7 +93,7 @@ export default function IncorporationStepsPage() {
           <table className="w-full border-collapse border border-gray-300 text-sm">
             <tbody>
               {[
-                ["Typical time", "4 to 6 weeks to incorporate; about 12 weeks to a working bank account, payroll and first filings"],
+                ["Typical time", "4 to 6 weeks to incorporation and bank account opening; about 12 weeks to payroll and first filings"],
                 ["Directors", "At least two, with at least one who has stayed in India 182 days or more in the year"],
                 ["Shareholders", "At least two; a wholly owned subsidiary uses a nominee shareholder or a group company as the second"],
                 ["Registered office", "A physical address in India with proof of use"],
@@ -171,7 +171,7 @@ export default function IncorporationStepsPage() {
         </ul>
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          AU Corporate&apos;s fee for setting up the subsidiary is USD 750 to USD 1,000 for share capital up to
+          AU Corporate&apos;s fee for setting up the subsidiary is USD 750 to USD 1,000, all-inclusive, for share capital up to
           ₹10 lakh (₹10 lakh is about S$13,500 at an indicative ₹74.0 per Singapore dollar on 21 October 2026).
           The costing depends on your plan.
         </p>

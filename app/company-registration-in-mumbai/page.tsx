@@ -29,7 +29,7 @@ const faqs = [
   { q: "Can a foreign company register a company in Mumbai?", a: "Yes. It incorporates a private limited company with its registered office in Mumbai, usually wholly owned under the Automatic Route." },
   { q: "Which Registrar does a Mumbai company report to?", a: "The Registrar of Companies for Mumbai." },
   { q: "Is professional tax payable in Mumbai?", a: "Registers for Maharashtra professional tax, which the state levies on salaries above a threshold, subject to an annual maximum." },
-  { q: "How long does company registration in Mumbai take?", a: "About 4 to 6 weeks from complete documents, plus time for the bank account." },
+  { q: "How long does company registration in Mumbai take?", a: "About 4 to 6 weeks from complete documents, including bank account opening." },
   { q: "Do directors need to travel to India?", a: "No. Documents are signed and authenticated abroad and the filings are online." },
   { q: "Do financial services companies in Mumbai need extra licences?", a: "Usually yes: banking, lending, payments, insurance and fund management need RBI, SEBI or IRDAI approval in addition to incorporation." },
 ]

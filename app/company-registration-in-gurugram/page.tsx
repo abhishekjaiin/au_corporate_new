@@ -29,7 +29,7 @@ const faqs = [
   { q: "Can a foreign company register a company in Gurugram?", a: "Yes. It incorporates a private limited company with its registered office in Gurugram, usually wholly owned under the Automatic Route." },
   { q: "Which Registrar does a Gurugram company report to?", a: "The Registrar of Companies for Delhi and Haryana, located in Delhi." },
   { q: "Is professional tax payable in Gurugram?", a: "Does not need to register for professional tax, because Haryana does not levy it." },
-  { q: "How long does company registration in Gurugram take?", a: "About 4 to 6 weeks from complete documents, plus time for the bank account." },
+  { q: "How long does company registration in Gurugram take?", a: "About 4 to 6 weeks from complete documents, including bank account opening." },
   { q: "Do directors need to travel to India?", a: "No. Documents are signed and authenticated abroad and the filings are online." },
   { q: "Does Haryana charge professional tax?", a: "No. Haryana does not levy professional tax." },
 ]

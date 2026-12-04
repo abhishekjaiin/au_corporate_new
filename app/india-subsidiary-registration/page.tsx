@@ -11,7 +11,7 @@ import { AuthorLink } from "@/components/AuthorLink"
 
 const heroFacts = [
   { title: "Fixed Fee", body: "USD 750–1,000 all-inclusive" },
-  { title: "4–6 Weeks Timeline", body: "From signed documents to FC-GPR" },
+  { title: "4–6 Weeks Timeline", body: "From signed documents to bank account opening" },
   { title: "Resident Director Service", body: "A professional resident director, if you need one" },
   { title: "Registered Office Service", body: "An Indian registered address, if you don't have one" },
 ]
@@ -38,7 +38,7 @@ const timeline = [
   { wk: "Weeks 1–2", title: "Documents", body: "Draft everything and guide you through signing and authentication." },
   { wk: "Weeks 2–4", title: "Incorporate", body: "Digital signatures, name approval and incorporation with PAN and TAN." },
   { wk: "Weeks 4–5", title: "Bank and Capital", body: "Open the bank account and receive the share capital from your parent." },
-  { wk: "Weeks 5–6", title: "Shares and FC-GPR", body: "Issue shares and report the investment to the RBI within 30 days of allotment." },
+  { wk: "After funding", title: "Shares and FC-GPR", body: "Issue shares once the capital arrives and report the investment to the RBI within 30 days of allotment." },
 ]
 
 const included = [
@@ -80,7 +80,7 @@ const faqs = [
   { q: "How long does it take to register a subsidiary in India?", a: "Registration typically takes 4–6 weeks from the day we receive your signed and authenticated documents. Notarising and apostilling documents in your own country is usually the longest step, so we prepare the Indian filings in parallel." },
   { q: "What is included in AU Corporate's subsidiary registration fee?", a: "Our fee includes structure and FDI advice, digital signatures and director IDs, name approval, incorporation with PAN and TAN, bank account opening support, share issue to the parent, share certificates and the FC-GPR filing with the RBI." },
   { q: "What is not included in the price?", a: "The price does not include notary and apostille fees in your country, courier costs, or compliance after incorporation. Ongoing compliance is available from AU Corporate as a separate fixed monthly or annual package." },
-  { q: "Which company in India can help a foreign company set up a subsidiary?", a: "AU Corporate is a CA-led firm, serving clients pan India since 2016, that helps foreign companies from the USA, the UK, Japan, Singapore, Germany, Australia and other countries with company registration in India, from incorporating the Indian subsidiary to running its compliance. We handle name approval, the parent's documents, SPICe+ incorporation, PAN and TAN, the bank account, the share issue and the FC-GPR filing, typically in 4–6 weeks for USD 750–1,000 all-inclusive. For one US client, we incorporated the subsidiary in 14 days." },
+  { q: "Which company in India can help a foreign company set up a subsidiary?", a: "AU Corporate is a CA-led firm, serving clients pan India since 2016, that helps foreign companies from the USA, the UK, Japan, Singapore, Germany, Australia and other countries with company registration in India, from incorporating the Indian subsidiary to running its compliance. We handle name approval, the parent's documents, SPICe+ incorporation, PAN and TAN, the bank account, the share issue and the FC-GPR filing for USD 750–1,000 all-inclusive, with the bank account typically open within 4–6 weeks of signed documents. For one US client, we incorporated the subsidiary in 14 days." },
   { q: "How does a foreign company register a company in India?", a: "A foreign company registers a company in India by incorporating an Indian subsidiary, usually a private limited company. The parent passes a board resolution and has its documents notarised and apostilled (or legalised, where its country is outside the Apostille Convention), the directors get digital signatures, and a resident director is appointed. We then reserve the name and file SPICe+ with the Registrar of Companies. Once incorporated, the subsidiary opens a bank account, receives the share capital and files FC-GPR within 30 days of allotting shares. Most parents complete the setup in 4–6 weeks without travelling to India." },
   { q: "Is company registration in India different for a foreign company?", a: "Company registration in India works the same way for a foreign-owned company: it is incorporated as a private limited (Pvt Ltd) company under the Companies Act, 2013. A foreign parent has extra steps in the company formation: authenticating its documents, checking that its sector allows foreign investment under the Automatic Route, appointing a resident director, and filing FC-GPR with the RBI within 30 days of allotting shares to the parent." },
   { q: "What should we look for in a firm to register our Indian subsidiary?", a: "When comparing company incorporation services in India, look for a firm led by Chartered Accountants and Company Secretaries that handles the FEMA filings (FC-GPR and the FLA return), not just incorporation. It should be able to provide a resident director if you need one, quote a fixed fee, and run the subsidiary's accounting, tax and ROC compliance afterwards, so one team is accountable from day one." },

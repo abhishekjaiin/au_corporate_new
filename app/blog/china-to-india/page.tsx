@@ -65,7 +65,7 @@ const faqs = [
   { q: "Did the 2026 changes remove the need for approval for Chinese investors?", a: "No. The 2026 amendments let a non-land-border investor with up to 10% passive, non-controlling land-border beneficial ownership use the Automatic Route with reporting. An investor incorporated in China still needs approval whatever the amount." },
   { q: "Does a Chinese company need to send anyone to India to set up a subsidiary?", a: "No. Filing is online. Directors need Digital Signature Certificates, and Chinese documents go through notarisation, Chinese authentication and Indian mission attestation. A Chinese director needs Ministry of Home Affairs clearance before appointment." },
   { q: "How long does it take to set up an Indian subsidiary from China?", a: "Incorporation takes four to six weeks from complete documents, but the Press Note 3 approval comes first and can take months, except for a reported 60-day target in specified manufacturing sectors. Plan the approval into the project calendar." },
-  { q: "What does it cost to set up a subsidiary in India?", a: "AU Corporate's fee for setting up the subsidiary is USD 750 to USD 1,000 for share capital up to ₹10 lakh (about CNY 70,000 at an indicative ₹14.30 per yuan, July 2026 rate). The costing depends on your plan, and it does not include the Press Note 3 approval work, which depends on the sector and structure." },
+  { q: "What does it cost to set up a subsidiary in India?", a: "AU Corporate's fee for setting up the subsidiary is USD 750 to USD 1,000, all-inclusive, for share capital up to ₹10 lakh (about CNY 70,000 at an indicative ₹14.30 per yuan, July 2026 rate). The costing depends on your plan, and it does not include the Press Note 3 approval work, which depends on the sector and structure." },
   { q: "How long does Press Note 3 approval take?", a: "Historically several months. A 60-day target is reported for specified manufacturing sectors such as capital goods and electronic components, subject to the final procedure." },
   { q: "Is there a tax treaty between India and China?", a: "Yes. It was signed on 18 July 1994 and came into force in November 1994, and has been amended by protocols, including one signed on 26 November 2018." },
   { q: "What is the treaty rate on royalties and technical fees?", a: "10% of the gross amount under Article 12, where the Chinese company is the beneficial owner and has no PE in India connected with the payment." },
@@ -255,7 +255,7 @@ export default function ChinaToIndiaHubPage() {
         </ol>
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          <strong>Typical timeline: 4 to 6 weeks to incorporate</strong> from complete documents, after the
+          <strong>Typical timeline: 4 to 6 weeks to incorporate and open the bank account</strong> from complete documents, after the
           approval. Deeper guides:{" "}
           <Link href="/china-to-india/incorporation-steps" className="text-blue-800 font-semibold hover:underline">Incorporation: who does what</Link>{" "}
           and{" "}
@@ -440,13 +440,13 @@ export default function ChinaToIndiaHubPage() {
         </GuideAnswerBox>
 
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
-          <li><strong>One-time:</strong> government fees and stamp duty (by state and authorised capital), professional fees, the valuation, Chinese document legalisation and translation, and the approval application.</li>
+          <li><strong>One-time:</strong> AU Corporate&apos;s all-inclusive set-up fee (USD 750–1,000 for share capital up to ₹10 lakh, covering government fees, stamp duty and professional fees), the valuation, Chinese document legalisation and translation, and the approval application.</li>
           <li><strong>Recurring:</strong> accounting, statutory audit, GST, TDS, payroll and ROC filings.</li>
           <li><strong>Variable:</strong> transfer pricing documentation, tax notices, secondments, visas and legal work.</li>
         </ul>
 
         <p className="text-gray-600 leading-relaxed mb-4">
-          <strong>Indicative setup fee:</strong> AU Corporate&apos;s fee for setting up the subsidiary is USD
+          <strong>Setup fee (all-inclusive):</strong> AU Corporate&apos;s fee for setting up the subsidiary is USD
           750 to USD 1,000 for share capital up to ₹10 lakh (about CNY 70,000 at an indicative ₹14.30 per yuan,
           July 2026 rate). The costing depends on your plan, and it does not include the Press Note 3 approval
           work, which depends on the sector and structure. You get the best pricing, better work support and a free first consultation.

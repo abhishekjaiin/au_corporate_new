@@ -29,7 +29,7 @@ const toc = [
 ]
 
 const faqs = [
-  { q: "How much does it cost to set up a subsidiary in India from Spain?", a: "AU Corporate's fee for the set-up is USD 750 to USD 1,000 for share capital up to ₹10 lakh. Government charges, stamp duty, bank charges, office, audit and compliance are separate, and the total depends on your plan." },
+  { q: "How much does it cost to set up a subsidiary in India from Spain?", a: "AU Corporate's fee for the set-up is USD 750 to USD 1,000, all-inclusive, for share capital up to ₹10 lakh. Bank charges, the office, audit and compliance are separate, and the total depends on your plan." },
   { q: "Is there a minimum capital?", a: "There is no statutory minimum for a private limited company. Size it to your 12 to 18 month plan and any sector rule." },
   { q: "What is ₹10 lakh in euros?", a: "₹10 lakh is about EUR 9,400 at an indicative ₹106 per euro (2 November 2026 market rate; check the live rate before remitting)." },
   { q: "Does the set-up fee include annual compliance?", a: "No. The set-up fee covers incorporation only. Accounting, tax, payroll and audit are priced against your plan." },
@@ -80,9 +80,8 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromSpainPage() {
           The cost of an Indian subsidiary has three parts that should never be added together without labels:
           the one-time cost of setting up the company, the recurring cost of keeping it compliant, and the
           capital you put in to fund the business. AU Corporate&apos;s fee for setting up the subsidiary is USD
-          750 to USD 1,000 for share capital up to ₹10 lakh (₹10 lakh is about EUR 9,400 at an indicative ₹106
-          per euro (2 November 2026 market rate; check the live rate before remitting)). That covers the
-          incorporation work only. Government charges, stamp duty, bank and remittance charges, the registered
+          750 to USD 1,000, all-inclusive, for share capital up to ₹10 lakh (₹10 lakh is about EUR 9,400 at an indicative ₹106
+          per euro (2 November 2026 market rate; check the live rate before remitting)). That fee is all-inclusive: it covers the Indian government filing fees and stamp duty as well as our professional work. Bank and remittance charges, the registered
           office, audit, tax filings, payroll and any legal or regulatory work are separate, and the right
           figure depends on your structure, state and sector. This page gives you the framework and a template
           to build your own budget, and it tells you which lines are fixed, which are variable and which are
@@ -104,7 +103,7 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromSpainPage() {
           <table className="w-full border-collapse border border-gray-300 text-sm">
             <tbody>
               {[
-                ["AU Corporate set-up fee", "USD 750 to USD 1,000 for share capital up to ₹10 lakh; includes the incorporation work only"],
+                ["AU Corporate set-up fee", "USD 750 to USD 1,000 for share capital up to ₹10 lakh; all-inclusive (Indian government fees, stamp duty and professional work)"],
                 ["Minimum share capital", "No statutory minimum for a private limited company; the working figure comes from your 12 to 18 month cash plan"],
                 ["One-time costs", "Professional fee, government and stamp charges, digital signatures, translation and apostille, first bank remittance charges"],
                 ["Recurring costs", "Registered office, accounting, GST and TDS returns, payroll compliance, statutory audit, annual company filings, tax return, transfer pricing report where required"],
@@ -154,8 +153,8 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromSpainPage() {
             </thead>
             <tbody>
               {[
-                ["Incorporation professional fee", "Your adviser", "Fixed fee; AU Corporate is USD 750 to USD 1,000 for share capital up to ₹10 lakh", "Check whether the quote includes name approval, PAN, TAN and the first director filings"],
-                ["Government filing fee and stamp duty on the charter documents", "Ministry of Corporate Affairs and the state", "Rises with authorised capital; stamp duty differs by state", "A high authorised capital raises both fees; choose it to match the plan, not by habit"],
+                ["Incorporation professional fee", "Your adviser", "Fixed fee; AU Corporate is USD 750 to USD 1,000 all-inclusive for share capital up to ₹10 lakh", "Check whether the quote includes name approval, PAN, TAN and the first director filings"],
+                ["Government filing fee and stamp duty on the charter documents", "Ministry of Corporate Affairs and the state", "Included in AU Corporate's fee for share capital up to ₹10 lakh; rises with higher authorised capital, and stamp duty differs by state", "A high authorised capital raises both fees; choose it to match the plan, not by habit"],
                 ["Director Identification Number and Digital Signature Certificates", "Government and certifying agencies", "Small per-person fees", "Each foreign director needs one before filing"],
                 ["Apostille, notarial fees and sworn translation in Spain", "Spanish notary, apostille authority and translator", "Per document and per page", "Documents re-done because names or numbers differ across papers"],
                 ["Registered office", "Landlord or business centre", "Monthly or annual", "A virtual address must still be a place where notices are received"],

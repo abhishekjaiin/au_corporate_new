@@ -28,7 +28,7 @@ const toc = [
 ]
 
 const faqs = [
-  { q: "How much does it cost to set up a subsidiary in India from the US?", a: "AU Corporate's fee is USD 750 to USD 1,000 for share capital up to ₹10 lakh, for the incorporation work only. Government charges, bank charges, office, audit and compliance are separate." },
+  { q: "How much does it cost to set up a subsidiary in India from the US?", a: "AU Corporate's fee is USD 750 to USD 1,000 for share capital up to ₹10 lakh, all-inclusive of the Indian government fees, stamp duty and our professional work. Government charges, bank charges, office, audit and compliance are separate." },
   { q: "Is there a minimum capital?", a: "No statutory minimum for a private limited company. Size it to your 12 to 18 month plan." },
   { q: "What is ₹10 lakh in dollars?", a: "₹10 lakh is roughly USD 10,500 at an indicative ₹95 per dollar (late-2026 level; check the live rate before remitting)." },
   { q: "Does the set-up fee cover annual compliance?", a: "No. Accounting, tax, payroll and audit are priced against your plan." },
@@ -79,9 +79,8 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromTheUsPage() {
           Three numbers describe the cost of an Indian subsidiary, and they should not be added together without
           labels: the one-time cost of setting up the company, the recurring cost of keeping it compliant and
           the capital you invest in shares. AU Corporate&apos;s fee for setting up the subsidiary is USD 750 to
-          USD 1,000 for share capital up to ₹10 lakh (₹10 lakh is roughly USD 10,500 at an indicative ₹95 per
-          dollar (late-2026 level; check the live rate before remitting)). That covers the incorporation work
-          only. Government and stamp charges, US notary and apostille costs, bank charges and conversion spread,
+          USD 1,000, all-inclusive, for share capital up to ₹10 lakh (₹10 lakh is roughly USD 10,500 at an indicative ₹95 per
+          dollar (late-2026 level; check the live rate before remitting)). That fee is all-inclusive: it covers the Indian government filing fees and stamp duty as well as our professional work. US notary and apostille costs, bank charges and conversion spread,
           the registered office, audit, tax filings, payroll and legal work are separate, and the right figure
           depends on your structure, state and plan. This page gives a framework and a template, and shows which
           lines US teams most often forget, so that you can compare quotes on the same basis.
@@ -101,7 +100,7 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromTheUsPage() {
           <table className="w-full border-collapse border border-gray-300 text-sm">
             <tbody>
               {[
-                ["AU Corporate set-up fee", "USD 750 to USD 1,000 for share capital up to ₹10 lakh; incorporation work only"],
+                ["AU Corporate set-up fee", "USD 750 to USD 1,000 for share capital up to ₹10 lakh; all-inclusive (Indian government fees, stamp duty and professional work)"],
                 ["Minimum capital", "No statutory minimum for a private limited company; size it to your 12 to 18 month plan"],
                 ["One-time", "Professional fee, government and stamp charges, digital signatures, US notary and apostille, first remittance charges"],
                 ["Recurring", "Registered office, accounting, GST and TDS returns, payroll, statutory audit, annual filings, tax return, transfer pricing report"],
@@ -143,8 +142,8 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromTheUsPage() {
             </thead>
             <tbody>
               {[
-                ["Incorporation professional fee", "Your adviser", "Fixed fee; AU Corporate is USD 750 to USD 1,000 for share capital up to ₹10 lakh", "Whether name approval, PAN, TAN and first filings are included"],
-                ["Government filing fee and stamp duty on the charter documents", "Ministry of Corporate Affairs and the state", "Rises with authorised capital; differs by state", "High authorised capital raises both"],
+                ["Incorporation professional fee", "Your adviser", "Fixed fee; AU Corporate is USD 750 to USD 1,000 all-inclusive for share capital up to ₹10 lakh", "Whether name approval, PAN, TAN and first filings are included"],
+                ["Government filing fee and stamp duty on the charter documents", "Ministry of Corporate Affairs and the state", "Included in AU Corporate's fee for share capital up to ₹10 lakh; rises with higher authorised capital and differs by state", "High authorised capital raises both"],
                 ["DIN and Digital Signature Certificates", "Government and certifying agencies", "Small fees per director", "Each foreign director needs one"],
                 ["US notary, apostille and courier", "Notary, Secretary of State, courier", "Per document", "Rework when a name differs between documents"],
                 ["Registered office", "Landlord or business centre", "Monthly or annual, with deposit", "Deposit and minimum term"],

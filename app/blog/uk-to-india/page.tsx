@@ -65,8 +65,8 @@ const seriesCards = [
 const faqs = [
   { q: "Can a UK company own 100% of an Indian subsidiary?", a: "Yes, in most sectors. India allows 100% foreign ownership under the Automatic Route for most activities. A few sectors have caps, conditions or need government approval, so check your activity against the FDI Policy first." },
   { q: "Does a UK company need to visit India to set up a subsidiary?", a: "No. The incorporation is online. Directors need Digital Signature Certificates and apostilled identity documents, and nobody has to travel." },
-  { q: "How long does it take to set up an Indian subsidiary from the UK?", a: "Usually 4 to 6 weeks from complete documents, and around 12 weeks to a working bank account, payroll and first filings." },
-  { q: "What does it cost to set up a subsidiary in India?", a: "AU Corporate's fee for setting up the subsidiary is USD 750 to USD 1,000 for share capital up to ₹10 lakh (about £7,900 at an indicative ₹126.9 per pound in mid-October 2026). The costing depends on your plan." },
+  { q: "How long does it take to set up an Indian subsidiary from the UK?", a: "Usually 4 to 6 weeks from complete documents to bank account opening, and around 12 weeks to payroll and the first filings." },
+  { q: "What does it cost to set up a subsidiary in India?", a: "AU Corporate's fee for setting up the subsidiary is USD 750 to USD 1,000, all-inclusive, for share capital up to ₹10 lakh (about £7,900 at an indicative ₹126.9 per pound in mid-October 2026). The costing depends on your plan." },
   { q: "What is the withholding tax on dividends under the India-UK DTAA?", a: "Article 11 caps Indian tax on a dividend paid to a UK company at 10% of the gross amount, or 15% for certain property investment vehicles. The domestic rate for non-residents is 20% plus surcharge and cess, so the treaty rate is lower where the documents are in place." },
   { q: "How many days in India create a permanent establishment under the India-UK DTAA?", a: "Services furnished through employees create a PE after more than 90 days in any 12 months, and services to an associated enterprise after more than 30 days in any 12 months. Building and construction projects create one after more than 6 months." },
   { q: "Do UK employees in India have to pay provident fund?", a: "A foreign national working in an Indian establishment is an international worker and generally contributes to provident fund on full wages, unless an agreement with their home country exempts them. The India-UK Double Contributions Convention, in force from 15 July 2026, exempts a worker on a covered temporary assignment who holds a certificate of coverage." },
@@ -225,7 +225,7 @@ export default function UkToIndiaHubPage() {
         </ol>
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          <strong>Typical timeline: 4 to 6 weeks to incorporate</strong> from complete documents. Deeper guides:{" "}
+          <strong>Typical timeline: 4 to 6 weeks to incorporate and open the bank account</strong> from complete documents. Deeper guides:{" "}
           <Link href="/uk-to-india/incorporation-steps" className="text-blue-800 font-semibold hover:underline">Incorporation: a 12-week plan</Link>{" "}
           and{" "}
           <Link href="/uk-to-india/documents-companies-house-apostille" className="text-blue-800 font-semibold hover:underline">Documents: Companies House, notary and apostille</Link>.
@@ -402,13 +402,13 @@ export default function UkToIndiaHubPage() {
         </GuideAnswerBox>
 
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
-          <li><strong>One-time:</strong> government fees and stamp duty (by state and authorised capital), professional fees and the valuation.</li>
+          <li><strong>One-time:</strong> AU Corporate&apos;s all-inclusive set-up fee (USD 750–1,000 for share capital up to ₹10 lakh, covering government fees, stamp duty and professional fees) and the valuation.</li>
           <li><strong>Recurring:</strong> accounting, statutory audit, GST, TDS, payroll and ROC filings.</li>
           <li><strong>Variable:</strong> transfer pricing documentation, tax notices, secondments and legal work.</li>
         </ul>
 
         <p className="text-gray-600 leading-relaxed mb-4">
-          <strong>Indicative setup fee:</strong> AU Corporate&apos;s fee for setting up the subsidiary is USD
+          <strong>Setup fee (all-inclusive):</strong> AU Corporate&apos;s fee for setting up the subsidiary is USD
           750 to USD 1,000 for share capital up to ₹10 lakh (about £7,900 at an indicative ₹126.9 per pound in
           mid-October 2026). The costing depends on your plan. You get the best pricing, better work support and a free first consultation.
         </p>

@@ -32,7 +32,7 @@ const toc = [
 ]
 
 const faqs = [
-  { q: "How long does incorporation take for a Russian parent?", a: "About 4 to 6 weeks from complete documents, plus bank onboarding time." },
+  { q: "How long does incorporation take for a Russian parent?", a: "About 4 to 6 weeks from complete documents, including bank account opening, although banks' sanctions checks on Russian ownership can add time." },
   { q: "Does a Russian company need Indian government approval?", a: "Not in most sectors; Press Note 3 does not apply to Russia." },
   { q: "Which Russian documents are needed?", a: "A register extract, the charter, a resolution and directors' documents, apostilled and translated." },
   { q: "Why screen sanctions before filing?", a: "Because Indian banks and counterparties screen against US, EU and UK lists." },
@@ -101,7 +101,7 @@ export default function IncorporationStepsPage() {
           <table className="w-full border-collapse border border-gray-300 text-sm">
             <tbody>
               {[
-                ["Typical timeline", "4 to 6 weeks from complete documents, plus bank onboarding"],
+                ["Typical timeline", "4 to 6 weeks from complete documents, including bank account opening (sanctions checks can add time)"],
                 ["Route", "Automatic Route in most sectors; Press Note 3 does not apply"],
                 ["Documents", "Extract from the register of legal entities, charter, resolution; apostille and notarised translation"],
                 ["Indian filing", "SPICe+ with name, DINs, PAN and TAN"],

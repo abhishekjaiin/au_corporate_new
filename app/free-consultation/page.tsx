@@ -26,7 +26,7 @@ const proof = [
 const faqs = [
   { q: "Is the consultation really free?", a: "Yes. The first consultation is free and carries no obligation. If you go ahead, we confirm a fixed fee in writing before any work starts." },
   { q: "Who will I speak to?", a: "A Chartered Accountant from AU Corporate's team, led by CA Abhishek Jaiin, who has advised foreign companies on India entry and compliance since 2016." },
-  { q: "What does setting up an Indian subsidiary cost?", a: "AU Corporate's indicative incorporation fee is USD 750 to USD 1,000 for share capital up to ₹10 lakh. Government fees, stamp duty and notary or apostille costs in your country depend on the state, the capital and your documents. We give you the full figure on the call." },
+  { q: "What does setting up an Indian subsidiary cost?", a: "AU Corporate's incorporation fee is USD 750 to USD 1,000, all-inclusive, for share capital up to ₹10 lakh: it covers the Indian government fees, stamp duty and our professional work. Notary and apostille costs in your country are separate. We give you the full figure on the call." },
   { q: "Can you help if my company is in Japan?", a: "Yes. We handle incorporation and compliance in India, and through our alliance with Nihon-bashi International Accounting Firm in Tokyo, an optional Japan Desk supports the Japan side when needed. Contact us directly; we coordinate both sides." },
   { q: "We already have an Indian entity. Can you still help?", a: "Yes. We take over accounting, tax, GST, FEMA and RBI filings, payroll and secretarial compliance for existing Indian subsidiaries and offices, including fixing missed filings." },
 ]
@@ -93,7 +93,7 @@ export default function FreeConsultationPage() {
             <Link href="/fema-rbi-compliance" className="font-semibold text-blue-800 hover:underline">FEMA and RBI compliance</Link>,{" "}
             <Link href="/corporate-tax-gst-transfer-pricing" className="font-semibold text-blue-800 hover:underline">tax, GST and transfer pricing</Link>,{" "}
             <Link href="/payroll-expat-services" className="font-semibold text-blue-800 hover:underline">payroll and expat staff</Link> and{" "}
-            <Link href="/gcc-setup-india" className="font-semibold text-blue-800 hover:underline">GCC setup</Link>. Indicative subsidiary incorporation fee:
+            <Link href="/gcc-setup-india" className="font-semibold text-blue-800 hover:underline">GCC setup</Link>. Subsidiary incorporation fee, all-inclusive:
             USD 750 to USD 1,000 for share capital up to ₹10 lakh.
           </p>
           <h3 className="mb-3 font-bold text-gray-900">Recent client work</h3>

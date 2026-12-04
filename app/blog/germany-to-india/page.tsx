@@ -78,7 +78,7 @@ const faqs = [
   { q: "Can the Indian company use a 31 December year?", a: "No. Indian companies use the year to 31 March." },
   { q: "Can a German judgment be enforced in India?", a: "Not directly; Germany is not a Section 44A reciprocating territory, so arbitration such as DIS is the safer route." },
   { q: "Can personal data move from Germany to India?", a: "Yes, under standard contractual clauses or binding corporate rules with a transfer impact assessment, as India has no GDPR adequacy decision." },
-  { q: "What does AU Corporate charge to incorporate?", a: "An indicative USD 750 to USD 1,000 for share capital up to ₹10 lakh, covering the incorporation work." },
+  { q: "What does AU Corporate charge to incorporate?", a: "An all-inclusive USD 750 to USD 1,000 for share capital up to ₹10 lakh, covering Indian government fees and our professional work." },
   { q: "Is the India-EU trade agreement in force?", a: "It was concluded on 27 January 2026 but is not yet in force." },
 ]
 
@@ -216,7 +216,7 @@ export default function GermanyToIndiaHubPage() {
         </p>
         <h2 id="cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Cost and timeline</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          One-time costs cover Indian government fees and stamp duty, German notary, Landgericht and translation fees, digital signatures and our fee; annual costs cover accounting, audit, tax, GST, payroll and RBI filings. AU Corporate&apos;s indicative incorporation fee is USD 750 to USD 1,000 for share capital up to ₹10 lakh.
+          One-time costs are AU Corporate's all-inclusive fee (covering Indian government fees, stamp duty and digital signatures) plus German notary, Landgericht and translation fees; annual costs cover accounting, audit, tax, GST, payroll and RBI filings. AU Corporate&apos;s all-inclusive incorporation fee is USD 750 to USD 1,000 for share capital up to ₹10 lakh.
         </p>
         <div className="flex flex-wrap gap-4 items-center justify-between bg-[#fffbe6] border border-gold-dark rounded-xl p-5 mb-10">
           <div>

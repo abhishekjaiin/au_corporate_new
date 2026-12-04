@@ -29,7 +29,7 @@ const faqs = [
   { q: "Can a foreign company register a company in Pune?", a: "Yes. It incorporates a private limited company with its registered office in Pune, usually wholly owned under the Automatic Route." },
   { q: "Which Registrar does a Pune company report to?", a: "The Registrar of Companies at Pune." },
   { q: "Is professional tax payable in Pune?", a: "Registers for Maharashtra professional tax, which the state levies on salaries above a threshold, subject to an annual maximum." },
-  { q: "How long does company registration in Pune take?", a: "About 4 to 6 weeks from complete documents, plus time for the bank account." },
+  { q: "How long does company registration in Pune take?", a: "About 4 to 6 weeks from complete documents, including bank account opening." },
   { q: "Do directors need to travel to India?", a: "No. Documents are signed and authenticated abroad and the filings are online." },
   { q: "Why do German and Japanese companies choose Pune?", a: "For its automotive and engineering cluster, engineering talent and lower costs than Mumbai or Bengaluru." },
 ]

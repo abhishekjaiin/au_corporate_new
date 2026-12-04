@@ -66,7 +66,7 @@ const faqs = [
   { q: "Does a Russian company need government approval to invest in India?", a: "Not by reason of being Russian. Approval applies only in sectors or above caps that need it for any foreign investor, or if a beneficial owner is from a land-border country. The practical hurdles are banking, sanctions and Russian outbound controls." },
   { q: "Does a Russian company need to send anyone to India to set up a subsidiary?", a: "No. Filing is online. Directors need Digital Signature Certificates, and Russian documents are notarised, apostilled and translated into English. At least one director must be resident in India." },
   { q: "How long does it take to set up an Indian subsidiary from Russia?", a: "Incorporation takes two to three weeks from complete documents. Bank onboarding for a Russian-owned company can take weeks longer, so start the banking conversation early." },
-  { q: "What does it cost to set up a subsidiary in India?", a: "AU Corporate's fee for setting up the subsidiary is USD 750 to USD 1,000 for share capital up to ₹10 lakh (about RUB 845,000 at an indicative ₹1.18 per rouble, 27 October 2026 rate). The costing depends on your plan, and it does not include sanctions, banking or approval work, which depends on the sector, structure and parties." },
+  { q: "What does it cost to set up a subsidiary in India?", a: "AU Corporate's fee for setting up the subsidiary is USD 750 to USD 1,000, all-inclusive, for share capital up to ₹10 lakh (about RUB 845,000 at an indicative ₹1.18 per rouble, 27 October 2026 rate). The costing depends on your plan, and it does not include sanctions, banking or approval work, which depends on the sector, structure and parties." },
   { q: "Does Press Note 3 apply to Russian companies?", a: "Not by reason of Russian nationality, because Russia does not share a land border with India. It can apply if a beneficial owner is from a land-border country." },
   { q: "Is there a tax treaty between India and Russia?", a: "Yes. It was signed on 25 March 1997 and entered into force on 11 April 1998." },
   { q: "What are the treaty rates on interest, royalties and technical fees?", a: "10% each, with 0% interest for governments, local authorities and the Central Bank." },
@@ -448,13 +448,13 @@ export default function RussiaToIndiaHubPage() {
         </GuideAnswerBox>
 
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
-          <li><strong>One-time:</strong> government fees and stamp duty (by state and authorised capital), professional fees, the valuation, document authentication and translation.</li>
+          <li><strong>One-time:</strong> AU Corporate&apos;s all-inclusive set-up fee (USD 750–1,000 for share capital up to ₹10 lakh, covering government fees, stamp duty and professional fees), the valuation, document authentication and translation.</li>
           <li><strong>Recurring:</strong> accounting, statutory audit, GST, TDS, payroll and ROC filings.</li>
           <li><strong>Variable:</strong> transfer pricing documentation, tax notices, secondments, visas, sanctions advice and legal work.</li>
         </ul>
 
         <p className="text-gray-600 leading-relaxed mb-4">
-          <strong>Indicative setup fee:</strong> AU Corporate&apos;s fee for setting up the subsidiary is USD
+          <strong>Setup fee (all-inclusive):</strong> AU Corporate&apos;s fee for setting up the subsidiary is USD
           750 to USD 1,000 for share capital up to ₹10 lakh (about RUB 845,000 at an indicative ₹1.18 per
           rouble, 27 October 2026 rate). The costing depends on your plan, and it does not include sanctions,
           banking or approval work, which depends on the sector, structure and parties. You get the best pricing, better work support and a free first consultation.

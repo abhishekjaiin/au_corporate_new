@@ -64,8 +64,8 @@ const seriesCards = [
 const faqs = [
   { q: "Can a Singapore company own 100% of an Indian subsidiary?", a: "Yes, in most sectors. India allows 100% foreign ownership under the Automatic Route for most activities. A few sectors have caps, conditions or need approval, and an owner in a country that shares a land border with India can trigger extra approval under Press Note 3, so check both before committing." },
   { q: "Does a Singapore company need to send anyone to India to set up a subsidiary?", a: "No. The filing is online. Directors need Digital Signature Certificates and notarised, apostilled identity documents. Singapore is only two and a half hours ahead of India, so calls with the Indian bank and advisers are easy." },
-  { q: "How long does it take to set up an Indian subsidiary from Singapore?", a: "Usually four to six weeks from complete documents, and around twelve weeks to a working bank account, payroll and first filings." },
-  { q: "What does it cost to set up a subsidiary in India?", a: "AU Corporate's fee for setting up the subsidiary is USD 750 to USD 1,000 for share capital up to ₹10 lakh (about S$13,500 at an indicative ₹74.0 per Singapore dollar on 21 October 2026). The costing depends on your plan." },
+  { q: "How long does it take to set up an Indian subsidiary from Singapore?", a: "Usually four to six weeks from complete documents to bank account opening, and around twelve weeks to payroll and the first filings." },
+  { q: "What does it cost to set up a subsidiary in India?", a: "AU Corporate's fee for setting up the subsidiary is USD 750 to USD 1,000, all-inclusive, for share capital up to ₹10 lakh (about S$13,500 at an indicative ₹74.0 per Singapore dollar on 21 October 2026). The costing depends on your plan." },
   { q: "What is the withholding rate on dividends from India to Singapore?", a: "Under the treaty, 10% if the Singapore company holds at least 25% of the Indian company's capital and 15% otherwise. Singapore adds no tax withholding on its side. The Indian payer applies it under Section 393 on receipt of the residency certificate and Form 41." },
   { q: "Can India tax the sale of Indian shares by a Singapore company?", a: "Yes for shares acquired on or after 1 April 2017, at full Indian domestic rates since 1 April 2019. Shares acquired before 1 April 2017 remain taxable only in Singapore, unless the seller is a shell or conduit company." },
   { q: "Are Singapore citizens exempt from EPF in India?", a: "Yes, under the CECA, as explained by the Singapore Mission in Mumbai and an EPFO circular of 14 March 2017. No form is required, but the employer should keep a copy of the passport." },
@@ -228,7 +228,7 @@ export default function SingaporeToIndiaHubPage() {
         </ol>
 
         <p className="text-gray-600 leading-relaxed mb-10">
-          <strong>Typical timeline: 4 to 6 weeks to incorporate</strong> from complete documents. Deeper guides:{" "}
+          <strong>Typical timeline: 4 to 6 weeks to incorporate and open the bank account</strong> from complete documents. Deeper guides:{" "}
           <Link href="/singapore-to-india/incorporation-steps" className="text-blue-800 font-semibold hover:underline">Incorporation: who does what</Link>{" "}
           and{" "}
           <Link href="/singapore-to-india/documents-acra-apostille" className="text-blue-800 font-semibold hover:underline">Documents: ACRA, notary and apostille</Link>.
@@ -406,13 +406,13 @@ export default function SingaporeToIndiaHubPage() {
         </GuideAnswerBox>
 
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
-          <li><strong>One-time:</strong> government fees and stamp duty (by state and authorised capital), professional fees and the valuation.</li>
+          <li><strong>One-time:</strong> AU Corporate&apos;s all-inclusive set-up fee (USD 750–1,000 for share capital up to ₹10 lakh, covering government fees, stamp duty and professional fees) and the valuation.</li>
           <li><strong>Recurring:</strong> accounting, statutory audit, GST, TDS, payroll and ROC filings.</li>
           <li><strong>Variable:</strong> transfer pricing documentation, tax notices, secondments and legal work.</li>
         </ul>
 
         <p className="text-gray-600 leading-relaxed mb-4">
-          <strong>Indicative setup fee:</strong> AU Corporate&apos;s fee for setting up the subsidiary is USD
+          <strong>Setup fee (all-inclusive):</strong> AU Corporate&apos;s fee for setting up the subsidiary is USD
           750 to USD 1,000 for share capital up to ₹10 lakh (about S$13,500 at an indicative ₹74.0 per Singapore
           dollar on 21 October 2026). The costing depends on your plan. You get the best pricing, better work support and a free first consultation.
         </p>

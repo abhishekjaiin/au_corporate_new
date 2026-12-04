@@ -121,7 +121,7 @@ export const COUNTRY_CONTEXT: Record<GuideCountryKey, Partial<Record<GuideTopic,
     ],
     "setup-cost": [
       "US-side costs include notarisation and state apostille of the parent's documents, courier, and the US tax work such as Form 5471.",
-      "AU Corporate's set-up fee is USD 750 to USD 1,000 for share capital up to INR 10 lakh, covering the incorporation work.",
+      "AU Corporate's set-up fee is USD 750 to USD 1,000 for share capital up to INR 10 lakh, all-inclusive of Indian government fees and our professional work.",
     ],
     "setup-timeline": [
       "Notarising and apostilling US documents usually takes 1 to 3 weeks depending on the state, and runs alongside director credentials and name approval.",
@@ -885,7 +885,7 @@ export const COUNTRY_CONTEXT: Record<GuideCountryKey, Partial<Record<GuideTopic,
     ],
     "setup-cost": [
       "Spanish-side costs include notarisation, apostille and sworn translation of the parent's documents.",
-      "AU Corporate's set-up fee is USD 750 to USD 1,000 for share capital up to INR 10 lakh, covering the incorporation work.",
+      "AU Corporate's set-up fee is USD 750 to USD 1,000 for share capital up to INR 10 lakh, all-inclusive of Indian government fees and our professional work.",
     ],
     "setup-timeline": [
       "Spanish documents and the apostille usually take 2 to 4 weeks from final drafts, and the bank account is often the longest step.",

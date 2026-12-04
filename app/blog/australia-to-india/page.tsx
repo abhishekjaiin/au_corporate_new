@@ -81,7 +81,7 @@ const faqs = [
   { q: "What is the Indian tax on dividends to Australia?", a: "Up to 15% under the treaty; the dividend is generally non-assessable non-exempt income for an Australian company with a 10% or greater voting interest." },
   { q: "Do Australian secondees pay into the Indian provident fund?", a: "Not with an ATO certificate of coverage under the India-Australia Social Security Agreement, for up to five years." },
   { q: "Does the trade agreement change the setup rules?", a: "No. The India-Australia ECTA cuts goods tariffs but leaves FDI and company law rules unchanged." },
-  { q: "What does AU Corporate charge to incorporate?", a: "An indicative USD 750 to USD 1,000 for share capital up to ₹10 lakh, covering the incorporation work." },
+  { q: "What does AU Corporate charge to incorporate?", a: "An all-inclusive USD 750 to USD 1,000 for share capital up to ₹10 lakh, covering Indian government fees and our professional work." },
   { q: "Can an Australian court judgment be enforced in India?", a: "Not directly, because Australia is not a reciprocating territory under Section 44A, so arbitration is the usual choice." },
   { q: "What does the subsidiary file every year?", a: "An audit, AOC-4 and MGT-7, the income tax return with Form 48 where required, GST and TDS returns, payroll filings and the FLA return by 15 July." },
   { q: "Can the subsidiary be sold later?", a: "Yes; India generally taxes the gain, and Subdivision 768-G may reduce the Australian gain on an active foreign company." },
@@ -224,7 +224,7 @@ export default function AustraliaToIndiaHubPage() {
         </ul>
         <h2 id="cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Cost and timeline</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          One-time costs are government fees and stamp duty by state, Australian notary and DFAT apostille fees, digital signatures and our fee; annual costs cover accounting, audit, tax, GST, payroll and RBI filings. AU Corporate&apos;s indicative incorporation fee is USD 750 to USD 1,000 for share capital up to ₹10 lakh, and incorporation takes about 4 to 6 weeks from receipt of apostilled documents.
+          One-time costs are AU Corporate's all-inclusive fee (covering Indian government fees, stamp duty and digital signatures) plus Australian notary and DFAT apostille fees; annual costs cover accounting, audit, tax, GST, payroll and RBI filings. AU Corporate&apos;s all-inclusive incorporation fee is USD 750 to USD 1,000 for share capital up to ₹10 lakh, and the company is incorporated with its bank account open in about 4 to 6 weeks from receipt of apostilled documents.
         </p>
         <div className="flex flex-wrap gap-4 items-center justify-between bg-[#fffbe6] border border-gold-dark rounded-xl p-5 mb-10">
           <div>

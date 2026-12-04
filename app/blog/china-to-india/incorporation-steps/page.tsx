@@ -96,7 +96,7 @@ export default function IncorporationStepsPage() {
             <tbody>
               {[
                 ["Prerequisite", "Government approval under Press Note 3 and Chinese outbound approvals"],
-                ["Typical time", "4 to 6 weeks to incorporate from complete documents; about 12 weeks to a working bank account, payroll and first filings; approvals come before this"],
+                ["Typical time", "4 to 6 weeks from complete documents to incorporation and bank account opening; about 12 weeks to payroll and first filings; approvals come before this"],
                 ["Directors", "At least two, with at least one who has stayed in India 182 days or more in the year; Chinese directors need Ministry of Home Affairs clearance"],
                 ["Shareholders", "At least two; a wholly owned subsidiary uses a nominee shareholder"],
                 ["Registered office", "A physical address in India"],

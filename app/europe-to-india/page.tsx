@@ -39,7 +39,7 @@ const faqs = [
   { q: "Does the India-EU FTA change how a subsidiary is set up?", a: "No. It covers trade; company, FEMA and tax rules are unchanged, and it is not yet in force." },
   { q: "Is GDPR relevant to an Indian subsidiary?", a: "Yes. Transfers of EU personal data to India need standard contractual clauses or binding corporate rules." },
   { q: "Do posted European staff pay Indian provident fund?", a: "Not if their country has a social security agreement with India and they hold a certificate of coverage; otherwise they contribute as international workers." },
-  { q: "How long does it take a European company to set up in India?", a: "About 4 to 6 weeks from complete, apostilled documents, plus time for bank onboarding." },
+  { q: "How long does it take a European company to set up in India?", a: "About 4 to 6 weeks from complete, apostilled documents, including bank account opening." },
   { q: "Which European countries have social security agreements with India?", a: "Several, including the Netherlands, Germany, France, Belgium, Denmark, Finland, Sweden and Austria; a certificate of coverage is needed for each posted employee." },
   { q: "Do European directors need to travel to India?", a: "No. Directors sign digitally and documents are authenticated at home." },
 ]
