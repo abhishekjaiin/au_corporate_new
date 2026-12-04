@@ -521,7 +521,7 @@ const faqGroups: FaqGroup[] = [
     label: "Cost of Setting Up a Subsidiary in India from the US: Budget Framework and Fee Questions",
     readMore: { href: "/usa-to-india/cost-of-setting-up-a-subsidiary-in-india-from-the-us", label: "Read more: Cost of Setting Up a Subsidiary in India from the US: Budget Framework and Fee Questions" },
     items: [
-      { n: 226, id: "how-much-does-it-cost-to-set-up-a-subsidiary-in-india-from-t", q: "How much does it cost to set up a subsidiary in India from the US?", a: "AU Corporate's fee is USD 750 to USD 1,000 for share capital up to ₹10 lakh, all-inclusive of the Indian government fees, stamp duty and our professional work. Government charges, bank charges, office, audit and compliance are separate." },
+      { n: 226, id: "how-much-does-it-cost-to-set-up-a-subsidiary-in-india-from-t", q: "How much does it cost to set up a subsidiary in India from the US?", a: "AU Corporate's fee is USD 750 to USD 1,000 for share capital up to ₹10 lakh, all-inclusive of the Indian government fees, stamp duty and our professional work. Bank charges, office, audit and compliance are separate." },
       { n: 227, id: "what-is-10-lakh-in-dollars", q: "What is ₹10 lakh in dollars?", a: "₹10 lakh is roughly USD 10,500 at an indicative ₹95 per dollar (late-2026 level; check the live rate before remitting)." },
       { n: 228, id: "does-the-set-up-fee-cover-annual-compliance", q: "Does the set-up fee cover annual compliance?", a: "No. Accounting, tax, payroll and audit are priced against your plan." },
       { n: 229, id: "are-there-us-side-costs", q: "Are there US-side costs?", a: "Yes: notary and apostille for documents, and the US CPA's work on Form 5471 and the foreign tax credit." },

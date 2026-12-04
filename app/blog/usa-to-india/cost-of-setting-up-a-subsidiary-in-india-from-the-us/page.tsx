@@ -28,7 +28,7 @@ const toc = [
 ]
 
 const faqs = [
-  { q: "How much does it cost to set up a subsidiary in India from the US?", a: "AU Corporate's fee is USD 750 to USD 1,000 for share capital up to ₹10 lakh, all-inclusive of the Indian government fees, stamp duty and our professional work. Government charges, bank charges, office, audit and compliance are separate." },
+  { q: "How much does it cost to set up a subsidiary in India from the US?", a: "AU Corporate's fee is USD 750 to USD 1,000 for share capital up to ₹10 lakh, all-inclusive of the Indian government fees, stamp duty and our professional work. Bank charges, office, audit and compliance are separate." },
   { q: "Is there a minimum capital?", a: "No statutory minimum for a private limited company. Size it to your 12 to 18 month plan." },
   { q: "What is ₹10 lakh in dollars?", a: "₹10 lakh is roughly USD 10,500 at an indicative ₹95 per dollar (late-2026 level; check the live rate before remitting)." },
   { q: "Does the set-up fee cover annual compliance?", a: "No. Accounting, tax, payroll and audit are priced against your plan." },

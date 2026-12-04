@@ -72,7 +72,7 @@ export default function IncorporationStepsPage() {
       <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideAnswerBox title="Short answer">
           A Singapore parent forms an Indian private limited company in about four to six weeks from complete
-          documents, and the first payroll and bank account follow within about twelve. The work splits cleanly:
+          documents, with the bank account open within that time; the first payroll follows within about twelve weeks. The work splits cleanly:
           the Singapore team supplies the board decision, certified documents and the funds, while the Indian
           team handles the name, SPICe+, registrations, bank account and RBI reporting. Two clocks run after the
           money arrives: share allotment within 60 days and Form FC-GPR within 30 days of allotment.
