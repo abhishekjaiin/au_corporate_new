@@ -10,7 +10,11 @@ import { getPublishedInsights } from "@/lib/public/insights"
 // it in lib/seo/llms-page-descriptions.ts. This is what makes the file's
 // own "complete, unabridged index" claim actually true, and keeps it true
 // as pages are added later.
-export const revalidate = 3600
+// Once a day (was hourly). Each regeneration clears this file from every
+// Vercel CDN region, and each region's next request is then a paid ISR
+// read. Publishing, unpublishing or deleting an Insight refreshes it at
+// once through revalidatePath() in lib/actions/insights.ts.
+export const revalidate = 86400
 
 const baseUrl = "https://www.theaucorp.com"
 

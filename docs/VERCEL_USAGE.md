@@ -50,3 +50,27 @@ and `inlineCss` is off.
 
 Measured 4 Dec 2026 after the FAQ change: average HTML 183 KB, median 170 KB,
 average RSC 88 KB; one full pass of all 311 pages is about 7,300 ISR reads.
+
+## 8 December 2026: cache fixes
+
+7. **The footer is kept small** (components/footer.tsx): plain `<a>` links, short
+   `ft-*` classes in `app/globals.css`, and icons as CSS images (`.ic`/`.ic-m` +
+   `.i-*`) instead of inline SVG. Footer per page went from 17.0 KB to 6.1 KB;
+   average page HTML from 182 KB to 158 KB. Don't add inline SVG or long class
+   lists to the footer; it is on every page twice (HTML and RSC payload).
+8. **Proxy does not run for robots.txt, llms.txt or llms-full.txt** (matcher in
+   `proxy.ts`). A response that passes through Proxy is not cached by Vercel's
+   CDN, so these files were served fresh from the origin on every bot request.
+   Keep any new Proxy matcher as narrow as possible.
+9. **sitemap.xml and llms-full.txt regenerate once a day**, not hourly. Publishing,
+   unpublishing or deleting an Insight refreshes both at once
+   (lib/actions/insights.ts).
+10. **Cloudflare caches the pages** (Cache Rule on theaucorp.com):
+    - eligible for cache; Edge TTL "ignore cache-control header", 7 days;
+    - 5xx not stored; 404 cached briefly; Browser TTL "respect origin";
+    - excluded: `/admin`, `/api/`, `/insights`, `/cdn-cgi/` and any URL with `_rsc`
+      in the query (Next.js navigation data);
+    - Smart Tiered Caching on.
+    **After every production deploy, purge Cloudflare** (Caching → Configuration →
+    Purge Everything), or visitors keep seeing the old pages for up to 7 days.
+    If the `/feeds` proxy is ever added, exclude `/feeds` from the rule as well.

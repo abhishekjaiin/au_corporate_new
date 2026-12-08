@@ -9,8 +9,12 @@ import { publicPages } from "@/lib/seo/public-routes"
 // publishInsight()/unpublishInsight() additionally call
 // revalidatePath("/sitemap.xml") for near-immediate updates on actual
 // publish/unpublish actions, so this interval rarely needs to fire on its
-// own.
-export const revalidate = 3600
+// own. lib/actions/insights.ts refreshes /llms-full.txt the same way.
+// Once a day (was hourly). Each regeneration clears this file from every
+// Vercel CDN region, and each region's next request is then a paid ISR
+// read. Publishing, unpublishing or deleting an Insight refreshes it at
+// once through revalidatePath() in lib/actions/insights.ts.
+export const revalidate = 86400
 
 const baseUrl = "https://www.theaucorp.com"
 

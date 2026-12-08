@@ -52,8 +52,9 @@ async function handleInsightSlug(req: NextRequest): Promise<NextResponse | null>
  * key itself as the exact body, per the IndexNow protocol. The key lives
  * only in this Vercel project's INDEXNOW_KEY environment variable — never
  * committed to the repo or hardcoded here — so this is the only place
- * that needs it. Any other *.txt path (robots.txt, llms.txt, ...) simply
- * doesn't match and falls through to its own existing route unaffected.
+ * that needs it. robots.txt, llms.txt and llms-full.txt are excluded in the
+ * matcher below, so Proxy never runs for them; any other *.txt path that is
+ * not the key simply falls through.
  */
 function handleIndexNowKeyFile(req: NextRequest): NextResponse | null {
   const key = process.env.INDEXNOW_KEY
@@ -94,5 +95,14 @@ export default auth(async (req: NextRequest & { auth: unknown }) => {
 })
 
 export const config = {
-  matcher: ["/admin/:path*", "/insights/:slug", "/:file.txt"],
+  // The .txt pattern is only there for the IndexNow key file. robots.txt,
+  // llms.txt and llms-full.txt are left out on purpose: a response that
+  // passes through Proxy is not cached by Vercel's CDN, so these files
+  // (llms.txt alone is about 100 KB, fetched often by AI crawlers) were
+  // served fresh from the origin on every request.
+  matcher: [
+    "/admin/:path*",
+    "/insights/:slug",
+    "/((?!robots\\.txt$|llms\\.txt$|llms-full\\.txt$)[^/]+\\.txt)",
+  ],
 }

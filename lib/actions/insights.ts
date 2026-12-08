@@ -230,6 +230,7 @@ export async function publishInsight(id: string) {
   revalidatePath(`/insights/${row.slug}`)
   revalidatePath("/insights")
   revalidatePath("/sitemap.xml")
+  revalidatePath("/llms-full.txt")
   void notifyIndexNow([`/insights/${row.slug}`])
   return row
 }
@@ -245,6 +246,7 @@ export async function unpublishInsight(id: string) {
   revalidatePath(`/insights/${row.slug}`)
   revalidatePath("/insights")
   revalidatePath("/sitemap.xml")
+  revalidatePath("/llms-full.txt")
   void notifyIndexNow([`/insights/${row.slug}`])
   return row
 }
@@ -273,6 +275,7 @@ export async function deleteInsight(id: string, confirmed: boolean) {
     revalidatePath(`/insights/${existing.slug}`)
     revalidatePath("/insights")
     revalidatePath("/sitemap.xml")
+    revalidatePath("/llms-full.txt")
     void notifyIndexNow([`/insights/${existing.slug}`])
   }
 }
