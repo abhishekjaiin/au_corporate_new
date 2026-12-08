@@ -50,6 +50,13 @@ const nextConfig = {
             key: "Permissions-Policy",
             value: "camera=(), microphone=(), geolocation=()",
           },
+        ],
+      },
+      {
+        // CSP for every path except the externally served /feeds hub, which
+        // loads its own assets and would otherwise be blocked.
+        source: "/((?!feeds(?:/|$)).*)",
+        headers: [
           {
             key: "Content-Security-Policy",
             value: [
@@ -536,6 +543,18 @@ const nextConfig = {
 
   async rewrites() {
     return {
+      // Resources hub served by Unveil AI on our own domain. Remove these two
+      // rules (and the /feeds exclusion in headers()) to switch it off.
+      beforeFiles: [
+        {
+          source: "/feeds",
+          destination: "https://feeds-edge.unveilrai.com/b9f0b3c2-2643-4fb1-9fe1-32565a29b0d7/feeds/",
+        },
+        {
+          source: "/feeds/:path*",
+          destination: "https://feeds-edge.unveilrai.com/b9f0b3c2-2643-4fb1-9fe1-32565a29b0d7/feeds/:path*",
+        },
+      ],
       afterFiles: jurisdictionSlugs.map((slug) => ({
         source: `/${slug}-to-india/:path*`,
         destination: `/blog/${slug}-to-india/:path*`,
