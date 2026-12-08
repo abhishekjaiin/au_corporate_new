@@ -49,6 +49,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: "/",
       })),
     ],
-    sitemap: ["https://www.theaucorp.com/sitemap.xml"],
+    sitemap: ["https://www.theaucorp.com/sitemap.xml", "https://www.theaucorp.com/feeds/sitemap.xml"],
   }
 }
