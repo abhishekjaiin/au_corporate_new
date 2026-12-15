@@ -42,6 +42,7 @@ const serviceLinks = [
 const companyLinks = [
   { label: "About AU Corporate", href: "/about" },
   { label: "Blog", href: "/blog" },
+  { label: "Feeds", href: "/feeds" },
   { label: "Insights", href: "/insights" },
   { label: "Partner – UniproAsia", href: "/partners/uniproasia" },
   { label: "Partner – Nihon-bashi", href: "/partners/nihon-bashi" },

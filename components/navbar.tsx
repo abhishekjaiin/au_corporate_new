@@ -219,6 +219,12 @@ export function Navbar() {
               )}
             </div>
 
+            {/* FEEDS: plain <a>, because /feeds is served by Unveilr through a
+                rewrite (next.config.mjs), so it needs a full page load. */}
+            <a href="/feeds" className="flex items-center px-3 py-2 text-sm text-gray-700 hover:text-black">
+              Feeds
+            </a>
+
             {/* ABOUT */}
             <div
               className="relative flex items-center"
@@ -298,6 +304,10 @@ export function Navbar() {
             <MobileGroup label="Insights" open={mobileMenu === "insights"} onToggle={() => setMobileMenu(mobileMenu === "insights" ? null : "insights")}>
               {insightsLinks.map((item) => <Link key={item.label} href={item.href} onClick={closeMobile} className="block py-2 text-sm">{item.label}</Link>)}
             </MobileGroup>
+
+            <div className="mb-4 border-b pb-4">
+              <a href="/feeds" onClick={closeMobile} className="block py-2 text-base font-semibold">Feeds</a>
+            </div>
 
             <MobileGroup label="About" open={mobileMenu === "about"} onToggle={() => setMobileMenu(mobileMenu === "about" ? null : "about")}>
               {aboutLinks.map((item) => <Link key={item.label} href={item.href} onClick={closeMobile} className="block py-2 text-sm">{item.label}</Link>)}
