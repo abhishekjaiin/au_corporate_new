@@ -167,7 +167,7 @@ export default function RootLayout({
 
         {/* GOOGLE TAG (gtag.js) — direct GA4 tag, separate from the GTM container above. */}
         <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-XHJD1NV447"
+          src="https://www.googletagmanager.com/gtag/js?id=G-BCLWTC7VFH"
           strategy="lazyOnload"
         />
         <Script id="google-analytics" strategy="lazyOnload">
@@ -175,7 +175,7 @@ export default function RootLayout({
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', 'G-XHJD1NV447');
+            gtag('config', 'G-BCLWTC7VFH');
           `}
         </Script>
 
