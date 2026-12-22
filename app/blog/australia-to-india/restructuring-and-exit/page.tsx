@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -41,6 +41,10 @@ const faqs = [
   { q: "Does a merger of Indian group companies need NCLT approval?", a: "Usually yes; a fast-track route through the regional director is available for small companies and wholly owned group mergers." },
   { q: "What is the quickest exit for a dormant Indian company?", a: "A strike-off under Section 248, once liabilities are cleared and the bank account is closed." },
   { q: "Which exit route do Australian parents use most?", a: "A sale of the shares to a buyer, or a strike-off for a company that never traded." },
+  { q: "Can the subsidiary acquire an Indian business?", a: "Yes, by share or asset purchase, with FEMA, tax and competition checks." },
+  { q: "What happens if the subsidiary stops trading?", a: "It must keep filing until it is struck off or liquidated." },
+  { q: "How long does a strike-off take?", a: "Usually three to six months after filing Form STK-2." },
+  { q: "Is the Australian gain on sale taxed?", a: "Possibly reduced under the active foreign business asset reduction in Subdivision 768-G." },
 ]
 
 const relatedCards = [
@@ -55,10 +59,10 @@ export default function RestructuringAndExitPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Restructuring, Mergers and Exit: Your Options for a Australian-Owned Indian Subsidiary"
+        headline="Restructuring, Mergers and Exit: Your Options for an Australian-Owned Indian Subsidiary"
         description="Options for an Australian parent to restructure, sell, merge or close its Indian subsidiary: share sale, slump sale, merger, buyback, strike-off and liquidation."
         datePublished="2026-10-15"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-AU"
       />
@@ -73,15 +77,16 @@ export default function RestructuringAndExitPage() {
 
       <GuideHero
         eyebrow="Scale and exit"
-        title="Restructuring, Mergers and Exit: Your Options for a Australian-Owned Indian Subsidiary"
-        updated="13 November 2026"
+        title="Restructuring, Mergers and Exit: Your Options for an Australian-Owned Indian Subsidiary"
+        updated="22 December 2026"
+        answer={
+          <>
+          An Australian parent can sell, merge or close its Indian subsidiary, and the choice usually turns on tax on both sides. India generally taxes a sale of the Indian shares, while in Australia the active foreign business asset reduction can reduce or remove the gain on selling shares in an active foreign company. Closing a dormant company is done by strike-off; one that traded needs voluntary liquidation. Every share transfer with an Indian resident is reported in Form FC-TRS.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          An Australian parent can sell, merge or close its Indian subsidiary, and the choice usually turns on tax on both sides. India generally taxes a sale of the Indian shares, while in Australia the active foreign business asset reduction can reduce or remove the gain on selling shares in an active foreign company. Closing a dormant company is done by strike-off; one that traded needs voluntary liquidation. Every share transfer with an Indian resident is reported in Form FC-TRS.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -205,12 +210,7 @@ export default function RestructuringAndExitPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/australia-to-india/faq"
-          seeAllLabel="See all Australian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Australian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -218,6 +218,7 @@ export default function RestructuringAndExitPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["fema-reporting", "foreign-investment", "insolvency"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
@@ -234,7 +235,7 @@ export default function RestructuringAndExitPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

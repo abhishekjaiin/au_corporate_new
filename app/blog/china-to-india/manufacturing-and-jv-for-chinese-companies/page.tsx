@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/china-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Chinese companies" },
   { id: "why", label: "Why joint ventures dominate" },
+  { id: "is-foreign-investment-in-manufacturing-automatic", label: "Is foreign investment in manufacturing automatic?" },
   { id: "terms", label: "Key JV terms for a Chinese partner" },
   { id: "process", label: "A typical path" },
   { id: "incentives", label: "Incentives and subsidies" },
@@ -48,10 +49,10 @@ export default function ManufacturingAndJvForChineseCompaniesPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Manufacturing in India with a Chinese Partner: Approval, Joint Venture Terms, Technology Licences and Local Content"
+        headline="Manufacturing in India with a Chinese Partner"
         description="How Chinese manufacturers approach India: joint ventures with Indian partners, the 60-day fast-track sectors under the amended Press Note 3, incentive schemes, technology licences, supply chains, customs and the practical limits."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-CN"
       />
@@ -66,20 +67,21 @@ export default function ManufacturingAndJvForChineseCompaniesPage() {
 
       <GuideHero
         eyebrow="Model: manufacturing and JV"
-        title="Manufacturing in India with a Chinese Partner: Approval, Joint Venture Terms, Technology Licences and Local Content"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Manufacturing in India with a Chinese Partner"
+        updated="22 December 2026"
+        answer={
+          <>
           Manufacturing is where most Chinese investment interest in India sits, especially electronics,
           electronic components, capital goods and solar inputs. The amended Press Note 3 reportedly sets a
           60-day target for approvals in specified manufacturing sectors, and reports say Indian majority
           ownership and control is expected there, which points to joint ventures with an Indian partner rather
           than wholly owned Chinese plants. Success depends on the approval, the JV agreement, the technology
           licence and the supply chain being consistent with each other.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -119,6 +121,11 @@ export default function ManufacturingAndJvForChineseCompaniesPage() {
           <li>The Chinese partner brings technology, equipment and process know-how.</li>
           <li>A JV spreads the capital and the regulatory risk, but it needs a clear exit plan.</li>
         </ul>
+
+        <h2 id="is-foreign-investment-in-manufacturing-automatic" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Is foreign investment in manufacturing automatic?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For most countries, yes: manufacturing is open to 100% foreign investment on the Automatic Route, including contract manufacturing. Defence has its own cap and conditions, tobacco products are prohibited, and Chinese investors normally need prior approval under the land-border rule.
+        </p>
 
         <h2 id="terms" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Key JV terms for a Chinese partner</h2>
         <div className="overflow-x-auto mb-8">
@@ -194,7 +201,7 @@ export default function ManufacturingAndJvForChineseCompaniesPage() {
         <p className="text-gray-700 mb-4">Review the joint venture agreement each year against how the business actually runs, including technology fees, board control and local sourcing.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -204,6 +211,7 @@ export default function ManufacturingAndJvForChineseCompaniesPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "immigration", "arbitration"]} />
 
         <GuideServiceBox path="/china-to-india/manufacturing-and-jv-for-chinese-companies" />
         <GuideCTA
@@ -212,12 +220,7 @@ export default function ManufacturingAndJvForChineseCompaniesPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/china-to-india/faq"
-          seeAllLabel="See all 147 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -241,7 +244,7 @@ export default function ManufacturingAndJvForChineseCompaniesPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Chinese
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Chinese
           rules change often; confirm current requirements before acting.
         </p>
       </article>

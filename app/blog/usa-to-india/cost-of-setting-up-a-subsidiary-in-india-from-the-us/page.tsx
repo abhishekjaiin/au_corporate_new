@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/usa-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for US companies" },
   { id: "three", label: "Set-up, running and capital" },
+  { id: "what-is-the-total-first-year-budget", label: "What is the total first-year budget?" },
   { id: "onetime", label: "One-time costs" },
   { id: "running", label: "Running costs in the first year" },
   { id: "capital", label: "Sizing the capital" },
@@ -52,10 +53,10 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromTheUsPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="What It Costs a US Company to Set Up a Subsidiary in India: One-Time Charges, Annual Running Costs, Capital and the Costs Teams Forget"
+        headline="What It Costs a US Company to Set Up a Subsidiary in India"
         description="A budgeting guide for US companies: what the one-time set-up costs, what the subsidiary costs every year to keep compliant, how to size the capital you invest, and a template and question list for comparing quotes. The AU Corporate set-up fee is stated; other lines are framed so you can build your own estimate."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-US"
       />
@@ -70,12 +71,10 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromTheUsPage() {
 
       <GuideHero
         eyebrow="Cost: budget"
-        title="What It Costs a US Company to Set Up a Subsidiary in India: One-Time Charges, Annual Running Costs, Capital and the Costs Teams Forget"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="What It Costs a US Company to Set Up a Subsidiary in India"
+        updated="22 December 2026"
+        answer={
+          <>
           Three numbers describe the cost of an Indian subsidiary, and they should not be added together without
           labels: the one-time cost of setting up the company, the recurring cost of keeping it compliant and
           the capital you invest in shares. AU Corporate&apos;s fee for setting up the subsidiary is USD 750 to
@@ -84,8 +83,11 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromTheUsPage() {
           the registered office, audit, tax filings, payroll and legal work are separate, and the right figure
           depends on your structure, state and plan. This page gives a framework and a template, and shows which
           lines US teams most often forget, so that you can compare quotes on the same basis.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -127,6 +129,11 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromTheUsPage() {
           is not a cost but needs to be sized so that the subsidiary can pay its running budget and build the
           business without an early second round. A board that sees them separately can compare each against the
           right benchmark.
+        </p>
+
+        <h2 id="what-is-the-total-first-year-budget" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What is the total first-year budget?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          Fixed incorporation fee: USD 750 to 1,000, including Indian government fees and stamp duty for share capital up to ₹10 lakh. Accounting starts at USD 240 a month, or USD 2,880 a year. Add notary and apostille at home, statutory audit, tax and ROC filings, and a resident director or registered office if you need them.
         </p>
 
         <h2 id="onetime" className="text-2xl font-bold text-gray-900 mt-12 mb-4">One-time costs</h2>
@@ -295,7 +302,7 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromTheUsPage() {
         </ol>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -305,6 +312,7 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromTheUsPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["apostille", "companies", "cgst", "fema-reporting"]} />
 
         <GuideServiceBox path="/usa-to-india/cost-of-setting-up-a-subsidiary-in-india-from-the-us" />
         <GuideCTA
@@ -313,12 +321,7 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromTheUsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all the FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -341,7 +344,7 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromTheUsPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and US rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and US rules
           change often; confirm current requirements before acting.
         </p>
       </article>

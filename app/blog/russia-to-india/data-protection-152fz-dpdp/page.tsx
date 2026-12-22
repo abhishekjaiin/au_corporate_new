@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -47,10 +47,10 @@ export default function DataProtection152fzDpdpPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Data Protection for Russian Groups in India: Localisation, Cross-Border Transfer Notification, the DPDP Act and Penalties of up to INR 250 crore"
+        headline="Data Protection for Russian Groups in India"
         description="How Russia's personal data law (152-FZ), with its localisation rule and cross-border transfer notification, and India's Digital Personal Data Protection Act apply to a group with staff and customers in both: consent, notice, transfers, processors, breach notification and penalties."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -65,12 +65,10 @@ export default function DataProtection152fzDpdpPage() {
 
       <GuideHero
         eyebrow="Compliance: data protection"
-        title="Data Protection for Russian Groups in India: Localisation, Cross-Border Transfer Notification, the DPDP Act and Penalties of up to INR 250 crore"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Data Protection for Russian Groups in India"
+        updated="22 December 2026"
+        answer={
+          <>
           A Russian group with an Indian subsidiary handles personal data under two regimes. Russia&apos;s
           Federal Law No. 152-FZ requires, among other things, that the initial recording and storage of Russian
           citizens&apos; personal data be done in databases located in Russia, and requires notification of the
@@ -80,8 +78,11 @@ export default function DataProtection152fzDpdpPage() {
           security and breach intimation, and allows penalties up to INR 250 crore. Map data flows between
           Russia and India, decide where data lives, and put agreements in place. Confirm the current Russian
           rules with Russian counsel.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -184,7 +185,7 @@ export default function DataProtection152fzDpdpPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -194,6 +195,7 @@ export default function DataProtection152fzDpdpPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["dpdp", "arbitration", "wages", "social-security"]} />
 
         <GuideServiceBox path="/russia-to-india/data-protection-152fz-dpdp" />
         <GuideCTA
@@ -202,12 +204,7 @@ export default function DataProtection152fzDpdpPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/russia-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -230,7 +227,7 @@ export default function DataProtection152fzDpdpPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Russian
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Russian
           rules change often; confirm current requirements before acting.
         </p>
       </article>

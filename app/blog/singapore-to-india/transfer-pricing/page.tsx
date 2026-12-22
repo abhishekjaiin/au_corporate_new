@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -51,10 +51,10 @@ export default function TransferPricingPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Transfer Pricing Between a Singapore Parent and an Indian Subsidiary: What India Requires and Where Singapore Differs"
+        headline="Transfer Pricing Between a Singapore Parent and an Indian Subsidiary"
         description="How transfer pricing works between Singapore and India: Indian arm's length rules, Form 48, documentation, master file, safe harbours, IRAS routine support mark-up, APAs and the mutual agreement route."
         datePublished="2026-10-21"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-SG"
       />
@@ -69,19 +69,20 @@ export default function TransferPricingPage() {
 
       <GuideHero
         eyebrow="Tax: transfer pricing"
-        title="Transfer Pricing Between a Singapore Parent and an Indian Subsidiary: What India Requires and Where Singapore Differs"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Transfer Pricing Between a Singapore Parent and an Indian Subsidiary"
+        updated="22 December 2026"
+        answer={
+          <>
           Every transaction between a Singapore parent and its Indian subsidiary must be priced at arm&apos;s
           length for Indian tax. India has no small-company exemption: transactions above a modest threshold
           need an accountant&apos;s report in Form 48 (previously Form 3CEB) and detailed documentation, and
           penalties for failures are heavy. Singapore has its own documentation thresholds and accepts a fixed
           mark-up for routine support services, which India does not, so the two sets of papers must agree.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -137,7 +138,7 @@ export default function TransferPricingPage() {
               {[
                 ["Indian subsidiary provides software or support services to Singapore", "Cost plus a mark-up from the benchmarking", "Margin in line with comparables; export of services conditions"],
                 ["Singapore provides management or IT services to India", "Cost allocation or cost plus", "Actual benefit; duplication; shareholder activity exclusion"],
-                ["Intercompany loan", "Interest rate in line with credit rating and currency", "Arm's length rate; ECB ceiling; interest limitation"],
+                ["Intercompany loan", "Interest rate in line with credit rating and currency", "Arm's length rate; ECB rules; interest limitation"],
                 ["Licence of brand or software", "Royalty as a percentage of sales or fixed fee", "Whether the brand adds value; benchmark; treaty rate"],
                 ["Secondment of Singapore staff", "Reimbursement with or without mark-up", "PE risk and Withholding Tax on reimbursements"],
                 ["Cost-sharing pool", "Allocation key based on use", "Proof of benefit"],
@@ -206,7 +207,7 @@ export default function TransferPricingPage() {
         <p className="text-gray-700 mb-4">A useful annual exercise is to interview the Indian managers about the decisions they actually take, then compare the answers with the intercompany agreement and the functional analysis. Where the two differ, update the documentation and, if needed, the pricing model in the same year. This is also the right moment to check that the Indian cost base used for the markup matches the audited Indian accounts.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -216,6 +217,7 @@ export default function TransferPricingPage() {
           and the{" "}
           <a href="https://www.sal.org.sg/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Singapore Academy of Law (apostilles)</a>.
         </p>
+        <RuleSources ids={["ecb"]} />
 
         <GuideServiceBox path="/singapore-to-india/transfer-pricing" />
         <GuideCTA
@@ -224,12 +226,7 @@ export default function TransferPricingPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/singapore-to-india/faq"
-          seeAllLabel="See all 143 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -253,7 +250,7 @@ export default function TransferPricingPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Singapore
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
       </article>

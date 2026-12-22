@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -49,10 +49,10 @@ export default function SpanishParentObligationsPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="What a Spanish Parent Must Do at Home: Registro de Inversiones Exteriores Filings, Participation Exemption, CFC Rules and Corporate Records"
+        headline="What a Spanish Parent Must Do at Home"
         description="The Spanish-side steps for a parent investing in India: declarations to the Registro de Inversiones Exteriores (forms D-5A and D-8), board and notarial formalities, the participation exemption, CFC rules, related-party documentation and the beneficial ownership register."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-ES"
       />
@@ -67,12 +67,10 @@ export default function SpanishParentObligationsPage() {
 
       <GuideHero
         eyebrow="Spanish side: parent duties"
-        title="What a Spanish Parent Must Do at Home: Registro de Inversiones Exteriores Filings, Participation Exemption, CFC Rules and Corporate Records"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="What a Spanish Parent Must Do at Home"
+        updated="22 December 2026"
+        answer={
+          <>
           Spain does not ask a company to obtain prior permission to invest in India, but it does ask for a
           declaration. A Spanish resident that acquires 10% or more of a foreign company must declare the
           investment to the Registro de Inversiones Exteriores within one month of the transaction, using form
@@ -83,8 +81,11 @@ export default function SpanishParentObligationsPage() {
           decision, correct corporate records, a view on how the Indian income will be taxed at home and, for
           larger groups, related-party documentation. This page is a map for your Spanish adviser, who must
           confirm current thresholds and forms.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -203,7 +204,7 @@ export default function SpanishParentObligationsPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -213,6 +214,7 @@ export default function SpanishParentObligationsPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["fema-reporting", "apostille"]} />
 
         <GuideServiceBox path="/spain-to-india/spanish-parent-obligations" />
         <GuideCTA
@@ -221,12 +223,7 @@ export default function SpanishParentObligationsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/spain-to-india/faq"
-          seeAllLabel="See all 179 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -249,7 +246,7 @@ export default function SpanishParentObligationsPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and Spanish
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Spanish
           rules change often; confirm current requirements before acting.
         </p>
       </article>

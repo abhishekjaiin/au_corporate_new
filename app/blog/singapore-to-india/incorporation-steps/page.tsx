@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/singapore-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Singapore companies" },
   { id: "split", label: "The split: Singapore side and Indian side" },
+  { id: "what-must-be-filed-after-the-certificate-of-incorporation", label: "What must be filed after the certificate of incorporation?" },
   { id: "steps", label: "The steps in order" },
   { id: "first180", label: "The first 180 days, beyond the incorporation" },
   { id: "cost", label: "Costs" },
@@ -33,6 +34,12 @@ const faqs = [
   { q: "Can the Singapore parent be the only shareholder of the Indian company?", a: "A private limited company needs at least two shareholders, so a wholly owned subsidiary uses a nominee or a group company as the second, holding one share." },
   { q: "What is the fee for setting up an Indian subsidiary?", a: "AU Corporate's fee is USD 750 to USD 1,000, all-inclusive, for share capital up to ₹10 lakh (about S$13,500 at an indicative ₹74.0 per Singapore dollar). The costing depends on your plan." },
   { q: "Does the capital have to come from the parent's own bank account?", a: "Yes. Remit from the account of the foreign investor through the banking channel. A payment from a third party can cause the bank to reject the receipt for FEMA purposes." },
+  { q: "Can a Singapore resident be a director of an Indian company?", a: "Yes, once they hold a Director Identification Number and a Digital Signature Certificate. The company still needs at least one Resident Director." },
+  { q: "What accounting standards does an Indian subsidiary follow?", a: "The Companies Act, 2013 and, above the thresholds, Indian Accounting Standards (Ind AS), which are converged with IFRS. The Singapore parent bridges to SFRS(I) for consolidation." },
+  { q: "Does the India-Singapore CECA change how I set up?", a: "No. The CECA of 2005 covers trade, investment and movement of people, and it exempts Singapore citizens from India's EPF, but company law, FEMA and tax rules for the subsidiary are unchanged." },
+  { q: "Can the Indian subsidiary employ Singapore nationals?", a: "Yes, with an employment visa (or an OCI card for people of Indian origin) and registration, and with attention to tax and provident fund. See the guides on relocating staff and the employees guide." },
+  { q: "What happens if the Indian subsidiary is sued?", a: "The claim is against the subsidiary, not the Singapore parent, subject to the usual exceptions. The contract terms, insurance and arbitration clause shape how the dispute is handled." },
+  { q: "What is SPICe+?", a: "The integrated online incorporation form of the Ministry of Corporate Affairs, which can also apply for PAN, TAN and other registrations together." },
 ]
 
 const relatedCards = [
@@ -50,7 +57,7 @@ export default function IncorporationStepsPage() {
         headline="Incorporating a Subsidiary in India from Singapore: Who Does What, in What Order"
         description="A split plan for a Singapore parent forming an Indian private limited company: what the Singapore team does, what the Indian team does, SPICe+, bank account, FC-GPR and the first 180 days."
         datePublished="2026-10-21"
-        dateModified="2026-10-21"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-SG"
       />
@@ -66,18 +73,19 @@ export default function IncorporationStepsPage() {
       <GuideHero
         eyebrow="Setup: the step-by-step plan"
         title="Incorporating a Subsidiary in India from Singapore: Who Does What, in What Order"
-        updated="21 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A Singapore parent forms an Indian private limited company in about four to six weeks from complete
           documents, with the bank account open within that time; the first payroll follows within about twelve weeks. The work splits cleanly:
           the Singapore team supplies the board decision, certified documents and the funds, while the Indian
           team handles the name, SPICe+, registrations, bank account and RBI reporting. Two clocks run after the
           money arrives: share allotment within 60 days and Form FC-GPR within 30 days of allotment.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -142,6 +150,14 @@ export default function IncorporationStepsPage() {
           </table>
         </div>
 
+        <h2 id="what-must-be-filed-after-the-certificate-of-incorporation" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What must be filed after the certificate of incorporation?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Three deadlines start at incorporation: appoint the first auditor within 30 days (section 139(6)), issue share certificates within two months (section 56(4)) and file Form INC-20A within 180 days, after the subscribers have paid for their shares (section 10A). Until INC-20A is filed the company cannot start business or borrow.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For a Singapore parent the money is the usual cause of delay. The Pte. Ltd. that subscribes must pay for the shares from its own bank account, and only then can Form INC-20A be filed.
+        </p>
+
         <h2 id="steps" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The steps in order</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
           <li><strong>Check the sector.</strong> Match the activity to the FDI Policy to confirm the Automatic Route and check Press Note 3 if any owner is in a land-border country.</li>
@@ -192,7 +208,7 @@ export default function IncorporationStepsPage() {
         <p className="text-gray-700 mb-4">Track the originals by courier and record when each document was certified, because banks prefer documents issued within the last few months.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -202,6 +218,7 @@ export default function IncorporationStepsPage() {
           and the{" "}
           <a href="https://www.sal.org.sg/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Singapore Academy of Law (apostilles)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "fema-reporting", "companies", "social-security", "apostille"]} />
 
         <GuideServiceBox path="/singapore-to-india/incorporation-steps" />
         <GuideCTA
@@ -210,12 +227,7 @@ export default function IncorporationStepsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/singapore-to-india/faq"
-          seeAllLabel="See all 143 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -239,7 +251,7 @@ export default function IncorporationStepsPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 21 October 2026. General information only, not legal or tax advice. Indian and Singapore
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
       </article>

@@ -18,10 +18,8 @@ const partnerSchema = {
   foundingDate: "2009-02",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "日本橋2丁目1-3 アーバンネット日本橋二丁目ビル10F",
     addressLocality: "中央区",
     addressRegion: "東京都",
-    postalCode: "103-0027",
     addressCountry: "JP",
   },
 }

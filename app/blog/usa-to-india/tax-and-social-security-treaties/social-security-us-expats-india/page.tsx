@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -52,7 +52,7 @@ export default function SocialSecurityUsExpatsIndiaPage() {
         headline="Social Security for US Expats in India: Is There a US-India Totalization Agreement?"
         description="Is there a US-India social security agreement? What applies to a US expat in India: provident fund, US FICA, double coverage and planning."
         datePublished="2026-10-14"
-        dateModified="2026-10-14"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
       />
 
@@ -68,17 +68,18 @@ export default function SocialSecurityUsExpatsIndiaPage() {
       <GuideHero
         eyebrow="Treaties: social security"
         title="Social Security for US Expats in India: Is There a US-India Totalization Agreement?"
-        updated="14 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A totalization agreement is a social security treaty that stops a worker paying into two systems for
           the same job. The US has such agreements with many countries. As of October 2026 we are not aware of
           one in force with India, so a US expat in India may owe Indian provident fund contributions and,
           depending on who employs them, US Social Security tax as well.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -210,7 +211,7 @@ export default function SocialSecurityUsExpatsIndiaPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources: the{" "}
           <a href="https://www.ssa.gov/international/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">US Social Security Administration</a>,
           the{" "}
@@ -218,6 +219,7 @@ export default function SocialSecurityUsExpatsIndiaPage() {
           and the{" "}
           <a href="https://labour.gov.in" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Labour and Employment</a>.
         </p>
+        <RuleSources ids={["treaty-usa", "social-security"]} />
 
         <GuideServiceBox path="/usa-to-india/tax-and-social-security-treaties/social-security-us-expats-india" />
         <GuideCTA
@@ -226,12 +228,7 @@ export default function SocialSecurityUsExpatsIndiaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/tax-and-social-security-treaties/faq"
-          seeAllLabel="Treaty and social security FAQs"
-          seeAllDescription="50 plain answers on the India-US tax treaty, withholding rates, expat tax and social security."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -256,7 +253,7 @@ export default function SocialSecurityUsExpatsIndiaPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

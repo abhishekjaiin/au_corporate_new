@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -37,6 +37,7 @@ const faqs = [
   { q: "Do customers ask for SOC 2?", a: "Often. SOC 2 Type II or ISO 27001 reports are common requirements in enterprise contracts." },
   { q: "What is the DPDP penalty?", a: "Up to INR 250 crore for the most serious failures such as failing to take reasonable security safeguards." },
   { q: "Is India a country of concern for the US bulk data rule?", a: "India is not on the list of countries of concern, but onward transfers from India to those countries would still need controls." },
+  { q: "What is the DPDP exemption for outsourced foreign data?", a: "Section 17(1) exempts certain obligations when personal data of people outside India is processed in India under a contract with a person outside India. Security duties remain, and Indian counsel should confirm the scope." },
 ]
 
 const relatedCards = [
@@ -51,10 +52,10 @@ export default function UsPrivacyHipaaCcpaAndDpdpPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Personal Data Between the US and India: HIPAA Business Associate Duties, State Privacy Laws, SOC 2 Expectations and the DPDP Exemption for Foreign Data Processed in India"
+        headline="Personal Data Between the US and India"
         description="How a US company handles personal data when an Indian subsidiary or vendor processes it: what US federal and state privacy laws require, HIPAA business associate agreements, customer security reviews, how the DPDP Act treats data of people outside India, employee data in both directions and a controls checklist."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-US"
       />
@@ -69,12 +70,10 @@ export default function UsPrivacyHipaaCcpaAndDpdpPage() {
 
       <GuideHero
         eyebrow="Compliance: privacy"
-        title="Personal Data Between the US and India: HIPAA Business Associate Duties, State Privacy Laws, SOC 2 Expectations and the DPDP Exemption for Foreign Data Processed in India"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Personal Data Between the US and India"
+        updated="22 December 2026"
+        answer={
+          <>
           The United States has no single federal privacy law, so a US company&apos;s duties depend on the kind
           of data and the customer. Health information falls under HIPAA, which requires a business associate
           agreement with any vendor, including an Indian subsidiary, that handles it. Consumer data is regulated
@@ -86,8 +85,11 @@ export default function UsPrivacyHipaaCcpaAndDpdpPage() {
           under a contract with a person outside India, which covers much vendor and captive work for US
           clients, but security safeguards and the rules on Indian staff and customers still apply. A US group
           needs one set of controls that satisfies the US customer and the Indian law.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -230,7 +232,7 @@ export default function UsPrivacyHipaaCcpaAndDpdpPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -240,6 +242,7 @@ export default function UsPrivacyHipaaCcpaAndDpdpPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["dpdp"]} />
 
         <GuideServiceBox path="/usa-to-india/us-privacy-hipaa-ccpa-and-dpdp" />
         <GuideCTA
@@ -248,12 +251,7 @@ export default function UsPrivacyHipaaCcpaAndDpdpPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all the FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -276,7 +274,7 @@ export default function UsPrivacyHipaaCcpaAndDpdpPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and US rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and US rules
           change often; confirm current requirements before acting.
         </p>
       </article>

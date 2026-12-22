@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/russia-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Russian companies" },
   { id: "pre-checks", label: "Checks before filing" },
+  { id: "what-must-be-filed-after-the-certificate-of-incorporation", label: "What must be filed after the certificate of incorporation?" },
   { id: "documents", label: "Russian documents" },
   { id: "filing", label: "The Indian filing" },
   { id: "bank", label: "Bank account and first capital" },
@@ -44,6 +45,18 @@ const faqs = [
   { q: "When are PAN and TAN issued?", a: "Together with the certificate of incorporation." },
   { q: "Do Russian directors need to visit India for incorporation?", a: "No. Directors sign digitally and their documents are authenticated in Russia. Some banks ask to meet a signatory, by video or in person, when the account is opened." },
   { q: "How many directors and shareholders does the company need?", a: "At least two directors, one of whom meets the 182-day residence test, and at least two shareholders. A wholly owned company usually has the Russian parent and a nominee as shareholders." },
+  { q: "Can a Russian citizen be a director of an Indian company?", a: "Yes, once they hold a Director Identification Number and a Digital Signature Certificate. Russia is not a land-border country, so no security clearance is required by nationality." },
+  { q: "What accounting standards does an Indian subsidiary follow?", a: "The Companies Act, 2013 and, above the thresholds, Indian Accounting Standards (Ind AS), which are converged with IFRS. A Russian parent reporting under Russian or international standards will need a bridge for consolidation." },
+  { q: "Can the Indian subsidiary employ Russian nationals?", a: "Yes, with an employment visa (salary floor USD 25,000 a year, with exceptions) and FRRO registration for stays over 180 days. A business visa is not for hands-on work." },
+  { q: "Are sanctions a problem for investing in India from Russia?", a: "Indian law does not apply US, EU or UK sanctions, but Indian banks and counterparties screen against them. Banking access is the main practical risk." },
+  { q: "Does a Russian company need government approval in India?", a: "Not under Press Note 3 as such, because Russia does not share a land border with India. Approval applies only in sectors or above caps that need it for any foreign investor." },
+  { q: "What form is used to incorporate?", a: "SPICe+ with AGILE-PRO-S, which also gives PAN, TAN, GST, EPFO and ESIC registrations where applicable." },
+  { q: "Do I need a resident director?", a: "Yes. At least one director must have stayed in India for 182 days or more during the financial year." },
+  { q: "When must shares be allotted after the money arrives?", a: "Within 60 days of receipt. Form FC-GPR is due within 30 days of allotment." },
+  { q: "When is the declaration of commencement due?", a: "Form INC-20A within 180 days of incorporation." },
+  { q: "Can a branch be used instead of a subsidiary?", a: "Only with a large track record and Reserve Bank approval. See the structure options." },
+  { q: "Will the bank open an account for a Russian-owned company?", a: "Often, after enhanced due diligence. Prepare ownership, source of funds and a business plan." },
+  { q: "What is SPICe+?", a: "The integrated online incorporation form of the Ministry of Corporate Affairs, which can also apply for PAN, TAN and other registrations together." },
 ]
 
 const relatedCards = [
@@ -59,10 +72,10 @@ export default function IncorporationStepsPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="How to Incorporate a Private Limited Company in India as a Russian Parent: Sanctions Checks, SPICe+, Bank Account, Capital Inflow and First Filings"
+        headline="How to Incorporate a Private Limited Company in India as a Russian Parent"
         description="Step-by-step route for a Russian parent to set up an Indian private limited company: ownership and sanctions checks, name, SPICe+, DIN and DSC, resident director, PAN and TAN, bank account, capital inflow, FC-GPR and first filings."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -77,15 +90,16 @@ export default function IncorporationStepsPage() {
 
       <GuideHero
         eyebrow="Setup: step by step"
-        title="How to Incorporate a Private Limited Company in India as a Russian Parent: Sanctions Checks, SPICe+, Bank Account, Capital Inflow and First Filings"
-        updated="13 November 2026"
+        title="How to Incorporate a Private Limited Company in India as a Russian Parent"
+        updated="22 December 2026"
+        answer={
+          <>
+          Incorporating an Indian subsidiary for a Russian parent follows the standard SPICe+ process and usually takes 4 to 6 weeks from complete documents, but it starts with two checks other countries skip: screening the ownership chain against US, EU and UK sanctions lists, and confirming with an Indian bank that it will open the account and accept the capital remittance. Russian documents are apostilled and need notarised English translations.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Incorporating an Indian subsidiary for a Russian parent follows the standard SPICe+ process and usually takes 4 to 6 weeks from complete documents, but it starts with two checks other countries skip: screening the ownership chain against US, EU and UK sanctions lists, and confirming with an Indian bank that it will open the account and accept the capital remittance. Russian documents are apostilled and need notarised English translations.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -124,6 +138,14 @@ export default function IncorporationStepsPage() {
           <li>Confirm the sector is on the Automatic Route and that no land-border beneficial owner brings in Press Note 3.</li>
           <li>Get an Indian bank&apos;s in-principle agreement to open the account and accept the remittance route.</li>
         </ol>
+        <h2 id="what-must-be-filed-after-the-certificate-of-incorporation" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What must be filed after the certificate of incorporation?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Three deadlines start at incorporation: appoint the first auditor within 30 days (section 139(6)), issue share certificates within two months (section 56(4)) and file Form INC-20A within 180 days, after the subscribers have paid for their shares (section 10A). Until INC-20A is filed the company cannot start business or borrow.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For a Russian parent the money is the usual cause of delay. The OOO or AO that subscribes must pay for the shares from its own bank account, and only then can Form INC-20A be filed.
+        </p>
+
         <h2 id="documents" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Russian documents</h2>
         <div className="overflow-x-auto mb-8">
           <table className="w-full border-collapse border border-gray-300 text-sm">
@@ -262,12 +284,7 @@ export default function IncorporationStepsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/russia-to-india/faq"
-          seeAllLabel="See all Russian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Russian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -275,6 +292,7 @@ export default function IncorporationStepsPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["apostille", "foreign-investment", "companies", "fema-reporting", "social-security"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
@@ -290,7 +308,7 @@ export default function IncorporationStepsPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

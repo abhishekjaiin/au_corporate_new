@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/singapore-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Singapore companies" },
   { id: "routes", label: "The three routes" },
+  { id: "what-does-a-late-fc-gpr-cost", label: "What does a late FC-GPR cost?" },
   { id: "pricing", label: "Pricing and valuation" },
   { id: "remittance", label: "Remitting from Singapore" },
   { id: "fcgpr", label: "FC-GPR and the 60/30 clocks" },
@@ -30,12 +31,14 @@ const faqs = [
   { q: "How should a Singapore parent fund its Indian subsidiary?", a: "Usually through equity or compulsorily convertible instruments, which are FDI. Loans from the parent are ECB and follow separate rules. A mix is common." },
   { q: "What is the deadline to allot shares after funds arrive?", a: "Within 60 days of receiving the money. If shares are not allotted, the funds must be refunded." },
   { q: "When must FC-GPR be filed?", a: "Within 30 days of the allotment of shares, through the authorised dealer bank." },
-  { q: "Can a Singapore parent lend to its Indian subsidiary?", a: "Yes, as an ECB, with a loan registration number before drawdown, minimum average maturity, an all-in-cost ceiling and monthly ECB-2 returns." },
+  { q: "Can a Singapore parent lend to its Indian subsidiary?", a: "Yes, as an ECB, with a loan registration number before drawdown, a minimum average maturity of three years in most cases, market-level interest and Form ECB 2 for each month with a transaction." },
   { q: "Is there a minimum price for shares issued to a Singapore investor?", a: "Yes. Unlisted shares must be issued at or above fair value from a valuation by a registered valuer, a chartered accountant or a merchant banker." },
   { q: "Can capital be sent by UPI-PayNow?", a: "No. The UPI-PayNow link is for small person-to-person transfers. Capital goes through the banking channel with a remittance certificate." },
   { q: "What is the FLA return?", a: "The annual return on foreign liabilities and assets that any Indian company with foreign investment files with the RBI by 15 July." },
   { q: "Which FEMA filings follow a capital remittance from the Singapore parent?", a: "Reporting the receipt on FIRMS, allotment within 60 days, FC-GPR within 30 days of allotment and the yearly FLA return. Each is a FEMA requirement, and a missed FEMA deadline usually needs a late fee or compounding." },
   { q: "Who signs the FEMA valuation?", a: "A Chartered Accountant, a SEBI-registered merchant banker or a practising cost accountant, under the FEMA pricing guidelines." },
+  { q: "Who files the RBI forms for the investment?", a: "The Indian subsidiary files Form FC-GPR with its authorised dealer bank and advisers, using the documents the Singapore parent provides. The annual FLA return is filed by 15 July." },
+  { q: "Is there a minimum share capital for an Indian private limited company?", a: "No statutory minimum. The practical amount depends on your first 12 to 18 months of costs and on any sector rule." },
 ]
 
 const relatedCards = [
@@ -53,7 +56,7 @@ export default function FundingAndFemaPage() {
         headline="Funding an Indian Subsidiary from Singapore: Equity, Convertible Instruments, ECB Loans and RBI Reporting"
         description="How a Singapore parent funds an Indian subsidiary: equity pricing, compulsorily convertible instruments, external commercial borrowings, remittance mechanics, FC-GPR and annual FLA return."
         datePublished="2026-10-21"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-SG"
       />
@@ -69,18 +72,19 @@ export default function FundingAndFemaPage() {
       <GuideHero
         eyebrow="Money in: funding and FEMA"
         title="Funding an Indian Subsidiary from Singapore: Equity, Convertible Instruments, ECB Loans and RBI Reporting"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A Singapore parent funds its Indian subsidiary through equity, compulsorily convertible instruments or
           an external commercial borrowing (ECB) loan, and each route has its own pricing, reporting and tax
           result. Shares must be issued at or above fair value, allotted within 60 days of the money arriving
           and reported on Form FC-GPR within 30 days of allotment. Loans must be registered with the RBI before
           the first drawdown, and the annual FLA return is due by 15 July.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -100,7 +104,7 @@ export default function FundingAndFemaPage() {
                 ["Pricing", "Unlisted shares must be issued at or above fair value from a valuation by a registered valuer or chartered accountant"],
                 ["Allotment", "Within 60 days of receiving the funds, or the money must be refunded"],
                 ["FC-GPR", "Within 30 days of allotment, filed through an authorised dealer bank"],
-                ["Loans", "ECB from a recognised lender such as the equity holder; loan registration number before drawdown; monthly ECB-2 returns"],
+                ["Loans", "ECB from the parent or another lender outside India; loan registration number before drawdown; Form ECB 2 for each month with a transaction"],
                 ["Annual return", "FLA return by 15 July each year"],
                 ["Currency", "Funds can be sent in SGD, USD or other freely convertible currency; the bank converts to INR"],
               ].map(([k, v]) => (
@@ -128,7 +132,7 @@ export default function FundingAndFemaPage() {
               {[
                 ["Equity share capital", "The parent subscribes for shares at or above fair value", "FC-GPR; valuation certificate", "No tax on the receipt; dividends later taxed through Withholding Tax"],
                 ["Compulsorily convertible preference shares or debentures", "Fixed return; must convert to equity; pricing fixed at the start", "FC-GPR; valuation at issue", "Coupon taxed as dividend or interest depending on the instrument"],
-                ["ECB loan from the parent", "Loan with minimum average maturity and an all-in-cost ceiling set by the RBI", "Loan registration number; ECB-2 monthly", "Interest deductible subject to limits; Withholding Tax at up to 10% to a bank, 15% otherwise under the treaty"],
+                ["ECB loan from the parent", "Loan with a three-year minimum average maturity in most cases and market-level interest", "Loan registration number; Form ECB 2 for each month with a transaction", "Interest deductible subject to limits; Withholding Tax at up to 10% to a bank, 15% otherwise under the treaty"],
               ].map((row, i) => (
                 <tr key={row[0]} className={i % 2 === 1 ? "bg-gray-50" : undefined}>
                   <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">{row[0]}</th>
@@ -145,6 +149,14 @@ export default function FundingAndFemaPage() {
           <strong>Optionally convertible instruments are debt.</strong> A convertible instrument that can be
           repaid or is not compulsorily convertible is treated as an ECB and must meet the loan rules.
         </div>
+
+        <h2 id="what-does-a-late-fc-gpr-cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does a late FC-GPR cost?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A late FC-GPR costs a Late Submission Fee of ₹7,500 plus 0.025% of the amount reported for each year of delay, and the option is open for up to three years from the due date (RBI A.P. (DIR Series) Circular No. 16 of 30 September 2022). Shares must be issued within 60 days of receiving the money, or it is refunded within the next 15 days.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For example, if a Singapore parent invests SGD 600,000 and the form is one year late, the fee is ₹7,500 plus about SGD 150. The fee is small; the time lost explaining the delay to the bank before the next remittance is not.
+        </p>
 
         <h2 id="pricing" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Pricing and valuation</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -174,10 +186,10 @@ export default function FundingAndFemaPage() {
 
         <h2 id="ecb" className="text-2xl font-bold text-gray-900 mt-12 mb-4">ECB loans from a Singapore parent</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
-          <li><strong>Eligible lender:</strong> a resident of a jurisdiction that complies with FATF and IOSCO standards. The equity holder counts as a recognised lender.</li>
-          <li><strong>Minimum maturity:</strong> a minimum average maturity applies by purpose; check the current Master Direction.</li>
-          <li><strong>Cost ceiling:</strong> the RBI sets an all-in-cost cap over a benchmark rate. Check the current spread before pricing the loan.</li>
-          <li><strong>Process:</strong> sign the agreement, obtain the loan registration number through the dealer bank, draw down, then file monthly returns.</li>
+          <li><strong>Eligible lender:</strong> since February 2026, any person resident outside India. A Singapore parent qualifies.</li>
+          <li><strong>Minimum maturity:</strong> an average of three years. Manufacturers can borrow for one to three years, up to USD 150 million outstanding.</li>
+          <li><strong>Cost:</strong> interest must be in line with the market. The fixed ceiling now applies only to manufacturers&apos; loans of under three years.</li>
+          <li><strong>Process:</strong> sign the agreement, obtain the loan registration number through the dealer bank, draw down, then file Form ECB 2 for each month with a transaction. See <Link href="/parent-company-loan-ecb-india" className="text-blue-800 font-semibold hover:underline">the 2026 rules for parent loans</Link>.</li>
           <li><strong>Tax:</strong> interest is subject to Withholding Tax under Section 393; the treaty can reduce it to 10% or 15%. Transfer pricing applies to the interest rate.</li>
           <li><strong>Currency risk:</strong> a loan in SGD or USD exposes the subsidiary to rupee depreciation; consider hedging.</li>
         </ul>
@@ -200,7 +212,7 @@ export default function FundingAndFemaPage() {
         <p className="text-gray-700 mb-4">Keep a short summary sheet on top of each file showing the dates of receipt, allotment and filing, so anyone checking can confirm at a glance that the 60-day and 30-day FEMA deadlines were met.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -210,6 +222,7 @@ export default function FundingAndFemaPage() {
           and the{" "}
           <a href="https://www.sal.org.sg/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Singapore Academy of Law (apostilles)</a>.
         </p>
+        <RuleSources ids={["fema-reporting", "foreign-investment", "ecb", "late-fee", "fema"]} />
 
         <GuideServiceBox path="/singapore-to-india/funding-and-fema" />
         <GuideCTA
@@ -218,12 +231,7 @@ export default function FundingAndFemaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/singapore-to-india/faq"
-          seeAllLabel="See all 143 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -247,7 +255,7 @@ export default function FundingAndFemaPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Singapore
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
       </article>

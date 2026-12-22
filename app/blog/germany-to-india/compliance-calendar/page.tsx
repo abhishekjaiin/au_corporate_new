@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/germany-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for German companies" },
   { id: "bridge", label: "Bridging 31 December and 31 March" },
+  { id: "what-does-a-late-roc-filing-cost", label: "What does a late ROC filing cost?" },
   { id: "rhythm", label: "The Indian monthly rhythm" },
   { id: "annual", label: "The Indian annual cycle" },
   { id: "german", label: "German filings that need Indian numbers" },
@@ -37,7 +38,15 @@ const faqs = [
   { q: "When is the Indian tax return due?", a: "By 31 October, or 30 November with transfer pricing." },
   { q: "When is Withholding Tax on payments to Germany deposited?", a: "By the 7th of the next month." },
   { q: "Does Pillar Two affect the Indian company?", a: "For groups above EUR 750 million revenue, its effective tax rate feeds the group calculation." },
-  { q: "Who files director KYC?", a: "Every director, by 30 September." },
+  { q: "Who files director KYC?", a: "Every director who holds a DIN, once every three financial years, by 30 June. The rule changed from yearly to three-yearly on 31 March 2026. A change of mobile, email or address must be reported within 30 days." },
+  { q: "What is due after the AGM?", a: "AOC-4 (financial statements) within 30 days and MGT-7 (annual return) within 60 days of the AGM." },
+  { q: "When must TDS be deposited?", a: "By the 7th of the month following the deduction, with returns filed quarterly." },
+  { q: "What are the advance tax dates?", a: "15 June, 15 September, 15 December and 15 March." },
+  { q: "How do German and Indian calendars fit together?", a: "Agree a fixed date each quarter for the Indian numbers to reach Germany for consolidation, and keep the German foreign-reporting items on the German adviser's calendar." },
+  { q: "What is the filing deadline for FC-GPR?", a: "Within 30 days of allotting shares to the foreign investor." },
+  { q: "What corporate tax rate does an Indian subsidiary pay?", a: "Under the concessional regime without incentives, a domestic company pays 22% plus surcharge and cess, about 25.17%. Other regimes and rates apply to specific cases." },
+  { q: "Must the Indian subsidiary register for GST?", a: "Registration is required above turnover thresholds and in some other cases, such as interstate supplies and reverse-charge liabilities. Services exported to the German parent can be zero-rated where the conditions are met." },
+  { q: "Does an Indian subsidiary need an audit?", a: "Yes. Every company must have its accounts audited by a Chartered Accountant firm each year, whatever its size, and appoint the auditor within 30 days of incorporation." },
 ]
 
 const relatedCards = [
@@ -55,7 +64,7 @@ export default function ComplianceCalendarPage() {
         headline="Compliance Calendar: Indian Deadlines and the German Filings They Feed"
         description="A month-by-month compliance calendar for an Indian subsidiary of a German parent: TDS, GST, PF and ESI, advance tax, AGM, AOC-4, MGT-7, FLA return and the German-side reports."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -71,14 +80,15 @@ export default function ComplianceCalendarPage() {
       <GuideHero
         eyebrow="Calendar: compliance"
         title="Compliance Calendar: Indian Deadlines and the German Filings They Feed"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          The Indian subsidiary of a German group files on India&apos;s 1 April to 31 March year, while most German parents close on 31 December. That means the Indian audit runs in spring and summer, after the German annual accounts are done, and the RBI&apos;s FLA return falls on 15 July, during the German half-year close. Plan the German consolidation from Indian management accounts and keep a bridge between the two years.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          The Indian subsidiary of a German group files on India&apos;s 1 April to 31 March year, while most German parents close on 31 December. That means the Indian audit runs in spring and summer, after the German annual accounts are done, and the RBI&apos;s FLA return falls on 15 July, during the German half-year close. Plan the German consolidation from Indian management accounts and keep a bridge between the two years.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -139,6 +149,14 @@ export default function ComplianceCalendarPage() {
             </tbody>
           </table>
         </div>
+        <h2 id="what-does-a-late-roc-filing-cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does a late ROC filing cost?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Form AOC-4 is due within 30 days of the AGM (section 137) and Form MGT-7 within 60 days (section 92). Late filing adds ₹100 per day for each form with no upper limit, and further penalties can follow. Director KYC (Form DIR-3 KYC) is now due once every three financial years, by 30 June.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          A form filed 60 days late therefore costs ₹6,000 on top of the normal fee. Most German groups close on 31 December, so the Indian year has to be cut at that date for the HGB or IFRS package.
+        </p>
+
         <h2 id="rhythm" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The Indian monthly rhythm</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
           <li>7th: TDS deposit, including Withholding Tax on payments to Germany.</li>
@@ -152,7 +170,7 @@ export default function ComplianceCalendarPage() {
           <li>Close the books after 31 March.</li>
           <li>Statutory audit and, where required, tax audit.</li>
           <li>FLA return by 15 July.</li>
-          <li>AGM by 30 September and director KYC.</li>
+          <li>AGM by 30 September.</li>
           <li>AOC-4 and MGT-7 after the AGM.</li>
           <li>Income tax return and Form 48.</li>
         </ol>
@@ -220,12 +238,7 @@ export default function ComplianceCalendarPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/germany-to-india/faq"
-          seeAllLabel="See all German FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for German parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -233,6 +246,7 @@ export default function ComplianceCalendarPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["companies", "fema-reporting", "cgst", "foreign-investment"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
@@ -248,7 +262,7 @@ export default function ComplianceCalendarPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

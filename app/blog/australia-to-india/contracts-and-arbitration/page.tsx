@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/australia-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Australian companies" },
   { id: "set", label: "The contract set for an Australian-owned subsidiary" },
+  { id: "can-an-australian-court-judgment-be-enforced-directly-in-ind", label: "Can an Australian court judgment be enforced directly in India?" },
   { id: "judgments", label: "Why Australian judgments are not enough" },
   { id: "arbitration", label: "Setting up arbitration" },
   { id: "stamp", label: "Stamp duty and execution" },
@@ -37,6 +38,9 @@ const faqs = [
   { q: "What royalty rate applies under the treaty?", a: "Up to 15% on royalties, or 10% for equipment royalties, under the India-Australia treaty." },
   { q: "Will an Indian court enforce a liquidated damages clause?", a: "It awards reasonable compensation up to the agreed amount, so the figure should be a genuine pre-estimate of loss." },
   { q: "Should the intercompany agreement be signed before services start?", a: "Yes, to support transfer pricing, Withholding Tax and the deduction of the expense." },
+  { q: "Can an Australian trust or partnership invest in India?", a: "It can, but the investor's legal form affects FEMA reporting and treaty access, so confirm the structure first." },
+  { q: "Who signs contracts for the Indian company?", a: "Directors or officers authorised by board resolution or power of attorney." },
+  { q: "How are disputes with Indian customers usually resolved?", a: "By arbitration, often seated in Singapore or India, because Australian court judgments are not directly executable in India." },
 ]
 
 const relatedCards = [
@@ -54,7 +58,7 @@ export default function ContractsAndArbitrationPage() {
         headline="Contracts and Arbitration in India for Australian Companies"
         description="Contracts between an Australian parent and its Indian subsidiary: governing law, arbitration clauses, the New York Convention and enforcing awards in India."
         datePublished="2026-10-15"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-AU"
       />
@@ -70,14 +74,15 @@ export default function ContractsAndArbitrationPage() {
       <GuideHero
         eyebrow="Defend: contracts and arbitration"
         title="Contracts and Arbitration in India for Australian Companies"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          Contracts between an Australian parent, its Indian subsidiary and Indian customers should be written for Indian enforcement. Australia is not a reciprocating territory under Section 44A, so an Australian court judgment cannot be executed directly in India; arbitration, for example seated in Singapore or Sydney under ACICA or SIAC rules, is the practical choice. Indian stamp duty applies to agreements brought into India, wherever they are signed.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Contracts between an Australian parent, its Indian subsidiary and Indian customers should be written for Indian enforcement. Australia is not a reciprocating territory under Section 44A, so an Australian court judgment cannot be executed directly in India; arbitration, for example seated in Singapore or Sydney under ACICA or SIAC rules, is the practical choice. Indian stamp duty applies to agreements brought into India, wherever they are signed.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -148,6 +153,11 @@ export default function ContractsAndArbitrationPage() {
             </tbody>
           </table>
         </div>
+        <h2 id="can-an-australian-court-judgment-be-enforced-directly-in-ind" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Can an Australian court judgment be enforced directly in India?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          No. Australia is not a notified reciprocating territory under section 44A of the Code of Civil Procedure, 1908, so the winner files a fresh suit in India on the judgment, within three years. An arbitral award made in a New York Convention country that India has notified is enforced directly under Part II of the Arbitration and Conciliation Act, 1996, which is why most contracts choose arbitration.
+        </p>
+
         <h2 id="judgments" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Why Australian judgments are not enough</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           India executes foreign judgments directly only from reciprocating territories notified under Section 44A of the Code of Civil Procedure. Australia is not one of them, so a judgment from an Australian court has to be used as the basis of a fresh suit in India, which takes time. For contracts where the counterparty and its assets are in India, an arbitration clause is usually the stronger choice.
@@ -197,12 +207,7 @@ export default function ContractsAndArbitrationPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/australia-to-india/faq"
-          seeAllLabel="See all Australian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Australian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -210,6 +215,7 @@ export default function ContractsAndArbitrationPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["arbitration", "civil-procedure", "wages"]} />
         <GuideSources
           sources={[
             { label: "Arbitration and Conciliation Act, 1996 (India Code)", href: "https://www.indiacode.nic.in" },
@@ -225,7 +231,7 @@ export default function ContractsAndArbitrationPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

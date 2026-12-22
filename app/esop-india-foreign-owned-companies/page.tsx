@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -46,6 +46,7 @@ const relatedCards = [
   { title: "Share valuation in India", desc: "FEMA, registered valuer and tax rules.", href: "/share-valuation-india-registered-valuer-fema" },
   { title: "ESOPs for US companies", desc: "Detailed US perspective.", href: "/usa-to-india/esop" },
   { title: "Payroll and expat services", desc: "Perquisite tax through payroll.", href: "/payroll-expat-services" },
+  { title: "Taxes a subsidiary pays", desc: "Rates and dates in one place.", href: "/taxes-for-indian-subsidiary" },
 ]
 
 export default function EsopIndiaForeignOwnedCompaniesPage() {
@@ -56,19 +57,21 @@ export default function EsopIndiaForeignOwnedCompaniesPage() {
         headline={"ESOPs for Employees of Foreign-Owned Indian Companies: Parent Plans, Indian Plans, Valuation and Tax"}
         description={"How foreign groups give equity to Indian employees: parent ESOP and RSU plans, an Indian company ESOP, ESOP valuation, perquisite tax, FEMA and recharges."}
         datePublished="2026-11-07"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en"
       />
 
       <Breadcrumb items={[{ label: "ESOPs in India" }]} />
 
-      <GuideHero eyebrow={"Guide: ESOPs"} title={"ESOPs for Employees of Foreign-Owned Indian Companies: Parent Plans, Indian Plans, Valuation and Tax"} updated="13 November 2026" />
+      <GuideHero eyebrow={"Guide: ESOPs"} title={"ESOPs for Employees of Foreign-Owned Indian Companies: Parent Plans, Indian Plans, Valuation and Tax"} updated="22 December 2026"
+        answer={
+          <>
+          Most foreign-owned Indian companies give employees equity through the foreign parent&apos;s own ESOP or RSU plan rather than an Indian plan, because parent shares are more valuable and liquid. India taxes the benefit as a salary perquisite when an option is exercised or shares are allotted, on the fair market value less the price paid, and the Indian employer withholds that tax. If the Indian company runs its own ESOP instead, it needs shareholder approval under the Companies Act, a minimum one-year vesting period, and a merchant banker&apos;s ESOP valuation of its unlisted shares for perquisite tax. Recharges by the parent need an agreement and transfer pricing support.
+          </>
+        }
+      />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Most foreign-owned Indian companies give employees equity through the foreign parent&apos;s own ESOP or RSU plan rather than an Indian plan, because parent shares are more valuable and liquid. India taxes the benefit as a salary perquisite when an option is exercised or shares are allotted, on the fair market value less the price paid, and the Indian employer withholds that tax. If the Indian company runs its own ESOP instead, it needs shareholder approval under the Companies Act, a minimum one-year vesting period, and a merchant banker&apos;s ESOP valuation of its unlisted shares for perquisite tax. Recharges by the parent need an agreement and transfer pricing support.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <h2 id="choice" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Parent plan or Indian company plan</h2>
@@ -198,6 +201,7 @@ export default function EsopIndiaForeignOwnedCompaniesPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["foreign-investment"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs (India)", href: "https://www.mca.gov.in/" },
@@ -207,7 +211,7 @@ export default function EsopIndiaForeignOwnedCompaniesPage() {
         />
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
         </p>
       </article>
 

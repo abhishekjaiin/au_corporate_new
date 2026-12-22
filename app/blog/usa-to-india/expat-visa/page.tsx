@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -59,7 +59,7 @@ export default function ExpatVisaPage() {
         headline="Sending a US Executive to India: Visa, Housing, Banking and Tax"
         description="How to relocate a US executive to India: employment visa, FRRO registration, housing, banking, tax residency and permanent establishment risk for the parent."
         datePublished="2026-10-07"
-        dateModified="2026-10-14"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
       />
 
@@ -74,17 +74,18 @@ export default function ExpatVisaPage() {
       <GuideHero
         eyebrow="Mobilize: expats"
         title="Sending a US Executive to India: Visa, Housing, Banking and Tax"
-        updated="14 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A US executive who will work in India needs an employment visa sponsored by the Indian company,
           registration with the Foreigners Regional Registration Office for longer stays, housing, a local bank
           account and a tax and social security plan. The assignment can also create a permanent establishment
           risk for the US parent, so the structure and documents should be settled before the move.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -211,7 +212,7 @@ export default function ExpatVisaPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources:{" "}
           <a href="https://www.mca.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Corporate Affairs</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -219,6 +220,7 @@ export default function ExpatVisaPage() {
           and the{" "}
           <a href="https://www.gst.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">GST portal</a>.
         </p>
+        <RuleSources ids={["immigration", "social-security", "wages"]} />
 
         <GuideServiceBox path="/usa-to-india/expat-visa" />
         <GuideCTA
@@ -227,12 +229,7 @@ export default function ExpatVisaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 320 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -256,7 +253,7 @@ export default function ExpatVisaPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

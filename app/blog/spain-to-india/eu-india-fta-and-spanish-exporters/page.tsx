@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/spain-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Spanish companies" },
   { id: "status", label: "Where the agreement stands" },
+  { id: "does-the-trade-agreement-change-how-a-company-is-set-up", label: "Does the trade agreement change how a company is set up?" },
   { id: "cover", label: "What it is reported to cover" },
   { id: "exporters", label: "For Spanish exporters to India" },
   { id: "investors", label: "For Spanish investors in India" },
@@ -28,8 +29,8 @@ const toc = [
 ]
 
 const faqs = [
-  { q: "Has the EU-India trade agreement been concluded?", a: "Negotiations were concluded on 27 January 2026 at the 16th India-EU Summit, according to reports. Signature and ratification are still to come." },
-  { q: "When will it be signed?", a: "Reported as expected in December 2026, after the Commission asked the Council on 11 September 2026 to authorise signing." },
+  { q: "Has the EU-India trade agreement been concluded?", a: "Negotiations were concluded on 27 January 2026 at the 16th India-EU Summit, according to reports. The agreement was signed on 16 December 2026. European Parliament consent and Indian ratification are still to come." },
+  { q: "When will it be signed?", a: "It was signed in Brussels on 16 December 2026. It is not in force yet: European Parliament consent and Indian ratification come next." },
   { q: "When will it enter into force?", a: "Reported as early 2027, subject to European Parliament consent and Indian ratification. The date can move." },
   { q: "What does it cover?", a: "Reported coverage includes goods, services, temporary movement of professionals, financial services and telecoms." },
   { q: "Is investment protection included?", a: "A separate investment protection agreement is being negotiated alongside it." },
@@ -51,10 +52,10 @@ export default function EuIndiaFtaAndSpanishExportersPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="EU-India Free Trade Agreement for Spanish Companies: Status After the January 2026 Conclusion, Services and Investment, Rules of Origin and How to Plan Before It Is in Force"
-        description="The EU-India trade agreement as it affects a Spanish company exporting to or investing in India: the 27 January 2026 conclusion, the signature and ratification steps reported for December 2026 and early 2027, what it is expected to cover, the separate investment protection agreement, and a planning checklist."
+        headline="EU-India Free Trade Agreement for Spanish Companies"
+        description="The EU-India trade agreement as it affects a Spanish company exporting to or investing in India: the 27 January 2026 conclusion, the signature on 16 December 2026, the ratification steps still to come, what it is expected to cover, the separate investment protection agreement, and a planning checklist."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-ES"
       />
@@ -69,23 +70,23 @@ export default function EuIndiaFtaAndSpanishExportersPage() {
 
       <GuideHero
         eyebrow="Trade: EU-India"
-        title="EU-India Free Trade Agreement for Spanish Companies: Status After the January 2026 Conclusion, Services and Investment, Rules of Origin and How to Plan Before It Is in Force"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="EU-India Free Trade Agreement for Spanish Companies"
+        updated="22 December 2026"
+        answer={
+          <>
           The European Union and India concluded negotiations on a free trade agreement on 27 January 2026 at
           the 16th India-EU Summit. According to a September 2026 law firm briefing, the European Commission
-          asked the Council on 11 September 2026 to authorise signature, signing is expected in December 2026
-          and entry into force in early 2027, subject to consent from the European Parliament and ratification
+          asked the Council on 11 September 2026 to authorise signature, the agreement was signed on 16 December 2026 and entry into force is expected in 2027, subject to consent from the European Parliament and ratification
           in India. It is reported to cover goods, services, temporary movement of professionals, financial
           services and telecoms, while an investment protection agreement is being negotiated separately. Until
           the agreement is in force, the existing Indian tariffs, import rules and standards continue to apply.
           A Spanish company should plan its Indian entry on current rules, model the agreement&apos;s benefits
           as upside, and watch the final text for rules of origin and the schedule of tariff cuts.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -102,7 +103,7 @@ export default function EuIndiaFtaAndSpanishExportersPage() {
             <tbody>
               {[
                 ["Concluded", "27 January 2026 at the 16th India-EU Summit"],
-                ["Next steps reported", "Council authorisation to sign requested 11 September 2026; signature expected December 2026"],
+                ["Next steps reported", "Signed 16 December 2026; European Parliament consent and Indian ratification pending"],
                 ["Entry into force", "Reported as early 2027, after European Parliament consent and Indian ratification"],
                 ["Scope reported", "Goods, services, temporary entry of professionals, financial services, telecoms"],
                 ["Investment", "A separate investment protection agreement is being negotiated"],
@@ -122,12 +123,17 @@ export default function EuIndiaFtaAndSpanishExportersPage() {
         <h2 id="status" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Where the agreement stands</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           The agreement has three stages still to run. The European Commission has asked the Council to
-          authorise signature, and a signature is expected around December 2026. The European Parliament must
+          authorise signature, and the agreement was signed on 16 December 2026. The European Parliament must
           then give its consent, and India must complete its own ratification and the legal steps for entry into
           force. Reports point to early 2027 for entry into force, but the date can move, and some parts such as
           investment protection are on a separate track. We rely on a September 2026 briefing by Cyril Amarchand
           Mangaldas for this timetable, and we recommend that you confirm it against the Commission and the
           Indian Ministry of Commerce before a decision turns on it.
+        </p>
+
+        <h2 id="does-the-trade-agreement-change-how-a-company-is-set-up" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Does the trade agreement change how a company is set up?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          No. A trade agreement changes customs duty, services access and business travel. It does not change the Companies Act, FEMA reporting, sector caps for foreign investment or the tax treaty. To claim a lower duty, the goods must meet the rules of origin and travel with a valid certificate or declaration of origin.
         </p>
 
         <h2 id="cover" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What it is reported to cover</h2>
@@ -210,7 +216,7 @@ export default function EuIndiaFtaAndSpanishExportersPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -220,6 +226,7 @@ export default function EuIndiaFtaAndSpanishExportersPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["immigration", "arbitration", "foreign-investment", "branch-liaison-project"]} />
 
         <GuideServiceBox path="/spain-to-india/eu-india-fta-and-spanish-exporters" />
         <GuideCTA
@@ -228,12 +235,7 @@ export default function EuIndiaFtaAndSpanishExportersPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/spain-to-india/faq"
-          seeAllLabel="See all 179 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -256,7 +258,7 @@ export default function EuIndiaFtaAndSpanishExportersPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and Spanish
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Spanish
           rules change often; confirm current requirements before acting.
         </p>
       </article>

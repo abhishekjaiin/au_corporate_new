@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/uk-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for UK companies" },
   { id: "contracts", label: "The contracts a UK group needs for India" },
+  { id: "can-a-uk-court-judgment-be-enforced-directly-in-india", label: "Can a UK court judgment be enforced directly in India?" },
   { id: "law-and-seat", label: "Choosing governing law, forum and seat" },
   { id: "judgments", label: "Enforcing an English court judgment in India" },
   { id: "arbitration", label: "Arbitration and awards" },
@@ -31,6 +32,7 @@ const faqs = [
   { q: "Should a UK company choose English law for its Indian contracts?", a: "For intercompany and high-value cross-border contracts, often yes, with a clear seat. For local customer and employment terms Indian law will usually govern, and an Indian seat may be easier." },
   { q: "What is the stamp duty risk in Indian contracts?", a: "Unstamped or under-stamped agreements can be inadmissible as evidence until the duty and a penalty are paid. The duty depends on the state and the type of document." },
   { q: "Is mediation available in India before going to court?", a: "Yes. The Mediation Act, 2023 provides for pre-litigation mediation and gives settlement agreements enforceable status." },
+  { q: "Can a UK partnership or sole trader set up an Indian subsidiary?", a: "Yes. A UK partnership or individual can be a shareholder, with additional documents and review. The tax and treaty position depends on the structure, so confirm it before investing." },
 ]
 
 const relatedCards = [
@@ -48,7 +50,7 @@ export default function ContractsCourtsArbitrationPage() {
         headline="Contracts, Courts and Arbitration in India for UK Companies: Enforcing English Judgments and Awards"
         description="How a UK company should draft contracts with its Indian subsidiary and customers, choose governing law and seat, and enforce English court judgments and arbitral awards in India."
         datePublished="2026-10-19"
-        dateModified="2026-10-19"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-GB"
       />
@@ -64,18 +66,19 @@ export default function ContractsCourtsArbitrationPage() {
       <GuideHero
         eyebrow="Disputes: UK parent"
         title="Contracts, Courts and Arbitration in India for UK Companies: Enforcing English Judgments and Awards"
-        updated="19 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A UK company can choose English law and an English or Indian seat for its contracts, and the UK is a
           reciprocating territory under Section 44A of India&apos;s Code of Civil Procedure, so a money judgment
           of a UK superior court can be enforced in India by filing it for execution. Arbitral awards from
           London are enforceable as foreign awards under the New York Convention. The sensible choice depends on
           the counterparty&apos;s assets, the speed needed and the subject matter.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -135,6 +138,11 @@ export default function ContractsCourtsArbitrationPage() {
           </table>
         </div>
 
+        <h2 id="can-a-uk-court-judgment-be-enforced-directly-in-india" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Can a UK court judgment be enforced directly in India?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          Yes, in most cases. The UK is a notified reciprocating territory under section 44A of the Code of Civil Procedure, 1908, so a money decree of a superior court can be executed in India without a fresh suit, unless an exception in section 13 applies. Arbitral awards are enforced under Part II of the Arbitration and Conciliation Act, 1996.
+        </p>
+
         <h2 id="law-and-seat" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Choosing governing law, forum and seat</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
           <li><strong>Intercompany contracts:</strong> English law with a London or Singapore seat works, but India may still treat the agreement as subject to Indian public policy, and tax authorities can read it as evidence. Some groups choose Indian law and an Indian seat for simplicity.</li>
@@ -177,7 +185,7 @@ export default function ContractsCourtsArbitrationPage() {
         <p className="text-gray-600 leading-relaxed mb-10">If the parties want an Asian seat rather than London, SIAC arbitration in Singapore is a common choice for UK-India contracts. Indian courts generally enforce SIAC awards as foreign awards under the New York Convention.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -187,6 +195,7 @@ export default function ContractsCourtsArbitrationPage() {
           and the{" "}
           <a href="https://www.gov.uk/get-document-legalised" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">UK legalisation service for apostilles</a>.
         </p>
+        <RuleSources ids={["arbitration", "civil-procedure", "apostille", "social-security"]} />
 
         <GuideServiceBox path="/uk-to-india/contracts-courts-arbitration" />
         <GuideCTA
@@ -195,12 +204,7 @@ export default function ContractsCourtsArbitrationPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/uk-to-india/faq"
-          seeAllLabel="See all 122 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -224,7 +228,7 @@ export default function ContractsCourtsArbitrationPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 19 October 2026. General information only, not legal or tax advice. Indian and UK rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and UK rules
           change often; confirm current requirements before acting.
         </p>
       </article>

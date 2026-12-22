@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -31,7 +31,7 @@ const faqs = [
   { q: "What is the difference between Chinese social insurance and India's provident fund?", a: "China has mandatory social insurance and housing fund contributions. India's EPF is a retirement and pension scheme for covered employees, with ESI for health cover below a wage ceiling and gratuity on exit." },
   { q: "Do I need a written employment contract in India?", a: "Yes. Issue a written appointment letter covering role, pay structure, notice, confidentiality and termination, and check state shops and establishment rules." },
   { q: "What is gratuity?", a: "A lump sum paid on exit after a minimum period of continuous service, calculated from the last drawn basic pay and years of service." },
-  { q: "When did the labour codes come into force?", a: "The four labour codes were reported to have come into force on 21 November 2025. Rules and state implementation are still developing, so confirm the current position." },
+  { q: "When did the labour codes come into force?", a: "The four labour codes came into force on 21 November 2025. The final central rules were notified in May 2026; state rules differ, so check the state where your staff work." },
   { q: "Do Indian employees have a trade union?", a: "Trade unions exist and may be recognised in larger establishments. There is no statutory structure like a Chinese employee congress, but grievance processes and inspections apply." },
   { q: "Is an Employer of Record a long-term solution?", a: "Not usually. It suits a pilot. For a stable team a subsidiary gives control, brand and a clean legal position." },
   { q: "Should a Chinese-owned employer expect extra scrutiny?", a: "Often yes. Keep full records of wages, hours, provident fund and ESI, and written policies, because inspectors and customers look closely at foreign-owned firms." },
@@ -54,7 +54,7 @@ export default function HiringInIndiaPage() {
         headline="Hiring in India as a Chinese Employer: Local Contracts, Statutory Benefits and Managing Mixed Teams"
         description="A guide for Chinese HR teams hiring in India: written contracts, provident fund, ESI, gratuity, labour codes, notice and termination, working hours, grievance rules and the practical issues of managing a mixed Indian and Chinese team."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-CN"
       />
@@ -70,19 +70,20 @@ export default function HiringInIndiaPage() {
       <GuideHero
         eyebrow="People: hiring in India"
         title="Hiring in India as a Chinese Employer: Local Contracts, Statutory Benefits and Managing Mixed Teams"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Hiring in India works differently from China: the contract is regulated by statute and state rules,
           provident fund and ESI are mandatory for most employees, gratuity builds after service, and notice and
           termination follow the labour codes, shops and establishment laws and the contract. Chinese-owned
           employers face the same laws as any other employer, but they also face closer public and regulator
           attention, so clean records matter more. Cost for local management, written policies in English and a
           grievance process from day one.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -103,7 +104,7 @@ export default function HiringInIndiaPage() {
                 ["Provident fund", "Employer and employee contributions through the EPFO for covered establishments"],
                 ["ESI", "Health insurance scheme for employees below the wage ceiling in covered areas"],
                 ["Gratuity", "Lump sum after continuous service, paid on exit with a minimum service period"],
-                ["Labour codes", "The four labour codes were reported in force from 21 November 2025; state rules continue to develop"],
+                ["Labour codes", "The four labour codes came into force on 21 November 2025; state rules continue to develop"],
                 ["Payroll tax", "Withholding Tax on salary under Section 392 of the Income-tax Act, 2025, deposited by the 7th"],
                 ["Grievance and POSH", "Internal Committee required for ten or more employees under the POSH Act"],
               ].map(([k, v]) => (
@@ -175,7 +176,7 @@ export default function HiringInIndiaPage() {
         <h2 id="codes" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The labour codes</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           India has consolidated twenty-nine central labour laws into four codes on wages, industrial relations,
-          social security and occupational safety. They were reported to come into force on 21 November 2025,
+          social security and occupational safety. They came into force on 21 November 2025,
           with rules and state implementation still developing. Ask the payroll provider for a short list of
           changes each quarter, and confirm the current position before drafting contracts.
         </p>
@@ -210,7 +211,7 @@ export default function HiringInIndiaPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -220,6 +221,7 @@ export default function HiringInIndiaPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["social-security", "wages", "immigration"]} />
 
         <GuideServiceBox path="/china-to-india/hiring-in-india" />
         <GuideCTA
@@ -228,12 +230,7 @@ export default function HiringInIndiaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/china-to-india/faq"
-          seeAllLabel="See all 147 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -257,7 +254,7 @@ export default function HiringInIndiaPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Chinese
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Chinese
           rules change often; confirm current requirements before acting.
         </p>
       </article>

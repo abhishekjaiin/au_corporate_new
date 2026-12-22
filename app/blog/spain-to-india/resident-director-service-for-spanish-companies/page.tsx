@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/spain-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Spanish companies" },
   { id: "rule", label: "What the rule says and when it bites" },
+  { id: "what-does-the-law-say-about-a-resident-director", label: "What does the law say about a resident director?" },
   { id: "options", label: "Four ways to fill the seat" },
   { id: "duties", label: "Duties and liability that come with the seat" },
   { id: "nominee", label: "Professional and nominee arrangements: what is acceptable" },
@@ -33,9 +34,10 @@ const faqs = [
   { q: "Can an adviser supply a Resident Director?", a: "Yes, as a professional director on a written scope. The director must have a real role and the ability to decide. AU Corporate can discuss what arrangement fits your plan." },
   { q: "Is a Resident Director personally liable?", a: "Yes. Directors are personally liable for statutory defaults and for fraud, and a formal seat does not remove it." },
   { q: "What if the Resident Director leaves India?", a: "The company may default on the requirement if no director meets the 182-day test. Track the days and appoint a replacement in good time." },
-  { q: "Does the director need annual KYC?", a: "Yes, each director with a DIN completes an annual KYC. Late KYC can lead to deactivation of the DIN." },
+  { q: "Does the director need annual KYC?", a: "No longer. Since 31 March 2026 each director with a DIN files KYC once every three financial years, by 30 June. Late KYC can lead to deactivation of the DIN." },
   { q: "How often must the board meet?", a: "At least four times a year with no more than 120 days between meetings, subject to relaxations for small companies." },
   { q: "Should the Spanish parent insure its directors?", a: "It is worth pricing directors' and officers' cover for the Indian company, especially with a professional or relocated director." },
+  { q: "Can a Spanish citizen be a director of an Indian company?", a: "Yes, once they hold a Director Identification Number and a Digital Signature Certificate." },
 ]
 
 const relatedCards = [
@@ -50,10 +52,10 @@ export default function ResidentDirectorServiceForSpanishCompaniesPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Resident Director for an Indian Subsidiary of a Spanish Company: The 182-Day Rule, Who Can Fill the Role, Duties, Liability and Alternatives"
+        headline="Resident Director for an Indian Subsidiary of a Spanish Company"
         description="Every Indian company needs a director who has lived in India for 182 days. This page explains the rule, the four ways a Spanish group can meet it, the duties and personal liability that come with the seat, what a professional or nominee arrangement must and must not do, and a checklist for appointing one."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-ES"
       />
@@ -68,12 +70,10 @@ export default function ResidentDirectorServiceForSpanishCompaniesPage() {
 
       <GuideHero
         eyebrow="Governance: resident director"
-        title="Resident Director for an Indian Subsidiary of a Spanish Company: The 182-Day Rule, Who Can Fill the Role, Duties, Liability and Alternatives"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Resident Director for an Indian Subsidiary of a Spanish Company"
+        updated="22 December 2026"
+        answer={
+          <>
           Every Indian company must have at least one director who has stayed in India for 182 days or more in
           the financial year. A Spanish group can meet the rule by relocating one of its own executives, by
           hiring an Indian managing director, by appointing a professional director through an adviser, or by
@@ -83,8 +83,11 @@ export default function ResidentDirectorServiceForSpanishCompaniesPage() {
           at least two directors, and the first resident requirement applies for the first financial year in
           proportion to the period. Choose the person for their role in the business first and their residence
           second.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -102,7 +105,7 @@ export default function ResidentDirectorServiceForSpanishCompaniesPage() {
               {[
                 ["Legal rule", "At least one director who has stayed in India for 182 days or more in the financial year"],
                 ["Minimum board", "Two directors for a private limited company"],
-                ["Credentials", "DIN and Digital Signature Certificate for each director; annual director KYC"],
+                ["Credentials", "DIN and Digital Signature Certificate for each director; director KYC every three financial years"],
                 ["Board meetings", "At least four a year, with no more than 120 days between two meetings, with relaxations for small companies"],
                 ["Liability", "Personal liability for statutory defaults and for fraud; the role cannot be a formality"],
                 ["Options", "Relocated Spanish executive; Indian managing director; professional director; Indian partner or co-founder"],
@@ -121,7 +124,7 @@ export default function ResidentDirectorServiceForSpanishCompaniesPage() {
         <h2 id="rule" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What the rule says and when it bites</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           The Companies Act requires every company to have at least one director who has stayed in India for a
-          total of 182 days or more in the previous financial year. For a company in its first year, the
+          total of 182 days or more during the financial year. For a company in its first year, the
           requirement is read in proportion to the period from incorporation to the end of that year. The rule
           is not met by a person who merely holds an Indian passport or lives in India part of the year without
           reaching the day count, and a director who then leaves the country can cause the company to default.
@@ -134,6 +137,11 @@ export default function ResidentDirectorServiceForSpanishCompaniesPage() {
           file without it. Second, Indian banks ask who the resident director is, because that person is the
           contact for notices and for the account. Third, the Registrar and the courts treat the resident
           director as the person to whom notices and prosecutions are addressed if the board is silent.
+        </p>
+
+        <h2 id="what-does-the-law-say-about-a-resident-director" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does the law say about a resident director?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          Section 149(3) of the Companies Act, 2013 requires at least one director who stays in India for 182 days or more during the financial year. Nationality does not matter. In the year of incorporation the days are counted in proportion to the months left in the year.
         </p>
 
         <h2 id="options" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Four ways to fill the seat</h2>
@@ -187,7 +195,7 @@ export default function ResidentDirectorServiceForSpanishCompaniesPage() {
           <li>Attend the board meetings and record dissent in the minutes.</li>
           <li>Make sure the statutory registers and the annual returns are filed on time.</li>
           <li>Disclose interests and avoid votes where conflicted.</li>
-          <li>Complete the annual KYC for the Director Identification Number.</li>
+          <li>Complete the KYC for the Director Identification Number once every three financial years, by 30 June.</li>
           <li>Keep the Indian directors informed of the Spanish group&apos;s instructions so that decisions are taken by the board and not merely signed by it.</li>
         </ul>
 
@@ -234,7 +242,7 @@ export default function ResidentDirectorServiceForSpanishCompaniesPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -244,6 +252,7 @@ export default function ResidentDirectorServiceForSpanishCompaniesPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["companies", "immigration", "branch-liaison-project"]} />
 
         <GuideServiceBox path="/spain-to-india/resident-director-service-for-spanish-companies" />
         <GuideCTA
@@ -252,12 +261,7 @@ export default function ResidentDirectorServiceForSpanishCompaniesPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/spain-to-india/faq"
-          seeAllLabel="See all 179 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -280,7 +284,7 @@ export default function ResidentDirectorServiceForSpanishCompaniesPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and Spanish
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Spanish
           rules change often; confirm current requirements before acting.
         </p>
       </article>

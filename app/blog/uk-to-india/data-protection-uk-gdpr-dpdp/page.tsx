@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -48,7 +48,7 @@ export default function DataProtectionUkGdprDpdpPage() {
         headline="Data Protection for a UK Group with an Indian Subsidiary: UK GDPR Transfers and India's DPDP Act"
         description="How a UK company moves personal data to and from an Indian subsidiary: UK GDPR transfer rules, India's Digital Personal Data Protection Act and Rules, timelines, and practical contract terms."
         datePublished="2026-10-19"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-GB"
       />
@@ -64,19 +64,20 @@ export default function DataProtectionUkGdprDpdpPage() {
       <GuideHero
         eyebrow="Data: UK GDPR and DPDP"
         title="Data Protection for a UK Group with an Indian Subsidiary: UK GDPR Transfers and India's DPDP Act"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           An Indian subsidiary that handles personal data of UK customers or staff makes that data a restricted
           transfer under UK GDPR, because India does not have UK adequacy. The UK group needs a transfer
           mechanism, a risk assessment and security terms. India&apos;s Digital Personal Data Protection Act
           applies on top, with the main obligations starting on 13 May 2027. Processing only for a foreign
           controller under contract is largely exempt from the Indian notice and consent duties, but not from
           the security safeguards.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -187,7 +188,7 @@ export default function DataProtectionUkGdprDpdpPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -197,6 +198,7 @@ export default function DataProtectionUkGdprDpdpPage() {
           and the{" "}
           <a href="https://www.gov.uk/get-document-legalised" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">UK legalisation service for apostilles</a>.
         </p>
+        <RuleSources ids={["dpdp", "social-security", "arbitration"]} />
 
         <GuideServiceBox path="/uk-to-india/data-protection-uk-gdpr-dpdp" />
         <GuideCTA
@@ -205,12 +207,7 @@ export default function DataProtectionUkGdprDpdpPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/uk-to-india/faq"
-          seeAllLabel="See all 122 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -234,7 +231,7 @@ export default function DataProtectionUkGdprDpdpPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and UK rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and UK rules
           change often; confirm current requirements before acting.
         </p>
       </article>

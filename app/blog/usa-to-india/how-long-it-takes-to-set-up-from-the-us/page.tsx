@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/usa-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for US companies" },
   { id: "plan", label: "The schedule" },
+  { id: "how-long-does-each-stage-take", label: "How long does each stage take?" },
   { id: "week", label: "Week by week" },
   { id: "tz", label: "Working across the time difference" },
   { id: "delays", label: "What delays a US project" },
@@ -54,7 +55,7 @@ export default function HowLongItTakesToSetUpFromTheUsPage() {
         headline="How Long Does a US Company Take to Set Up in India? A Realistic Timeline from Decision to First Invoice, with Delaware Documents and US Time Zones"
         description="A schedule for a US parent: US documents and apostille, Indian incorporation, bank onboarding across a 9.5 to 12.5 hour time difference, remittance and the 60-day and 30-day deadlines, plus what to do when a customer deadline forces speed."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-US"
       />
@@ -70,11 +71,9 @@ export default function HowLongItTakesToSetUpFromTheUsPage() {
       <GuideHero
         eyebrow="Timeline: planning"
         title="How Long Does a US Company Take to Set Up in India? A Realistic Timeline from Decision to First Invoice, with Delaware Documents and US Time Zones"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           From a board decision to a company that can invoice usually takes about two to three months. US
           documents, with notary and apostille, take one to three weeks. Incorporation in India takes two to
           three weeks from a complete file, and the bank account takes one to four weeks, often the longest
@@ -84,8 +83,11 @@ export default function HowLongItTakesToSetUpFromTheUsPage() {
           in the US morning is read in India the next day, and queries and signatures can lose a day each time.
           Plan for that rhythm and run the US documents, the Indian name and director steps and the bank
           discussion in parallel.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -151,6 +153,11 @@ export default function HowLongItTakesToSetUpFromTheUsPage() {
           </table>
         </div>
 
+        <h2 id="how-long-does-each-stage-take" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How long does each stage take?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          Allow 1 to 3 weeks to sign, notarise and apostille the parent&apos;s documents. From complete documents, allow 4 to 6 weeks: 7 to 15 working days for the MCA stage, and the rest to open the bank account.
+        </p>
+
         <h2 id="week" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Week by week</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
           <li><strong>Week 1:</strong> approvals; decide the Resident Director; start the US documents and the director credentials.</li>
@@ -195,7 +202,7 @@ export default function HowLongItTakesToSetUpFromTheUsPage() {
                 ["Money received from the US parent", "Within 60 days", "Allot shares"],
                 ["Shares allotted", "Within 30 days", "FC-GPR filed"],
                 ["Incorporation", "Within 180 days", "INC-20A filed"],
-                ["Financial year end of 31 March", "By 30 September", "Annual general meeting; director KYC"],
+                ["Financial year end of 31 March", "By 30 September", "Annual general meeting"],
               ].map((row, i) => (
                 <tr key={row[0]} className={i % 2 === 1 ? "bg-gray-50" : undefined}>
                   <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">{row[0]}</th>
@@ -219,7 +226,7 @@ export default function HowLongItTakesToSetUpFromTheUsPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -229,6 +236,7 @@ export default function HowLongItTakesToSetUpFromTheUsPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["apostille", "foreign-investment", "fema-reporting", "companies"]} />
 
         <GuideServiceBox path="/usa-to-india/how-long-it-takes-to-set-up-from-the-us" />
         <GuideCTA
@@ -237,12 +245,7 @@ export default function HowLongItTakesToSetUpFromTheUsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all the FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -265,7 +268,7 @@ export default function HowLongItTakesToSetUpFromTheUsPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and US rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and US rules
           change often; confirm current requirements before acting.
         </p>
       </article>

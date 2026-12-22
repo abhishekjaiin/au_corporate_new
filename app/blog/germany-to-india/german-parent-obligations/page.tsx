@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -49,7 +49,7 @@ export default function GermanParentObligationsPage() {
         headline="What a German Parent Company Owes at Home When It Owns an Indian Subsidiary"
         description="German-side duties for a parent with an Indian subsidiary: corporation and trade tax, the 95% participation exemption, notification of foreign holdings, Bundesbank reports, CFC rules, HGB consolidation, anti-bribery law and Pillar Two."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -65,11 +65,9 @@ export default function GermanParentObligationsPage() {
       <GuideHero
         eyebrow="German parent: tax and law at home"
         title="What a German Parent Company Owes at Home When It Owns an Indian Subsidiary"
-        updated="26 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A German GmbH or AG that owns an Indian subsidiary pays corporation tax of 15% plus the solidarity
           surcharge and municipal trade tax, which together come to roughly 30%, but dividends and share gains
           from a qualifying foreign subsidiary are 95% exempt, so the German cost on an Indian dividend is
@@ -77,8 +75,11 @@ export default function GermanParentObligationsPage() {
           where thresholds are met, consolidate under German accounting rules, keep the Transparenzregister
           current and apply German anti-bribery and supply-chain law to the Indian team. This page lists
           German-side points for your German advisers to confirm; we advise on the Indian side.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -174,7 +175,7 @@ export default function GermanParentObligationsPage() {
         <p className="text-gray-600 leading-relaxed mb-10">If the German group files country-by-country reporting (CbCR) in Germany, the Indian subsidiary must notify the Indian tax authority, and the master file (Form 3CEAA under the previous rules) is due where India&apos;s thresholds are met. Company law filings must also identify the ultimate beneficial owner behind the GmbH or AG, which for family-owned groups often means naming the family shareholders.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -184,6 +185,7 @@ export default function GermanParentObligationsPage() {
           and the{" "}
           <a href="https://www.bundesbank.de/en" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Deutsche Bundesbank</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "companies"]} />
 
         <GuideServiceBox path="/germany-to-india/german-parent-obligations" />
         <GuideCTA
@@ -192,12 +194,7 @@ export default function GermanParentObligationsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/germany-to-india/faq"
-          seeAllLabel="See all 146 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -221,7 +218,7 @@ export default function GermanParentObligationsPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and German
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and German
           rules change often; confirm current requirements before acting.
         </p>
       </article>

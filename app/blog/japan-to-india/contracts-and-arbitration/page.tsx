@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/japan-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Japanese companies" },
   { id: "templates", label: "Adapting Japanese templates for India" },
+  { id: "can-a-japanese-court-judgment-be-enforced-directly-in-india", label: "Can a Japanese court judgment be enforced directly in India?" },
   { id: "intercompany", label: "The intercompany agreement with the parent" },
   { id: "disputes", label: "Courts or arbitration" },
   { id: "clause", label: "Drafting the arbitration clause" },
@@ -37,6 +38,8 @@ const faqs = [
   { q: "Do intercompany agreements need to be signed before services start?", a: "Yes. A signed agreement before the first invoice supports the transfer pricing method, the Withholding Tax position and the deduction of the expense in India." },
   { q: "Can a liquidated damages clause be enforced as written in India?", a: "An Indian court awards reasonable compensation up to the agreed amount, not the agreed amount automatically, so draft the figure as a genuine pre-estimate." },
   { q: "Is there a time limit for an arbitration in India?", a: "A domestic award must be made within 12 months of the completion of pleadings, extendable by six months by consent. International commercial arbitration is outside this limit." },
+  { q: "Who can sign contracts for the Indian company?", a: "Directors or officers authorised by a board resolution or power of attorney, within the limits the board sets." },
+  { q: "How are disputes with Indian customers usually resolved?", a: "By arbitration under the contract, often seated in Singapore, Tokyo or India, because Japanese court judgments cannot be executed directly in India." },
 ]
 
 const relatedCards = [
@@ -55,7 +58,7 @@ export default function ContractsAndArbitrationPage() {
         headline="Contracts and Arbitration in India for Japanese Companies"
         description="Contracts for a Japanese-owned Indian subsidiary: intercompany agreements, adapting Japanese templates, JCAA or SIAC arbitration, enforcing awards and why Japanese court judgments need a fresh suit."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -71,14 +74,15 @@ export default function ContractsAndArbitrationPage() {
       <GuideHero
         eyebrow="Defend: contracts and arbitration"
         title="Contracts and Arbitration in India for Japanese Companies"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          Japanese groups usually arrive with careful contract templates, but they need adapting for India: stamp duty, Indian employment law and data rules apply whatever the governing law says. For disputes, arbitration is the practical choice, because Japan is not a reciprocating territory under Section 44A, so a Japanese court judgment cannot be executed directly in India, while an award seated in Japan or Singapore can be enforced here under the New York Convention.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Japanese groups usually arrive with careful contract templates, but they need adapting for India: stamp duty, Indian employment law and data rules apply whatever the governing law says. For disputes, arbitration is the practical choice, because Japan is not a reciprocating territory under Section 44A, so a Japanese court judgment cannot be executed directly in India, while an award seated in Japan or Singapore can be enforced here under the New York Convention.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -117,6 +121,11 @@ export default function ContractsAndArbitrationPage() {
         <p className="text-gray-600 leading-relaxed mb-10">
           Keep one controlling language. Where a Japanese version is also signed, state that the English text prevails, because that is the text an Indian court or tribunal will read.
         </p>
+        <h2 id="can-a-japanese-court-judgment-be-enforced-directly-in-india" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Can a Japanese court judgment be enforced directly in India?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          No. Japan is not a notified reciprocating territory under section 44A of the Code of Civil Procedure, 1908, so the winner files a fresh suit in India on the judgment, within three years. An arbitral award made in a New York Convention country that India has notified is enforced directly under Part II of the Arbitration and Conciliation Act, 1996, which is why most contracts choose arbitration.
+        </p>
+
         <h2 id="intercompany" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The intercompany agreement with the parent</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Every flow between the Japanese parent and the Indian subsidiary needs a written agreement signed before the work starts: engineering or software services, sales support, royalties for technology or the brand, secondment of chuzaiin, and any loan. The agreement supports the transfer pricing position, the Withholding Tax treatment at the 10% treaty rate for fees and royalties, and the permanent establishment analysis. Its invoicing terms should match what the parent&apos;s accounting team actually books.
@@ -213,12 +222,7 @@ export default function ContractsAndArbitrationPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all Japanese FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Japanese parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -226,6 +230,7 @@ export default function ContractsAndArbitrationPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["arbitration", "civil-procedure", "dpdp"]} />
         <GuideSources
           sources={[
             { label: "Arbitration and Conciliation Act, 1996 (India Code)", href: "https://www.indiacode.nic.in" },
@@ -242,7 +247,7 @@ export default function ContractsAndArbitrationPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -42,6 +42,13 @@ const faqs = [
   { q: "What does CTC mean in an Indian offer?", a: "Cost to company: the employer's total annual cost for the employee, including employer provident fund, gratuity provision and benefits." },
   { q: "How is gratuity calculated?", a: "15 days' wages for each year of service, on 26 working days a month, capped at ₹20 lakh." },
   { q: "Can a Russian-owned company hire through an Employer of Record first?", a: "Yes. An Employer of Record employs the staff on its own Indian contracts while the company is set up, and the team can transfer later. It is a common bridge when bank onboarding for the new company is slow." },
+  { q: "Do I need an employment contract in India?", a: "Yes, a written appointment letter is standard and needed for clarity on pay, notice and confidentiality." },
+  { q: "Who deducts income tax on salary?", a: "The employer, under Section 392 of the Income-tax Act, 2025, depositing by the 7th of the following month." },
+  { q: "Can I include a non-compete clause?", a: "A post-employment non-compete is generally not enforceable in India, so use confidentiality and carefully drafted non-solicitation terms." },
+  { q: "Have the labour codes taken effect?", a: "They came into force on 21 November 2025. The final central rules were notified in May 2026; state rules differ, so check the state where your staff work." },
+  { q: "Do I need a sexual harassment committee?", a: "Employers with 10 or more employees must form an Internal Committee under the POSH Act." },
+  { q: "How does this differ from Russia?", a: "Termination, leave, provident fund and wage-payment rules differ. Use Indian counsel for the handbook and contracts." },
+  { q: "Is provident fund mandatory?", a: "For covered establishments, yes. Check the thresholds and apply for registration early." },
 ]
 
 const relatedCards = [
@@ -56,10 +63,10 @@ export default function HiringInIndiaPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Hiring Staff in India as a Russian-Owned Company: Employment Contracts, Provident Fund, ESI, Gratuity and Labour Codes"
+        headline="Hiring Staff in India as a Russian-Owned Company"
         description="How a Russian-owned Indian subsidiary hires locally: offer and employment contracts, payroll taxes, provident fund, ESI, gratuity, labour codes, shops and establishments law, notice periods, POSH and differences from Russian labour practice."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -74,15 +81,16 @@ export default function HiringInIndiaPage() {
 
       <GuideHero
         eyebrow="People: hiring"
-        title="Hiring Staff in India as a Russian-Owned Company: Employment Contracts, Provident Fund, ESI, Gratuity and Labour Codes"
-        updated="13 November 2026"
+        title="Hiring Staff in India as a Russian-Owned Company"
+        updated="22 December 2026"
+        answer={
+          <>
+          A Russian-owned Indian subsidiary hires under Indian law: written contracts, monthly tax deduction, provident fund, ESI for lower-paid staff, gratuity after five years and the four labour codes. Two things are specific to Russian ownership. Banks screen salary and vendor payments more closely, so payroll funding must come through an accepted channel, and Russian employment practice, such as the trudovaya knizhka and Russian notice rules, does not carry over.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          A Russian-owned Indian subsidiary hires under Indian law: written contracts, monthly tax deduction, provident fund, ESI for lower-paid staff, gratuity after five years and the four labour codes. Two things are specific to Russian ownership. Banks screen salary and vendor payments more closely, so payroll funding must come through an accepted channel, and Russian employment practice, such as the trudovaya knizhka and Russian notice rules, does not carry over.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -237,12 +245,7 @@ export default function HiringInIndiaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/russia-to-india/faq"
-          seeAllLabel="See all Russian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Russian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -250,6 +253,7 @@ export default function HiringInIndiaPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["social-security", "wages"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Labour and Employment", href: "https://labour.gov.in" },
@@ -265,7 +269,7 @@ export default function HiringInIndiaPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

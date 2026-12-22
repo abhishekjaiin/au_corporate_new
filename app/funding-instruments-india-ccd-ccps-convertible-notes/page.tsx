@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -39,6 +39,9 @@ const relatedCards = [
   { title: "Share valuation in India", desc: "Valuation rules for each issue.", href: "/share-valuation-india-registered-valuer-fema" },
   { title: "FEMA and RBI compliance", desc: "FC-GPR and Form CN filings.", href: "/fema-rbi-compliance" },
   { title: "Cost of setting up a subsidiary", desc: "Planning the first capital.", href: "/cost-of-setting-up-a-subsidiary-in-india" },
+  { title: "Share capital for a subsidiary", desc: "Equity or a loan from the parent.", href: "/share-capital-for-indian-subsidiary" },
+  { title: "FC-GPR filing", desc: "Deadline, documents and late fee.", href: "/fc-gpr-filing" },
+  { title: "Loan from the parent company", desc: "External commercial borrowing in plain words.", href: "/parent-company-loan-ecb-india" },
 ]
 
 export default function FundingInstrumentsIndiaCcdCcpsConvertibleNotesPage() {
@@ -49,19 +52,21 @@ export default function FundingInstrumentsIndiaCcdCcpsConvertibleNotesPage() {
         headline={"Funding Instruments for Indian Companies: Compulsorily Convertible Debentures, CCPS, Convertible Notes and Rights Issues"}
         description={"How foreign investors fund an Indian company: equity, compulsorily convertible debentures and preference shares, convertible notes for start-ups, and the rules."}
         datePublished="2026-11-07"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en"
       />
 
       <Breadcrumb items={[{ label: "Funding Instruments" }]} />
 
-      <GuideHero eyebrow={"Guide: funding instruments"} title={"Funding Instruments for Indian Companies: Compulsorily Convertible Debentures, CCPS, Convertible Notes and Rights Issues"} updated="13 November 2026" />
+      <GuideHero eyebrow={"Guide: funding instruments"} title={"Funding Instruments for Indian Companies"} updated="22 December 2026"
+        answer={
+          <>
+          A foreign investor can fund an Indian company with equity shares, compulsorily convertible preference shares (CCPS) or compulsorily convertible debentures (CCDs), all of which count as foreign direct investment. Instruments that are optionally convertible or not convertible are treated as external commercial borrowings instead. Convertible notes are available only to recognised start-ups, within set limits. Every FDI instrument must be priced at no less than fair value, with the conversion formula fixed when it is issued, and reported in Form FC-GPR, or Form CN for convertible notes, within 30 days. Company-law steps differ for a rights issue and a private placement.
+          </>
+        }
+      />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          A foreign investor can fund an Indian company with equity shares, compulsorily convertible preference shares (CCPS) or compulsorily convertible debentures (CCDs), all of which count as foreign direct investment. Instruments that are optionally convertible or not convertible are treated as external commercial borrowings instead. Convertible notes are available only to recognised start-ups, within set limits. Every FDI instrument must be priced at no less than fair value, with the conversion formula fixed when it is issued, and reported in Form FC-GPR, or Form CN for convertible notes, within 30 days. Company-law steps differ for a rights issue and a private placement.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <h2 id="compare" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The instruments compared</h2>
@@ -161,6 +166,7 @@ export default function FundingInstrumentsIndiaCcdCcpsConvertibleNotesPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["foreign-investment", "fema-reporting", "ecb"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs (India)", href: "https://www.mca.gov.in/" },
@@ -169,7 +175,7 @@ export default function FundingInstrumentsIndiaCcdCcpsConvertibleNotesPage() {
         />
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
         </p>
       </article>
 

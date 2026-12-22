@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -40,6 +40,9 @@ const faqs = [
   { q: "What is the reverse charge?", a: "A mechanism where the business customer, not the seller, accounts for VAT on a cross-border supply." },
   { q: "What are the fee and time to strike off an Indian company?", a: "Striking off an Indian company under Section 248 of the Companies Act, 2013 uses Form STK-2 with a government fee of ₹10,000 and typically takes 3 to 6 months. The company must have carried on no business for the two preceding financial years, or not started within a year, and have no liabilities." },
   { q: "What tax applies when selling the shares of an Indian subsidiary?", a: "Long-term capital gains on unlisted shares of an Indian subsidiary are taxed at 12.5% where the shares are held for more than 24 months, plus surcharge and cess, subject to treaty relief. A sale between a resident and a non-resident is reported in Form FC-TRS within 60 days." },
+  { q: "How do we sell the shares of the Indian subsidiary?", a: "Selling the shares of an Indian subsidiary to an Indian resident follows FEMA pricing and reporting rules, and the seller pays capital gains tax subject to treaty relief. A sale to another non-resident has its own tax and reporting rules. Selling the US parent itself can also trigger Indian tax under the indirect transfer rules." },
+  { q: "How do mergers and demergers work in India?", a: "Mergers and demergers are carried out through a scheme approved by the National Company Law Tribunal. A fast-track route is available for mergers between a holding company and its wholly owned subsidiary. Cross-border mergers are permitted under FEMA rules and follow specific conditions." },
+  { q: "Can we sell or close the Indian subsidiary later?", a: "A US parent can sell or close the Indian subsidiary later by selling the shares or the business, merging the subsidiary into another group company, or closing it through strike-off or voluntary liquidation. Each route has its own tax and RBI reporting steps, so the exit should be planned before investing." },
 ]
 
 const relatedCards = [
@@ -57,7 +60,7 @@ export default function RestructuringAndExitPage() {
         headline="Restructuring, Mergers and Exit: Your Options for a US-Owned Indian Subsidiary"
         description="Options to restructure, sell, merge or close an Indian subsidiary: share sale, slump sale, merger, buyback, strike-off and liquidation, with tax and RBI steps."
         datePublished="2026-10-07"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
       />
 
@@ -72,17 +75,18 @@ export default function RestructuringAndExitPage() {
       <GuideHero
         eyebrow="Scale and exit"
         title="Restructuring, Mergers and Exit: Your Options for a US-Owned Indian Subsidiary"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           An Indian subsidiary can be restructured, sold or closed in several ways: a sale of shares, a sale of
           the business as a going concern (a slump sale), a merger or demerger through a scheme, a buyback or
           capital reduction, or closure through strike-off or voluntary liquidation. Each route has its own tax,
           FEMA and Companies Act steps, so choose the route before you invest, not at exit.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -220,7 +224,7 @@ export default function RestructuringAndExitPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources:{" "}
           <a href="https://www.mca.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Corporate Affairs</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -228,6 +232,7 @@ export default function RestructuringAndExitPage() {
           and the{" "}
           <a href="https://www.gst.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">GST portal</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "companies", "fema-reporting"]} />
 
         <GuideServiceBox path="/usa-to-india/restructuring-and-exit" />
         <GuideCTA
@@ -236,12 +241,7 @@ export default function RestructuringAndExitPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 320 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -266,7 +266,7 @@ export default function RestructuringAndExitPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

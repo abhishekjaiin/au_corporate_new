@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/singapore-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Singapore companies" },
   { id: "indian", label: "The Indian calendar" },
+  { id: "what-does-a-late-roc-filing-cost", label: "What does a late ROC filing cost?" },
   { id: "sg", label: "The Singapore parent's calendar" },
   { id: "align", label: "Aligning two year ends" },
   { id: "quarters", label: "A working year for a 31 December parent" },
@@ -30,10 +31,13 @@ const faqs = [
   { q: "Does the Indian subsidiary need to follow the Singapore year end?", a: "No. Indian companies generally use a 1 April to 31 March year. Prepare a reconciliation or a special-period pack for the parent's consolidation." },
   { q: "When does the Singapore parent file its annual return?", a: "Within seven months of its year end for a non-listed company, after holding its AGM within six months." },
   { q: "When is Form FC-GPR due?", a: "Within 30 days of allotment of shares." },
-  { q: "When is director KYC due?", a: "By 30 September each year for directors holding a DIN." },
+  { q: "When is director KYC due?", a: "Once every three financial years, by 30 June, for every director with a DIN. The rule changed from yearly to three-yearly on 31 March 2026." },
   { q: "Do dates change under the new Income-tax Act?", a: "Some forms and sections have changed from 1 April 2026. Confirm the current due dates every year." },
   { q: "What happens if a compliance date is missed?", a: "Usually a late fee and interest, and for some filings a penalty; repeated compliance failures can lead to notices and difficulties with banks. A shared compliance calendar avoids most of them." },
   { q: "Can the Singapore parent outsource Indian compliance?", a: "Yes. Most groups outsource accounting, tax, GST, payroll and secretarial compliance to an Indian firm, with a monthly compliance report to the parent." },
+  { q: "What corporate tax rate does an Indian subsidiary pay?", a: "Under the concessional regime without incentives, a domestic company pays 22% plus surcharge and cess, about 25.17%. Other regimes and rates apply to specific cases." },
+  { q: "Must the Indian subsidiary register for GST?", a: "Registration is required above turnover thresholds and in some other cases, such as interstate supplies and reverse-charge liabilities. Services exported to the Singapore parent can be zero-rated where the conditions are met." },
+  { q: "Does an Indian subsidiary need an audit?", a: "Yes. Every company must have its accounts audited by a Chartered Accountant firm each year, whatever its size, and appoint the auditor within 30 days of incorporation." },
 ]
 
 const relatedCards = [
@@ -51,7 +55,7 @@ export default function ComplianceCalendarPage() {
         headline="Compliance Calendar: Indian Dates for the Subsidiary, Beside the Singapore Parent's Dates"
         description="A calendar of Indian monthly, quarterly and annual filings for a subsidiary of a Singapore company, with the Singapore parent's ACRA and IRAS dates alongside and a note on year-end alignment."
         datePublished="2026-10-21"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-SG"
       />
@@ -67,18 +71,19 @@ export default function ComplianceCalendarPage() {
       <GuideHero
         eyebrow="Compliance: the annual calendar"
         title="Compliance Calendar: Indian Dates for the Subsidiary, Beside the Singapore Parent's Dates"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           An Indian subsidiary has monthly, quarterly and annual filings on a 31 March year end, while many
           Singapore parents close on 31 December. The result is two calendars that overlap, with tax, audit and
           AGM dates falling in different seasons. This page lists the Indian dates, the Singapore parent&apos;s
           dates beside them and the points where the two must agree, such as the consolidation pack, the
           transfer pricing report and the dividend decision.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -134,7 +139,7 @@ export default function ComplianceCalendarPage() {
                 ["Income tax return and Form 48", "Annual", "By the due date; transfer pricing cases later", "Income-tax Act, 2025"],
                 ["FLA return", "Annual", "By 15 July", "RBI"],
                 ["Form FC-GPR", "Per share issue", "Within 30 days of allotment", "RBI"],
-                ["Director KYC", "Annual", "By 30 September", "MCA"],
+                ["Director KYC", "Every three years", "By 30 June", "MCA"],
               ].map((row, i) => (
                 <tr key={row[0]} className={i % 2 === 1 ? "bg-gray-50" : undefined}>
                   <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">{row[0]}</th>
@@ -151,6 +156,14 @@ export default function ComplianceCalendarPage() {
           <strong>Note on the new tax law.</strong> The Income-tax Act, 2025 and the Income-tax Rules, 2026
           apply from 1 April 2026, so form names, sections and some dates have changed. Confirm each year.
         </div>
+
+        <h2 id="what-does-a-late-roc-filing-cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does a late ROC filing cost?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Form AOC-4 is due within 30 days of the AGM (section 137) and Form MGT-7 within 60 days (section 92). Late filing adds ₹100 per day for each form with no upper limit, and further penalties can follow. Director KYC (Form DIR-3 KYC) is now due once every three financial years, by 30 June.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          A form filed 60 days late therefore costs ₹6,000 on top of the normal fee. A Singapore company can choose its year end; moving it to 31 March removes a second close.
+        </p>
 
         <h2 id="sg" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The Singapore parent&apos;s calendar</h2>
         <div className="overflow-x-auto mb-8">
@@ -204,7 +217,7 @@ export default function ComplianceCalendarPage() {
               {[
                 ["January to March", "Advance tax 15 March; year end 31 March; accounts closing", "Parent audit under way; estimated chargeable income due"],
                 ["April to June", "Audit; TDS returns; start of FLA return; advance tax 15 June", "Parent AGM within 6 months"],
-                ["July to September", "FLA by 15 July; AGM by 30 September; director KYC; advance tax 15 September", "ACRA annual return within 7 months"],
+                ["July to September", "FLA by 15 July; AGM by 30 September; advance tax 15 September", "ACRA annual return within 7 months"],
                 ["October to December", "AOC-4 and MGT-7; income tax return and Form 48; advance tax 15 December", "Tax return; transfer pricing documentation"],
               ].map((row, i) => (
                 <tr key={row[0]} className={i % 2 === 1 ? "bg-gray-50" : undefined}>
@@ -237,7 +250,7 @@ export default function ComplianceCalendarPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -247,6 +260,7 @@ export default function ComplianceCalendarPage() {
           and the{" "}
           <a href="https://www.sal.org.sg/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Singapore Academy of Law (apostilles)</a>.
         </p>
+        <RuleSources ids={["fema-reporting", "companies", "cgst", "social-security", "foreign-investment"]} />
 
         <GuideServiceBox path="/singapore-to-india/compliance-calendar" />
         <GuideCTA
@@ -255,12 +269,7 @@ export default function ComplianceCalendarPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/singapore-to-india/faq"
-          seeAllLabel="See all 143 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -285,7 +294,7 @@ export default function ComplianceCalendarPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Singapore
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
       </article>

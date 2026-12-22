@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/spain-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Spanish companies" },
   { id: "why", label: "What the Indian recipient needs from the paper" },
+  { id: "which-rule-sets-the-notary-and-apostille-requirement", label: "Which rule sets the notary and apostille requirement?" },
   { id: "list", label: "Documents normally required" },
   { id: "apostille", label: "How the apostille works in Spain" },
   { id: "translation", label: "Sworn translation into English" },
@@ -35,6 +36,7 @@ const faqs = [
   { q: "Do the directors need Indian credentials?", a: "Yes. Each proposed director needs a DIN and a Digital Signature Certificate before the incorporation form is filed." },
   { q: "What if the Indian recipient refuses an apostille?", a: "Ask it to state the requirement in writing and approach the Indian Embassy in Madrid or the Consulate General in Barcelona." },
   { q: "Can a lawyer in India sign for my company?", a: "Only under a power of attorney that has been notarised, apostilled, translated and stamped in India." },
+  { q: "Does India accept Spanish documents?", a: "Yes, with a notarial or registry document, an apostille and a sworn English translation. Spain and India are both parties to the Apostille Convention." },
 ]
 
 const relatedCards = [
@@ -49,10 +51,10 @@ export default function DocumentsApostilleAndSwornTranslationPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Preparing Spanish Documents for an Indian Subsidiary: Escritura, Registro Mercantil Extracts, Apostille and Sworn Translation into English"
+        headline="Preparing Spanish Documents for an Indian Subsidiary"
         description="How to prepare Spanish company and director documents for Indian filings: why Spain and India both accept the apostille, notarial deeds and Mercantile Registry certificates, sworn translation, the Indian missions in Madrid and Barcelona, and a document checklist."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-ES"
       />
@@ -67,12 +69,10 @@ export default function DocumentsApostilleAndSwornTranslationPage() {
 
       <GuideHero
         eyebrow="Documents: apostille and translation"
-        title="Preparing Spanish Documents for an Indian Subsidiary: Escritura, Registro Mercantil Extracts, Apostille and Sworn Translation into English"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Preparing Spanish Documents for an Indian Subsidiary"
+        updated="22 December 2026"
+        answer={
+          <>
           Spain and India are both parties to the Apostille Convention, so a Spanish public document can be
           recognised in India with an apostille and without consular legalisation. The usual Spanish route is a
           notarial document (escritura or acta) or a certificate from the Mercantile Registry (certificación del
@@ -81,8 +81,11 @@ export default function DocumentsApostilleAndSwornTranslationPage() {
           notary or official; it does not turn a weak document into a strong one, so decide first what the
           Indian recipient needs: proof of existence, proof of authority, proof of ownership or proof of net
           worth. Keep names, addresses and identity numbers consistent in every paper.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -125,6 +128,14 @@ export default function DocumentsApostilleAndSwornTranslationPage() {
           capital, wants evidence of the remitter and the purpose. The tax department wants the tax residency
           certificate. A clean file starts with a map of which document serves which reader, so that nothing is
           apostilled twice or forgotten.
+        </p>
+
+        <h2 id="which-rule-sets-the-notary-and-apostille-requirement" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Which rule sets the notary and apostille requirement?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Rule 13(5) of the Companies (Incorporation) Rules, 2014 sets how a foreign subscriber&apos;s signature and address are proved. Documents signed in a Hague Apostille Convention country are notarised and apostilled; elsewhere they are notarised and authenticated by the Indian mission. The registrar rejects a filing whose names or addresses do not match across the set.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For Spanish notarial documents the apostille comes from the regional notarial college (Colegio Notarial).
         </p>
 
         <h2 id="list" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Documents normally required</h2>
@@ -200,7 +211,7 @@ export default function DocumentsApostilleAndSwornTranslationPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -210,6 +221,7 @@ export default function DocumentsApostilleAndSwornTranslationPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["apostille", "fema-reporting"]} />
 
         <GuideServiceBox path="/spain-to-india/documents-apostille-and-sworn-translation" />
         <GuideCTA
@@ -218,12 +230,7 @@ export default function DocumentsApostilleAndSwornTranslationPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/spain-to-india/faq"
-          seeAllLabel="See all 179 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -246,7 +253,7 @@ export default function DocumentsApostilleAndSwornTranslationPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and Spanish
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Spanish
           rules change often; confirm current requirements before acting.
         </p>
       </article>

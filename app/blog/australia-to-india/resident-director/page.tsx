@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -36,12 +36,20 @@ const faqs = [
   { q: "Does a professional resident director control the bank account?", a: "No. A professional director signs statutory documents only." },
   { q: "Can a resident director become tax resident in both countries?", a: "Yes. Article 4 of the India-Australia treaty then decides residence for treaty purposes." },
   { q: "What do Australian non-resident directors need?", a: "A DIN and Digital Signature Certificate obtained with a DFAT-apostilled passport and address proof." },
-  { q: "When is director KYC due?", a: "By 30 September each year, for every director with a DIN." },
+  { q: "When is director KYC due?", a: "Once every three financial years, by 30 June, for every director with a DIN. The rule changed from yearly to three-yearly on 31 March 2026." },
   { q: "How many directors does the company need?", a: "At least two, one of whom meets the residence test." },
   { q: "What liability does a resident director have?", a: "Liability under company, tax, labour and FEMA law as a director, which is why professional directors ask for a limited role, an indemnity and D&O insurance." },
   { q: "Can an Australian director be the resident director?", a: "Only if he or she stays in India for 182 days or more in the Indian financial year, which usually also makes them Indian tax resident; the treaty tie-breaker then decides residence." },
   { q: "What does a professional resident director cost?", a: "It depends on the company's size and risk; expect an annual fee and a request for an indemnity and insurance." },
   { q: "Does the resident director need to be an Indian citizen?", a: "No. The test is physical stay in India of 182 days or more in the financial year, not nationality." },
+  { q: "What should the Australian board decide first?", a: "The Indian company's activity, who will be the resident director, the first capital, and how profits will return to Australia." },
+  { q: "How many shareholders are needed?", a: "At least two; a group company or nominee usually holds one share alongside the Australian parent." },
+  { q: "Can Australian-based directors sit on the Indian board?", a: "Yes. Only one director needs to meet the Indian residence test." },
+  { q: "How does the Australian parent control the Indian company?", a: "Through its right as shareholder to appoint and remove directors, plus reserved matters in the articles." },
+  { q: "Can board meetings be held by video from Australia?", a: "Yes, with the required quorum and minutes." },
+  { q: "Do Indian directors have personal liability?", a: "Some statutory defaults carry personal liability, so directors need clear processes and insurance." },
+  { q: "Should directors and officers insurance cover India?", a: "Yes, either through the group policy or a local policy." },
+  { q: "How many directors are needed?", a: "At least two, one of whom has stayed in India for 182 days or more in the financial year." },
 ]
 
 const relatedCards = [
@@ -56,10 +64,10 @@ export default function ResidentDirectorPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Resident Director Rules for a Australian-Owned Indian Subsidiary: Who Can Be One and How to Plan"
+        headline="Resident Director Rules for an Australian-Owned Indian Subsidiary: Who Can Be One and How to Plan"
         description="Every Indian company needs a Resident Director who has stayed in India 182 days in the financial year. Who qualifies, options for Australian parents, and duties."
         datePublished="2026-10-15"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-AU"
       />
@@ -74,15 +82,16 @@ export default function ResidentDirectorPage() {
 
       <GuideHero
         eyebrow="Enter: directors"
-        title="Resident Director Rules for a Australian-Owned Indian Subsidiary: Who Can Be One and How to Plan"
-        updated="13 November 2026"
+        title="Resident Director Rules for an Australian-Owned Indian Subsidiary: Who Can Be One and How to Plan"
+        updated="22 December 2026"
+        answer={
+          <>
+          An Indian company must have at least one director who was in India for 182 days or more in the Indian financial year. Australian executives rarely spend that long in India, so most Australian parents appoint an Indian employee, usually the country head, or a professional resident director. An Australian who does meet the test can become tax resident in India while still Australian resident, so the treaty tie-breaker in Article 4 then decides where he or she is taxed.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          An Indian company must have at least one director who was in India for 182 days or more in the Indian financial year. Australian executives rarely spend that long in India, so most Australian parents appoint an Indian employee, usually the country head, or a professional resident director. An Australian who does meet the test can become tax resident in India while still Australian resident, so the treaty tie-breaker in Article 4 then decides where he or she is taxed.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -103,7 +112,7 @@ export default function ResidentDirectorPage() {
                 ["Usual choice for Australian groups", "Indian country manager or a professional resident director"],
                 ["Australian director credentials", "DIN and Digital Signature Certificate, using a DFAT-apostilled passport and address proof"],
                 ["Tax risk", "An Australian meeting the test may be dual resident; Article 4 of the treaty decides"],
-                ["Annual KYC", "DIR-3 KYC by 30 September"],
+                ["Director KYC", "DIR-3 KYC for each director once every three financial years, by 30 June"],
               ].map(([k, v]) => (
                 <tr key={k} className="odd:bg-secondary/30">
                   <th scope="row" className="border border-gray-300 p-3 text-left font-semibold text-[#081a42] w-1/3 align-top">{k}</th>
@@ -165,7 +174,7 @@ export default function ResidentDirectorPage() {
         </ul>
         <h2 id="upkeep" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Keeping the director compliant</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
-          <li>File DIR-3 KYC by 30 September each year.</li>
+          <li>File DIR-3 KYC once every three financial years, by 30 June, and report any change of mobile, email or address within 30 days.</li>
           <li>Disclose interests at the first board meeting of each financial year.</li>
           <li>Hold at least four board meetings a year with gaps of no more than 120 days, subject to small company relaxations.</li>
           <li>Renew the digital signature before it expires.</li>
@@ -208,12 +217,7 @@ export default function ResidentDirectorPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/australia-to-india/faq"
-          seeAllLabel="See all Australian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Australian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -221,6 +225,7 @@ export default function ResidentDirectorPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["companies", "immigration"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
@@ -235,7 +240,7 @@ export default function ResidentDirectorPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

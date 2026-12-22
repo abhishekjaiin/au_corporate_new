@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/japan-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Japanese companies" },
   { id: "compare", label: "The four options for a Japanese company" },
+  { id: "which-registration-does-each-structure-need", label: "Which registration does each structure need?" },
   { id: "why-subsidiary", label: "Why the subsidiary is the default" },
   { id: "liaison", label: "When a liaison office makes sense" },
   { id: "branch", label: "When a branch is considered" },
@@ -45,6 +46,9 @@ const faqs = [
   { q: "Is a branch faster to open than a company?", a: "Usually not; a branch needs the AD bank to approve the Japanese company first." },
   { q: "Which option is easiest to close?", a: "A liaison office or a company that never traded; a branch or trading company takes longer." },
   { q: "Can a liaison office invoice Indian customers?", a: "No. It cannot earn any income in India." },
+  { q: "Do Japanese trading companies need a special structure?", a: "Not usually. A subsidiary can trade, import and export, subject to sector rules; some use a branch or project office for specific contracts." },
+  { q: "Can the subsidiary open branches in other Indian states?", a: "Yes. It can open offices anywhere in India, registering for GST and local labour rules in each state." },
+  { q: "Can an Indian joint venture partner be bought out?", a: "Yes, at no less than fair value under FEMA, reported in Form FC-TRS within 60 days." },
 ]
 
 const relatedCards = [
@@ -63,7 +67,7 @@ export default function SubsidiaryVsBranchVsLiaisonOfficeVsLlpPage() {
         headline="Subsidiary vs. Branch vs. Liaison Office vs. LLP: Which Is Right for a Japanese Company in India?"
         description="Compare the four ways a Japanese company can enter India: wholly owned subsidiary, branch office, liaison office and LLP. Activities, approvals, tax and control."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -79,14 +83,15 @@ export default function SubsidiaryVsBranchVsLiaisonOfficeVsLlpPage() {
       <GuideHero
         eyebrow="Enter: choose your structure"
         title="Subsidiary vs. Branch vs. Liaison Office vs. LLP: Which Is Right for a Japanese Company in India?"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          Most Japanese companies choose a wholly owned private limited subsidiary, because it can do every kind of business, keeps Indian liability inside the Indian company and lets dividends qualify for Japan&apos;s 95% foreign dividend exemption. A liaison office suits a market-study phase, a branch suits certain project or trading work that needs the parent&apos;s balance sheet, and an LLP is rarely used by Japanese groups.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Most Japanese companies choose a wholly owned private limited subsidiary, because it can do every kind of business, keeps Indian liability inside the Indian company and lets dividends qualify for Japan&apos;s 95% foreign dividend exemption. A liaison office suits a market-study phase, a branch suits certain project or trading work that needs the parent&apos;s balance sheet, and an LLP is rarely used by Japanese groups.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -176,6 +181,14 @@ export default function SubsidiaryVsBranchVsLiaisonOfficeVsLlpPage() {
             </tbody>
           </table>
         </div>
+        <h2 id="which-registration-does-each-structure-need" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Which registration does each structure need?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A subsidiary is a new Indian company incorporated under the Companies Act, 2013. A branch, liaison or project office is the Japanese company itself: it applies in Form FNC under the FEMA (Establishment in India of a Branch Office, Liaison Office, Project Office or any other Place of Business) Regulations, 2016, then files Form FC-1 with the Registrar within 30 days under section 380. An LLP needs a sector with 100% automatic-route investment.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For example, a KK or GK that only wants to meet customers can use a liaison office. One that will hire engineers or invoice Indian customers normally needs the subsidiary.
+        </p>
+
         <h2 id="why-subsidiary" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Why the subsidiary is the default</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           A subsidiary separates the Indian business from the Japanese balance sheet, can hire, sell, manufacture and provide services, and is the form Indian customers and banks expect. Its profits are taxed in India and can then return as dividends that benefit from Japan&apos;s foreign dividend exemption. It also gives a clean vehicle for a later joint venture or sale.
@@ -267,12 +280,7 @@ export default function SubsidiaryVsBranchVsLiaisonOfficeVsLlpPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all Japanese FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Japanese parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -280,6 +288,7 @@ export default function SubsidiaryVsBranchVsLiaisonOfficeVsLlpPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["branch-liaison-project", "foreign-investment", "apostille"]} />
         <GuideSources
           sources={[
             { label: "DPIIT: Consolidated FDI Policy", href: "https://dpiit.gov.in" },
@@ -296,7 +305,7 @@ export default function SubsidiaryVsBranchVsLiaisonOfficeVsLlpPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

@@ -92,6 +92,128 @@ const nextConfig = {
         destination: "https://www.theaucorp.com/:path*",
         permanent: true,
       },
+      // Retired: the FAQ-only pages. Their answers now sit on the guide page for
+      // each topic, so the old URLs go to the country (or treaty) hub.
+      {
+        source: "/australia-to-india/faq",
+        destination: "/australia-to-india",
+        permanent: true,
+      },
+      {
+        source: "/blog/australia-to-india/faq",
+        destination: "/australia-to-india",
+        permanent: true,
+      },
+      {
+        source: "/china-to-india/faq",
+        destination: "/china-to-india",
+        permanent: true,
+      },
+      {
+        source: "/blog/china-to-india/faq",
+        destination: "/china-to-india",
+        permanent: true,
+      },
+      {
+        source: "/germany-to-india/faq",
+        destination: "/germany-to-india",
+        permanent: true,
+      },
+      {
+        source: "/blog/germany-to-india/faq",
+        destination: "/germany-to-india",
+        permanent: true,
+      },
+      {
+        source: "/hong-kong-to-india/faq",
+        destination: "/hong-kong-to-india",
+        permanent: true,
+      },
+      {
+        source: "/blog/hong-kong-to-india/faq",
+        destination: "/hong-kong-to-india",
+        permanent: true,
+      },
+      {
+        source: "/japan-to-india/faq",
+        destination: "/japan-to-india",
+        permanent: true,
+      },
+      {
+        source: "/blog/japan-to-india/faq",
+        destination: "/japan-to-india",
+        permanent: true,
+      },
+      {
+        source: "/japan-to-india/tax-and-social-security-treaties/faq",
+        destination: "/japan-to-india/tax-and-social-security-treaties",
+        permanent: true,
+      },
+      {
+        source: "/blog/japan-to-india/tax-and-social-security-treaties/faq",
+        destination: "/japan-to-india/tax-and-social-security-treaties",
+        permanent: true,
+      },
+      {
+        source: "/russia-to-india/faq",
+        destination: "/russia-to-india",
+        permanent: true,
+      },
+      {
+        source: "/blog/russia-to-india/faq",
+        destination: "/russia-to-india",
+        permanent: true,
+      },
+      {
+        source: "/singapore-to-india/faq",
+        destination: "/singapore-to-india",
+        permanent: true,
+      },
+      {
+        source: "/blog/singapore-to-india/faq",
+        destination: "/singapore-to-india",
+        permanent: true,
+      },
+      {
+        source: "/spain-to-india/faq",
+        destination: "/spain-to-india",
+        permanent: true,
+      },
+      {
+        source: "/blog/spain-to-india/faq",
+        destination: "/spain-to-india",
+        permanent: true,
+      },
+      {
+        source: "/uk-to-india/faq",
+        destination: "/uk-to-india",
+        permanent: true,
+      },
+      {
+        source: "/blog/uk-to-india/faq",
+        destination: "/uk-to-india",
+        permanent: true,
+      },
+      {
+        source: "/usa-to-india/faq",
+        destination: "/usa-to-india",
+        permanent: true,
+      },
+      {
+        source: "/blog/usa-to-india/faq",
+        destination: "/usa-to-india",
+        permanent: true,
+      },
+      {
+        source: "/usa-to-india/tax-and-social-security-treaties/faq",
+        destination: "/usa-to-india/tax-and-social-security-treaties",
+        permanent: true,
+      },
+      {
+        source: "/blog/usa-to-india/tax-and-social-security-treaties/faq",
+        destination: "/usa-to-india/tax-and-social-security-treaties",
+        permanent: true,
+      },
       // Retired pages: each old URL points to the page that replaced it, so
       // links and search rankings carry over instead of hitting a 404. Keep
       // specific paths above the ":path*" fallback for the same prefix.
@@ -99,7 +221,7 @@ const nextConfig = {
       // setup and country guide pages.
       {
         source: "/india-business-setup/company-formation",
-        destination: "/india-subsidiary-registration",
+        destination: "/company-registration-in-india",
         permanent: true,
       },
       {
@@ -174,7 +296,7 @@ const nextConfig = {
       },
       {
         source: "/doing-business-in-india/incorporation",
-        destination: "/india-subsidiary-registration",
+        destination: "/company-incorporation-in-india",
         permanent: true,
       },
       {
@@ -280,7 +402,7 @@ const nextConfig = {
       },
       {
         source: "/india-business-setup",
-        destination: "/india-subsidiary-registration",
+        destination: "/business-setup-in-india",
         permanent: true,
       },
       {
@@ -435,7 +557,7 @@ const nextConfig = {
       },
       {
         source: "/llp-in-india",
-        destination: "/india-subsidiary-registration",
+        destination: "/llp-registration-in-india",
         permanent: true,
       },
       {
@@ -445,7 +567,7 @@ const nextConfig = {
       },
       {
         source: "/global-vat-compliance-ai-saas-companies",
-        destination: "/corporate-tax-gst-transfer-pricing",
+        destination: "/global-vat-gst-registration-ai-saas",
         permanent: true,
       },
       {

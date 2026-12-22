@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "UniproAsia: Hong Kong, Singapore and China",
+    absolute: "UniproAsia: Company Setup in Hong Kong, Singapore, China",
   },
   description:
     "AU Corporate partners with UniproAsia to help clients expand beyond India into Hong Kong, Singapore and China — formation, tax and compliance in one engagement.",
@@ -12,16 +12,16 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    images: [{ url: "https://www.theaucorp.com/og?title=UniproAsia%3A%20Hong%20Kong%2C%20Singapore%20and%20China", width: 1200, height: 630, alt: "UniproAsia: Hong Kong, Singapore and China" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=UniproAsia%3A%20Company%20Setup%20in%20Hong%20Kong%2C%20Singapore%2C%20China", width: 1200, height: 630, alt: "UniproAsia: Company Setup in Hong Kong, Singapore, China" }],
     locale: "en_IN",
     siteName: "AU Corporate",
-    title: "UniproAsia: Hong Kong, Singapore and China",
+    title: "UniproAsia: Company Setup in Hong Kong, Singapore, China",
     description:
       "AU Corporate partners with UniproAsia to help clients expand beyond India into Hong Kong, Singapore and China — formation, tax and compliance in one engagement.",
     url: "https://www.theaucorp.com/partners/uniproasia",
   },
   twitter: { card: "summary_large_image",
-    title: "UniproAsia: Hong Kong, Singapore and China",
+    title: "UniproAsia: Company Setup in Hong Kong, Singapore, China",
     description:
       "AU Corporate partners with UniproAsia to help clients expand beyond India into Hong Kong, Singapore and China — formation, tax and compliance in one engagement.",
   },

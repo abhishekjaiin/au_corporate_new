@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -40,6 +40,8 @@ const faqs = [
   { q: "Does the DTAA remove the need for Press Note 3 approval?", a: "No. The DTAA deals with tax. Press Note 3 is a separate foreign investment approval rule." },
   { q: "What documents prove treaty eligibility?", a: "A Tax Residency Certificate from the Hong Kong Inland Revenue Department, Form 41, and a declaration of beneficial ownership and no PE." },
   { q: "How long do I have to bring a mutual agreement case?", a: "Three years from the first notification of the action that gives rise to the taxation, under Article 25." },
+  { q: "Is there an India-Hong Kong free trade agreement or investment treaty?", a: "There is no free trade agreement and no investment protection agreement was found. Check the facts before relying on any treaty protection, because India terminated many older investment treaties from 2016 and 2017." },
+  { q: "Does the treaty remove the need for Press Note 3 approval?", a: "No. The treaty deals with tax. Press Note 3 is a separate foreign investment approval rule." },
 ]
 
 const relatedCards = [
@@ -54,10 +56,10 @@ export default function IndiaHongKongDtaaPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="India-Hong Kong Double Taxation Agreement Explained: 5% Dividends, 10% Royalties and Fees, PE Rules and the Principal Purpose Test"
+        headline="India-Hong Kong Double Taxation Agreement Explained"
         description="The India-Hong Kong tax treaty explained for a Hong Kong parent: 5% dividend rate, 10% interest, royalties and fees for technical services, permanent establishment rules, share gains, anti-abuse tests and how to claim treaty rates."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -72,12 +74,10 @@ export default function IndiaHongKongDtaaPage() {
 
       <GuideHero
         eyebrow="Tax: DTAA"
-        title="India-Hong Kong Double Taxation Agreement Explained: 5% Dividends, 10% Royalties and Fees, PE Rules and the Principal Purpose Test"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="India-Hong Kong Double Taxation Agreement Explained"
+        updated="22 December 2026"
+        answer={
+          <>
           The India-Hong Kong comprehensive tax treaty was signed on 19 March 2018, entered into force on 30
           November 2018 and applies in India from the financial year starting 1 April 2019. Read with India as
           the source state and Hong Kong as the residence state, it caps Indian tax at 5% on dividends (the
@@ -86,8 +86,11 @@ export default function IndiaHongKongDtaaPage() {
           Indian shares in India. A principal purpose test sits in the income articles, so a Hong Kong company
           that is merely a conduit may lose the benefit. Confirm the current treaty text before relying on any
           clause.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -247,7 +250,7 @@ export default function IndiaHongKongDtaaPage() {
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
           <li><strong>Substance for the TRC.</strong> The Hong Kong company must be managed and controlled in Hong Kong, as above.</li>
           <li><strong>The principal purpose test.</strong> Indian tax officers can deny treaty benefits if obtaining them was one of the principal purposes of the arrangement. A Hong Kong company that manages the group&apos;s Asian business, with staff and decision-making there, is far easier to defend than a shell.</li>
-          <li><strong>Press Note 3.</strong> If the ultimate owner is Chinese, or a resident or citizen of another country sharing a land border with India, every Indian investment through the Hong Kong company needs Government of India approval. See <Link href="/hong-kong-to-india/india-press-note-3-and-hong-kong-entities" className="text-blue-800 font-semibold hover:underline">Press Note 3 and Hong Kong entities</Link>.</li>
+          <li><strong>Press Note 3.</strong> If the ultimate owner is Chinese, or a resident or citizen of another country sharing a land border with India, an Indian investment through the Hong Kong company normally needs Government of India approval. The 2026 easing covers only non-controlling land-border ownership of 10% or less in an investor from a country outside the land-border rule. See <Link href="/hong-kong-to-india/india-press-note-3-and-hong-kong-entities" className="text-blue-800 font-semibold hover:underline">Press Note 3 and Hong Kong entities</Link>.</li>
         </ol>
         <p className="text-gray-600 leading-relaxed mb-10">
           Capital gains are a further point: India can tax gains on the sale of shares of an Indian company under the DTAA, so an exit through the Hong Kong company does not escape Indian capital gains tax.
@@ -274,7 +277,7 @@ export default function IndiaHongKongDtaaPage() {
         <p className="text-gray-700 mb-4">Keep the annual note with the residence certificate and Form 41 in the payment folder for each financial year, ready for review.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -284,6 +287,7 @@ export default function IndiaHongKongDtaaPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["treaty-hong-kong", "foreign-investment", "social-security"]} />
 
         <GuideServiceBox path="/hong-kong-to-india/india-hong-kong-dtaa" />
         <GuideCTA
@@ -292,12 +296,7 @@ export default function IndiaHongKongDtaaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/hong-kong-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -307,7 +306,8 @@ export default function IndiaHongKongDtaaPage() {
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
         <GuideSources
           sources={[
-            { label: "Beacon Filing: India-Hong Kong DTAA", href: "https://beaconfiling.com/dtaa/india-hong-kong-dtaa" },
+            { label: "Income Tax Department (India): tax treaty texts", href: "https://incometaxindia.gov.in/Pages/international-taxation/dtaa.aspx" },
+            { label: "Hong Kong IRD: synthesised text of the India treaty (PDF)", href: "https://www.ird.gov.hk/eng/pdf/Synthesised_Text_HKSAR_India.pdf" },
             { label: "EY: Hong Kong-India income tax treaty enters into force", href: "https://globaltaxnews.ey.com/news/2018-6414-hong-kong-india-income-tax-treaty-enters-into-force" },
             { label: "Inland Revenue Department (Hong Kong)", href: "https://www.ird.gov.hk/eng/welcome.htm" },
           ]}
@@ -320,7 +320,7 @@ export default function IndiaHongKongDtaaPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
       </article>

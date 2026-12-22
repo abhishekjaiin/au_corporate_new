@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/russia-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Russian companies" },
   { id: "trade", label: "The trade framework" },
+  { id: "does-the-trade-agreement-change-how-a-company-is-set-up", label: "Does the trade agreement change how a company is set up?" },
   { id: "customs", label: "Customs value and related-party sales" },
   { id: "sectors", label: "Sensitive sectors" },
   { id: "procurement", label: "Public procurement" },
@@ -47,10 +48,10 @@ export default function GoodsTradeCustomsAndEaeuFtaPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Trade with Russia from India: Customs Duties, Origin, the India-EAEU Free Trade Talks, Defence and Energy Procurement and Export Controls"
+        headline="Trade with Russia from India"
         description="What Russian companies and their Indian subsidiaries must know about goods: no India-Russia preferential agreement in force, EAEU free trade negotiations, customs value and origin, anti-dumping duties, BIS standards, defence and energy procurement and export controls."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -65,12 +66,10 @@ export default function GoodsTradeCustomsAndEaeuFtaPage() {
 
       <GuideHero
         eyebrow="Trade: goods and procurement"
-        title="Trade with Russia from India: Customs Duties, Origin, the India-EAEU Free Trade Talks, Defence and Energy Procurement and Export Controls"
-        updated="26 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Trade with Russia from India"
+        updated="22 December 2026"
+        answer={
+          <>
           India and Russia have no preferential trade agreement in force, so Russian-origin goods pay normal
           customs duties. India and the Russia-led Eurasian Economic Union (EAEU) began formal free trade
           negotiations, with reports of advanced-stage talks and a bilateral trade target of USD 100 billion by
@@ -79,8 +78,11 @@ export default function GoodsTradeCustomsAndEaeuFtaPage() {
           follow sector rules, and sanctions and export controls affect what can be supplied, insured, shipped
           and paid for. Russia is not a land-border country, so the Indian public procurement restrictions on
           land-border bidders do not apply to Russian bidders by nationality.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -142,6 +144,11 @@ export default function GoodsTradeCustomsAndEaeuFtaPage() {
           </table>
         </div>
 
+        <h2 id="does-the-trade-agreement-change-how-a-company-is-set-up" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Does the trade agreement change how a company is set up?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          No. A trade agreement changes customs duty, services access and business travel. It does not change the Companies Act, FEMA reporting, sector caps for foreign investment or the tax treaty. To claim a lower duty, the goods must meet the rules of origin and travel with a valid certificate or declaration of origin.
+        </p>
+
         <h2 id="customs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Customs value and related-party sales</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
           <li>Value is normally the transaction value, adjusted for freight, insurance and certain fees.</li>
@@ -174,7 +181,7 @@ export default function GoodsTradeCustomsAndEaeuFtaPage() {
         </ul>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -184,6 +191,7 @@ export default function GoodsTradeCustomsAndEaeuFtaPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "igst"]} />
 
         <GuideServiceBox path="/russia-to-india/goods-trade-customs-and-eaeu-fta" />
         <GuideCTA
@@ -192,12 +200,7 @@ export default function GoodsTradeCustomsAndEaeuFtaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/russia-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -220,7 +223,7 @@ export default function GoodsTradeCustomsAndEaeuFtaPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Russian
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Russian
           rules change often; confirm current requirements before acting.
         </p>
       </article>

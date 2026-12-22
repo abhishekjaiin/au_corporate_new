@@ -1,3 +1,4 @@
+import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import Link from "@/components/SiteLink"
 import { FaqAccordion } from "@/components/FaqAccordion"
 import { OFFICES } from "@/lib/site"
@@ -385,7 +386,7 @@ export default function NihonBashiPartnerPage() {
           { "@id": `${PAGE_URL}#nihon-bashi` },
         ],
         mentions: { "@id": `${PAGE_URL}#nihon-bashi` },
-        dateModified: "2026-12-02",
+        dateModified: "2026-12-22",
       },
       {
         "@type": "Organization",
@@ -461,6 +462,9 @@ export default function NihonBashiPartnerPage() {
           <h1 className="text-3xl sm:text-5xl font-bold leading-tight">
             Japan–India Business Support Through Our Alliance with Nihon-bashi
           </h1>
+          <GuideAnswerBox title="Short answer">
+            Nihon-bashi International Accounting Firm in Tokyo is AU Corporate&apos;s alliance partner for Japan, under an MOU dated 19 October 2026. AU Corporate handles incorporation, FEMA, tax and compliance in India; Nihon-bashi supports the Japan side when needed, and the two firms stay independent.
+          </GuideAnswerBox>
           <p className="mt-5 text-base sm:text-lg text-white/85">
             AU Corporate in New Delhi, India and Nihon-bashi International
             Accounting Firm in Tokyo, Japan have formed a business alliance to support Japanese
@@ -665,7 +669,7 @@ export default function NihonBashiPartnerPage() {
               <p className="text-sm text-gray-600 leading-relaxed">
                 Points that most often affect the timeline and the head-office approval.
                 Our{" "}
-                <Link href="/japan-to-india/faq" className="text-blue-800 font-semibold hover:underline">Japan FAQs</Link>{" "}
+                <Link href="/japan-to-india/incorporation-process" className="text-blue-800 font-semibold hover:underline">Japan incorporation steps</Link>{" "}
                 answer many more.
               </p>
             </div>

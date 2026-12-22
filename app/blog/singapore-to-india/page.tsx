@@ -1,3 +1,4 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
@@ -58,7 +59,6 @@ const seriesCards = [
   { title: "Relocating Singapore staff", desc: "Visas, OCI, FRRO and day-count controls.", href: "/singapore-to-india/relocate-singapore-staff" },
   { title: "Selling, restructuring or closing", desc: "Options, tax by acquisition date and FEMA steps.", href: "/singapore-to-india/exit-and-restructuring" },
   { title: "12 common mistakes", desc: "And the fix for each.", href: "/singapore-to-india/common-mistakes" },
-  { title: "143 FAQs on setting up an India subsidiary", desc: "From pre-incorporation to closure.", href: "/singapore-to-india/faq" },
 ]
 
 const faqs = [
@@ -75,6 +75,7 @@ const faqs = [
   { q: "How should a Singapore parent fund its Indian subsidiary?", a: "Usually through equity or compulsorily convertible instruments, which are FDI. Loans from the parent are ECB and follow separate rules. A mix is common." },
   { q: "How is a dividend from India taxed on its way to a Singapore parent?", a: "India withholds tax at the treaty rate, 10% if the parent holds 25% or more and 15% otherwise, provided the residency certificate and Form 41 are given. Singapore can exempt the dividend under the foreign-sourced income exemption." },
   { q: "Does CECA let a Singapore company operate in India without an Indian entity?", a: "No. To hold property, employ people or contract locally, a Singapore company needs an Indian subsidiary or an approved branch or liaison office, and has to follow FEMA and the FDI Policy." },
+  { q: "Does AU Corporate have a partner firm in Singapore?", a: "Yes. We work with UniproAsia, an independent firm based in Hong Kong that also covers Singapore. We register and run the Indian company from New Delhi; UniproAsia handles company formation, accounting and tax on the Singapore side when you need it." },
 ]
 
 export default function SingaporeToIndiaHubPage() {
@@ -85,7 +86,7 @@ export default function SingaporeToIndiaHubPage() {
         headline="Set Up a Subsidiary in India from Singapore"
         description="How Singapore companies set up a subsidiary in India: structure, FDI rules, incorporation, FEMA filings, the India-Singapore tax treaty, holding companies, staff and compliance. By a Chartered Accountant."
         datePublished="2026-10-21"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en-SG"
       />
 
@@ -99,19 +100,20 @@ export default function SingaporeToIndiaHubPage() {
         eyebrow="India Entry Services for Singapore Companies"
         title="Set Up a Subsidiary in India from Singapore"
         dek="We incorporate the Indian subsidiary of your Singapore company and run its FEMA/RBI filings, tax and compliance, including the India-Singapore treaty, CECA and holding structures."
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="The short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A Singapore company can own up to 100% of an Indian subsidiary in most sectors. The usual route is a
           private limited company: Singapore documents notarised and apostilled by the Singapore Academy of Law,
           digital signatures and director IDs, one SPICe+ filing, a bank account, and share capital remitted
           from Singapore and reported to the RBI. It takes four to six weeks to incorporate. The 1994 tax treaty
           caps Indian withholding on dividends at 10% for a 25% holder, but since 1 April 2017 India can tax
           gains on shares acquired from that date, so holding structures need real substance.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -414,7 +416,7 @@ export default function SingaporeToIndiaHubPage() {
         <p className="text-gray-600 leading-relaxed mb-4">
           <strong>Setup fee (all-inclusive):</strong> AU Corporate&apos;s fee for setting up the subsidiary is USD
           750 to USD 1,000 for share capital up to ₹10 lakh (about S$13,500 at an indicative ₹74.0 per Singapore
-          dollar on 21 October 2026). The costing depends on your plan. You get the best pricing, better work support and a free first consultation.
+          dollar on 21 October 2026). The costing depends on your plan. You get a fixed written fee, and the first consultation is free.
         </p>
 
         <div className="flex flex-wrap gap-4 items-center justify-between bg-[#fffbe6] border border-gold-dark rounded-xl p-5 mb-10">
@@ -556,7 +558,7 @@ export default function SingaporeToIndiaHubPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -566,6 +568,7 @@ export default function SingaporeToIndiaHubPage() {
           and the{" "}
           <a href="https://www.sal.org.sg/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Singapore Academy of Law (apostilles)</a>.
         </p>
+        <RuleSources ids={["social-security", "foreign-investment", "apostille", "fema-reporting", "arbitration"]} />
 
         <GuideServiceBox path="/singapore-to-india" />
         <GuideCTA
@@ -574,12 +577,7 @@ export default function SingaporeToIndiaHubPage() {
         />
 
         <h2 id="faq" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/singapore-to-india/faq"
-          seeAllLabel="See all 143 questions"
-          seeAllDescription="Plain answers from pre-incorporation to closure, including the treaty, CECA, staff, data and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources and how this page is maintained</h2>
         <GuideSources
@@ -596,7 +594,7 @@ export default function SingaporeToIndiaHubPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Singapore
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
       </article>

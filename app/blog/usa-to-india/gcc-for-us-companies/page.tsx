@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -52,10 +52,10 @@ export default function GccForUsCompaniesPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Setting Up a Global Capability Centre in India as a US Company: Captive, Build-Operate-Transfer and Hybrid Models, Cost-Plus Pricing, State Policies and Key Risks"
+        headline="Setting Up a Global Capability Centre in India as a US Company"
         description="How a US company builds a captive engineering, finance or operations centre in India: the three delivery models, entity and tax choices, cost-plus transfer pricing and safe harbour questions, permanent establishment, intellectual property, state incentives and a 12-month roadmap."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-US"
       />
@@ -70,12 +70,10 @@ export default function GccForUsCompaniesPage() {
 
       <GuideHero
         eyebrow="Operating model: GCC"
-        title="Setting Up a Global Capability Centre in India as a US Company: Captive, Build-Operate-Transfer and Hybrid Models, Cost-Plus Pricing, State Policies and Key Risks"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Setting Up a Global Capability Centre in India as a US Company"
+        updated="22 December 2026"
+        answer={
+          <>
           A global capability centre, or GCC, is an Indian entity that does work for its foreign parent and is
           run as part of the group. US companies use them for software engineering, analytics, finance and
           accounting, customer operations and research. The three common routes are a fully owned subsidiary
@@ -86,8 +84,11 @@ export default function GccForUsCompaniesPage() {
           treatment of cost items such as stock awards, and permanent establishment if the Indian staff conclude
           contracts for the parent. India&apos;s industry bodies report well over a thousand GCCs, and several
           states have announced GCC policies with incentives, which we cover below.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -242,7 +243,7 @@ export default function GccForUsCompaniesPage() {
         </ul>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -252,6 +253,7 @@ export default function GccForUsCompaniesPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["copyright"]} />
 
         <GuideServiceBox path="/usa-to-india/gcc-for-us-companies" />
         <GuideCTA
@@ -260,12 +262,7 @@ export default function GccForUsCompaniesPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all the FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -288,7 +285,7 @@ export default function GccForUsCompaniesPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and US rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and US rules
           change often; confirm current requirements before acting.
         </p>
       </article>

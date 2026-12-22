@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/spain-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Spanish companies" },
   { id: "overview", label: "The steps in order" },
+  { id: "what-must-be-filed-after-the-certificate-of-incorporation", label: "What must be filed after the certificate of incorporation?" },
   { id: "spice", label: "Reading SPICe+ and AGILE-PRO-S" },
   { id: "name", label: "Name and object clause" },
   { id: "after", label: "After incorporation: the first 180 days" },
@@ -38,6 +39,7 @@ const faqs = [
   { q: "What is Form FC-GPR?", a: "The Reserve Bank filing that reports the allotment of shares to a foreign investor. It is due within 30 days of allotment." },
   { q: "What is Form INC-20A?", a: "The declaration of commencement of business, to be filed within 180 days of incorporation." },
   { q: "Can I change the name later?", a: "Yes, with a special resolution and Registrar approval, but choosing a good name at the start avoids the delay and cost." },
+  { q: "What accounting standards does an Indian subsidiary follow?", a: "The Companies Act, 2013 and, above the thresholds, Indian Accounting Standards (Ind AS), which are converged with IFRS. A Spanish parent reporting under Spanish GAAP or IFRS will need a bridge for consolidation." },
 ]
 
 const relatedCards = [
@@ -52,10 +54,10 @@ export default function IncorporationStepsPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Step-by-Step Incorporation of an Indian Private Limited Company by a Spanish Parent: From Name Approval to the Foreign Investment Filing"
+        headline="Step-by-Step Incorporation of an Indian Private Limited Company by a Spanish Parent"
         description="The exact steps to incorporate an Indian private limited company when the shareholder is Spanish: name, DIN and DSC, the SPICe+ form with AGILE-PRO-S, charter documents, PAN and TAN, bank account, share allotment, FC-GPR, first auditor and commencement of business."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-ES"
       />
@@ -70,12 +72,10 @@ export default function IncorporationStepsPage() {
 
       <GuideHero
         eyebrow="Set-up: steps"
-        title="Step-by-Step Incorporation of an Indian Private Limited Company by a Spanish Parent: From Name Approval to the Foreign Investment Filing"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Step-by-Step Incorporation of an Indian Private Limited Company by a Spanish Parent"
+        updated="22 December 2026"
+        answer={
+          <>
           A Spanish parent incorporates an Indian private limited company online through SPICe+, the Ministry of
           Corporate Affairs&apos; integrated form, which can apply for PAN, TAN and other registrations in one
           go through the AGILE-PRO-S part. The sequence is: decide the structure and capital, prepare Spanish
@@ -85,8 +85,11 @@ export default function IncorporationStepsPage() {
           appoint the first auditor within 30 days of incorporation and file INC-20A within 180 days. Each step
           has a deadline that begins at a specific event, so an owner for each step should be named at the
           start.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -135,6 +138,14 @@ export default function IncorporationStepsPage() {
           <li><strong>Allot shares within 60 days of receiving the money,</strong> and file FC-GPR within 30 days of allotment.</li>
           <li><strong>File INC-20A within 180 days.</strong> The company cannot begin business or borrow before the declaration is filed.</li>
         </ol>
+
+        <h2 id="what-must-be-filed-after-the-certificate-of-incorporation" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What must be filed after the certificate of incorporation?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Three deadlines start at incorporation: appoint the first auditor within 30 days (section 139(6)), issue share certificates within two months (section 56(4)) and file Form INC-20A within 180 days, after the subscribers have paid for their shares (section 10A). Until INC-20A is filed the company cannot start business or borrow.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For a Spanish parent the money is the usual cause of delay. The S.L. or S.A. that subscribes must pay for the shares from its own bank account, and only then can Form INC-20A be filed.
+        </p>
 
         <h2 id="spice" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Reading SPICe+ and AGILE-PRO-S</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -225,7 +236,7 @@ export default function IncorporationStepsPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -235,6 +246,7 @@ export default function IncorporationStepsPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["fema-reporting", "companies", "apostille", "foreign-investment", "social-security"]} />
 
         <GuideServiceBox path="/spain-to-india/incorporation-steps" />
         <GuideCTA
@@ -243,12 +255,7 @@ export default function IncorporationStepsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/spain-to-india/faq"
-          seeAllLabel="See all 179 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -271,7 +278,7 @@ export default function IncorporationStepsPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and Spanish
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Spanish
           rules change often; confirm current requirements before acting.
         </p>
       </article>

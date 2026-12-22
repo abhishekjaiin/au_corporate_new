@@ -1,3 +1,6 @@
+import { RuleSources } from "@/components/guide/RuleSources"
+import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
+import { SERVICE_AREA } from "@/lib/guides/guide-services"
 import { ProjectOfficeDepth } from "@/components/service/depth/ProjectOfficeDepth"
 import Link from "@/components/SiteLink"
 import { InquiryTrigger } from "@/components/InquiryTrigger"
@@ -78,6 +81,25 @@ const countryGuides = [
   { label: "Hong Kong", href: "/hong-kong-to-india" },
   { label: "Russia", href: "/russia-to-india" },
   { label: "UAE", href: "/uae-to-india" },
+  { label: "Netherlands", href: "/netherlands-to-india" },
+  { label: "France", href: "/france-to-india" },
+  { label: "Switzerland", href: "/switzerland-to-india" },
+  { label: "Canada", href: "/canada-to-india" },
+  { label: "South Korea", href: "/south-korea-to-india" },
+  { label: "Taiwan", href: "/taiwan-to-india" },
+  { label: "Austria", href: "/austria-to-india" },
+  { label: "Italy", href: "/italy-to-india" },
+  { label: "Belgium", href: "/belgium-to-india" },
+  { label: "Ireland", href: "/ireland-to-india" },
+  { label: "Sweden", href: "/sweden-to-india" },
+  { label: "Denmark", href: "/denmark-to-india" },
+  { label: "Norway", href: "/norway-to-india" },
+  { label: "Finland", href: "/finland-to-india" },
+  { label: "Poland", href: "/poland-to-india" },
+  { label: "Israel", href: "/israel-to-india" },
+  { label: "New Zealand", href: "/new-zealand-to-india" },
+  { label: "Malaysia", href: "/malaysia-to-india" },
+  { label: "Saudi Arabia", href: "/saudi-arabia-to-india" },
   { label: "Europe", href: "/europe-to-india" },
 ]
 
@@ -124,7 +146,10 @@ export default function ProjectOfficeRegistrationPage() {
               <h1 className="mb-4 mt-3 text-4xl font-bold md:text-5xl leading-tight">
                 Project Office Registration in India for Foreign Companies
               </h1>
-              <p className="mb-6 text-xl leading-relaxed text-white/85 max-w-2xl">
+              <GuideAnswerBox title="Short answer">
+              A foreign company that has secured a contract from an Indian company can set up a project office in India under general permission through an authorised dealer bank, if the project has its clearances and meets a funding condition. It files Form FNC, then Form FC-1 with the Registrar of Companies within 30 days, and obtains PAN and TAN. Applicants from Sri Lanka need prior RBI approval. AU Corporate, a pan-India firm of Chartered Accountants and Company Secretaries serving foreign companies since 2016, handles the full process.
+              </GuideAnswerBox>
+              <p className="mb-6 text-lg leading-relaxed text-white/85 max-w-2xl">
                 Approval, ROC registration, PAN, TAN and a bank account for the project office of your foreign company, handled by Chartered Accountants and Company Secretaries.
               </p>
               <div className="flex flex-wrap gap-3 mb-6">
@@ -157,15 +182,12 @@ export default function ProjectOfficeRegistrationPage() {
       {/* QUICK ANSWER + INTRO */}
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4">
-          <div className="rounded-r-xl border-l-4 border-gold bg-[#fffbe6] p-6 mb-12">
-            <h2 className="text-xl font-bold text-gray-900 mb-2">Project Office Registration in India: The Short Answer</h2>
-            <p className="text-gray-700 leading-relaxed">
-              A foreign company that has secured a contract from an Indian company can set up a project office in India under general permission through an authorised dealer bank, if the project has its clearances and meets a funding condition. It files Form FNC, then Form FC-1 with the Registrar of Companies within 30 days, and obtains PAN and TAN. Applicants from Sri Lanka need prior RBI approval. AU Corporate, a pan-India firm of Chartered Accountants and Company Secretaries serving foreign companies since 2016, handles the full process.
-            </p>
-            <p className="mt-3 text-sm text-gray-500">
+          <p className="mb-4 rounded-lg border border-gray-200 bg-gray-50 p-4 text-sm leading-relaxed text-gray-700">
+            Policy note, checked December 2026: branch, liaison and project offices are governed by the FEMA Regulations of 2016. In October 2025 the RBI published a draft that would remove the profit and net-worth tests. We found no final version, so the current tests still apply.
+          </p>
+          <p className="mb-10 text-sm text-gray-600">
               Written and reviewed by <AuthorLink className="font-semibold text-gray-700 hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) · Last reviewed: 13 November 2026
             </p>
-          </div>
           <div className="grid sm:grid-cols-2 gap-10">
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-4">We Set Up Your Project Office, End to End</h2>
@@ -332,6 +354,9 @@ export default function ProjectOfficeRegistrationPage() {
               ))}
             </div>
           </div>
+          <p className="mt-6 text-gray-600 leading-relaxed">
+            Useful guides: <Link href="/subsidiary-vs-branch-vs-liaison-office-vs-llp" className="text-blue-800 font-semibold hover:underline">compare project office with other structures</Link>{" "}·{" "}<Link href="/joint-venture-company-in-india" className="text-blue-800 font-semibold hover:underline">joint venture company</Link>
+          </p>
         </div>
       </section>
 
@@ -376,6 +401,12 @@ export default function ProjectOfficeRegistrationPage() {
         </div>
       </section>
 
+      <section className="bg-white py-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <RuleSources heading="Sources" ids={["branch-liaison-project", "apostille", "immigration", "companies", "fema"]} />
+        </div>
+      </section>
+
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -386,9 +417,9 @@ export default function ProjectOfficeRegistrationPage() {
             name: "Project Office Registration",
             description:
               "Set up a project office in India for a contract awarded by an Indian company: general permission, Form FNC, ROC Form FC-1, PAN and TAN.",
-            provider: { "@type": "Organization", name: "AU Corporate", url: "https://www.theaucorp.com" },
+            provider: { "@id": "https://www.theaucorp.com/#organization" },
             url: "https://www.theaucorp.com/project-office-registration",
-            areaServed: "India",
+            areaServed: SERVICE_AREA,
             serviceType: "Project Office Registration",
           }),
         }}

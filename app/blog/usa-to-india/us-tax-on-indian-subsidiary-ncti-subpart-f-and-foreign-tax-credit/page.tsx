@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -52,10 +52,10 @@ export default function UsTaxOnIndianSubsidiaryNctiSubpartFAndForeignTaxCreditPa
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="How the US Taxes Profits of an Indian Subsidiary: Net CFC Tested Income, Subpart F, the Participation Deduction, the High-Tax Exclusion and Foreign Tax Credits"
+        headline="How the US Taxes Profits of an Indian Subsidiary"
         description="The US side of an Indian subsidiary for a US C corporation or pass-through owner: how profits are taxed when earned or when distributed, what changed after the July 2025 tax act, the role of Indian tax as a credit, check-the-box choices and the forms (5471, 926, 1118, 8992 and 8993)."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-US"
       />
@@ -70,12 +70,10 @@ export default function UsTaxOnIndianSubsidiaryNctiSubpartFAndForeignTaxCreditPa
 
       <GuideHero
         eyebrow="US side: tax"
-        title="How the US Taxes Profits of an Indian Subsidiary: Net CFC Tested Income, Subpart F, the Participation Deduction, the High-Tax Exclusion and Foreign Tax Credits"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="How the US Taxes Profits of an Indian Subsidiary"
+        updated="22 December 2026"
+        answer={
+          <>
           A US company that owns an Indian subsidiary is taxed in the US on its Indian profits in two different
           ways. Profits distributed as dividends to a US C corporation can qualify for a 100% dividends-received
           deduction under Section 245A if holding-period and entity conditions are met. Profits that are not
@@ -87,8 +85,11 @@ export default function UsTaxOnIndianSubsidiaryNctiSubpartFAndForeignTaxCreditPa
           high-taxed income may remove it altogether. Which rule decides the result depends on whether the owner
           is a C corporation or a pass-through, so ask your US adviser to model the structure before the
           subsidiary earns its first rupee. This page is a map for that conversation and not US tax advice.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -273,7 +274,7 @@ export default function UsTaxOnIndianSubsidiaryNctiSubpartFAndForeignTaxCreditPa
         </ol>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -283,6 +284,7 @@ export default function UsTaxOnIndianSubsidiaryNctiSubpartFAndForeignTaxCreditPa
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["fema-reporting"]} />
 
         <GuideServiceBox path="/usa-to-india/us-tax-on-indian-subsidiary-ncti-subpart-f-and-foreign-tax-credit" />
         <GuideCTA
@@ -291,12 +293,7 @@ export default function UsTaxOnIndianSubsidiaryNctiSubpartFAndForeignTaxCreditPa
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all the FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -319,7 +316,7 @@ export default function UsTaxOnIndianSubsidiaryNctiSubpartFAndForeignTaxCreditPa
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and US rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and US rules
           change often; confirm current requirements before acting.
         </p>
       </article>

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/hong-kong-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Hong Kong companies" },
   { id: "draft", label: "Drafting the contract" },
+  { id: "can-a-hong-kong-court-judgment-be-enforced-directly-in-india", label: "Can a Hong Kong court judgment be enforced directly in India?" },
   { id: "arb", label: "Arbitration with a Hong Kong seat" },
   { id: "courts", label: "Court judgments" },
   { id: "practical", label: "Practical points" },
@@ -47,10 +48,10 @@ export default function ContractsCourtsArbitrationPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Contracts and Dispute Resolution for Hong Kong Companies in India: Governing Law, HKIAC Arbitration, Enforcing Hong Kong Judgments and Awards"
+        headline="Contracts and Dispute Resolution for Hong Kong Companies in India"
         description="How to draft and enforce contracts between a Hong Kong company and Indian counterparties: governing law, HKIAC or SIAC seats, Hong Kong as a reciprocating territory under Section 44A, enforcing awards under the New York Convention, stamp duty and limits on interim relief."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -65,12 +66,10 @@ export default function ContractsCourtsArbitrationPage() {
 
       <GuideHero
         eyebrow="Disputes: contracts and enforcement"
-        title="Contracts and Dispute Resolution for Hong Kong Companies in India: Governing Law, HKIAC Arbitration, Enforcing Hong Kong Judgments and Awards"
-        updated="26 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Contracts and Dispute Resolution for Hong Kong Companies in India"
+        updated="22 December 2026"
+        answer={
+          <>
           Hong Kong is a favoured arbitration seat for Indian cross-border contracts. A Hong Kong-seated
           arbitration award is enforceable in India under the New York Convention, because India has notified
           Hong Kong as a territory to which the Convention applies. Hong Kong is also notified as a
@@ -79,8 +78,11 @@ export default function ContractsCourtsArbitrationPage() {
           exceptions. Indian judgments are enforced in Hong Kong by a common law action on the judgment unless a
           reciprocal arrangement applies; confirm with Hong Kong counsel. Draft the clause carefully, pay stamp
           duty and plan evidence early.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -122,6 +124,11 @@ export default function ContractsCourtsArbitrationPage() {
           <li>Include confidentiality, intellectual property and data protection terms. See <Link href="/hong-kong-to-india/data-protection-pdpo-dpdp" className="text-blue-800 font-semibold hover:underline">data protection</Link>.</li>
           <li>Add termination, notice and force majeure terms, and say who bears stamp duty.</li>
         </ul>
+
+        <h2 id="can-a-hong-kong-court-judgment-be-enforced-directly-in-india" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Can a Hong Kong court judgment be enforced directly in India?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          Yes, in most cases. Hong Kong is a notified reciprocating territory under section 44A of the Code of Civil Procedure, 1908, so a money decree of a superior court can be executed in India without a fresh suit, unless an exception in section 13 applies. Arbitral awards are enforced under Part II of the Arbitration and Conciliation Act, 1996.
+        </p>
 
         <h2 id="arb" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Arbitration with a Hong Kong seat</h2>
         <div className="overflow-x-auto mb-8">
@@ -176,7 +183,7 @@ export default function ContractsCourtsArbitrationPage() {
         <p className="mb-8">Besides HKIAC, some Hong Kong groups use LCIA arbitration in London for contracts governed by English law. Indian courts enforce awards from both seats as foreign awards under the New York Convention.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -186,6 +193,7 @@ export default function ContractsCourtsArbitrationPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["arbitration", "civil-procedure", "fema-reporting", "apostille", "foreign-investment"]} />
 
         <GuideServiceBox path="/hong-kong-to-india/contracts-courts-arbitration" />
         <GuideCTA
@@ -194,12 +202,7 @@ export default function ContractsCourtsArbitrationPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/hong-kong-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -222,7 +225,7 @@ export default function ContractsCourtsArbitrationPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
       </article>

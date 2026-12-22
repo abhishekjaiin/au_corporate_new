@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/usa-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for US companies" },
   { id: "compare", label: "The four structures compared" },
+  { id: "which-registration-does-each-structure-need", label: "Which registration does each structure need?" },
   { id: "subsidiary", label: "Wholly owned subsidiary (private limited company)" },
   { id: "branch", label: "Branch office" },
   { id: "liaison", label: "Liaison office" },
@@ -42,6 +43,7 @@ const faqs = [
   { q: "What is the tax rate for an LLP in India?", a: "An LLP in India is taxed at 30%, plus a 12% surcharge where income exceeds ₹1 crore and 4% cess, which gives 34.944%. An Alternate Minimum Tax of 18.5% of adjusted total income applies where it is higher than the normal tax." },
   { q: "Does a liaison office pay tax in India?", a: "A liaison office does not pay income tax on business profits because it cannot earn income or carry on commercial activity in India. It still needs a PAN and must file an Annual Activity Certificate from a Chartered Accountant, and commercial activity could create a permanent establishment and tax exposure." },
   { q: "What are the eligibility requirements for a liaison office or branch office in India?", a: "A US company needs a net worth of at least USD 50,000 and a profit-making record in the preceding three financial years to open a liaison office, and a net worth of at least USD 100,000 and a profit-making record in the preceding five financial years to open a branch office. Both need RBI approval through an authorized dealer bank." },
+  { q: "What is the difference between the Automatic Route and the Government Route?", a: "Under the Automatic Route, the investor needs no prior government approval and only reports the investment to the RBI afterward. Under the Government Route, approval from the relevant ministry must be obtained first through the Foreign Investment Facilitation Portal." },
 ]
 
 const relatedCards = [
@@ -59,7 +61,7 @@ export default function SubsidiaryVsBranchVsLiaisonOfficeVsLlpPage() {
         headline="Subsidiary vs. Branch vs. Liaison Office vs. LLP: Which Is Right for a US Company in India?"
         description="Compare the four ways a US company can enter India: wholly owned subsidiary, branch office, liaison office and LLP. Activities, approvals, tax and control."
         datePublished="2026-10-07"
-        dateModified="2026-10-14"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
       />
 
@@ -74,17 +76,18 @@ export default function SubsidiaryVsBranchVsLiaisonOfficeVsLlpPage() {
       <GuideHero
         eyebrow="Enter: choose your structure"
         title="Subsidiary vs. Branch vs. Liaison Office vs. LLP: Which Is Right for a US Company in India?"
-        updated="14 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Most US companies choose a wholly owned subsidiary, a private limited company, because it is a
           separate legal entity that can carry on full business, limits the parent&apos;s liability and is taxed
           as an Indian company. A branch office is an extension of the US company with restricted activities, a
           liaison office cannot earn revenue, and an LLP suits narrower cases.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -133,7 +136,7 @@ export default function SubsidiaryVsBranchVsLiaisonOfficeVsLlpPage() {
                 ["Can earn revenue", "Yes", "Yes, within permitted activities", "No", "Yes"],
                 ["Parent's liability", "Generally limited to investment", "Parent is directly liable", "Parent is directly liable", "Limited to contribution"],
                 ["Approval", "Automatic Route in most sectors; report to the RBI", "RBI approval through an authorized dealer bank", "RBI approval through an authorized dealer bank", "Allowed only in eligible sectors"],
-                ["Tax rate (tax year 2026-27)", "25.168% under the concessional regime (Section 200 of the Income-tax Act, 2025, previously Section 115BAA of the Income-tax Act, 1961): 22% plus 10% surcharge and 4% cess. Without it: 25% (turnover up to ₹400 crore) or 30%, plus 7% or 12% surcharge and 4% cess, and Minimum Alternate Tax of 15% of book profit", "35% on India profits, plus 2% surcharge (income of ₹1 crore to ₹10 crore) or 5% (above ₹10 crore), plus 4% cess: up to 38.22%", "No business income is taxable because commercial activity is not allowed; a PAN and an Annual Activity Certificate are still required", "30% plus 12% surcharge (income above ₹1 crore) plus 4% cess: 34.944%, with 18.5% Alternate Minimum Tax where it is higher"],
+                ["Tax rate (tax year 2026-27)", "25.168% under the concessional regime (Section 200 of the Income-tax Act, 2025, previously Section 115BAA of the Income-tax Act, 1961): 22% plus 10% surcharge and 4% cess. Without it: 25% (turnover up to ₹400 crore) or 30%, plus 7% or 12% surcharge and 4% cess, and Minimum Alternate Tax of 14% of book profit", "35% on India profits, plus 2% surcharge (income of ₹1 crore to ₹10 crore) or 5% (above ₹10 crore), plus 4% cess: up to 38.22%", "No business income is taxable because commercial activity is not allowed; a PAN and an Annual Activity Certificate are still required", "30% plus 12% surcharge (income above ₹1 crore) plus 4% cess: 34.944%, with 18.5% Alternate Minimum Tax where it is higher"],
                 ["Sending profits to the US parent", "Dividends bear Withholding Tax of 15% under the India-US treaty where the parent holds at least 10% of the voting power (domestic rate: 20% plus surcharge and cess)", "After-tax profits can generally be remitted to the head office through the bank without a further layer of Indian tax", "Not applicable, because there are no profits", "A partner's share of the LLP's after-tax profit is not taxed again in the partner's hands in India"],
                 ["Eligibility of the US parent", "No profit track record or minimum net worth test; FC-GPR reported within 30 days of allotment", "Net worth of at least USD 100,000 and a profit-making record in the preceding five financial years in the home country", "Net worth of at least USD 50,000 and a profit-making record in the preceding three financial years in the home country", "Only in sectors where 100% foreign investment is allowed under the Automatic Route with no FDI-linked performance conditions"],
                 ["Annual filings", "Statutory audit; Forms AOC-4 and MGT-7 with the Registrar; income tax return; GST and Withholding Tax returns; FLA return by 15 July", "Audited accounts and income tax return as a foreign company; Annual Activity Certificate through the authorized dealer bank", "Annual Activity Certificate from a Chartered Accountant, with the PAN reported", "Form 11 by 30 May and Form 8 by 30 October; audit if turnover exceeds ₹40 lakh or contribution exceeds ₹25 lakh; income tax return"],
@@ -150,6 +153,14 @@ export default function SubsidiaryVsBranchVsLiaisonOfficeVsLlpPage() {
             </tbody>
           </table>
         </div>
+
+        <h2 id="which-registration-does-each-structure-need" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Which registration does each structure need?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A subsidiary is a new Indian company incorporated under the Companies Act, 2013. A branch, liaison or project office is the US company itself: it applies in Form FNC under the FEMA (Establishment in India of a Branch Office, Liaison Office, Project Office or any other Place of Business) Regulations, 2016, then files Form FC-1 with the Registrar within 30 days under section 380. An LLP needs a sector with 100% automatic-route investment.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For example, an Inc. or LLC that only wants to meet customers can use a liaison office. One that will hire engineers or invoice Indian customers normally needs the subsidiary.
+        </p>
 
         <h2 id="subsidiary" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Wholly owned subsidiary (private limited company)</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -188,7 +199,7 @@ export default function SubsidiaryVsBranchVsLiaisonOfficeVsLlpPage() {
           hiring a sales team to close deals, or delivering services, a liaison office will not be enough.
         </p>
 
-        <h2 id="LLP" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Limited Liability Partnership (LLP)</h2>
+        <h2 id="llp" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Limited Liability Partnership (LLP)</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           An LLP is a separate legal entity with partners&apos; liability limited to their contribution. Foreign
           investment in LLPs is permitted only in sectors where 100% foreign ownership is allowed under the
@@ -230,7 +241,7 @@ export default function SubsidiaryVsBranchVsLiaisonOfficeVsLlpPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources:{" "}
           <a href="https://www.mca.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Corporate Affairs</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -238,6 +249,7 @@ export default function SubsidiaryVsBranchVsLiaisonOfficeVsLlpPage() {
           and the{" "}
           <a href="https://www.gst.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">GST portal</a>.
         </p>
+        <RuleSources ids={["branch-liaison-project", "foreign-investment", "companies", "fema-reporting"]} />
 
         <GuideServiceBox path="/usa-to-india/subsidiary-vs-branch-vs-liaison-office-vs-llp" />
         <GuideCTA
@@ -246,12 +258,7 @@ export default function SubsidiaryVsBranchVsLiaisonOfficeVsLlpPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 320 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -275,7 +282,7 @@ export default function SubsidiaryVsBranchVsLiaisonOfficeVsLlpPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

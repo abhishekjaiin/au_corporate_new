@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -37,6 +37,8 @@ const relatedCards = [
   { title: "Cost of hiring employees in India", desc: "Employer costs with worked examples.", href: "/cost-of-hiring-employees-in-india" },
   { title: "Payroll and expat services", desc: "Payroll and statutory registrations.", href: "/payroll-expat-services" },
   { title: "New labour codes", desc: "The 50% wage rule and gratuity.", href: "/new-labour-codes-india-50-percent-wage-rule-gratuity" },
+  { title: "Terminating employees in India", desc: "What is due when someone leaves.", href: "/terminating-employees-in-india" },
+  { title: "Hire without a company", desc: "Employer of record or your own company.", href: "/hire-employees-in-india-without-a-company" },
 ]
 
 export default function EmployeeBenefitsInIndiaForForeignCompaniesPage() {
@@ -47,19 +49,21 @@ export default function EmployeeBenefitsInIndiaForForeignCompaniesPage() {
         headline={"Employee Benefits in India for Foreign Companies: Statutory Benefits, Group Insurance and What Candidates Expect"}
         description={"Employee benefits in India for Singapore, UK, German, US and other foreign companies: provident fund, ESI, gratuity, leave, group health insurance and typical extras."}
         datePublished="2026-11-07"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en"
       />
 
       <Breadcrumb items={[{ label: "Employee Benefits in India" }]} />
 
-      <GuideHero eyebrow={"Guide: employee benefits"} title={"Employee Benefits in India for Foreign Companies: Statutory Benefits, Group Insurance and What Candidates Expect"} updated="13 November 2026" />
+      <GuideHero eyebrow={"Guide: employee benefits"} title={"Employee Benefits in India for Foreign Companies"} updated="22 December 2026"
+        answer={
+          <>
+          Employee benefits in India have two layers. Statutory benefits are required by law: provident fund, Employees&apos; State Insurance for lower-paid staff, gratuity after five years (one year for fixed-term staff), maternity benefit, statutory bonus for eligible employees, and paid leave and holidays under state law. On top, foreign-owned employers almost always add group health insurance for the employee and family, group term life and accident cover, because skilled candidates expect them. Home-country plans such as a 401(k), CPF, UK pension or German statutory insurance do not cover staff hired in India, and Indian group policies are issued by Indian insurers to an Indian employer, so benefits are normally set up through the Indian company or an employer of record.
+          </>
+        }
+      />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Employee benefits in India have two layers. Statutory benefits are required by law: provident fund, Employees&apos; State Insurance for lower-paid staff, gratuity after five years (one year for fixed-term staff), maternity benefit, statutory bonus for eligible employees, and paid leave and holidays under state law. On top, foreign-owned employers almost always add group health insurance for the employee and family, group term life and accident cover, because skilled candidates expect them. Home-country plans such as a 401(k), CPF, UK pension or German statutory insurance do not cover staff hired in India, and Indian group policies are issued by Indian insurers to an Indian employer, so benefits are normally set up through the Indian company or an employer of record.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <h2 id="statutory" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Statutory employee benefits</h2>
@@ -147,7 +151,7 @@ export default function EmployeeBenefitsInIndiaForForeignCompaniesPage() {
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate helps</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          AU Corporate sets up payroll and statutory registrations for foreign-owned Indian companies, runs provident fund, ESI and gratuity calculations, and coordinates group insurance with Indian brokers and insurers. We offer the best pricing with better work support, and the first consultation is free.
+          AU Corporate sets up payroll and statutory registrations for foreign-owned Indian companies, runs provident fund, ESI and gratuity calculations, and coordinates group insurance with Indian brokers and insurers. You get a fixed fee in writing before work starts, and the first consultation is free.
         </p>
         <GuideCTA title={"Setting Up Benefits for Your Indian Team?"} description={"Tell us your team size, cities and the benefits you offer at home, and we will propose an Indian package in a free consultation."} />
 
@@ -160,6 +164,7 @@ export default function EmployeeBenefitsInIndiaForForeignCompaniesPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["social-security", "wages"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Labour and Employment", href: "https://labour.gov.in/" },
@@ -170,7 +175,7 @@ export default function EmployeeBenefitsInIndiaForForeignCompaniesPage() {
         />
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
         </p>
       </article>
 

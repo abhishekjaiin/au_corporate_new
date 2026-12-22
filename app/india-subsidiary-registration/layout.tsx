@@ -5,7 +5,7 @@ export const metadata: Metadata = {
     absolute: "Indian Subsidiary Registration: Process, Documents, Timeline",
   },
   description:
-    "Register your India subsidiary with AU Corporate: incorporation, PAN, TAN and bank account in 4–6 weeks, then share issue and FC-GPR. USD 750–1,000 all-inclusive.",
+    "Register an Indian subsidiary in 4 to 6 weeks: incorporation, PAN, TAN, bank account, share issue and FC-GPR. Fixed fee of USD 750 to 1,000.",
   alternates: {
     canonical: "https://www.theaucorp.com/india-subsidiary-registration",
   },
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     siteName: "AU Corporate",
     title: "Indian Subsidiary Registration: Process, Documents, Timeline",
     description:
-      "Register your India subsidiary with AU Corporate: incorporation, PAN, TAN and bank account in 4–6 weeks, then share issue and FC-GPR. USD 750–1,000 all-inclusive.",
+      "Register an Indian subsidiary in 4 to 6 weeks: incorporation, PAN, TAN, bank account, share issue and FC-GPR. Fixed fee of USD 750 to 1,000.",
     url: "https://www.theaucorp.com/india-subsidiary-registration",
   },
   twitter: { card: "summary_large_image",
     title: "Indian Subsidiary Registration: Process, Documents, Timeline",
     description:
-      "Register your India subsidiary with AU Corporate: incorporation, PAN, TAN and bank account in 4–6 weeks, then share issue and FC-GPR. USD 750–1,000 all-inclusive.",
+      "Register an Indian subsidiary in 4 to 6 weeks: incorporation, PAN, TAN, bank account, share issue and FC-GPR. Fixed fee of USD 750 to 1,000.",
   },
 }
 

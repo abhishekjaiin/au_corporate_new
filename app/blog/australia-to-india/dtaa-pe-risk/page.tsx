@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -42,6 +42,17 @@ const faqs = [
   { q: "What creates a permanent establishment for an Australian company in India?", a: "A fixed place used for its business, services by its staff in India for more than 183 days in any 12 months, a dependent agent concluding contracts, or a long construction or installation project." },
   { q: "How can an Australian company show it has no permanent establishment in India?", a: "Keep day counts, contracts signed outside India, secondment agreements and an annual review memo." },
   { q: "Does a permanent establishment change the Indian company's own tax?", a: "No. The Indian company is taxed on its own profits regardless; a permanent establishment adds a separate Indian tax liability for the Australian company itself." },
+  { q: "What is the service PE test under the treaty?", a: "Services furnished in India by personnel for more than 183 days in any 12-month period." },
+  { q: "Where is the treaty claimed?", a: "With an ATO certificate of residency and Form 41 given to the Indian payer." },
+  { q: "What is a DTAA?", a: "A double taxation avoidance agreement. It allocates taxing rights between two countries and can reduce Withholding Tax on cross-border payments." },
+  { q: "What does the parent need to claim treaty rates?", a: "An Australian certificate of residency from the ATO (the Tax Residency Certificate), Form 41 (previously Form 10F) and, where asked, a declaration of no permanent establishment in India." },
+  { q: "Is an Indian subsidiary a permanent establishment of the Australian parent?", a: "An Indian subsidiary is not a permanent establishment of the Australian parent by itself. The risk arises if the subsidiary acts as the parent's dependent agent, or if the parent's own staff operate from India." },
+  { q: "Which section governs Withholding Tax on payments to a non-resident?", a: "Section 393 of the Income-tax Act, 2025 (previously Section 195 of the 1961 Act)." },
+  { q: "Can the Indian tax be credited in Australia?", a: "It depends on the income. Dividends from a wholly owned Indian subsidiary are generally exempt in Australia, so there is no credit for the Indian tax on them. For interest, royalties and fees that are assessable in Australia, the Indian tax can usually be claimed as a foreign income tax offset under Division 770 of the Income Tax Assessment Act 1997. This should be confirmed with an Australian tax adviser." },
+  { q: "Does the treaty reduce Withholding Tax?", a: "The India-Australia tax treaty can reduce Withholding Tax if the parent is an Australian tax resident and satisfies the conditions, which requires a Tax Residency Certificate and treaty details in Form 41 (previously Form 10F)." },
+  { q: "How many days of work in India create a permanent establishment under the India-Australia treaty?", a: "Under Article 5 of the India-Australia treaty, as amended in 2013, services furnished in India through employees or other personnel create a permanent establishment if the activities continue for the same or a connected project for more than 183 days in any 12-month period. A building site or a construction, installation or assembly project creates one after more than 6 months. Confirm the current text for your case." },
+  { q: "What are the India-Australia treaty withholding rates?", a: "The India-Australia treaty caps Indian withholding at 15% on dividends and on interest, and at 15% on royalties and fees for services that make technical knowledge available (10% for equipment royalties). The treaty rate applies only with an Australian certificate of residency and Form 41 (previously Form 10F)." },
+  { q: "What treaty rate applies to interest paid to Australia?", a: "Up to 15% under the India-Australia treaty." },
 ]
 
 const relatedCards = [
@@ -59,7 +70,7 @@ export default function DtaaPeRiskPage() {
         headline="The India-Australia Tax Treaty (DTAA) and Permanent Establishment Risk for Australian Companies"
         description="How the India-Australia tax treaty (DTAA) applies to payments to your Australian parent: Withholding Tax rates, Tax Residency Certificate, Form 41 and permanent establishment risk."
         datePublished="2026-10-15"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-AU"
       />
@@ -75,14 +86,15 @@ export default function DtaaPeRiskPage() {
       <GuideHero
         eyebrow="Tax: treaty and PE"
         title="The India-Australia Tax Treaty (DTAA) and Permanent Establishment Risk for Australian Companies"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          The India-Australia treaty limits Indian tax on payments to an Australian company, at up to 15% on dividends, interest and royalties (10% for equipment royalties), and treats many technical service fees as royalties. It also decides when an Australian company becomes taxable in India through a permanent establishment, most often through services furnished in India by its personnel for more than 183 days in any 12-month period, or through a fixed place or dependent agent.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          The India-Australia treaty limits Indian tax on payments to an Australian company, at up to 15% on dividends, interest and royalties (10% for equipment royalties), and treats many technical service fees as royalties. It also decides when an Australian company becomes taxable in India through a permanent establishment, most often through services furnished in India by its personnel for more than 183 days in any 12-month period, or through a fixed place or dependent agent.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -233,12 +245,7 @@ export default function DtaaPeRiskPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/australia-to-india/faq"
-          seeAllLabel="See all Australian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Australian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -246,6 +253,7 @@ export default function DtaaPeRiskPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["foreign-investment", "companies"]} />
         <GuideSources
           sources={[
             { label: "Income Tax Department", href: "https://www.incometax.gov.in" },
@@ -261,7 +269,7 @@ export default function DtaaPeRiskPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

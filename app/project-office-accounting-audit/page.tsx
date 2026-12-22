@@ -1,3 +1,6 @@
+import { RuleSources } from "@/components/guide/RuleSources"
+import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
+import { SERVICE_AREA } from "@/lib/guides/guide-services"
 import Link from "@/components/SiteLink"
 import { InquiryTrigger } from "@/components/InquiryTrigger"
 import { Breadcrumb } from "@/components/Breadcrumb"
@@ -99,7 +102,10 @@ export default function ProjectOfficeAccountingAuditPage() {
               <h1 className="mb-4 mt-3 text-4xl font-bold md:text-5xl leading-tight">
                 Accounting, Reporting and Audit Support for Your India Project Office
               </h1>
-              <p className="mb-6 text-xl leading-relaxed text-white/85 max-w-2xl">
+              <GuideAnswerBox title="Short answer">
+              A project office in India must keep project-wise books of account, record transactions with the foreign company, prepare audited accounts for its filings, and report to its head office. AU Corporate, a pan-India firm of Chartered Accountants and CPAs, runs monthly project bookkeeping, bank and head office reconciliations, work in progress and retention tracking, TDS and GST workings, reporting in US GAAP or IFRS, and audit and completion support, for a fixed monthly fee.
+              </GuideAnswerBox>
+              <p className="mb-6 text-lg leading-relaxed text-white/85 max-w-2xl">
                 Project-wise accounting, head office reconciliation, TDS and GST workings, reporting for the foreign company and audit support through project completion.
               </p>
               <div className="flex flex-wrap gap-3 mb-6">
@@ -130,17 +136,35 @@ export default function ProjectOfficeAccountingAuditPage() {
       </section>
 
       {/* QUICK ANSWER + INTRO */}
+      <section className="bg-white pt-16">
+        <div className="max-w-5xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">Who Does What, and When</h2>
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[640px] border-collapse text-left text-sm text-gray-700">
+              <thead>
+                <tr className="bg-gray-100"><th scope="col" className="border border-gray-300 p-3">Task</th><th scope="col" className="border border-gray-300 p-3">Who does it</th><th scope="col" className="border border-gray-300 p-3">When</th><th scope="col" className="border border-gray-300 p-3">Law or form</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row" className="border border-gray-300 p-3 font-semibold">Project books, contract receipts and costs</th><td className="border border-gray-300 p-3">AU Corporate</td><td className="border border-gray-300 p-3">Every month</td><td className="border border-gray-300 p-3">Companies Act, 2013</td></tr>
+                <tr><th scope="row" className="border border-gray-300 p-3 font-semibold">TDS and GST workings</th><td className="border border-gray-300 p-3">AU Corporate</td><td className="border border-gray-300 p-3">Every month</td><td className="border border-gray-300 p-3">Income-tax Act, 2025 and CGST Act, 2017</td></tr>
+                <tr><th scope="row" className="border border-gray-300 p-3 font-semibold">Audit of the accounts</th><td className="border border-gray-300 p-3">Independent Chartered Accountant</td><td className="border border-gray-300 p-3">Once a year</td><td className="border border-gray-300 p-3">Companies Act, 2013</td></tr>
+                <tr><th scope="row" className="border border-gray-300 p-3 font-semibold">Annual Activity Certificate</th><td className="border border-gray-300 p-3">Your auditor signs; AU Corporate prepares</td><td className="border border-gray-300 p-3">Once a year, as at 31 March</td><td className="border border-gray-300 p-3">RBI Master Direction on branch, liaison and project offices</td></tr>
+                <tr><th scope="row" className="border border-gray-300 p-3 font-semibold">Financial statements to the Registrar</th><td className="border border-gray-300 p-3">AU Corporate</td><td className="border border-gray-300 p-3">Within six months of the foreign company&apos;s year end</td><td className="border border-gray-300 p-3">Form FC-3, Companies Act, 2013</td></tr>
+                <tr><th scope="row" className="border border-gray-300 p-3 font-semibold">Annual return to the Registrar</th><td className="border border-gray-300 p-3">AU Corporate</td><td className="border border-gray-300 p-3">Within 60 days of the foreign company&apos;s year end</td><td className="border border-gray-300 p-3">Form FC-4, Companies Act, 2013</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4">
-          <div className="rounded-r-xl border-l-4 border-gold bg-[#fffbe6] p-6 mb-12">
-            <h2 className="text-xl font-bold text-gray-900 mb-2">Accounting, Reporting and Audit for a Project Office: The Short Answer</h2>
-            <p className="text-gray-700 leading-relaxed">
-              A project office in India must keep project-wise books of account, record transactions with the foreign company, prepare audited accounts for its filings, and report to its head office. AU Corporate, a pan-India firm of Chartered Accountants and CPAs, runs monthly project bookkeeping, bank and head office reconciliations, work in progress and retention tracking, TDS and GST workings, reporting in US GAAP or IFRS, and audit and completion support, for a fixed monthly fee.
-            </p>
-            <p className="mt-3 text-sm text-gray-500">
+          <p className="mb-4 rounded-lg border border-gray-200 bg-gray-50 p-4 text-sm leading-relaxed text-gray-700">
+            Policy note, checked December 2026: branch, liaison and project offices are governed by the FEMA Regulations of 2016. In October 2025 the RBI published a draft that would remove the profit and net-worth tests. We found no final version, so the current tests still apply.
+          </p>
+          <p className="mb-10 text-sm text-gray-600">
               Written and reviewed by <AuthorLink className="font-semibold text-gray-700 hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) · Last reviewed: 9 October 2026
             </p>
-          </div>
           <div className="grid sm:grid-cols-2 gap-10">
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-4">Clean Project Books in India, Reporting Your Head Office Understands</h2>
@@ -300,6 +324,12 @@ export default function ProjectOfficeAccountingAuditPage() {
         </div>
       </section>
 
+      <section className="bg-white py-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <RuleSources heading="Sources" ids={["branch-liaison-project", "cgst", "companies", "fema"]} />
+        </div>
+      </section>
+
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -310,9 +340,9 @@ export default function ProjectOfficeAccountingAuditPage() {
             name: "Project Office Accounting, Reporting and Audit",
             description:
               "Project-wise accounting, head office reconciliation, retention and WIP, TDS and GST workings, US GAAP or IFRS reporting and audit for India project offices.",
-            provider: { "@type": "Organization", name: "AU Corporate", url: "https://www.theaucorp.com" },
+            provider: { "@id": "https://www.theaucorp.com/#organization" },
             url: "https://www.theaucorp.com/project-office-accounting-audit",
-            areaServed: "India",
+            areaServed: SERVICE_AREA,
             serviceType: "Project Office Accounting, Reporting and Audit",
           }),
         }}

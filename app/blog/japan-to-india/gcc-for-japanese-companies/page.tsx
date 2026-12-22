@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -50,7 +50,7 @@ export default function GccForJapaneseCompaniesPage() {
         headline={"Setting Up a Global Capability Centre in India for a Japanese Group: Models, Language, Location and Compliance"}
         description={"How Japanese companies set up a GCC in India: own centre or BOT, Japanese-language bridge roles, cities, cost-plus transfer pricing, data rules and the ringi timeline."}
         datePublished="2026-11-13"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -63,13 +63,15 @@ export default function GccForJapaneseCompaniesPage() {
         ]}
       />
 
-      <GuideHero eyebrow={"GCC: Japanese companies"} title={"Setting Up a Global Capability Centre in India for a Japanese Group: Models, Language, Location and Compliance"} updated="13 November 2026" />
+      <GuideHero eyebrow={"GCC: Japanese companies"} title={"Setting Up a Global Capability Centre in India for a Japanese Group: Models, Language, Location and Compliance"} updated="22 December 2026"
+        answer={
+          <>
+          A Japanese group usually runs its Indian global capability centre (GCC) through a wholly owned Indian subsidiary that serves the group at cost plus a mark-up. The main choices are whether to build the centre directly or through a build-operate-transfer (BOT) partner, which city to use, and how to bridge language and working-style differences, often with Japanese-speaking bridge engineers or project managers. India&apos;s time zone, 3.5 hours behind Japan, gives a full shared working morning. Plan the ringi approval, the resident director and the transfer pricing model before incorporation, and treat data flowing from Japan under Japan&apos;s APPI and India&apos;s DPDP Act.
+          </>
+        }
+      />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          A Japanese group usually runs its Indian global capability centre (GCC) through a wholly owned Indian subsidiary that serves the group at cost plus a mark-up. The main choices are whether to build the centre directly or through a build-operate-transfer (BOT) partner, which city to use, and how to bridge language and working-style differences, often with Japanese-speaking bridge engineers or project managers. India&apos;s time zone, 3.5 hours behind Japan, gives a full shared working morning. Plan the ringi approval, the resident director and the transfer pricing model before incorporation, and treat data flowing from Japan under Japan&apos;s APPI and India&apos;s DPDP Act.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -155,13 +157,13 @@ export default function GccForJapaneseCompaniesPage() {
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          We incorporate the Indian company, set up payroll, accounting, GST and FEMA reporting, prepare cost-plus transfer pricing for the centre, and coordinate with your recruitment and real estate partners. We offer the best pricing with better work support, and the first consultation is free.
+          We incorporate the Indian company, set up payroll, accounting, GST and FEMA reporting, prepare cost-plus transfer pricing for the centre, and coordinate with your recruitment and real estate partners. You get a fixed fee in writing before work starts, and the first consultation is free.
         </p>
         <GuideServiceBox path="/japan-to-india/gcc-for-japanese-companies" />
         <GuideCTA title={"Planning a GCC in India?"} description={"Tell us the functions, team size and timeline, and we will map the setup in a free consultation."} />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList faqs={faqs} seeAllHref="/japan-to-india/faq" seeAllLabel="See all the FAQs" seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit." />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -169,6 +171,7 @@ export default function GccForJapaneseCompaniesPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["dpdp"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs (India)", href: "https://www.mca.gov.in/" },
@@ -181,7 +184,7 @@ export default function GccForJapaneseCompaniesPage() {
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">&larr; Back to India Entry Services for Japanese Companies</Link>
         </p>
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Rules change often; confirm current requirements before acting.
+          Last updated 22 December 2026. General information only, not legal or tax advice. Rules change often; confirm current requirements before acting.
         </p>
       </article>
 

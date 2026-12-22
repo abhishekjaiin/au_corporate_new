@@ -1,3 +1,6 @@
+import { RuleSources } from "@/components/guide/RuleSources"
+import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
+import { SERVICE_AREA } from "@/lib/guides/guide-services"
 import Link from "@/components/SiteLink"
 import { InquiryTrigger } from "@/components/InquiryTrigger"
 import { Breadcrumb } from "@/components/Breadcrumb"
@@ -8,7 +11,7 @@ import { AuthorLink } from "@/components/AuthorLink"
 const heroChecklist = [
   { title: "Foreign Company Rate", body: "About 36.4% to 38.22% effective" },
   { title: "Lower Deduction Certificate", body: "To cut tax deducted by the client" },
-  { title: "Remittance Paperwork", body: "Forms 15CA and 15CB" },
+  { title: "Remittance Paperwork", body: "Forms 145 and 146 (previously 15CA and 15CB)" },
   { title: "Treaty Support Included", body: "Across multiple countries" },
 ]
 
@@ -28,7 +31,7 @@ const taxAreas = [
   { tag: "Every Month and Quarter", title: "TDS Compliance", body: "Deduction on payments to subcontractors, staff and vendors." },
   { tag: "Every Month", title: "GST Registration and Returns", body: "Registration, returns, input credit and head office supplies." },
   { tag: "Every Year", title: "Transfer Pricing and Profit Attribution", body: "Form 3CEB and documentation for group dealings." },
-  { tag: "When Money Goes Abroad", title: "Remittance Tax Compliance", body: "Forms 15CA and 15CB and treaty rates." },
+  { tag: "When Money Goes Abroad", title: "Remittance Tax Compliance", body: "Forms 145 and 146 (previously 15CA and 15CB) and treaty rates." },
   { tag: "When an Expat Joins", title: "Expat Taxation", body: "Residence, salary tax, treaty relief and returns." },
   { tag: "When a Notice Arrives", title: "Assessments, Appeals and GST Litigation", body: "Representation before tax authorities and tribunals." },
 ]
@@ -77,7 +80,7 @@ const faqs = [
   { q: "Does transfer pricing apply to a project office in India?", a: "It can. Dealings between the project office and other group companies are tested at arm's length, and a Form 3CEB report is needed above the thresholds. Profit attribution from the foreign company is also reviewed. AU Corporate prepares the report." },
   { q: "Does a project office need to register for GST in India?", a: "Generally yes. A project office registers for GST if its turnover is above the limit or it makes certain supplies, such as works contract services, and files returns monthly or quarterly. AU Corporate checks the limit and registers the project office." },
   { q: "Do GST rules treat the project office and its head office as separate?", a: "Yes. Under GST, a project office and its head office abroad are distinct persons, so services between them are generally not zero-rated exports, and services received from the head office can be an import of services taxed on reverse charge. AU Corporate analyses each case." },
-  { q: "What tax paperwork is needed to remit money to the foreign company?", a: "Payments such as fees, royalties or interest need tax analysis, a withholding rate under the treaty where it applies, and Forms 15CA and 15CB. Remittance of surplus needs a Chartered Accountant's certificate. AU Corporate prepares them." },
+  { q: "What tax paperwork is needed to remit money to the foreign company?", a: "Payments such as fees, royalties or interest need tax analysis, a withholding rate under the treaty where it applies, and Forms 145 and 146 (previously 15CA and 15CB). Remittance of surplus needs a Chartered Accountant's certificate. AU Corporate prepares them." },
   { q: "How does a tax treaty help a foreign company with a project office?", a: "India has tax treaties with most countries, including Russia and Sri Lanka, which can reduce tax on certain payments and decide when a construction or installation site becomes a permanent establishment. A tax residency certificate and Form 10F are usually needed. AU Corporate prepares the documents and opinions." },
   { q: "How are expats working in a project office taxed in India?", a: "An expat's salary for work done here is taxable here, whoever pays it, and the residence status, treaty and social security position matter. AU Corporate reviews each expat, deducts tax where needed and prepares their returns." },
   { q: "Is tax clearance needed to close a project office?", a: "Generally yes. The AD bank asks for evidence that taxes are paid before the surplus is remitted, and the tax position should be settled before the project office is closed. AU Corporate prepares the final returns and the paperwork." },
@@ -101,7 +104,10 @@ export default function ProjectOfficeTaxGstTransferPricingPage() {
               <h1 className="mb-4 mt-3 text-4xl font-bold md:text-5xl leading-tight">
                 Tax, GST and Transfer Pricing for Your India Project Office
               </h1>
-              <p className="mb-6 text-xl leading-relaxed text-white/85 max-w-2xl">
+              <GuideAnswerBox title="Short answer">
+              A project office in India is taxed as a foreign company, at 35 percent plus surcharge and cess, on profits from the project, unless a presumptive rule applies. The Indian client may deduct tax at source, a lower deduction certificate can reduce it, and the project office must pay advance tax, file a return, register for GST and treat its head office as a distinct person under GST. AU Corporate, a pan-India firm of Chartered Accountants, handles each of these.
+              </GuideAnswerBox>
+              <p className="mb-6 text-lg leading-relaxed text-white/85 max-w-2xl">
                 Income tax, permanent establishment review, GST, TDS, transfer pricing, treaty opinions and remittance tax compliance for the project office of a foreign company.
               </p>
               <div className="flex flex-wrap gap-3 mb-6">
@@ -134,15 +140,12 @@ export default function ProjectOfficeTaxGstTransferPricingPage() {
       {/* QUICK ANSWER + INTRO */}
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4">
-          <div className="rounded-r-xl border-l-4 border-gold bg-[#fffbe6] p-6 mb-12">
-            <h2 className="text-xl font-bold text-gray-900 mb-2">Tax, GST and Transfer Pricing for a Project Office: The Short Answer</h2>
-            <p className="text-gray-700 leading-relaxed">
-              A project office in India is taxed as a foreign company, at 35 percent plus surcharge and cess, on profits from the project, unless a presumptive rule applies. The Indian client may deduct tax at source, a lower deduction certificate can reduce it, and the project office must pay advance tax, file a return, register for GST and treat its head office as a distinct person under GST. AU Corporate, a pan-India firm of Chartered Accountants, handles each of these.
-            </p>
-            <p className="mt-3 text-sm text-gray-500">
+          <p className="mb-4 rounded-lg border border-gray-200 bg-gray-50 p-4 text-sm leading-relaxed text-gray-700">
+            Policy note, checked December 2026: branch, liaison and project offices are governed by the FEMA Regulations of 2016. In October 2025 the RBI published a draft that would remove the profit and net-worth tests. We found no final version, so the current tests still apply.
+          </p>
+          <p className="mb-10 text-sm text-gray-600">
               Written and reviewed by <AuthorLink className="font-semibold text-gray-700 hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) · Last reviewed: 9 October 2026
             </p>
-          </div>
           <div className="grid sm:grid-cols-2 gap-10">
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-4">Tax Compliance Built Around the Contract</h2>
@@ -317,6 +320,12 @@ export default function ProjectOfficeTaxGstTransferPricingPage() {
         </div>
       </section>
 
+      <section className="bg-white py-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <RuleSources heading="Sources" ids={["branch-liaison-project", "cgst", "companies", "fema"]} />
+        </div>
+      </section>
+
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -327,9 +336,9 @@ export default function ProjectOfficeTaxGstTransferPricingPage() {
             name: "Project Office Tax, GST and Transfer Pricing",
             description:
               "Tax rate, PE, lower deduction certificate, presumptive tax, GST, transfer pricing and treaty relief for the India project office of a foreign company.",
-            provider: { "@type": "Organization", name: "AU Corporate", url: "https://www.theaucorp.com" },
+            provider: { "@id": "https://www.theaucorp.com/#organization" },
             url: "https://www.theaucorp.com/project-office-tax-gst-transfer-pricing",
-            areaServed: "India",
+            areaServed: SERVICE_AREA,
             serviceType: "Project Office Tax, GST and Transfer Pricing",
           }),
         }}

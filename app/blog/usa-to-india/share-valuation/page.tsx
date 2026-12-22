@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -37,6 +37,7 @@ const faqs = [
   { q: "What is Form FC-GPR?", a: "The report an Indian company files with the RBI after issuing shares to a foreign investor, within 30 days of the allotment, through the FIRMS portal." },
   { q: "What is the FIRMS portal?", a: "The FIRMS portal is the RBI's Foreign Investment Reporting and Management System, where Indian companies file foreign investment reports such as FC-GPR through the Single Master Form. The company needs portal access and supporting certificates from a Company Secretary or Chartered Accountant." },
   { q: "How old can a valuation certificate be for FEMA filings?", a: "A valuation certificate for FEMA filings should not be more than 90 days old at the time of the transaction or filing. It is issued by a Chartered Accountant or a SEBI-registered merchant banker." },
+  { q: "Do we need a valuation for every new share issue?", a: "A valuation is needed for every new share issue to a non-resident, because the price cannot be below fair value, certified by an eligible professional. A registered valuer's report may also be needed under company law for private placements. The valuation should be done before issuing, not after." },
 ]
 
 const relatedCards = [
@@ -54,7 +55,7 @@ export default function ShareValuationPage() {
         headline="Share Valuation for Investment from the US: Pricing Rules and Certificates"
         description="Why shares issued to a US parent need a valuation, who can certify it, the pricing floor under FEMA, and when you need a fresh valuation."
         datePublished="2026-10-07"
-        dateModified="2026-10-14"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
       />
 
@@ -69,17 +70,18 @@ export default function ShareValuationPage() {
       <GuideHero
         eyebrow="Fund: valuation"
         title="Share Valuation for Investment from the US: Pricing Rules and Certificates"
-        updated="14 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Shares issued to a non-resident cannot be priced below fair value. A Chartered Accountant or other
           eligible professional certifies the value using an internationally accepted pricing method, and the
           certificate supports the FC-GPR filing. Valuation is also needed for later issues, share transfers,
           conversions and ESOPs.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -166,7 +168,7 @@ export default function ShareValuationPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources:{" "}
           <a href="https://www.mca.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Corporate Affairs</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -174,6 +176,7 @@ export default function ShareValuationPage() {
           and the{" "}
           <a href="https://www.gst.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">GST portal</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "fema-reporting", "ecb"]} />
 
         <GuideServiceBox path="/usa-to-india/share-valuation" />
         <GuideCTA
@@ -182,12 +185,7 @@ export default function ShareValuationPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 320 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -210,7 +208,7 @@ export default function ShareValuationPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

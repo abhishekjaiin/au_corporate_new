@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -48,6 +48,11 @@ const faqs = [
   { q: "Which transfer pricing method suits an Indian engineering centre?", a: "Usually the transactional net margin method, testing a cost-plus mark-up against Indian service comparables." },
   { q: "When is Form 48 due?", a: "With the tax audit, by 31 October; it is the accountant's transfer pricing report on international transactions." },
   { q: "Do German and Indian transfer pricing files need to match?", a: "They should describe the same facts and margin; differences in comparables should be explained in both." },
+  { q: "Does India have a small-company exemption from transfer pricing?", a: "No. Form 48 is needed for any international transaction with an associated enterprise, whatever the value. Detailed documentation is required above prescribed value thresholds, which your Indian adviser should confirm each year." },
+  { q: "What is a function transfer under German tax rules?", a: "Moving a function with profit potential from a German company to a foreign related party, which can trigger a charge for the transferred package. Model it before moving work from Germany to India." },
+  { q: "Can a German parent get an advance pricing agreement for India?", a: "Yes. India has a unilateral and bilateral APA program, and a bilateral agreement involves both competent authorities." },
+  { q: "Is a management fee from Germany deductible in India?", a: "Only to the extent it is at arm's length and supported by proof that the Indian entity received a service it needed." },
+  { q: "What happens if India makes a transfer pricing adjustment?", a: "The Indian income rises, penalty may apply, and the German side may seek relief through the mutual agreement procedure within three years of first notice." },
 ]
 
 const relatedCards = [
@@ -62,10 +67,10 @@ export default function TransferPricingPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Transfer Pricing Between a German Parent and an Indian Subsidiary: What India Requires and Where Germany Differs"
+        headline="Transfer Pricing Between a German Parent and an Indian Subsidiary"
         description="How transfer pricing works between Germany and India: Indian arm's length rules and Form 48, German documentation duties, the function transfer rules, APAs and the mutual agreement route."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -80,15 +85,16 @@ export default function TransferPricingPage() {
 
       <GuideHero
         eyebrow="Tax: transfer pricing"
-        title="Transfer Pricing Between a German Parent and an Indian Subsidiary: What India Requires and Where Germany Differs"
-        updated="13 November 2026"
+        title="Transfer Pricing Between a German Parent and an Indian Subsidiary"
+        updated="22 December 2026"
+        answer={
+          <>
+          India requires arm&apos;s length pricing and Form 48 for dealings between the Indian subsidiary and its German parent. Germany adds a rule many groups underestimate: moving a function with its profit potential from Germany to India can be a function transfer (Funktionsverlagerung) that triggers an exit charge in Germany. Because German parents usually close on 31 December and India on 31 March, year-end adjustments need a bridge.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          India requires arm&apos;s length pricing and Form 48 for dealings between the Indian subsidiary and its German parent. Germany adds a rule many groups underestimate: moving a function with its profit potential from Germany to India can be a function transfer (Funktionsverlagerung) that triggers an exit charge in Germany. Because German parents usually close on 31 December and India on 31 March, year-end adjustments need a bridge.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -260,12 +266,7 @@ export default function TransferPricingPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/germany-to-india/faq"
-          seeAllLabel="See all German FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for German parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -273,6 +274,7 @@ export default function TransferPricingPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["foreign-investment", "companies"]} />
         <GuideSources
           sources={[
             { label: "Income Tax Department", href: "https://www.incometax.gov.in" },
@@ -288,7 +290,7 @@ export default function TransferPricingPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

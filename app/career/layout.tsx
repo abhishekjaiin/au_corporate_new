@@ -5,7 +5,7 @@ export const metadata: Metadata = {
     absolute: "Careers at AU Corporate | Join Our Advisory Team",
   },
   description:
-    "Explore career opportunities at AU Corporate, a professional services firm specializing in India entry, taxation, and regulatory advisory.",
+    "Join AU Corporate in New Delhi. Open now: CA article trainee, working on tax, FEMA and accounts for foreign-owned Indian companies.",
   alternates: {
     canonical: "https://www.theaucorp.com/career",
   },
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     siteName: "AU Corporate",
     title: "Careers at AU Corporate | Join Our Advisory Team",
     description:
-      "Explore career opportunities at AU Corporate, a professional services firm specializing in India entry, taxation, and regulatory advisory.",
+      "Join AU Corporate in New Delhi. Open now: CA article trainee, working on tax, FEMA and accounts for foreign-owned Indian companies.",
     url: "https://www.theaucorp.com/career",
   },
   twitter: { card: "summary_large_image",
     title: "Careers at AU Corporate | Join Our Advisory Team",
     description:
-      "Explore career opportunities at AU Corporate, a professional services firm specializing in India entry, taxation, and regulatory advisory.",
+      "Join AU Corporate in New Delhi. Open now: CA article trainee, working on tax, FEMA and accounts for foreign-owned Indian companies.",
   },
 }
 

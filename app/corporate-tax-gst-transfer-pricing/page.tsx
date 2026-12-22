@@ -1,3 +1,6 @@
+import { RuleSources } from "@/components/guide/RuleSources"
+import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
+import { SERVICE_AREA } from "@/lib/guides/guide-services"
 import Link from "@/components/SiteLink"
 import { InquiryTrigger } from "@/components/InquiryTrigger"
 import { Check } from "lucide-react"
@@ -15,7 +18,6 @@ const heroFacts = [
 ]
 
 const quickAnswer = {
-  heading: "Corporate Tax, GST and Transfer Pricing for an Indian Subsidiary: The Short Answer",
   text: "An Indian subsidiary of a foreign company pays income tax at an effective rate of about 25.17 percent under the concessional regime (22 percent tax, 10 percent surcharge and 4 percent cess), deducts and deposits TDS on its payments, registers for and files GST returns, and, if it deals with its parent or group companies, prepares a transfer pricing report showing those dealings are at arm's length. AU Corporate, a pan-India firm of Chartered Accountants serving foreign parents since 2016, prepares and files all of these, and also represents the subsidiary in tax and GST disputes, refund claims and advance rulings, at reasonable fees.",
 }
 
@@ -155,13 +157,14 @@ export default function CorporateTaxGstTransferPricingPage() {
       {/* HERO */}
       <section className="bg-gradient-to-r from-[#081a42] to-[#0d2a5c] text-white py-14 md:py-16">
         <div className="max-w-6xl mx-auto px-4">
-          <div className="flex flex-col lg:flex-row gap-10 lg:items-center">
+          <div className="flex flex-col lg:flex-row gap-10 lg:items-start">
             <div className="flex-[1.4] min-w-0">
               <span className="text-sm font-semibold uppercase tracking-wider text-gold">Foreign Subsidiary in India</span>
               <h1 className="mb-5 mt-3 text-4xl font-bold md:text-5xl leading-tight">
                 Corporate Tax, GST and Transfer Pricing for Your India Subsidiary
               </h1>
-              <p className="mb-6 text-xl leading-relaxed text-white/85 max-w-2xl">
+              <GuideAnswerBox title="Short answer">{quickAnswer.text}</GuideAnswerBox>
+              <p className="mb-6 text-lg leading-relaxed text-white/85 max-w-2xl">
                 Corporate tax returns, advance tax, TDS, GST registration and returns, tax audit, and transfer pricing for transactions with your parent, from one team of Chartered Accountants.
               </p>
               <div className="flex flex-wrap gap-3 mb-6">
@@ -192,13 +195,9 @@ export default function CorporateTaxGstTransferPricingPage() {
       {/* QUICK ANSWER + INTRO */}
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4">
-          <div className="mb-14 rounded-r-xl border-l-4 border-gold bg-[#fffbe6] p-6 md:p-7">
-            <h2 className="text-xl font-bold text-gray-900 mb-3">{quickAnswer.heading}</h2>
-            <p className="text-gray-700 leading-relaxed mb-3">{quickAnswer.text}</p>
-            <p className="text-sm text-gray-600">
+          <p className="mb-10 text-sm text-gray-600">
               Written and reviewed by <AuthorLink className="font-semibold text-[#081a42] hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) &middot; Last reviewed: <time dateTime="2026-10-09">9 October 2026</time>
             </p>
-          </div>
           <div className="grid md:grid-cols-2 gap-10">
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">Tax Compliance That Matches Your Parent&apos;s Expectations</h2>
@@ -382,6 +381,22 @@ export default function CorporateTaxGstTransferPricingPage() {
               ))}
             </div>
           </div>
+          <p className="mt-6 text-gray-600 leading-relaxed">
+            Useful guides: <Link href="/taxes-for-indian-subsidiary" className="text-blue-800 font-semibold hover:underline">taxes an Indian subsidiary pays</Link>{" "}·{" "}<Link href="/uae-to-india/india-uae-dtaa" className="text-blue-800 font-semibold hover:underline">India-UAE tax treaty</Link>{" "}·{" "}<Link href="/india-withholding-tax-dtaa-rates" className="text-blue-800 font-semibold hover:underline">withholding tax and treaty rates by country</Link>{" "}·{" "}<Link href="/gst-lut-export-refund-india" className="text-blue-800 font-semibold hover:underline">GST on exports, LUT and refund</Link>{" "}·{" "}<Link href="/import-export-code-india" className="text-blue-800 font-semibold hover:underline">import export code</Link>{" "}·{" "}<Link href="/place-of-effective-management-india" className="text-blue-800 font-semibold hover:underline">place of effective management</Link>{" "}·{" "}<Link href="/global-vat-gst-registration-ai-saas" className="text-blue-800 font-semibold hover:underline">VAT and GST abroad for AI and SaaS</Link>
+          </p>
+        </div>
+      </section>
+
+      <section className="bg-white pb-4 pt-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <p className="text-gray-600 leading-relaxed mb-10">
+            Related: <Link href="/liaison-office-tax-compliance" className="text-blue-800 font-semibold hover:underline">tax compliance for a liaison office</Link>,{" "}
+            <Link href="/oidar-gst-registration-india" className="text-blue-800 font-semibold hover:underline">OIDAR GST registration for AI and SaaS sellers</Link>,{" "}
+            <Link href="/project-office-tax-gst-transfer-pricing" className="text-blue-800 font-semibold hover:underline">tax, GST and transfer pricing for a project office</Link>,{" "}
+            <Link href="/australia-to-india/global-vat" className="text-blue-800 font-semibold hover:underline">Global VAT and GST for Australian Companies</Link>,{" "}
+            <Link href="/japan-to-india/global-vat" className="text-blue-800 font-semibold hover:underline">Global VAT for Japanese Companies</Link>{" "}
+            and <Link href="/usa-to-india/us-saas-and-digital-sales-into-india" className="text-blue-800 font-semibold hover:underline">Selling Software and Online Services from the US to Indian Customers</Link>.
+          </p>
         </div>
       </section>
 
@@ -472,6 +487,12 @@ export default function CorporateTaxGstTransferPricingPage() {
         </div>
       </section>
 
+      <section className="bg-white py-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <RuleSources heading="Sources" ids={["cgst", "igst", "foreign-investment", "branch-liaison-project"]} />
+        </div>
+      </section>
+
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -482,9 +503,9 @@ export default function CorporateTaxGstTransferPricingPage() {
             name: "Corporate Tax, GST and Transfer Pricing",
             description:
               "Corporate income tax returns, advance tax, TDS, GST registration and returns, tax audit, transfer pricing, DTAA opinions, repatriation tax compliance, expat taxation, and tax and GST litigation for Indian subsidiaries of foreign companies.",
-            provider: { "@type": "Organization", name: "AU Corporate", url: "https://www.theaucorp.com" },
+            provider: { "@id": "https://www.theaucorp.com/#organization" },
             url: "https://www.theaucorp.com/corporate-tax-gst-transfer-pricing",
-            areaServed: "India",
+            areaServed: SERVICE_AREA,
             serviceType: "Corporate Tax, GST and Transfer Pricing Compliance for Indian Subsidiaries",
           }),
         }}

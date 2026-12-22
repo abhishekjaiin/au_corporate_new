@@ -1,4 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
+import { SERVICE_AREA } from "@/lib/guides/guide-services"
 import Link from "@/components/SiteLink"
+import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { FaqAccordion } from "@/components/FaqAccordion"
 import { Breadcrumb } from '@/components/Breadcrumb'
 import { Button } from '@/components/ui/button'
@@ -117,6 +120,9 @@ export default function GCCSetupIndiaPage() {
           <h1 className="mb-6 mt-3 text-4xl font-bold text-gray-900 md:text-5xl">
             GCC Setup in India: A Complete Guide to Entity Structure, Compliance, and Costs
           </h1>
+          <GuideAnswerBox title="Short answer">
+            A Global Capability Centre is a company in India that works only for its foreign parent. Most are private limited companies owned 100% by the parent on the Automatic Route. Incorporation takes 4 to 6 weeks, and the centre bills the parent at cost plus a margin set by a transfer pricing study.
+          </GuideAnswerBox>
           <p className="mb-4 text-xl leading-relaxed text-gray-600">
             A Global Capability Center (GCC) is one of the more consequential entities a foreign parent company will ever set up in India — not because the incorporation itself is unusually complex, but because of what follows it. A GCC typically grows headcount faster than a standard subsidiary, moves money across borders more frequently through intercompany service charges, and stays under continuous scrutiny from RBI, the tax department, and its own board back home.
           </p>
@@ -428,6 +434,14 @@ export default function GCCSetupIndiaPage() {
         </div>
       </section>
 
+      <section className="bg-white pb-4 pt-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <p className="text-gray-600 leading-relaxed mb-10">
+            Related: <Link href="/australia-to-india/gcc-for-australian-companies" className="text-blue-800 font-semibold hover:underline">Setting Up a Global Capability Centre in India for an Australian Group</Link>.
+          </p>
+        </div>
+      </section>
+
       {/* FAQ */}
       <section className="py-20 bg-secondary/50">
         <div className="max-w-4xl mx-auto px-4">
@@ -489,6 +503,12 @@ export default function GCCSetupIndiaPage() {
         </div>
       </section>
 
+      <section className="bg-white py-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <RuleSources heading="Sources" ids={["foreign-investment", "fema-reporting", "companies", "cgst", "branch-liaison-project"]} />
+        </div>
+      </section>
+
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -499,9 +519,9 @@ export default function GCCSetupIndiaPage() {
             name: "GCC Setup in India: Entity Structure, Compliance, and Costs",
             description:
               "How to set up a GCC in India: entity choice, FEMA/RBI filings, safe harbour tax rules, and the compliance calendar after incorporation.",
-            provider: { "@type": "Organization", name: "AU Corporate", url: "https://www.theaucorp.com" },
+            provider: { "@id": "https://www.theaucorp.com/#organization" },
             url: "https://www.theaucorp.com/gcc-setup-india",
-            areaServed: "India",
+            areaServed: SERVICE_AREA,
             serviceType: "Global Capability Center (GCC) Advisory",
           }),
         }}

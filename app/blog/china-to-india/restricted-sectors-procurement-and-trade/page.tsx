@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/china-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Chinese companies" },
   { id: "layers", label: "The layers of rules" },
+  { id: "what-changed-in-2026", label: "What changed in 2026?" },
   { id: "procurement", label: "Government procurement" },
   { id: "apps", label: "Apps, data and security reviews" },
   { id: "trade", label: "Customs and trade remedies" },
@@ -47,10 +48,10 @@ export default function RestrictedSectorsProcurementAndTradePage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="What Else Applies to Chinese-Linked Companies in India: Sector Limits, Government Contracts, App Blocks, Customs and Trade Remedies"
+        headline="What Else Applies to Chinese-Linked Companies in India"
         description="Beyond Press Note 3: sector limits, the registration rule for land-border-country bidders in government procurement, blocked apps and security reviews, customs duty, anti-dumping duties and enforcement scrutiny for a Chinese-owned company in India."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-CN"
       />
@@ -65,20 +66,21 @@ export default function RestrictedSectorsProcurementAndTradePage() {
 
       <GuideHero
         eyebrow="Compliance: sectors, procurement and trade"
-        title="What Else Applies to Chinese-Linked Companies in India: Sector Limits, Government Contracts, App Blocks, Customs and Trade Remedies"
-        updated="26 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="What Else Applies to Chinese-Linked Companies in India"
+        updated="22 December 2026"
+        answer={
+          <>
           Press Note 3 is only the first rule a Chinese-linked company meets in India. Sector caps and bans
           apply to every foreign investor. Government procurement rules require bidders from land-border
           countries to register with a competent authority before they can bid. India has blocked many
           Chinese-linked apps under Section 69A of the IT Act and reviews telecom and infrastructure suppliers
           on security grounds. Imports from China face customs duty and, for many products, anti-dumping or
           safeguard duties. Check each layer for your business before you commit capital.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -141,6 +143,11 @@ export default function RestrictedSectorsProcurementAndTradePage() {
           </table>
         </div>
 
+        <h2 id="what-changed-in-2026" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What changed in 2026?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          Since 1 May 2026 an investor from outside the land-border countries can use the Automatic Route, with reporting, when land-border beneficial ownership is 10% or less and carries no control (Press Note 2 (2026); NDI Amendment Rules, S.O. 2174(E)). Everyone else covered by the land-border rule still needs approval first.
+        </p>
+
         <h2 id="procurement" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Government procurement</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
           <li>Central government procurement rules, as amended in 2020, require a bidder from a country sharing a land border with India to register with a competent authority before bidding. Registration involves political and security clearance.</li>
@@ -184,7 +191,7 @@ export default function RestrictedSectorsProcurementAndTradePage() {
         <p className="mb-8">In public procurement, Rule 144(xi) of the General Financial Rules (GFR 144(xi)) bars bidders from a country sharing a land border with India unless they are registered with the competent authority, which affects Chinese-owned Indian companies bidding for government contracts.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -194,6 +201,7 @@ export default function RestrictedSectorsProcurementAndTradePage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment"]} />
 
         <GuideServiceBox path="/china-to-india/restricted-sectors-procurement-and-trade" />
         <GuideCTA
@@ -202,12 +210,7 @@ export default function RestrictedSectorsProcurementAndTradePage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/china-to-india/faq"
-          seeAllLabel="See all 147 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -231,7 +234,7 @@ export default function RestrictedSectorsProcurementAndTradePage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Chinese
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Chinese
           rules change often; confirm current requirements before acting.
         </p>
       </article>

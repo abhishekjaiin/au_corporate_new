@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -53,7 +53,7 @@ export default function SingaporeEmployeesInIndiaEpfCpfPage() {
         headline="Singapore Employees Working in India: What the Tax Treaty, the EPF Exemption and CPF Mean"
         description="How income tax, India's Employees' Provident Fund and Singapore's CPF apply to Singapore staff working in India: the treaty's 183-day test, the citizen exemption, and PR and foreign-national gaps."
         datePublished="2026-10-21"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-SG"
       />
@@ -69,19 +69,20 @@ export default function SingaporeEmployeesInIndiaEpfCpfPage() {
       <GuideHero
         eyebrow="People: tax and social security for assignees"
         title="Singapore Employees Working in India: What the Tax Treaty, the EPF Exemption and CPF Mean"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A Singapore employee working in India owes Indian tax on pay for work done there unless the
           treaty&apos;s short-stay exemption applies: 183 days or fewer in the fiscal year, an employer outside
           India, and no cost borne by an Indian PE. For provident fund, Singapore citizens are exempt from
           India&apos;s EPF under the CECA, but Singapore permanent residents and foreign nationals posted from
           Singapore are not covered by that exemption, and India has no social security agreement with
           Singapore. Whether CPF continues depends on who employs the person and their status.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -209,7 +210,7 @@ export default function SingaporeEmployeesInIndiaEpfCpfPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -219,6 +220,7 @@ export default function SingaporeEmployeesInIndiaEpfCpfPage() {
           and the{" "}
           <a href="https://www.sal.org.sg/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Singapore Academy of Law (apostilles)</a>.
         </p>
+        <RuleSources ids={["social-security", "immigration", "foreign-investment"]} />
 
         <GuideServiceBox path="/singapore-to-india/singapore-employees-in-india-epf-cpf" />
         <GuideCTA
@@ -227,12 +229,7 @@ export default function SingaporeEmployeesInIndiaEpfCpfPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/singapore-to-india/faq"
-          seeAllLabel="See all 143 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -257,7 +254,7 @@ export default function SingaporeEmployeesInIndiaEpfCpfPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Singapore
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
       </article>

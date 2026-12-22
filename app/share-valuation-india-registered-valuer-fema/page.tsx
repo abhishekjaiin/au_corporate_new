@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -44,6 +44,9 @@ const relatedCards = [
   { title: "Funding instruments", desc: "CCDs, CCPS and convertible notes.", href: "/funding-instruments-india-ccd-ccps-convertible-notes" },
   { title: "ESOPs in India", desc: "Plans for foreign-owned companies.", href: "/esop-india-foreign-owned-companies" },
   { title: "FEMA and RBI compliance", desc: "FC-GPR, FC-TRS and FLA.", href: "/fema-rbi-compliance" },
+  { title: "FC-GPR filing", desc: "Report the shares within 30 days.", href: "/fc-gpr-filing" },
+  { title: "Share capital", desc: "First and later rounds.", href: "/share-capital-for-indian-subsidiary" },
+  { title: "Buying an Indian company", desc: "Where the fair value sets the floor.", href: "/acquire-indian-company" },
 ]
 
 export default function ShareValuationIndiaRegisteredValuerFemaPage() {
@@ -54,19 +57,21 @@ export default function ShareValuationIndiaRegisteredValuerFemaPage() {
         headline={"Share Valuation in India for Foreign-Owned Companies: Registered Valuer Reports, FEMA Pricing and Income Tax"}
         description={"When an Indian company needs a share valuation, who may sign it and which rules apply: FEMA pricing, Companies Act registered valuer reports and income tax."}
         datePublished="2026-11-07"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en"
       />
 
       <Breadcrumb items={[{ label: "Share Valuation in India" }]} />
 
-      <GuideHero eyebrow={"Guide: share valuation"} title={"Share Valuation in India for Foreign-Owned Companies: Registered Valuer Reports, FEMA Pricing and Income Tax"} updated="13 November 2026" />
+      <GuideHero eyebrow={"Guide: share valuation"} title={"Share Valuation in India for Foreign-Owned Companies: Registered Valuer Reports, FEMA Pricing and Income Tax"} updated="22 December 2026"
+        answer={
+          <>
+          An Indian company owned by a foreign parent may need a share valuation under three separate sets of rules. FEMA requires shares issued to a non-resident to be priced at no less than fair value, certified by a Chartered Accountant, a SEBI-registered merchant banker or a practising cost accountant. The Companies Act requires a registered valuer&apos;s report for some transactions, such as a preferential allotment by an unlisted company. Income tax rules set how fair market value is computed for tax on shares issued or transferred below that value. One transaction can trigger all three, so the valuation report should be prepared with each set of rules in mind.
+          </>
+        }
+      />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          An Indian company owned by a foreign parent may need a share valuation under three separate sets of rules. FEMA requires shares issued to a non-resident to be priced at no less than fair value, certified by a Chartered Accountant, a SEBI-registered merchant banker or a practising cost accountant. The Companies Act requires a registered valuer&apos;s report for some transactions, such as a preferential allotment by an unlisted company. Income tax rules set how fair market value is computed for tax on shares issued or transferred below that value. One transaction can trigger all three, so the valuation report should be prepared with each set of rules in mind.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <h2 id="three-regimes" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Three sets of valuation rules</h2>
@@ -215,6 +220,7 @@ export default function ShareValuationIndiaRegisteredValuerFemaPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["foreign-investment", "fema-reporting", "companies", "insolvency"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs (India)", href: "https://www.mca.gov.in/" },
@@ -224,7 +230,7 @@ export default function ShareValuationIndiaRegisteredValuerFemaPage() {
         />
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
         </p>
       </article>
 

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/spain-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Spanish companies" },
   { id: "equity", label: "Equity: the normal route" },
+  { id: "what-does-a-late-fc-gpr-cost", label: "What does a late FC-GPR cost?" },
   { id: "instruments", label: "Which instruments are available" },
   { id: "deadlines", label: "The deadlines that cannot slip" },
   { id: "pricing", label: "The pricing rule in both directions" },
@@ -34,11 +35,12 @@ const faqs = [
   { q: "What is Form FC-GPR?", a: "The filing that reports the allotment of shares to a foreign investor, due within 30 days of allotment." },
   { q: "What is Form FC-TRS?", a: "The filing for a transfer of shares between a resident and a non-resident, due within 60 days." },
   { q: "What is the pricing rule?", a: "A non-resident cannot buy or subscribe below fair value, and cannot sell above it. Fair value is supported by a valuation." },
-  { q: "Can the parent lend instead of investing?", a: "Yes, under the external commercial borrowing rules, with limits on lender, cost, maturity and use. Interest bears 15% withholding under the treaty." },
+  { q: "Can the parent lend instead of investing?", a: "Yes, under the external commercial borrowing rules, with rules on cost, maturity and use. Interest bears 15% withholding under the treaty." },
   { q: "Are convertible instruments equity?", a: "Only if fully and mandatorily convertible. Optionally convertible or redeemable instruments are treated as debt." },
   { q: "What is the FLA return?", a: "An annual return of foreign liabilities and assets to the Reserve Bank, due by 15 July." },
   { q: "Does Spain need to be told?", a: "Yes. A Spanish investor declares an acquisition of 10% or more within one month on form D-5A, and intra-group loans above EUR 1 million over a year." },
   { q: "What if the filing is late?", a: "A late submission fee applies and, for larger delays, compounding with the Reserve Bank. Avoid it by diarising each date." },
+  { q: "Is there a minimum share capital?", a: "No statutory minimum for a private limited company. Size the capital to your 12 to 18 month plan and any sector rule." },
 ]
 
 const relatedCards = [
@@ -53,10 +55,10 @@ export default function FundingAndFemaPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Funding an Indian Subsidiary from Spain: Share Capital, Shareholder Loans, Fair Value Pricing Rules, FC-GPR, FC-TRS and the Annual FLA Return"
+        headline="Funding an Indian Subsidiary from Spain"
         description="How a Spanish parent can put money into an Indian company: equity under the Automatic Route, convertible instruments, external commercial borrowing, intra-group financing, the FEMA pricing rule, the 60-day and 30-day deadlines, the FLA return and the Spanish declarations that match."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-ES"
       />
@@ -71,12 +73,10 @@ export default function FundingAndFemaPage() {
 
       <GuideHero
         eyebrow="Money: funding and FEMA"
-        title="Funding an Indian Subsidiary from Spain: Share Capital, Shareholder Loans, Fair Value Pricing Rules, FC-GPR, FC-TRS and the Annual FLA Return"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Funding an Indian Subsidiary from Spain"
+        updated="22 December 2026"
+        answer={
+          <>
           A Spanish parent normally funds an Indian subsidiary with equity, because equity is the simplest route
           under the Foreign Exchange Management Act. The shares must be issued at or above fair value, allotted
           within 60 days of receiving the money and reported on Form FC-GPR within 30 days of allotment. A later
@@ -86,8 +86,11 @@ export default function FundingAndFemaPage() {
           than equity. On the Spanish side, an investment of 10% or more and an intra-group loan above EUR 1
           million over a year are declared to the Registro de Inversiones Exteriores. A late or wrong filing is
           easy to avoid and expensive to correct.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -109,7 +112,7 @@ export default function FundingAndFemaPage() {
                 ["FC-TRS", "Within 60 days of a transfer between resident and non-resident"],
                 ["Annual return", "Foreign Liabilities and Assets return by 15 July"],
                 ["Pricing rule", "Issue to a non-resident at or above fair value; sale by a non-resident at or below fair value; purchase from a non-resident not above it"],
-                ["Loans", "External commercial borrowing rules on lender, cost, maturity and end use"],
+                ["Loans", "External commercial borrowing rules on cost, maturity and end use"],
                 ["Spanish declarations", "Form D-5A within one month for 10% or more; intra-group loans above EUR 1 million and over one year"],
               ].map(([k, v]) => (
                 <tr key={k} className="odd:bg-secondary/30">
@@ -139,6 +142,14 @@ export default function FundingAndFemaPage() {
           needed before the board resolves to issue.
         </p>
 
+        <h2 id="what-does-a-late-fc-gpr-cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does a late FC-GPR cost?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A late FC-GPR costs a Late Submission Fee of ₹7,500 plus 0.025% of the amount reported for each year of delay, and the option is open for up to three years from the due date (RBI A.P. (DIR Series) Circular No. 16 of 30 September 2022). Shares must be issued within 60 days of receiving the money, or it is refunded within the next 15 days.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For example, if a Spanish parent invests EUR 300,000 and the form is one year late, the fee is ₹7,500 plus about EUR 75. The fee is small; the time lost explaining the delay to the bank before the next remittance is not.
+        </p>
+
         <h2 id="instruments" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Which instruments are available</h2>
         <div className="overflow-x-auto mb-8">
           <table className="w-full border-collapse border border-gray-300 text-sm">
@@ -154,7 +165,7 @@ export default function FundingAndFemaPage() {
                 ["Equity shares", "Capital account; Automatic Route in most sectors", "Simplest; no repayment; dividend tax of 15% under the treaty"],
                 ["Compulsorily convertible preference shares and debentures", "Treated as equity if fully and mandatorily convertible", "Pricing set at issue; conversion formula must comply with the pricing rule"],
                 ["Optionally convertible or redeemable instruments", "Treated as debt", "Fall under external commercial borrowing rules"],
-                ["Shareholder loan", "External commercial borrowing", "Eligible lender, minimum average maturity, cost ceiling and end-use limits; loan registration number"],
+                ["Shareholder loan", "External commercial borrowing", "Three-year minimum average maturity in most cases, market-level interest and end-use limits; loan registration number"],
                 ["Trade credit", "Import payables with limits on amount and tenor", "Suits supplies of equipment and materials from Spain"],
                 ["Guarantees", "Subject to FEMA rules on guarantees", "Check before a Spanish bank gives a guarantee for an Indian borrowing"],
               ].map((row, i) => (
@@ -185,7 +196,7 @@ export default function FundingAndFemaPage() {
                 ["Allot shares", "File within 30 days of allotment", "FC-GPR on the Reserve Bank portal", "Company with a Chartered Accountant certificate"],
                 ["Transfer of shares between resident and non-resident", "Within 60 days of the transfer or receipt of the money, whichever is earlier", "FC-TRS", "Resident party or its bank"],
                 ["Each financial year", "By 15 July", "Foreign Liabilities and Assets return", "Company"],
-                ["Loan drawn", "As per ECB process", "Loan registration number and monthly returns", "Company and bank"],
+                ["Loan drawn", "As per ECB process", "Loan registration number, then Form ECB 2 for each month with a transaction", "Company and bank"],
                 ["Spanish investment", "Within one month", "D-5A declaration in Spain", "Spanish parent"],
               ].map((row, i) => (
                 <tr key={row[0]} className={i % 2 === 1 ? "bg-gray-50" : undefined}>
@@ -214,8 +225,8 @@ export default function FundingAndFemaPage() {
         <h2 id="loans" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Loans from the Spanish group</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           A Spanish company can lend to its Indian subsidiary under the external commercial borrowing framework,
-          but the loan must come from an eligible lender, meet a minimum average maturity, stay within the
-          all-in cost ceiling and be used for permitted purposes. The loan is registered with the Reserve Bank,
+          but the loan must usually have an average life of at least three years, carry interest in line with the
+          market and be used for permitted purposes. The loan is registered with the Reserve Bank,
           interest is subject to Indian withholding tax at the treaty rate of 15%, and each repayment needs the
           right documents. Interest is deductible in India only within limits set by the interest limitation
           rule and by transfer pricing. Loans therefore suit bridging needs, not permanent funding, and many
@@ -253,7 +264,7 @@ export default function FundingAndFemaPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -263,6 +274,7 @@ export default function FundingAndFemaPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["fema-reporting", "foreign-investment", "ecb", "late-fee"]} />
 
         <GuideServiceBox path="/spain-to-india/funding-and-fema" />
         <GuideCTA
@@ -271,12 +283,7 @@ export default function FundingAndFemaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/spain-to-india/faq"
-          seeAllLabel="See all 179 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -299,7 +306,7 @@ export default function FundingAndFemaPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and Spanish
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Spanish
           rules change often; confirm current requirements before acting.
         </p>
       </article>

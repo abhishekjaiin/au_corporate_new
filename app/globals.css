@@ -248,7 +248,7 @@
 }
 
 /* FAQ accordion (components/FaqAccordion.tsx). Short class names instead of
-   long utility lists: the country FAQ pages have up to 320 questions, and each
+   long utility lists: some guide pages have 20 or more questions, and each
    class string is repeated in the HTML and the RSC payload (Vercel ISR reads). */
 @layer components {
   .faq-i {

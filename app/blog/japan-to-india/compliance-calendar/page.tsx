@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/japan-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Japanese companies" },
   { id: "rhythm", label: "The monthly rhythm" },
+  { id: "what-does-a-late-roc-filing-cost", label: "What does a late ROC filing cost?" },
   { id: "quarters", label: "Quarter by quarter" },
   { id: "year", label: "The annual cycle against a Japanese year end" },
   { id: "events", label: "Event-driven filings" },
@@ -35,7 +36,15 @@ const faqs = [
   { q: "When is Withholding Tax on payments to Japan deposited?", a: "By the 7th of the following month, with the treaty rate supported by a Certificate of Residence and Form 41." },
   { q: "How many board meetings are needed?", a: "Four a year with no more than 120 days between two meetings, with relaxations for small companies." },
   { q: "What is INC-20A?", a: "A declaration that the subscribers have paid for their shares, filed within 180 days of incorporation before the company starts business." },
-  { q: "Who files DIR-3 KYC?", a: "Every director with a DIN, including directors living in Japan, by 30 September each year." },
+  { q: "Who files DIR-3 KYC?", a: "Every director with a DIN, including directors living in Japan, once every three financial years, by 30 June." },
+  { q: "Is the Indian subsidiary taxed on its worldwide income?", a: "Yes. As an Indian company it is taxed in India on its worldwide income." },
+  { q: "Does the Japanese parent pay tax in India?", a: "Only on Indian-source income such as dividends, royalties, fees and interest through withholding, or if it has a permanent establishment in India." },
+  { q: "Is GST charged on services the subsidiary provides to Japan?", a: "Exports of services that meet the conditions are zero-rated, so no GST is charged and input tax can be refunded." },
+  { q: "Does the subsidiary pay GST on fees to the Japanese parent?", a: "Usually yes, under reverse charge, with input credit where the services are used for taxable business." },
+  { q: "What is the minimum alternate tax?", a: "Companies on the concessional regime are outside minimum alternate tax; others pay it where book profit tax exceeds normal tax." },
+  { q: "When is advance tax paid?", a: "In four instalments on 15 June, 15 September, 15 December and 15 March." },
+  { q: "What is the corporate tax rate for an Indian subsidiary?", a: "About 25.17% including surcharge and cess under the concessional regime for domestic companies that forgo certain incentives." },
+  { q: "Is GST registration always needed?", a: "When turnover exceeds the threshold, or immediately for exports of services, interstate supplies and some other categories." },
 ]
 
 const relatedCards = [
@@ -53,7 +62,7 @@ export default function ComplianceCalendarPage() {
         headline="Compliance Calendar for a Japanese-Owned Indian Subsidiary: What Is Due and When"
         description="The yearly compliance calendar of an Indian subsidiary owned by a Japanese company: monthly, quarterly and annual filings, mapped to a 31 March parent year-end."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -69,14 +78,15 @@ export default function ComplianceCalendarPage() {
       <GuideHero
         eyebrow="Operate: compliance"
         title="Compliance Calendar for a Japanese-Owned Indian Subsidiary: What Is Due and When"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          An Indian subsidiary runs on a fixed calendar: tax deducted at source by the 7th of each month, GST returns on the 11th and 20th, provident fund by the 15th, quarterly advance tax, and an annual cycle that ends with the audit, the AGM by 30 September and the tax return. Because most Japanese parents also close on 31 March, the Indian annual cycle can sit inside the group&apos;s own year-end timetable, with Indian numbers needed early for the parent&apos;s May results.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          An Indian subsidiary runs on a fixed calendar: tax deducted at source by the 7th of each month, GST returns on the 11th and 20th, provident fund by the 15th, quarterly advance tax, and an annual cycle that ends with the audit, the AGM by 30 September and the tax return. Because most Japanese parents also close on 31 March, the Indian annual cycle can sit inside the group&apos;s own year-end timetable, with Indian numbers needed early for the parent&apos;s May results.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -98,7 +108,7 @@ export default function ComplianceCalendarPage() {
                 ["Annual company law", "AGM by 30 September; AOC-4 within 30 days and MGT-7 within 60 days of the AGM"],
                 ["Annual tax", "Income tax return by 31 October, and 30 November where a transfer pricing report is required"],
                 ["Annual RBI", "Foreign liabilities and assets (FLA) return by 15 July"],
-                ["Directors", "DIR-3 KYC by 30 September"],
+                ["Directors", "DIR-3 KYC by 30 June, once every three financial years"],
               ].map(([k, v]) => (
                 <tr key={k} className="odd:bg-secondary/30">
                   <th scope="row" className="border border-gray-300 p-3 text-left font-semibold text-[#081a42] w-1/3 align-top">{k}</th>
@@ -148,6 +158,14 @@ export default function ComplianceCalendarPage() {
             </tbody>
           </table>
         </div>
+        <h2 id="what-does-a-late-roc-filing-cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does a late ROC filing cost?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Form AOC-4 is due within 30 days of the AGM (section 137) and Form MGT-7 within 60 days (section 92). Late filing adds ₹100 per day for each form with no upper limit, and further penalties can follow. Director KYC (Form DIR-3 KYC) is now due once every three financial years, by 30 June.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          A form filed 60 days late therefore costs ₹6,000 on top of the normal fee. Most Japanese groups also close on 31 March, so the Indian figures are needed within weeks of the year end.
+        </p>
+
         <h2 id="quarters" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Quarter by quarter</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Advance tax is paid in four instalments on 15 June, 15 September, 15 December and 15 March, so the subsidiary needs a profit estimate early in the year. TDS returns follow each quarter, and the TDS certificates issued from them support the Japanese side if the parent ever has tax deducted on fees or royalties.
@@ -180,7 +198,7 @@ export default function ComplianceCalendarPage() {
               </tr>
               <tr className="bg-gray-50">
                 <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">September</th>
-                <td className="border border-gray-300 p-3">Board approves accounts; AGM by 30 September; director KYC</td>
+                <td className="border border-gray-300 p-3">Board approves accounts; AGM by 30 September</td>
                 <td className="border border-gray-300 p-3">First-half closing</td>
               </tr>
               <tr>
@@ -230,12 +248,7 @@ export default function ComplianceCalendarPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all Japanese FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Japanese parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -243,6 +256,7 @@ export default function ComplianceCalendarPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["companies", "fema-reporting", "foreign-investment", "cgst", "social-security"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
@@ -259,7 +273,7 @@ export default function ComplianceCalendarPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

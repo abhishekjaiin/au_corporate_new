@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/china-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Chinese companies" },
   { id: "why", label: "Why the Apostille route is closed" },
+  { id: "which-rule-sets-the-notary-and-apostille-requirement", label: "Which rule sets the notary and apostille requirement?" },
   { id: "chain", label: "The document chain" },
   { id: "contents", label: "What to prepare" },
   { id: "translation", label: "Translation and names" },
@@ -34,6 +35,7 @@ const faqs = [
   { q: "How long does it take to prepare Chinese documents?", a: "Plan several weeks for notarisation, authentication and attestation. Confirm current processing times with each office." },
   { q: "Do documents from Hong Kong follow the same route?", a: "Hong Kong and Macao have their own arrangements. Confirm the route with your adviser if a Hong Kong company is in the ownership chain." },
   { q: "Can I sign the incorporation forms electronically from China?", a: "Directors sign with Digital Signature Certificates. The supporting corporate documents still go through the chain above." },
+  { q: "Do Chinese documents need an apostille for India?", a: "No. China joined the Apostille Convention from 7 November 2023, but India objected to its accession, so the Convention does not operate between them. Use notarisation, Chinese authentication and attestation by the Indian Embassy or Consulate." },
 ]
 
 const relatedCards = [
@@ -48,10 +50,10 @@ export default function DocumentsNotarisationLegalisationPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Preparing Chinese Documents for India: Why There Is No Apostille Between China and India and What to Do Instead"
+        headline="Preparing Chinese Documents for India"
         description="How to prepare Chinese company documents for an Indian subsidiary: notarisation in China, authentication by the Chinese foreign affairs authority, attestation by the Indian Embassy or Consulate, certified translations and why the Apostille Convention does not apply between China and India."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-CN"
       />
@@ -66,12 +68,10 @@ export default function DocumentsNotarisationLegalisationPage() {
 
       <GuideHero
         eyebrow="Documents: legalisation"
-        title="Preparing Chinese Documents for India: Why There Is No Apostille Between China and India and What to Do Instead"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Preparing Chinese Documents for India"
+        updated="22 December 2026"
+        answer={
+          <>
           China joined the Apostille Convention with effect from 7 November 2023, but India objected to
           China&apos;s accession on 8 September 2023 under Article 12 of the Convention. The Convention
           therefore does not operate between the two countries, and Chinese public documents are not apostilled
@@ -79,8 +79,11 @@ export default function DocumentsNotarisationLegalisationPage() {
           Affairs or the authorised provincial foreign affairs office, and then attestation by the Indian
           Embassy in Beijing or the Consulates General in Shanghai and Guangzhou. Allow extra time and keep the
           documents consistent with the Press Note 3 application.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -121,6 +124,14 @@ export default function DocumentsNotarisationLegalisationPage() {
           India, and India still requires consular attestation for Chinese documents. Documents from Hong Kong
           and Macao follow their own arrangements, so confirm the position separately if a Hong Kong company is
           on your ownership chart.
+        </p>
+
+        <h2 id="which-rule-sets-the-notary-and-apostille-requirement" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Which rule sets the notary and apostille requirement?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Rule 13(5) of the Companies (Incorporation) Rules, 2014 sets how a foreign subscriber&apos;s signature and address are proved. Documents signed in a Hague Apostille Convention country are notarised and apostilled; elsewhere they are notarised and authenticated by the Indian mission. The registrar rejects a filing whose names or addresses do not match across the set.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          China joined the Apostille Convention in 2023, but India objected, so Chinese documents still need notarisation, authentication in China and attestation by the Indian mission.
         </p>
 
         <h2 id="chain" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The document chain</h2>
@@ -188,7 +199,7 @@ export default function DocumentsNotarisationLegalisationPage() {
         <p className="text-gray-600 leading-relaxed mb-10">China joined the Hague Apostille Convention in November 2023, so Chinese documents for India now need notarisation and an apostille instead of consularisation at the Indian embassy.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -198,6 +209,7 @@ export default function DocumentsNotarisationLegalisationPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["apostille", "foreign-investment"]} />
 
         <GuideServiceBox path="/china-to-india/documents-notarisation-legalisation" />
         <GuideCTA
@@ -206,12 +218,7 @@ export default function DocumentsNotarisationLegalisationPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/china-to-india/faq"
-          seeAllLabel="See all 147 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -235,7 +242,7 @@ export default function DocumentsNotarisationLegalisationPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Chinese
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Chinese
           rules change often; confirm current requirements before acting.
         </p>
       </article>

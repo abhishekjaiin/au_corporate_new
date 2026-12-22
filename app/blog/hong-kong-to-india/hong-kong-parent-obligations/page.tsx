@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/hong-kong-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Hong Kong companies" },
   { id: "steps", label: "Hong Kong-side steps before investing" },
+  { id: "what-must-the-indian-company-send-to-the-hong-kong-parent-ea", label: "What must the Indian company send to the Hong Kong parent each year?" },
   { id: "registers", label: "Hong Kong corporate housekeeping" },
   { id: "tax", label: "Profits tax on income from India" },
   { id: "mpf", label: "Employees and officers" },
@@ -35,6 +36,7 @@ const faqs = [
   { q: "What is a significant controllers register?", a: "A register kept by a Hong Kong company of individuals or entities with more than 25% of shares or votes or with control. It aligns with the beneficial owner information India asks for." },
   { q: "Do I need an audit for a Hong Kong company?", a: "Yes. Hong Kong companies generally prepare audited financial statements by a certified public accountant, which also support Indian banking and net worth evidence." },
   { q: "What information does the Hong Kong parent need to send India each year?", a: "Ownership details for beneficial ownership records, group revenue for master file and CbCR thresholds, and the parent's figures for the FLA return; the parent should name one contact for these requests." },
+  { q: "Does the Hong Kong parent need approval in Hong Kong?", a: "No outbound approval or exchange control applies. You need a board resolution, a company secretary and registers, and your Hong Kong tax position, including the foreign-sourced income rules, checked with a Hong Kong adviser." },
 ]
 
 const relatedCards = [
@@ -49,10 +51,10 @@ export default function HongKongParentObligationsPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="What a Hong Kong Parent Must Do at Home: Registers, Annual Filings, Profits Tax Position and Foreign-Sourced Income Rules"
+        headline="What a Hong Kong Parent Must Do at Home"
         description="The Hong Kong-side steps for a parent investing in India: no outbound approval or exchange controls, company secretary and registers, significant controllers register, annual return and audit, profits tax on Indian dividends and the FSIE regime."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -67,12 +69,10 @@ export default function HongKongParentObligationsPage() {
 
       <GuideHero
         eyebrow="Hong Kong side: parent duties"
-        title="What a Hong Kong Parent Must Do at Home: Registers, Annual Filings, Profits Tax Position and Foreign-Sourced Income Rules"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="What a Hong Kong Parent Must Do at Home"
+        updated="22 December 2026"
+        answer={
+          <>
           Hong Kong has no outbound investment approval and no foreign exchange controls, so a Hong Kong company
           can fund an Indian subsidiary without a home-side permit, subject to its own constitution, board
           approval and any bank or licence conditions. The Hong Kong obligations that matter are corporate
@@ -80,8 +80,11 @@ export default function HongKongParentObligationsPage() {
           from India, and the foreign-sourced income exemption (FSIE) rules for multinational groups. Take
           advice from a Hong Kong accountant or solicitor for these, because Hong Kong rules change and are
           outside Indian law.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -123,6 +126,11 @@ export default function HongKongParentObligationsPage() {
           <li>Complete the Press Note 3 approval in India before funds go out. See <Link href="/hong-kong-to-india/india-press-note-3-and-hong-kong-entities" className="text-blue-800 font-semibold hover:underline">Press Note 3 and Hong Kong entities</Link>.</li>
           <li>Remit funds by bank transfer through an authorised Indian bank account with clear remittance details. See <Link href="/hong-kong-to-india/funding-and-fema" className="text-blue-800 font-semibold hover:underline">funding and FEMA</Link>.</li>
         </ol>
+
+        <h2 id="what-must-the-indian-company-send-to-the-hong-kong-parent-ea" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What must the Indian company send to the Hong Kong parent each year?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          The Indian year ends on 31 March. The parent needs the audited accounts, tax paid certificates, the transfer pricing file and the FLA return figures. Fix one reporting date in the group calendar, because the Indian audit is usually signed between July and September.
+        </p>
 
         <h2 id="registers" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Hong Kong corporate housekeeping</h2>
         <div className="overflow-x-auto mb-8">
@@ -186,7 +194,7 @@ export default function HongKongParentObligationsPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -196,6 +204,7 @@ export default function HongKongParentObligationsPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "fema-reporting", "apostille"]} />
 
         <GuideServiceBox path="/hong-kong-to-india/hong-kong-parent-obligations" />
         <GuideCTA
@@ -204,12 +213,7 @@ export default function HongKongParentObligationsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/hong-kong-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -232,7 +236,7 @@ export default function HongKongParentObligationsPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
       </article>

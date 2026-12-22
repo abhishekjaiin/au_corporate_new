@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -48,10 +48,10 @@ export default function TransferPricingPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Transfer Pricing in India for UK-Owned Subsidiaries: What the Indian Rules Require and How They Differ from the UK"
+        headline="Transfer Pricing in India for UK-Owned Subsidiaries"
         description="How Indian transfer pricing applies to an Indian subsidiary of a UK group: arm's length pricing, Form 48, documentation, methods, safe harbours, audits and how it differs from the UK regime."
         datePublished="2026-10-19"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-GB"
       />
@@ -66,19 +66,20 @@ export default function TransferPricingPage() {
 
       <GuideHero
         eyebrow="Tax: transfer pricing"
-        title="Transfer Pricing in India for UK-Owned Subsidiaries: What the Indian Rules Require and How They Differ from the UK"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Transfer Pricing in India for UK-Owned Subsidiaries"
+        updated="22 December 2026"
+        answer={
+          <>
           Every transaction between the Indian subsidiary and its UK group must be priced at arm&apos;s length,
           and India requires a transfer pricing report (Form 48) for the year even where the UK side is exempt.
           The usual model is a captive services company paid a cost-plus margin, tested against comparable
           companies. Document the services, the benefit and the margin each year, before the Indian return is
           due.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -205,7 +206,7 @@ export default function TransferPricingPage() {
         <p className="text-gray-700 mb-4">Agree as well who signs off the Indian study in the UK. A named reviewer in the group tax team, who also owns the UK local file, keeps the two documents aligned from year to year.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -215,6 +216,7 @@ export default function TransferPricingPage() {
           and the{" "}
           <a href="https://www.gov.uk/get-document-legalised" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">UK legalisation service for apostilles</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "companies"]} />
 
         <GuideServiceBox path="/uk-to-india/transfer-pricing" />
         <GuideCTA
@@ -223,12 +225,7 @@ export default function TransferPricingPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/uk-to-india/faq"
-          seeAllLabel="See all 122 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -252,7 +249,7 @@ export default function TransferPricingPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and UK rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and UK rules
           change often; confirm current requirements before acting.
         </p>
       </article>

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -38,6 +38,11 @@ const faqs = [
   { q: "Do Russian contributions continue?", a: "They may, for employees kept on Russian contracts; confirm with a Russian adviser." },
   { q: "Who deducts Indian tax?", a: "The Indian employer, through payroll." },
   { q: "Is there a social security exemption for Russian employees in India?", a: "No. India and Russia have no social security agreement, so Russian employees on Indian payroll contribute to the provident fund as international workers." },
+  { q: "Does a Russian secondee still pay Russian contributions?", a: "Possibly, depending on the contract and Russian rules. Take Russian advice." },
+  { q: "Is salary for work in India taxable in India?", a: "Yes, unless the treaty's employment article conditions are met. A secondee whose cost is borne by the Indian subsidiary normally does not meet them." },
+  { q: "Who deducts Indian tax on the salary?", a: "The Indian employer, under Section 392 of the Income-tax Act, 2025, by the 7th of the following month." },
+  { q: "Can I avoid double contributions?", a: "Not through an agreement. Structure the assignment, for example as a local contract or a short trip, only where the facts support it, and budget for both systems." },
+  { q: "Does the India-Russia mobility agreement change this?", a: "A manpower mobility agreement was reported as finalised in December 2025 for Indian workers going to Russia. It does not replace the tax and provident fund rules above." },
 ]
 
 const relatedCards = [
@@ -52,10 +57,10 @@ export default function RussianEmployeesInIndiaPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Russian Employees in India: Salary Tax, the Treaty Day Count, EPF for International Workers and Russian Social Insurance"
+        headline="Russian Employees in India"
         description="What a Russian employer must plan for staff in India: Indian salary tax and the treaty test, EPF for international workers, no social security agreement, Russian insurance contributions and secondment contracts."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -70,15 +75,16 @@ export default function RussianEmployeesInIndiaPage() {
 
       <GuideHero
         eyebrow="People: tax and social security"
-        title="Russian Employees in India: Salary Tax, the Treaty Day Count, EPF for International Workers and Russian Social Insurance"
-        updated="13 November 2026"
+        title="Russian Employees in India"
+        updated="22 December 2026"
+        answer={
+          <>
+          Russian employees working in India pay Indian tax on salary for their Indian work, usually become Indian tax resident after 182 days in an Indian financial year, and generally contribute to the Indian provident fund as international workers, on full salary, because India and Russia have no social security agreement. Russian social contributions may also continue under Russian law, so employers should budget for both systems.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Russian employees working in India pay Indian tax on salary for their Indian work, usually become Indian tax resident after 182 days in an Indian financial year, and generally contribute to the Indian provident fund as international workers, on full salary, because India and Russia have no social security agreement. Russian social contributions may also continue under Russian law, so employers should budget for both systems.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -197,12 +203,7 @@ export default function RussianEmployeesInIndiaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/russia-to-india/faq"
-          seeAllLabel="See all Russian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Russian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -210,6 +211,7 @@ export default function RussianEmployeesInIndiaPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["social-security", "wages"]} />
         <GuideSources
           sources={[
             { label: "Income Tax Department", href: "https://www.incometax.gov.in" },
@@ -224,7 +226,7 @@ export default function RussianEmployeesInIndiaPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/singapore-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Singapore companies" },
   { id: "clause", label: "Choosing law and seat" },
+  { id: "can-a-singapore-court-judgment-be-enforced-directly-in-india", label: "Can a Singapore court judgment be enforced directly in India?" },
   { id: "awards", label: "Enforcing a SIAC award in India" },
   { id: "judgments", label: "Enforcing a Singapore court judgment" },
   { id: "stamp", label: "Stamp duty and signing" },
@@ -32,6 +33,7 @@ const faqs = [
   { q: "Which SIAC rules apply?", a: "The SIAC Rules 2025 apply to arbitrations commenced on or after 1 January 2025, unless the parties agreed on earlier rules." },
   { q: "Is Indian law excluded if my contract is governed by Singapore law?", a: "No. FEMA, the Companies Act and other mandatory Indian laws still apply to the Indian subsidiary and its contracts." },
   { q: "Can Indian courts help in an arbitration seated in Singapore?", a: "In some cases, for example by granting interim relief to protect assets in India, where the Arbitration and Conciliation Act allows." },
+  { q: "Can a Singapore partnership or individual set up an Indian subsidiary?", a: "Yes. A partnership or an individual can be a shareholder, with additional documents and review. The tax and treaty position depends on the structure, so confirm it before investing." },
 ]
 
 const relatedCards = [
@@ -49,7 +51,7 @@ export default function ContractsCourtsSiacPage() {
         headline="Contracts, Courts and Arbitration: Using Singapore as the Seat and Enforcing in India"
         description="How a Singapore parent protects its Indian subsidiary contracts: choice of law, SIAC arbitration, enforcing Singapore awards and judgments in India, stamping, interim relief and drafting points."
         datePublished="2026-10-21"
-        dateModified="2026-10-21"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-SG"
       />
@@ -65,19 +67,20 @@ export default function ContractsCourtsSiacPage() {
       <GuideHero
         eyebrow="Disputes: contracts and arbitration"
         title="Contracts, Courts and Arbitration: Using Singapore as the Seat and Enforcing in India"
-        updated="21 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A Singapore parent can choose Singapore law and a Singapore-seated SIAC arbitration for its
           shareholder, services and licence agreements, and then enforce an award in India as a foreign award
           under Part II of the Arbitration and Conciliation Act, 1996, because India has notified Singapore as a
           Convention territory. Singapore judgments can be enforced as decrees if Singapore is treated as a
           reciprocating territory for the court that gave them. Indian mandatory law, FEMA and stamp duty still
           apply regardless of the chosen law.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -137,6 +140,11 @@ export default function ContractsCourtsSiacPage() {
           </table>
         </div>
 
+        <h2 id="can-a-singapore-court-judgment-be-enforced-directly-in-india" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Can a Singapore court judgment be enforced directly in India?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          Yes, in most cases. Singapore is a notified reciprocating territory under section 44A of the Code of Civil Procedure, 1908, so a money decree of a superior court can be executed in India without a fresh suit, unless an exception in section 13 applies. Arbitral awards are enforced under Part II of the Arbitration and Conciliation Act, 1996.
+        </p>
+
         <h2 id="awards" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Enforcing a SIAC award in India</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-4">
           <li>Obtain the award and a certified copy of the arbitration agreement.</li>
@@ -184,7 +192,7 @@ export default function ContractsCourtsSiacPage() {
         <p className="text-gray-600 leading-relaxed mb-10">Some Singapore groups with European counterparties choose LCIA arbitration in London instead of SIAC. Both produce foreign awards that Indian courts enforce under the New York Convention, so the choice usually turns on the counterparty and the governing law.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -194,6 +202,7 @@ export default function ContractsCourtsSiacPage() {
           and the{" "}
           <a href="https://www.sal.org.sg/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Singapore Academy of Law (apostilles)</a>.
         </p>
+        <RuleSources ids={["arbitration", "civil-procedure", "social-security"]} />
 
         <GuideServiceBox path="/singapore-to-india/contracts-courts-siac" />
         <GuideCTA
@@ -202,12 +211,7 @@ export default function ContractsCourtsSiacPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/singapore-to-india/faq"
-          seeAllLabel="See all 143 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -231,7 +235,7 @@ export default function ContractsCourtsSiacPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 21 October 2026. General information only, not legal or tax advice. Indian and Singapore
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
       </article>

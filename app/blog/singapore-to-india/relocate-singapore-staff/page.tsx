@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -49,7 +49,7 @@ export default function RelocateSingaporeStaffPage() {
         headline="Relocating Singapore Staff to India: Visa Routes, OCI, Registration and Day-Count Controls"
         description="How to move employees from Singapore to India: e-Business and employment visas, the USD 25,000 salary floor, dependants, OCI for people of Indian origin, FRRO registration, residence tests and housing."
         datePublished="2026-10-21"
-        dateModified="2026-10-21"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-SG"
       />
@@ -65,19 +65,20 @@ export default function RelocateSingaporeStaffPage() {
       <GuideHero
         eyebrow="People: relocation"
         title="Relocating Singapore Staff to India: Visa Routes, OCI, Registration and Day-Count Controls"
-        updated="21 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Singapore staff can enter India on an e-Business visa for short meetings, but anyone who joins the
           Indian payroll or works there for a long period needs an employment visa, with a general salary floor
           of USD 25,000 a year. People of Indian origin who hold a foreign passport can apply for an Overseas
           Citizen of India card, which lets them live and work in India without a visa. Everyone staying more
           than 180 days registers with the FRRO within 14 days of arrival, and every assignment needs a day
           count to protect the tax position.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -187,7 +188,7 @@ export default function RelocateSingaporeStaffPage() {
         <p className="text-gray-600 leading-relaxed mb-10">Whether a Singapore employee becomes resident in India for tax depends mainly on days spent in India: 182 days or more in the tax year means tax residency in India, and the treaty tie-breaker applies if Singapore also treats the person as resident.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -197,6 +198,7 @@ export default function RelocateSingaporeStaffPage() {
           and the{" "}
           <a href="https://www.sal.org.sg/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Singapore Academy of Law (apostilles)</a>.
         </p>
+        <RuleSources ids={["immigration", "social-security"]} />
 
         <GuideServiceBox path="/singapore-to-india/relocate-singapore-staff" />
         <GuideCTA
@@ -205,12 +207,7 @@ export default function RelocateSingaporeStaffPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/singapore-to-india/faq"
-          seeAllLabel="See all 143 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -235,7 +232,7 @@ export default function RelocateSingaporeStaffPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 21 October 2026. General information only, not legal or tax advice. Indian and Singapore
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
       </article>

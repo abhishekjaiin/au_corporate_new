@@ -1,5 +1,5 @@
 import { Fragment } from "react"
-import { MESSAGING, OFFICES } from "@/lib/site"
+import { ASSOCIATE_CITIES, MESSAGING, OFFICES, PARTNER_FIRMS } from "@/lib/site"
 
 /*
  * Site footer, rendered on every page.
@@ -31,9 +31,19 @@ const indiaEntryLinks = [
   { label: "Hong Kong Companies", href: "/hong-kong-to-india" },
   { label: "Russian Companies", href: "/russia-to-india" },
   { label: "Spanish Companies", href: "/spain-to-india" },
+  { label: "UAE Companies", href: "/uae-to-india" },
+  { label: "Dutch Companies", href: "/netherlands-to-india" },
+  { label: "French Companies", href: "/france-to-india" },
+  { label: "Swiss Companies", href: "/switzerland-to-india" },
+  { label: "Canadian Companies", href: "/canada-to-india" },
+  { label: "Korean Companies", href: "/south-korea-to-india" },
+  { label: "Taiwanese Companies", href: "/taiwan-to-india" },
+  { label: "European Companies", href: "/europe-to-india" },
 ]
 
 const serviceLinks = [
+  { label: "Setup Cost", href: "/cost-of-setting-up-a-subsidiary-in-india" },
+  { label: "Annual Running Cost", href: "/annual-cost-of-running-a-subsidiary-in-india" },
   { label: "OIDAR GST for AI & SaaS", href: "/oidar-gst-registration-india" },
   { label: "Compliance Calendar", href: "/compliance-calendar" },
   { label: "Case Studies", href: "/case-studies" },
@@ -41,7 +51,7 @@ const serviceLinks = [
 
 const companyLinks = [
   { label: "About AU Corporate", href: "/about" },
-  { label: "Blog", href: "/blog" },
+  { label: "Guides", href: "/blog" },
   { label: "Feeds", href: "/feeds" },
   { label: "Insights", href: "/insights" },
   { label: "Partner – UniproAsia", href: "/partners/uniproasia" },
@@ -51,9 +61,36 @@ const companyLinks = [
   { label: "Free Consultation", href: "/free-consultation" },
 ]
 
-/* Compliance pages for each foreign entity type. Linked site-wide so search
+/* Registration pages, then compliance pages for each foreign entity type. Linked site-wide so search
    engines can reach every one of them from any page. */
 const complianceGroups = [
+  {
+    title: "Company Registration",
+    links: [
+      { label: "Company Registration in India", href: "/company-registration-in-india" },
+      { label: "Company Incorporation", href: "/company-incorporation-in-india" },
+      { label: "Registration Consultants", href: "/company-registration-consultants-india" },
+      { label: "Private Limited Company", href: "/private-limited-company-registration" },
+      { label: "Foreign Company Registration", href: "/foreign-company-registration-in-india" },
+      { label: "LLP Registration", href: "/llp-registration-in-india" },
+      { label: "Company Name Check", href: "/company-name-registration-india" },
+      { label: "Business Setup", href: "/business-setup-in-india" },
+      { label: "India Entry Strategy", href: "/india-entry-strategy" },
+    ],
+  },
+  {
+    title: "Registration by City",
+    links: [
+      { label: "Delhi", href: "/company-registration-in-delhi" },
+      { label: "Gurugram", href: "/company-registration-in-gurugram" },
+      { label: "Noida", href: "/company-registration-in-noida" },
+      { label: "Mumbai", href: "/company-registration-in-mumbai" },
+      { label: "Pune", href: "/company-registration-in-pune" },
+      { label: "Bengaluru", href: "/company-registration-in-bengaluru" },
+      { label: "Hyderabad", href: "/company-registration-in-hyderabad" },
+      { label: "Chennai", href: "/company-registration-in-chennai" },
+    ],
+  },
   {
     title: "Subsidiary Compliance",
     links: [
@@ -63,6 +100,72 @@ const complianceGroups = [
       { label: "Secretarial & ROC", href: "/secretarial-roc-compliance" },
       { label: "Payroll & Expat Services", href: "/payroll-expat-services" },
       { label: "Compliance Calendar", href: "/compliance-calendar" },
+    ],
+  },
+  {
+    title: "Tax and Audit",
+    links: [
+      { label: "Withholding tax and treaty rates", href: "/india-withholding-tax-dtaa-rates" },
+      { label: "Statutory audit", href: "/statutory-audit-indian-subsidiary" },
+      { label: "Outsourced accounting", href: "/accounting-outsourcing-india" },
+      { label: "GST on exports and refunds", href: "/gst-lut-export-refund-india" },
+      { label: "Import export code", href: "/import-export-code-india" },
+      { label: "Seconded staff: GST and tax", href: "/secondment-to-india-gst-tax" },
+      { label: "Place of effective management", href: "/place-of-effective-management-india" },
+      { label: "Internal audit", href: "/internal-audit-india" },
+    ],
+  },
+  {
+    title: "Shares, Loans and RBI",
+    links: [
+      { label: "Buying an Indian company", href: "/acquire-indian-company" },
+      { label: "FLA return", href: "/fla-return-filing" },
+      { label: "Late filings and compounding", href: "/fema-compounding-late-filing" },
+      { label: "Loan from the parent (ECB)", href: "/parent-company-loan-ecb-india" },
+      { label: "Demat of shares", href: "/demat-shares-indian-subsidiary" },
+      { label: "Trademark registration", href: "/trademark-registration-india" },
+      { label: "Merging group companies", href: "/merger-of-indian-group-companies" },
+    ],
+  },
+  {
+    title: "More Parent Countries",
+    links: [
+      { label: "Austria", href: "/austria-to-india" },
+      { label: "Italy", href: "/italy-to-india" },
+      { label: "Belgium", href: "/belgium-to-india" },
+      { label: "Ireland", href: "/ireland-to-india" },
+      { label: "Sweden", href: "/sweden-to-india" },
+      { label: "Denmark", href: "/denmark-to-india" },
+      { label: "Norway", href: "/norway-to-india" },
+      { label: "Finland", href: "/finland-to-india" },
+      { label: "Poland", href: "/poland-to-india" },
+      { label: "Israel", href: "/israel-to-india" },
+      { label: "New Zealand", href: "/new-zealand-to-india" },
+      { label: "Malaysia", href: "/malaysia-to-india" },
+      { label: "Saudi Arabia", href: "/saudi-arabia-to-india" },
+    ],
+  },
+  {
+    title: "Digital Tax for AI and SaaS",
+    links: [
+      { label: "All countries", href: "/global-vat-gst-registration-ai-saas" },
+      { label: "India OIDAR GST", href: "/oidar-gst-registration-india" },
+      { label: "Japan JCT", href: "/japan-consumption-tax-registration-saas" },
+      { label: "South Korea VAT", href: "/korea-vat-registration-digital-services" },
+      { label: "Australia GST", href: "/australia-gst-registration-digital-services" },
+      { label: "UK VAT", href: "/uk-vat-registration-saas-digital-services" },
+      { label: "Singapore GST", href: "/singapore-gst-registration-overseas-vendor" },
+      { label: "UAE VAT", href: "/uae-vat-registration-digital-services" },
+      { label: "Saudi Arabia VAT", href: "/saudi-arabia-vat-registration-digital-services" },
+      { label: "Bahrain VAT", href: "/bahrain-vat-registration-digital-services" },
+      { label: "Oman VAT", href: "/oman-vat-registration-digital-services" },
+      { label: "Turkey VAT", href: "/turkey-vat-registration-digital-services" },
+      { label: "Canada GST/HST", href: "/canada-gst-hst-registration-digital-services" },
+      { label: "Quebec QST", href: "/quebec-qst-registration-digital-services" },
+      { label: "British Columbia PST", href: "/british-columbia-pst-registration-saas" },
+      { label: "Saskatchewan PST", href: "/saskatchewan-pst-registration-saas" },
+      { label: "Manitoba RST", href: "/manitoba-rst-registration-saas" },
+      { label: "EU VAT and OSS", href: "/eu-vat-oss-registration-non-eu-saas" },
     ],
   },
   {
@@ -229,6 +332,18 @@ export function Footer() {
               ))}
             </p>
           ))}
+          <p>
+            <b>Associates in India:</b> {ASSOCIATE_CITIES.map((c) => c.city).join(", ")}
+          </p>
+          <p>
+            <b>Partner Firms:</b>
+            {PARTNER_FIRMS.map((p) => (
+              <Fragment key={p.href}>
+                {" "}
+                <a href={p.href}>{p.name}, {p.location}</a>
+              </Fragment>
+            ))}
+          </p>
         </div>
 
         {/* BOTTOM BAR */}

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/germany-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for German companies" },
   { id: "equity", label: "Equity in euros" },
+  { id: "what-does-a-late-fc-gpr-cost", label: "What does a late FC-GPR cost?" },
   { id: "debt", label: "Group loans and development-bank finance" },
   { id: "convertibles", label: "Convertible instruments" },
   { id: "reporting", label: "RBI reporting" },
@@ -45,6 +46,13 @@ const faqs = [
   { q: "Is interest on a KfW or DEG loan taxed in India?", a: "It is reported as exempt in India under the India-Germany DTAA; interest on other parent loans is taxed at up to 10%." },
   { q: "How much share capital should a German company put into its Indian company?", a: "There is no legal minimum. Most German groups fund 12 to 18 months of costs in the first round, because each further round repeats the FEMA valuation, allotment and FC-GPR steps." },
   { q: "Can capital be sent before the Indian company exists?", a: "No. The bank account is opened after incorporation, and the capital is remitted to it; money sent earlier cannot be allotted as shares." },
+  { q: "Who files the RBI forms for the investment?", a: "The Indian subsidiary files Form FC-GPR with its authorised dealer bank and advisers, using the documents the German parent provides. The annual FLA return is filed by 15 July." },
+  { q: "When must FC-GPR be filed?", a: "Within 30 days of the allotment of shares, through the authorised dealer bank." },
+  { q: "Can a German parent lend to its Indian subsidiary?", a: "Yes, as an ECB, with a loan registration number before drawdown, a minimum average maturity of three years in most cases, market-level interest and Form ECB 2 for each month with a transaction." },
+  { q: "Is there a minimum price for shares issued to a German investor?", a: "Yes. Unlisted shares must be issued at or above fair value from a valuation by a registered valuer, a chartered accountant or a merchant banker." },
+  { q: "Is there a minimum share capital for an Indian private limited company?", a: "No statutory minimum. The practical amount depends on your first 12 to 18 months of costs and on any sector rule." },
+  { q: "How should a German parent fund its Indian subsidiary?", a: "Usually through equity or compulsorily convertible instruments, which are FDI. Loans from the parent or a bank are ECB and follow separate rules. A mix is common." },
+  { q: "What is the deadline to allot shares after funds arrive?", a: "Within 60 days of receiving the money. If shares are not allotted, the funds must be refunded." },
 ]
 
 const relatedCards = [
@@ -62,7 +70,7 @@ export default function FundingAndFemaPage() {
         headline="Funding an Indian Subsidiary from Germany: Equity, Convertible Instruments, ECB Loans and RBI Reporting"
         description="How a German parent funds an Indian subsidiary: equity pricing, compulsorily convertible instruments, external commercial borrowings, euro remittance, public-lender loans, FC-GPR and the annual FLA return."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -78,14 +86,15 @@ export default function FundingAndFemaPage() {
       <GuideHero
         eyebrow="Money in: funding and FEMA"
         title="Funding an Indian Subsidiary from Germany: Equity, Convertible Instruments, ECB Loans and RBI Reporting"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          A German parent usually funds its Indian subsidiary with equity sent in euros, allotted within 60 days at no less than fair value and reported in Form FC-GPR within 30 days. German groups also have an unusual debt option: interest on loans from KfW or DEG, and on Hermes-guaranteed loans, is reported as exempt from Indian tax under the treaty, which can make development-bank debt cheaper than an ordinary parent loan.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          A German parent usually funds its Indian subsidiary with equity sent in euros, allotted within 60 days at no less than fair value and reported in Form FC-GPR within 30 days. German groups also have an unusual debt option: interest on loans from KfW or DEG, and on Hermes-guaranteed loans, is reported as exempt from Indian tax under the treaty, which can make development-bank debt cheaper than an ordinary parent loan.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -121,6 +130,14 @@ export default function FundingAndFemaPage() {
         <p className="text-gray-600 leading-relaxed mb-10">
           Treasury remits euros from the German parent&apos;s account. The Indian bank converts at its rate and issues the FIRC. The board allots shares within 60 days at a price not below fair value, and the share count follows the rupee credit actually received, so fix the price per share before sending and let the number of shares follow.
         </p>
+        <h2 id="what-does-a-late-fc-gpr-cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does a late FC-GPR cost?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A late FC-GPR costs a Late Submission Fee of ₹7,500 plus 0.025% of the amount reported for each year of delay, and the option is open for up to three years from the due date (RBI A.P. (DIR Series) Circular No. 16 of 30 September 2022). Shares must be issued within 60 days of receiving the money, or it is refunded within the next 15 days.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For example, if a German parent invests EUR 400,000 and the form is one year late, the fee is ₹7,500 plus about EUR 100. The fee is small; the time lost explaining the delay to the bank before the next remittance is not.
+        </p>
+
         <h2 id="debt" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Group loans and development-bank finance</h2>
         <div className="overflow-x-auto mb-8">
           <table className="w-full border-collapse border border-gray-300 text-sm">
@@ -164,7 +181,7 @@ export default function FundingAndFemaPage() {
           <li>Report receipt of funds on FIRMS within 30 days.</li>
           <li>Allot within 60 days or refund within 15 more days.</li>
           <li>File FC-GPR within 30 days of allotment.</li>
-          <li>File ECB returns monthly for any external loan.</li>
+          <li>File Form ECB 2 for each month with a transaction on an external loan.</li>
           <li>File the FLA return by 15 July.</li>
         </ol>
         <h2 id="german-books" className="text-2xl font-bold text-gray-900 mt-12 mb-4">In the German books</h2>
@@ -187,7 +204,7 @@ export default function FundingAndFemaPage() {
         </p>
         <h2 id="de-loans" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Funding by loan: KfW, DEG and group loans</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          Some German groups fund India partly by loan. A loan from the German parent is an external commercial borrowing, registered through the AD bank with a loan registration number before drawdown and reported monthly. Interest paid to the German parent is taxed in India at up to 10% under the DTAA, while interest on loans from KfW, DEG and Hermes-guaranteed loans is reported as exempt in India. Indian interest deductions are limited to 30% of EBITDA for interest paid to group lenders above the threshold.
+          Some German groups fund India partly by loan. A loan from the German parent is an external commercial borrowing, registered through the AD bank with a loan registration number before drawdown and reported in Form ECB 2 for each month with a transaction. Interest paid to the German parent is taxed in India at up to 10% under the DTAA, while interest on loans from KfW, DEG and Hermes-guaranteed loans is reported as exempt in India. Indian interest deductions are limited to 30% of EBITDA for interest paid to group lenders above the threshold.
         </p>
 
         <h2 id="de-equity-mix" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Equity or loan: what German groups usually choose</h2>
@@ -244,12 +261,7 @@ export default function FundingAndFemaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/germany-to-india/faq"
-          seeAllLabel="See all German FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for German parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -257,6 +269,7 @@ export default function FundingAndFemaPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["fema-reporting", "foreign-investment", "ecb", "late-fee", "fema"]} />
         <GuideSources
           sources={[
             { label: "Reserve Bank of India", href: "https://www.rbi.org.in" },
@@ -272,7 +285,7 @@ export default function FundingAndFemaPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

@@ -1,3 +1,4 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
@@ -48,8 +49,6 @@ const seriesCards = [
   { title: "India-US tax treaty and social security", desc: "Treaty rates, expat tax, EPF and FICA.", href: "/usa-to-india/tax-and-social-security-treaties" },
   { title: "US parent obligations", desc: "Form 5471, FBAR and other US-side reporting.", href: "/usa-to-india/us-parent-obligations" },
   { title: "Annual compliance calendar", desc: "Every filing, owner and deadline.", href: "/usa-to-india/compliance-calendar" },
-  { title: "320 FAQs on setting up an India subsidiary", desc: "From pre-incorporation to closure.", href: "/usa-to-india/faq" },
-  { title: "Treaty and social security FAQs", desc: "50 answers on the DTAA, expat tax, EPF and FICA.", href: "/usa-to-india/tax-and-social-security-treaties/faq" },
   { title: "Choosing an Indian state and city", desc: "Talent, cost, stamp duty and state rules by city.", href: "/usa-to-india/choosing-an-indian-state-and-city-for-us-companies" },
   { title: "Cost of setting up from the US", desc: "One-time, annual and US-side costs to budget.", href: "/usa-to-india/cost-of-setting-up-a-subsidiary-in-india-from-the-us" },
   { title: "How long setup takes from the US", desc: "A week-by-week timeline across time zones.", href: "/usa-to-india/how-long-it-takes-to-set-up-from-the-us" },
@@ -87,7 +86,7 @@ export default function UsaToIndiaHubPage() {
         headline="Set Up a Subsidiary in India from the USA"
         description="How US companies set up a subsidiary in India: structure, FDI rules, incorporation steps, RBI/FEMA filings, tax and compliance. By a Chartered Accountant."
         datePublished="2026-10-07"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
       />
 
       <Breadcrumb
@@ -100,17 +99,18 @@ export default function UsaToIndiaHubPage() {
         eyebrow="India Entry Services for US Companies"
         title="Set Up a Subsidiary in India from the USA"
         dek="We incorporate the Indian subsidiary of your US company and run its FEMA/RBI filings, tax, transfer pricing and compliance. Structure, documents, timelines and costs are set out below."
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="The short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A US company can own up to 100% of an Indian subsidiary in most sectors without prior government
           approval (the Automatic Route). The usual vehicle is a private limited company, incorporated through
           the MCA&apos;s SPICe+ form, funded by share capital, and reported to the RBI within 30 days of share
           allotment. At least one director must be a resident of India.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -207,7 +207,7 @@ export default function UsaToIndiaHubPage() {
           <li><strong>Reserve the name and file SPICe+.</strong> The name is approved on the MCA portal, and SPICe+ is filed with the Memorandum and Articles of Association. A registered office address in India, with proof, is required.</li>
           <li><strong>Receive the Certificate of Incorporation.</strong> The MCA issues it with the Corporate Identification Number (CIN), along with the company&apos;s PAN and TAN.</li>
           <li><strong>Open the bank account and transfer the funds for share capital.</strong> The US parent transfers the subscription money to the company&apos;s Indian bank account by inward remittance through an authorized dealer bank, which issues the foreign inward remittance certificate.</li>
-          <li><strong>Allot shares and report to the RBI.</strong> Shares must be allotted within 60 days of receiving the funds, otherwise the money must be refunded. Form FC-GPR is filed within 30 days of allotment, with a valuation certificate and a Company Secretary&apos;s certificate.</li>
+          <li><strong>Allot shares and report to the RBI.</strong> Shares must be allotted within 60 days of receiving the funds, otherwise the money must be refunded. Form FC-GPR is filed within 30 days of allotment, with a Company Secretary&apos;s certificate and, where the pricing rules call for one, a valuation certificate (shares subscribed at face value in the Memorandum at incorporation do not need it).</li>
           <li><strong>Commence business.</strong> File Form INC-20A (declaration of commencement) within 180 days of incorporation, appoint the first Statutory Auditor, and complete the GST, payroll and other registrations that apply to you.</li>
         </ol>
 
@@ -365,7 +365,7 @@ export default function UsaToIndiaHubPage() {
         <div className="flex flex-wrap gap-4 items-center justify-between bg-[#fffbe6] border border-gold-dark rounded-xl p-5 mb-10">
           <div>
             <strong className="block text-gray-900">Get a costing for your plan</strong>
-            <p className="text-sm text-gray-600 mt-0.5">Tell us what you plan to set up: you get the best pricing, better work support and a free first consultation.</p>
+            <p className="text-sm text-gray-600 mt-0.5">Tell us what you plan to set up: you get a structure, a timeline and a fixed written fee, and the first consultation is free.</p>
           </div>
           <InquiryTrigger className="inline-block rounded-lg bg-gold px-5 py-2.5 text-sm font-bold text-[#081a42] hover:bg-gold-dark transition-colors whitespace-nowrap">
             Discuss your costing with our team
@@ -420,7 +420,6 @@ export default function UsaToIndiaHubPage() {
           <li><Link href="/usa-to-india/tax-and-social-security-treaties/social-security-us-expats-india" className="text-blue-800 font-semibold hover:underline">Social Security for US Expats in India</Link></li>
           <li><Link href="/usa-to-india/tax-and-social-security-treaties/epf-international-workers" className="text-blue-800 font-semibold hover:underline">EPF for International Workers in India</Link></li>
           <li><Link href="/usa-to-india/tax-and-social-security-treaties/us-social-security-for-americans-in-india" className="text-blue-800 font-semibold hover:underline">US Social Security and FICA for Americans Working in India</Link></li>
-          <li><Link href="/usa-to-india/tax-and-social-security-treaties/faq" className="text-blue-800 font-semibold hover:underline">Treaty and social security FAQs</Link></li>
         </ul>
 
         <h2 id="series" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Our Services and Resources for US Companies</h2>
@@ -469,8 +468,13 @@ export default function UsaToIndiaHubPage() {
           has been prepared by the parent group. We do not prepare the global CbCR report itself.
         </p>
 
-        <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
+          Also written for US companies: <Link href="/usa-to-india/fcpa-anti-bribery-and-export-controls-for-indian-subsidiaries" className="text-blue-800 font-semibold hover:underline">Anti-Bribery and Export Control Compliance for the Indian Subsidiary of a US Company</Link>{" "}
+          and <Link href="/usa-to-india/us-saas-and-digital-sales-into-india" className="text-blue-800 font-semibold hover:underline">Selling Software and Online Services from the US to Indian Customers</Link>.
+        </p>
+
+        <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources:{" "}
           <a href="https://www.mca.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Corporate Affairs</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -478,6 +482,7 @@ export default function UsaToIndiaHubPage() {
           and the{" "}
           <a href="https://www.gst.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">GST portal</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "fema-reporting", "cgst", "social-security", "apostille"]} />
 
         <GuideServiceBox path="/usa-to-india" />
         <GuideCTA
@@ -486,12 +491,7 @@ export default function UsaToIndiaHubPage() {
         />
 
         <h2 id="faq" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 320 questions"
-          seeAllDescription="Plain-English answers from pre-incorporation to closure, repatriation, ESOPs, capital increases, sale of business and mergers."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources and how this page is maintained</h2>
         <GuideSources
@@ -507,7 +507,7 @@ export default function UsaToIndiaHubPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

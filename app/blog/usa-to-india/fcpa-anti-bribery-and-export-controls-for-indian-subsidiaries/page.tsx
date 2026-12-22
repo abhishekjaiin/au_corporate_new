@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -53,10 +53,10 @@ export default function FcpaAntiBriberyAndExportControlsForIndianSubsidiariesPag
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Anti-Bribery and Export Control Compliance for the Indian Subsidiary of a US Company: FCPA, the Prevention of Corruption Act, Third-Party Due Diligence, EAR and Deemed Exports, and Sanctions"
+        headline="Anti-Bribery and Export Control Compliance for the Indian Subsidiary of a US Company"
         description="The compliance rules that follow US law into India: how the Foreign Corrupt Practices Act reaches an Indian subsidiary and its agents, how Indian anti-corruption law applies, a practical programme, export control rules on technology shared with an Indian team, and sanctions screening."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-US"
       />
@@ -71,12 +71,10 @@ export default function FcpaAntiBriberyAndExportControlsForIndianSubsidiariesPag
 
       <GuideHero
         eyebrow="Compliance: FCPA and export controls"
-        title="Anti-Bribery and Export Control Compliance for the Indian Subsidiary of a US Company: FCPA, the Prevention of Corruption Act, Third-Party Due Diligence, EAR and Deemed Exports, and Sanctions"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Anti-Bribery and Export Control Compliance for the Indian Subsidiary of a US Company"
+        updated="22 December 2026"
+        answer={
+          <>
           An Indian subsidiary of a US company is subject to two anti-bribery systems and to US export control
           and sanctions rules that travel with the parent&apos;s technology and money. The Foreign Corrupt
           Practices Act reaches US companies and their agents, and its books-and-records and internal control
@@ -88,8 +86,11 @@ export default function FcpaAntiBriberyAndExportControlsForIndianSubsidiariesPag
           short written programme, due diligence on agents and resellers, training for the Indian team,
           screening and clear records. US enforcement priorities have shifted in 2025, but the law remains in
           force and Indian law is independent of it.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -244,7 +245,7 @@ export default function FcpaAntiBriberyAndExportControlsForIndianSubsidiariesPag
         </ul>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -254,6 +255,7 @@ export default function FcpaAntiBriberyAndExportControlsForIndianSubsidiariesPag
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["arbitration"]} />
 
         <GuideServiceBox path="/usa-to-india/fcpa-anti-bribery-and-export-controls-for-indian-subsidiaries" />
         <GuideCTA
@@ -262,12 +264,7 @@ export default function FcpaAntiBriberyAndExportControlsForIndianSubsidiariesPag
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all the FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -290,7 +287,7 @@ export default function FcpaAntiBriberyAndExportControlsForIndianSubsidiariesPag
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and US rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and US rules
           change often; confirm current requirements before acting.
         </p>
       </article>

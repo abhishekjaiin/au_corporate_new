@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/china-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Chinese companies" },
   { id: "routes", label: "The three routes" },
+  { id: "what-does-a-late-fc-gpr-cost", label: "What does a late FC-GPR cost?" },
   { id: "flow", label: "The money flow from China" },
   { id: "chinese-points", label: "Points specific to Chinese funding" },
   { id: "valuation", label: "Pricing and valuation" },
@@ -30,12 +31,14 @@ const faqs = [
   { q: "How do I fund an Indian subsidiary from China?", a: "Remit equity from the parent's own account after the Press Note 3 approval and the Chinese SAFE registration, then allot shares within 60 days and file FC-GPR within 30 days of allotment." },
   { q: "Does the Chinese side need to approve the remittance?", a: "Yes. Outbound investment needs NDRC and MOFCOM approval or filing and foreign exchange registration through the bank before funds go out. Confirm with Chinese counsel." },
   { q: "What is the pricing rule for shares issued to a Chinese parent?", a: "At or above fair value, supported by a valuation from a Chartered Accountant or merchant banker." },
-  { q: "Can the Indian subsidiary borrow from the Chinese parent?", a: "Yes, as an ECB, within the RBI's rules on lender, maturity and cost, and subject to the Press Note 3 and Chinese rules." },
+  { q: "Can the Indian subsidiary borrow from the Chinese parent?", a: "Yes, as an ECB, within the RBI's rules on maturity, cost and use, and subject to the Press Note 3 and Chinese rules." },
   { q: "What happens if I miss the 60-day allotment limit?", a: "The funds must be refunded through the same channel, otherwise the receipt is a FEMA contravention to be regularised." },
   { q: "Is the FLA return required every year?", a: "Yes. The annual return on foreign liabilities and assets is due by 15 July." },
   { q: "Can funds come from a related company that is not the investor?", a: "Not safely. Remit from the approved investor's own account, to match the approval and the bank records." },
   { q: "Which FEMA filings follow a capital remittance from the Chinese parent?", a: "Reporting the receipt on FIRMS, allotment within 60 days, FC-GPR within 30 days of allotment and the yearly FLA return. Each is a FEMA requirement, and a missed FEMA deadline usually needs a late fee or compounding." },
   { q: "Who signs the FEMA valuation?", a: "A Chartered Accountant, a SEBI-registered merchant banker or a practising cost accountant, under the FEMA pricing guidelines." },
+  { q: "Who files the RBI forms for the investment?", a: "The Indian subsidiary files Form FC-GPR with its authorised dealer bank and advisers, using the documents the Chinese parent provides. The annual FLA return is filed by 15 July." },
+  { q: "Is there a minimum share capital for an Indian private limited company?", a: "No statutory minimum. The practical amount depends on your first 12 to 18 months of costs and on any sector rule." },
 ]
 
 const relatedCards = [
@@ -50,10 +53,10 @@ export default function FundingAndFemaPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Funding an Indian Subsidiary from China: Equity, Convertible Instruments, ECB Loans, SAFE Remittance and FC-GPR"
+        headline="Funding an Indian Subsidiary from China"
         description="How a Chinese parent funds an Indian subsidiary: equity pricing and valuation, compulsorily convertible instruments, external commercial borrowing, the Chinese SAFE step, inward remittance, FC-GPR and the 60-day and 30-day clocks."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-CN"
       />
@@ -68,20 +71,21 @@ export default function FundingAndFemaPage() {
 
       <GuideHero
         eyebrow="Money in: funding and FEMA"
-        title="Funding an Indian Subsidiary from China: Equity, Convertible Instruments, ECB Loans, SAFE Remittance and FC-GPR"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Funding an Indian Subsidiary from China"
+        updated="22 December 2026"
+        answer={
+          <>
           A Chinese parent can fund its Indian subsidiary with equity, compulsorily convertible instruments or
           an external commercial borrowing, and each route has its own pricing, reporting and tax result. For a
           Chinese investor, funding has two extra steps: the Press Note 3 approval must be in hand, and the
           Chinese SAFE registration must allow the remittance. Once the money lands in India, shares must be
           allotted within 60 days and Form FC-GPR filed within 30 days of allotment. ₹10 lakh is about CNY
           70,000 at an indicative ₹14.30 per yuan (July 2026 rate; check the live rate before remitting).
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -99,7 +103,7 @@ export default function FundingAndFemaPage() {
               {[
                 ["Equity", "Equity shares and compulsorily convertible preference shares or debentures are FDI instruments"],
                 ["Pricing", "Unlisted shares issued at or above fair value, supported by a valuation from a registered valuer or Chartered Accountant"],
-                ["ECB loans", "Loans from a foreign equity holder or recognised lender subject to minimum maturity, cost ceilings and registration"],
+                ["ECB loans", "Loans from a lender outside India, subject to minimum maturity, market-level interest and registration"],
                 ["Chinese side", "Approval and SAFE registration through the Chinese bank before remittance"],
                 ["Indian side", "Press Note 3 approval; inward remittance certificate; purpose code"],
                 ["60 / 30 clocks", "Allot within 60 days of receipt; FC-GPR within 30 days of allotment"],
@@ -130,7 +134,7 @@ export default function FundingAndFemaPage() {
               {[
                 ["Equity share capital", "The parent subscribes for shares at or above fair value", "FC-GPR; valuation certificate", "Dividends, with Withholding Tax at the treaty rate; no deduction for the subsidiary"],
                 ["Compulsorily convertible preference shares or debentures", "Fixed return, must convert to equity; pricing fixed at the start", "FC-GPR; valuation at issue", "Coupon taxed as dividend or interest depending on the instrument"],
-                ["External commercial borrowing", "Loan with a minimum average maturity and an all-in cost ceiling set by the RBI", "Loan registration number; monthly returns", "Interest deductible subject to limits; Withholding Tax at the treaty rate"],
+                ["External commercial borrowing", "Loan with a three-year minimum average maturity in most cases and market-level interest", "Loan registration number; Form ECB 2 for each month with a transaction", "Interest deductible subject to limits; Withholding Tax at the treaty rate"],
               ].map((row, i) => (
                 <tr key={row[0]} className={i % 2 === 1 ? "bg-gray-50" : undefined}>
                   <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">{row[0]}</th>
@@ -142,6 +146,14 @@ export default function FundingAndFemaPage() {
             </tbody>
           </table>
         </div>
+
+        <h2 id="what-does-a-late-fc-gpr-cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does a late FC-GPR cost?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A late FC-GPR costs a Late Submission Fee of ₹7,500 plus 0.025% of the amount reported for each year of delay, and the option is open for up to three years from the due date (RBI A.P. (DIR Series) Circular No. 16 of 30 September 2022). Shares must be issued within 60 days of receiving the money, or it is refunded within the next 15 days.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For example, if a Chinese parent invests CNY 3,000,000 and the form is one year late, the fee is ₹7,500 plus about CNY 750. The fee is small; the time lost explaining the delay to the bank before the next remittance is not.
+        </p>
 
         <h2 id="flow" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The money flow from China</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
@@ -158,7 +170,7 @@ export default function FundingAndFemaPage() {
           <li><strong>Amount and use:</strong> the amount remitted and the use of funds should match the Chinese filings and the Indian approval. A mismatch invites questions from both banks.</li>
           <li><strong>Exchange timing:</strong> fix the exchange rate on the date of conversion; the rupee price per share on allotment drives the reporting.</li>
           <li><strong>Third-party payments:</strong> do not accept funds from related companies that are not on the approved ownership chart.</li>
-          <li><strong>Loans from Chinese banks or group companies:</strong> an ECB must meet the Indian rules on lender eligibility and cost, and be consistent with Chinese outbound rules. Check the lender is eligible before agreeing terms.</li>
+          <li><strong>Loans from Chinese banks or group companies:</strong> an ECB must meet the Indian rules on term, cost and use, and be consistent with Chinese outbound rules. Ask the Indian bank to confirm the lender before agreeing terms.</li>
           <li><strong>Convertible loans:</strong> optionally convertible instruments are debt and must meet the ECB rules.</li>
         </ul>
 
@@ -197,7 +209,7 @@ export default function FundingAndFemaPage() {
         <p className="text-gray-700 mb-4">Record the date the funds arrive in India, because the FEMA allotment and reporting clocks start from that date.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -207,6 +219,7 @@ export default function FundingAndFemaPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "fema-reporting", "ecb", "fema", "late-fee"]} />
 
         <GuideServiceBox path="/china-to-india/funding-and-fema" />
         <GuideCTA
@@ -215,12 +228,7 @@ export default function FundingAndFemaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/china-to-india/faq"
-          seeAllLabel="See all 147 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -244,7 +252,7 @@ export default function FundingAndFemaPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Chinese
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Chinese
           rules change often; confirm current requirements before acting.
         </p>
       </article>

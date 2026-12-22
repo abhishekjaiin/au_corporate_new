@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -31,7 +31,8 @@ const faqs = [
   { q: "What is a slump sale?", a: "A transfer of an undertaking as a whole for a lump sum, without values for individual assets. The company pays the tax on the gain, and the proceeds are paid up to the parent later." },
   { q: "How do I close an Indian subsidiary?", a: "By strike-off if it is dormant, or voluntary liquidation if it has assets. You need final audited accounts, tax and GST closure, employee settlements and RBI compliant remittance of the proceeds." },
   { q: "Do I need RBI approval to sell my Indian subsidiary?", a: "Not generally for a compliant sale, but the price must satisfy FEMA pricing rules and the transfer must be reported in time through the authorised dealer bank." },
-  { q: "Is a share buyback tax efficient for a UK parent?", a: "Since October 2024 buyback proceeds are taxed as dividends in the shareholder's hands in India, with a capital loss on the shares. Check the UK result and the treaty rate before using it." },
+  { q: "Is a share buyback tax efficient for a UK parent?", a: "Since 1 April 2026 buy-back proceeds are taxed in India as capital gains, not as dividends. An additional promoter tax applies where the parent is a promoter, generally from a 10% holding. Check the UK result and the treaty rate before using it." },
+  { q: "Can I close the Indian subsidiary later?", a: "Yes, by strike-off for a dormant company or voluntary liquidation for one with assets, after clearing tax, employee and RBI matters." },
 ]
 
 const relatedCards = [
@@ -49,7 +50,7 @@ export default function ExitAndRestructuringPage() {
         headline="Selling, Restructuring or Closing an Indian Subsidiary: Options, Tax and RBI Steps for a UK Parent"
         description="How a UK parent can sell, merge, restructure or close an Indian subsidiary: share sale, slump sale, merger, buyback and winding up, with Indian tax, RBI reporting and the UK substantial shareholding exemption."
         datePublished="2026-10-19"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-GB"
       />
@@ -65,18 +66,19 @@ export default function ExitAndRestructuringPage() {
       <GuideHero
         eyebrow="Exit: UK parent"
         title="Selling, Restructuring or Closing an Indian Subsidiary: Options, Tax and RBI Steps for a UK Parent"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A UK parent can leave an Indian subsidiary by selling the shares, selling the business as a slump
           sale, merging it into another company, buying back shares, or closing it by strike-off or liquidation.
           India taxes the gain in most cases, the treaty does not cap it, and the UK often exempts it under the
           substantial shareholding exemption, so the Indian tax is usually the final cost. Plan the RBI pricing
           and reporting and the tax clearances before signing.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -124,7 +126,7 @@ export default function ExitAndRestructuringPage() {
                 ["Sale of shares", "The UK parent sells to a buyer", "Capital gains tax on the gain in the parent's hands", "Valuation and pricing under FEMA, tax withholding by the buyer, reporting the transfer to the RBI"],
                 ["Slump sale", "The company sells its undertaking as a going concern", "Gain taxed in the company; the parent then receives proceeds by dividend or capital return", "Net worth computation, valuation, transfer of contracts and staff"],
                 ["Merger or demerger", "Amalgamation with another group or third-party company through a court-supervised scheme", "Tax-neutral if conditions are met", "Scheme approval by the National Company Law Tribunal, valuation, shareholder and creditor approvals"],
-                ["Buyback", "The company buys back shares from the parent", "Taxed as a dividend in the parent's hands from October 2024, with a capital loss on the shares", "Companies Act limits and board approvals"],
+                ["Buyback", "The company buys back shares from the parent", "Taxed as a capital gain since 1 April 2026, with an additional promoter tax where the parent is a promoter", "Companies Act limits and board approvals"],
                 ["Strike-off", "Dormant company removed from the register", "Final accounts and tax returns still needed", "No operations for a period, creditors cleared, forms filed"],
                 ["Voluntary liquidation", "Solvent company wound up", "Tax on liquidation proceeds and on assets sold", "Declaration of solvency, liquidator, creditors, final accounts"],
               ].map((row, i) => (
@@ -194,7 +196,7 @@ export default function ExitAndRestructuringPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -204,6 +206,7 @@ export default function ExitAndRestructuringPage() {
           and the{" "}
           <a href="https://www.gov.uk/get-document-legalised" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">UK legalisation service for apostilles</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "social-security", "arbitration"]} />
 
         <GuideServiceBox path="/uk-to-india/exit-and-restructuring" />
         <GuideCTA
@@ -212,12 +215,7 @@ export default function ExitAndRestructuringPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/uk-to-india/faq"
-          seeAllLabel="See all 122 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -241,7 +239,7 @@ export default function ExitAndRestructuringPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and UK rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and UK rules
           change often; confirm current requirements before acting.
         </p>
       </article>

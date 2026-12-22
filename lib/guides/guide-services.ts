@@ -8,7 +8,33 @@
 
 const SITE = "https://www.theaucorp.com"
 
-export type GuideServiceKey = "subsidiary" | "fema" | "tax" | "payroll" | "accounting" | "secretarial" | "gcc"
+/** Service schema: the countries our clients come from, plus India where the work is done. */
+export const SERVICE_AREA = [
+  "India",
+  "United States",
+  "United Kingdom",
+  "Singapore",
+  "Australia",
+  "United Arab Emirates",
+  "Germany",
+  "Japan",
+].map((name) => ({ "@type": "Country", name }))
+
+/** Service schema offers, only for services whose price is published on the site. */
+export const SUBSIDIARY_OFFER = {
+  "@type": "Offer",
+  url: `${SITE}/india-subsidiary-registration`,
+  description: "Fixed incorporation fee, including Indian government fees and stamp duty for share capital up to INR 10 lakh.",
+  priceSpecification: { "@type": "PriceSpecification", minPrice: 750, maxPrice: 1000, priceCurrency: "USD" },
+}
+export const ACCOUNTING_OFFER = {
+  "@type": "Offer",
+  url: `${SITE}/accounting-reporting-audit-support`,
+  description: "Monthly accounting for an Indian subsidiary, starting price per month.",
+  priceSpecification: { "@type": "UnitPriceSpecification", minPrice: 240, priceCurrency: "USD", unitCode: "MON" },
+}
+
+export type GuideServiceKey = "subsidiary" | "fema" | "tax" | "payroll" | "accounting" | "secretarial" | "gcc" | "digitaltax"
 
 type CaseRef = { href: string; label: string }
 
@@ -17,7 +43,8 @@ export type GuideService = {
   name: string
   path: string
   blurb: string
-  caseStudy: CaseRef
+  /** Omitted where no published case study covers the service. */
+  caseStudy?: CaseRef
 }
 
 const CASE_SUBSIDIARY: CaseRef = {
@@ -90,7 +117,20 @@ export const GUIDE_SERVICES: Record<GuideServiceKey, GuideService> = {
       "We set up and run captive and global capability centres: entity choice, location, cost-plus transfer pricing, SEZ or STPI registration, payroll and the compliance calendar for a growing Indian team.",
     caseStudy: CASE_CAPTIVE,
   },
+  digitaltax: {
+    key: "digitaltax",
+    name: "Global VAT and GST Registration",
+    path: "/global-vat-gst-registration-ai-saas",
+    blurb:
+      "We help AI, SaaS and app companies check where they owe tax on online sales, register abroad, file each return and keep the evidence. Meshy AI, an AI 3D model generator, is a current client.",
+  },
 }
+
+/** Places covered by the digital tax service, for its Service schema. */
+export const DIGITAL_TAX_AREA = [
+  "India", "Japan", "South Korea", "Australia", "United Kingdom", "Singapore", "United Arab Emirates",
+  "Saudi Arabia", "Bahrain", "Oman", "Turkey", "Canada", "European Union",
+].map((name) => ({ "@type": "Place", name }))
 
 /** Ordered rules: first match on the topic slug wins. */
 const RULES: [RegExp, GuideServiceKey][] = [
@@ -102,12 +142,61 @@ const RULES: [RegExp, GuideServiceKey][] = [
   [/compliance-calendar|contracts|data-protection|privacy|anti-bribery|resident-director/, "secretarial"],
 ]
 
+/** Planning pages outside the country clusters, matched on their exact path. */
+const EXACT: Record<string, GuideServiceKey> = {
+  "/annual-cost-of-running-a-subsidiary-in-india": "accounting",
+  "/registered-office-service-india": "secretarial",
+  "/share-capital-for-indian-subsidiary": "fema",
+  "/fc-gpr-filing": "fema",
+  "/global-vat-gst-registration-ai-saas": "digitaltax",
+  "/japan-consumption-tax-registration-saas": "digitaltax",
+  "/korea-vat-registration-digital-services": "digitaltax",
+  "/australia-gst-registration-digital-services": "digitaltax",
+  "/uk-vat-registration-saas-digital-services": "digitaltax",
+  "/singapore-gst-registration-overseas-vendor": "digitaltax",
+  "/uae-vat-registration-digital-services": "digitaltax",
+  "/saudi-arabia-vat-registration-digital-services": "digitaltax",
+  "/bahrain-vat-registration-digital-services": "digitaltax",
+  "/oman-vat-registration-digital-services": "digitaltax",
+  "/turkey-vat-registration-digital-services": "digitaltax",
+  "/canada-gst-hst-registration-digital-services": "digitaltax",
+  "/quebec-qst-registration-digital-services": "digitaltax",
+  "/british-columbia-pst-registration-saas": "digitaltax",
+  "/saskatchewan-pst-registration-saas": "digitaltax",
+  "/manitoba-rst-registration-saas": "digitaltax",
+  "/eu-vat-oss-registration-non-eu-saas": "digitaltax",
+  "/india-withholding-tax-dtaa-rates": "tax",
+  "/statutory-audit-indian-subsidiary": "accounting",
+  "/accounting-outsourcing-india": "accounting",
+  "/acquire-indian-company": "fema",
+  "/fla-return-filing": "fema",
+  "/fema-compounding-late-filing": "fema",
+  "/parent-company-loan-ecb-india": "fema",
+  "/demat-shares-indian-subsidiary": "secretarial",
+  "/gst-lut-export-refund-india": "tax",
+  "/import-export-code-india": "tax",
+  "/secondment-to-india-gst-tax": "payroll",
+  "/place-of-effective-management-india": "tax",
+  "/internal-audit-india": "accounting",
+  "/trademark-registration-india": "secretarial",
+  "/merger-of-indian-group-companies": "secretarial",
+  "/uae-to-india/india-uae-dtaa": "tax",
+  "/how-to-close-an-indian-subsidiary": "secretarial",
+  "/switch-compliance-provider-india": "secretarial",
+  "/hire-employees-in-india-without-a-company": "payroll",
+  "/taxes-for-indian-subsidiary": "tax",
+  "/nominee-shareholder-india": "secretarial",
+  "/terminating-employees-in-india": "payroll",
+}
+
 /** Resolve the service for a guide URL or path (either /x-to-india/... or /blog/x-to-india/...). */
 export function guideServiceFor(urlOrPath: string): GuideService {
   const path = urlOrPath.replace(SITE, "").replace(/^\/blog/, "")
+  const exact = EXACT[path]
+  if (exact) return GUIDE_SERVICES[exact]
   const parts = path.split("/").slice(2)
   // Treaty sub-hub and its FAQ are tax content; its child pages are matched on their own slug.
-  if (parts[0] === "tax-and-social-security-treaties" && (parts.length === 1 || parts[1] === "faq")) {
+  if (parts[0] === "tax-and-social-security-treaties" && parts.length === 1) {
     return GUIDE_SERVICES.tax
   }
   const topic = parts[parts.length - 1] ?? ""

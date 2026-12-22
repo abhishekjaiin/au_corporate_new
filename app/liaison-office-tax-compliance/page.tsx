@@ -1,3 +1,6 @@
+import { RuleSources } from "@/components/guide/RuleSources"
+import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
+import { SERVICE_AREA } from "@/lib/guides/guide-services"
 import Link from "@/components/SiteLink"
 import { InquiryTrigger } from "@/components/InquiryTrigger"
 import { Breadcrumb } from "@/components/Breadcrumb"
@@ -61,7 +64,7 @@ const afterLinks = [
 const faqs = [
   { q: "Does a liaison office pay income tax in India?", a: "Generally no business income tax, because a liaison office earns no income. It still deducts TDS on salaries, rent and fees, files an annual statement and keeps proper records. AU Corporate checks the position each year." },
   { q: "Can a liaison office become a permanent establishment in India?", a: "Yes, if it does more than liaison. A liaison office limited to representing the parent, collecting information and promoting the parent's trade is generally outside the taxable business connection, but selling, negotiating or concluding contracts can create a permanent establishment. AU Corporate reviews activities." },
-  { q: "What annual statement must a liaison office file with the tax department?", a: "A liaison office must furnish an annual statement of its activities to the tax authorities within 60 days of the end of the financial year (Form 49C under the earlier law). AU Corporate prepares and files it, and checks the form number under the current law." },
+  { q: "What annual statement must a liaison office file with the tax department?", a: "A liaison office must furnish an annual statement of its activities to the tax authorities within eight months of the end of the financial year, so by 30 November. The form is Form 162 under Rule 234 of the Income-tax Rules, 2026 (previously Form 49C). AU Corporate prepares and files it, and checks the form number under the current law." },
   { q: "Does a liaison office file an income tax return in India?", a: "Usually there is no business income to report, but AU Corporate checks each year whether a return is needed, for example if any income arises, and files it where required. Employees' own returns are handled separately." },
   { q: "Is money received from the head office taxable?", a: "No. Inward remittances from the head office to fund a liaison office's expenses are not income of the office. AU Corporate keeps the bank certificates to show this to the AD bank and tax authorities." },
   { q: "What is TDS and which payments does a liaison office deduct it on?", a: "TDS is tax deducted at source. A liaison office deducts it on salaries, rent and fees to professionals and vendors, deposits it with the government and files quarterly returns. It needs a TAN. AU Corporate calculates, deposits and files." },
@@ -91,7 +94,10 @@ export default function LiaisonOfficeTaxCompliancePage() {
               <h1 className="mb-4 mt-3 text-4xl font-bold md:text-5xl leading-tight">
                 Tax Compliance for Your India Liaison Office
               </h1>
-              <p className="mb-6 text-xl leading-relaxed text-white/85 max-w-2xl">
+              <GuideAnswerBox title="Short answer">
+              A liaison office in India earns no income, so it generally pays no business income tax, but it must deduct TDS with a TAN, file an annual statement of activities (Form 162, previously Form 49C) by 30 November, and avoid doing anything that could make it a permanent establishment. AU Corporate, a pan-India firm of Chartered Accountants, prepares each filing and reviews its tasks against the tax rules.
+              </GuideAnswerBox>
+              <p className="mb-6 text-lg leading-relaxed text-white/85 max-w-2xl">
                 TDS, annual statement, permanent establishment review, GST position and expat tax for the liaison office of a foreign company.
               </p>
               <div className="flex flex-wrap gap-3 mb-6">
@@ -122,17 +128,33 @@ export default function LiaisonOfficeTaxCompliancePage() {
       </section>
 
       {/* QUICK ANSWER + INTRO */}
+      <section className="bg-white pt-16">
+        <div className="max-w-5xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">Tax Tasks, and When They Fall Due</h2>
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[640px] border-collapse text-left text-sm text-gray-700">
+              <thead>
+                <tr className="bg-gray-100"><th scope="col" className="border border-gray-300 p-3">Task</th><th scope="col" className="border border-gray-300 p-3">Who does it</th><th scope="col" className="border border-gray-300 p-3">When</th><th scope="col" className="border border-gray-300 p-3">Law or form</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row" className="border border-gray-300 p-3 font-semibold">Tax deducted at source (TDS)</th><td className="border border-gray-300 p-3">AU Corporate</td><td className="border border-gray-300 p-3">Deposit every month; return every quarter</td><td className="border border-gray-300 p-3">Income-tax Act, 2025; needs a TAN</td></tr>
+                <tr><th scope="row" className="border border-gray-300 p-3 font-semibold">Annual statement of activities</th><td className="border border-gray-300 p-3">AU Corporate</td><td className="border border-gray-300 p-3">By 30 November</td><td className="border border-gray-300 p-3">Form 162 (previously Form 49C)</td></tr>
+                <tr><th scope="row" className="border border-gray-300 p-3 font-semibold">Permanent establishment review</th><td className="border border-gray-300 p-3">AU Corporate</td><td className="border border-gray-300 p-3">Before the office takes on a new task</td><td className="border border-gray-300 p-3">The tax treaty with your country</td></tr>
+                <tr><th scope="row" className="border border-gray-300 p-3 font-semibold">Tax returns of posted staff</th><td className="border border-gray-300 p-3">Employee, with AU Corporate</td><td className="border border-gray-300 p-3">Once a year</td><td className="border border-gray-300 p-3">Income-tax Act, 2025</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4">
-          <div className="rounded-r-xl border-l-4 border-gold bg-[#fffbe6] p-6 mb-12">
-            <h2 className="text-xl font-bold text-gray-900 mb-2">Tax Compliance for a Liaison Office: The Short Answer</h2>
-            <p className="text-gray-700 leading-relaxed">
-              A liaison office in India earns no income, so it generally pays no business income tax, but it must deduct TDS with a TAN, file an annual statement of activities within 60 days of the year end, and avoid doing anything that could make it a permanent establishment. AU Corporate, a pan-India firm of Chartered Accountants, prepares each filing and reviews its tasks against the tax rules.
-            </p>
-            <p className="mt-3 text-sm text-gray-500">
+          <p className="mb-4 rounded-lg border border-gray-200 bg-gray-50 p-4 text-sm leading-relaxed text-gray-700">
+            Policy note, checked December 2026: branch, liaison and project offices are governed by the FEMA Regulations of 2016. In October 2025 the RBI published a draft that would remove the profit and net-worth tests. We found no final version, so the current tests still apply.
+          </p>
+          <p className="mb-10 text-sm text-gray-600">
               Written and reviewed by <AuthorLink className="font-semibold text-gray-700 hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) · Last reviewed: 9 October 2026
             </p>
-          </div>
           <div className="grid sm:grid-cols-2 gap-10">
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-4">Tax Compliance That Keeps the Office Within Its Role</h2>
@@ -273,6 +295,12 @@ export default function LiaisonOfficeTaxCompliancePage() {
         </div>
       </section>
 
+      <section className="bg-white py-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <RuleSources heading="Sources" ids={["branch-liaison-project", "cgst", "foreign-investment", "companies", "fema"]} />
+        </div>
+      </section>
+
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -283,9 +311,9 @@ export default function LiaisonOfficeTaxCompliancePage() {
             name: "Liaison Office Tax Compliance",
             description:
               "TDS, annual statement, permanent establishment risk, GST position and expat tax for the India liaison office of a foreign company.",
-            provider: { "@type": "Organization", name: "AU Corporate", url: "https://www.theaucorp.com" },
+            provider: { "@id": "https://www.theaucorp.com/#organization" },
             url: "https://www.theaucorp.com/liaison-office-tax-compliance",
-            areaServed: "India",
+            areaServed: SERVICE_AREA,
             serviceType: "Liaison Office Tax Compliance",
           }),
         }}

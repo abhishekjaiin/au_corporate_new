@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -37,6 +37,9 @@ const relatedCards = [
   { title: "Payroll and expat services", desc: "Payroll, provident fund, ESI and expat tax.", href: "/payroll-expat-services" },
   { title: "New labour codes", desc: "The 50% wage rule and gratuity.", href: "/new-labour-codes-india-50-percent-wage-rule-gratuity" },
   { title: "Cost of setting up a subsidiary", desc: "The entity you hire through.", href: "/cost-of-setting-up-a-subsidiary-in-india" },
+  { title: "Hire without a company", desc: "Employer of record, contractor or subsidiary.", href: "/hire-employees-in-india-without-a-company" },
+  { title: "Ending employment", desc: "Notice, pay and paperwork.", href: "/terminating-employees-in-india" },
+  { title: "Seconded staff: GST and tax", desc: "The cost of a posting from head office.", href: "/secondment-to-india-gst-tax" },
 ]
 
 export default function CostOfHiringEmployeesInIndiaPage() {
@@ -47,19 +50,21 @@ export default function CostOfHiringEmployeesInIndiaPage() {
         headline={"Cost of Hiring Employees in India: Salary, Statutory Contributions and the True Employer Cost"}
         description={"What an employee really costs in India: CTC, employer provident fund, ESI, gratuity, bonus, insurance, recruitment and office costs, with worked examples at three salary levels."}
         datePublished="2026-11-07"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en"
       />
 
       <Breadcrumb items={[{ label: "Cost of Hiring Employees" }]} />
 
-      <GuideHero eyebrow={"Hiring and payroll costs"} title={"Cost of Hiring Employees in India: Salary, Statutory Contributions and the True Employer Cost"} updated="13 November 2026" />
+      <GuideHero eyebrow={"Hiring and payroll costs"} title={"Cost of Hiring Employees in India: Salary, Statutory Contributions and the True Employer Cost"} updated="22 December 2026"
+        answer={
+          <>
+          The cost of hiring employees in India starts with the cost to company (CTC), the annual package quoted to the candidate, which usually already includes the employer&apos;s provident fund contribution and the gratuity provision. On top of CTC, budget for group health insurance if not built in, recruitment fees, equipment and office space, payroll processing and, for lower-paid staff, ESI and statutory bonus where not already included. In our worked examples, the first-year employer cost is about 18% above CTC for a senior manager and up to about 48% above for a junior role, because office space, equipment and recruitment weigh more heavily on lower salaries; later years cost less once the one-off hiring costs fall away.
+          </>
+        }
+      />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          The cost of hiring employees in India starts with the cost to company (CTC), the annual package quoted to the candidate, which usually already includes the employer&apos;s provident fund contribution and the gratuity provision. On top of CTC, budget for group health insurance if not built in, recruitment fees, equipment and office space, payroll processing and, for lower-paid staff, ESI and statutory bonus where not already included. In our worked examples, the first-year employer cost is about 18% above CTC for a senior manager and up to about 48% above for a junior role, because office space, equipment and recruitment weigh more heavily on lower salaries; later years cost less once the one-off hiring costs fall away.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <h2 id="ctc" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Start with CTC: what Indian salaries include</h2>
@@ -150,7 +155,7 @@ export default function CostOfHiringEmployeesInIndiaPage() {
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate helps</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          AU Corporate is a pan-India firm of Chartered Accountants and Company Secretaries, serving foreign companies since 2016. We handle the Indian side end to end, with the best pricing, better work support and a free first consultation.
+          AU Corporate is a pan-India firm of Chartered Accountants and Company Secretaries, serving foreign companies since 2016. We handle the Indian side end to end, with a fixed written fee and a free first consultation.
         </p>
         <GuideCTA title={"Want a Costing for Your Indian Team?"} description={"Send us the roles, cities and start dates, and we will prepare an employer cost estimate and a payroll plan."} />
 
@@ -163,6 +168,7 @@ export default function CostOfHiringEmployeesInIndiaPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["social-security", "wages"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Labour and Employment", href: "https://labour.gov.in/" },
@@ -172,7 +178,7 @@ export default function CostOfHiringEmployeesInIndiaPage() {
         />
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
         </p>
       </article>
 

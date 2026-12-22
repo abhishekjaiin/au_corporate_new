@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/spain-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Spanish companies" },
   { id: "routes", label: "The exit routes compared" },
+  { id: "how-does-an-indian-subsidiary-close", label: "How does an Indian subsidiary close?" },
   { id: "sale", label: "Selling the shares" },
   { id: "wind", label: "Winding up the company" },
   { id: "restructure", label: "Mergers, conversions and group reorganisations" },
@@ -50,10 +51,10 @@ export default function ExitAndRestructuringPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Exiting an Indian Subsidiary: Sale of Shares, Buyback, Voluntary Liquidation, Strike-Off and Merger, with the 10% Treaty Rule, FEMA Pricing and Spanish Declarations"
+        headline="Exiting an Indian Subsidiary"
         description="How a Spanish parent can sell, wind up or restructure an Indian subsidiary: the tax on share gains under the India-Spain treaty, FEMA pricing, buyback and capital reduction, liquidation and strike-off, mergers and conversions, repatriating the proceeds and the Spanish filings that close the loop."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-ES"
       />
@@ -68,12 +69,10 @@ export default function ExitAndRestructuringPage() {
 
       <GuideHero
         eyebrow="Exit: restructuring"
-        title="Exiting an Indian Subsidiary: Sale of Shares, Buyback, Voluntary Liquidation, Strike-Off and Merger, with the 10% Treaty Rule, FEMA Pricing and Spanish Declarations"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Exiting an Indian Subsidiary"
+        updated="22 December 2026"
+        answer={
+          <>
           A Spanish parent can leave India by selling the shares, by having the company buy them back, by
           winding the company up or by merging it into another entity. A sale of unlisted shares held more than
           24 months bears long-term capital gains tax of 12.5% in India where the Spanish seller holds at least
@@ -83,8 +82,11 @@ export default function ExitAndRestructuringPage() {
           within 60 days, Forms 145 and 146 for the remittance and a declaration of the disposal in Spain. Plan
           the exit when you plan the entry, because the structure chosen at the start decides which routes are
           open.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -148,6 +150,11 @@ export default function ExitAndRestructuringPage() {
             </tbody>
           </table>
         </div>
+
+        <h2 id="how-does-an-indian-subsidiary-close" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How does an Indian subsidiary close?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          A company that has not traded for two financial years can apply for strike-off in Form STK-2 under section 248 of the Companies Act, 2013. A solvent company with assets uses voluntary liquidation under section 59 of the Insolvency and Bankruptcy Code, 2016. A sale of shares between a resident and a non-resident is reported in Form FC-TRS within 60 days.
+        </p>
 
         <h2 id="sale" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Selling the shares</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -215,7 +222,7 @@ export default function ExitAndRestructuringPage() {
         </ul>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -225,6 +232,7 @@ export default function ExitAndRestructuringPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["fema-reporting", "foreign-investment"]} />
 
         <GuideServiceBox path="/spain-to-india/exit-and-restructuring" />
         <GuideCTA
@@ -233,12 +241,7 @@ export default function ExitAndRestructuringPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/spain-to-india/faq"
-          seeAllLabel="See all 179 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -261,7 +264,7 @@ export default function ExitAndRestructuringPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and Spanish
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Spanish
           rules change often; confirm current requirements before acting.
         </p>
       </article>

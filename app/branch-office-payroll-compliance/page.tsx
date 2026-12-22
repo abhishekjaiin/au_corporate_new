@@ -1,3 +1,6 @@
+import { RuleSources } from "@/components/guide/RuleSources"
+import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
+import { SERVICE_AREA } from "@/lib/guides/guide-services"
 import Link from "@/components/SiteLink"
 import { InquiryTrigger } from "@/components/InquiryTrigger"
 import { Breadcrumb } from "@/components/Breadcrumb"
@@ -103,7 +106,10 @@ export default function BranchOfficePayrollCompliancePage() {
               <h1 className="mb-4 mt-3 text-4xl font-bold md:text-5xl leading-tight">
                 Payroll, Social Security and Labour Law Compliance for Your India Branch Office
               </h1>
-              <p className="mb-6 text-xl leading-relaxed text-white/85 max-w-2xl">
+              <GuideAnswerBox title="Short answer">
+              A branch office in India must pay salaries on time, deduct tax at source, comply with social security laws (EPF, ESIC, gratuity), pay professional tax where states levy it, follow the four Labour Codes in force since 21 November 2025, and register its expats with the FRRO. AU Corporate, a pan-India firm of Chartered Accountants and Company Secretaries, runs all of this at reasonable monthly fees.
+              </GuideAnswerBox>
+              <p className="mb-6 text-lg leading-relaxed text-white/85 max-w-2xl">
                 Payroll processing, social security, professional tax, labour law compliance and FRRO support for expats, so your branch office team is paid correctly and on time.
               </p>
               <div className="flex flex-wrap gap-3 mb-6">
@@ -136,15 +142,12 @@ export default function BranchOfficePayrollCompliancePage() {
       {/* QUICK ANSWER + INTRO */}
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4">
-          <div className="rounded-r-xl border-l-4 border-gold bg-[#fffbe6] p-6 mb-12">
-            <h2 className="text-xl font-bold text-gray-900 mb-2">Payroll and Labour Law Compliance for a Branch Office in India: The Short Answer</h2>
-            <p className="text-gray-700 leading-relaxed">
-              A branch office in India must pay salaries on time, deduct tax at source, comply with social security laws (EPF, ESIC, gratuity), pay professional tax where states levy it, follow the four Labour Codes in force since 21 November 2025, and register its expats with the FRRO. AU Corporate, a pan-India firm of Chartered Accountants and Company Secretaries, runs all of this at reasonable monthly fees.
-            </p>
-            <p className="mt-3 text-sm text-gray-500">
+          <p className="mb-4 rounded-lg border border-gray-200 bg-gray-50 p-4 text-sm leading-relaxed text-gray-700">
+            Policy note, checked December 2026: branch, liaison and project offices are governed by the FEMA Regulations of 2016. In October 2025 the RBI published a draft that would remove the profit and net-worth tests. We found no final version, so the current tests still apply.
+          </p>
+          <p className="mb-10 text-sm text-gray-600">
               Written and reviewed by <AuthorLink className="font-semibold text-gray-700 hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) · Last reviewed: 9 October 2026
             </p>
-          </div>
           <div className="grid sm:grid-cols-2 gap-10">
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-4">Pay Your Branch Office Team Correctly, from the First Month</h2>
@@ -314,6 +317,12 @@ export default function BranchOfficePayrollCompliancePage() {
         </div>
       </section>
 
+      <section className="bg-white py-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <RuleSources heading="Sources" ids={["branch-liaison-project", "immigration", "social-security", "wages", "companies", "fema"]} />
+        </div>
+      </section>
+
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -324,9 +333,9 @@ export default function BranchOfficePayrollCompliancePage() {
             name: "Branch Office Payroll and Labour Law Compliance",
             description:
               "Payroll, social security compliance, professional tax, Labour Codes compliance and FRRO support for expats at the India branch office of a foreign company.",
-            provider: { "@type": "Organization", name: "AU Corporate", url: "https://www.theaucorp.com" },
+            provider: { "@id": "https://www.theaucorp.com/#organization" },
             url: "https://www.theaucorp.com/branch-office-payroll-compliance",
-            areaServed: "India",
+            areaServed: SERVICE_AREA,
             serviceType: "Branch Office Payroll and Labour Law Compliance",
           }),
         }}

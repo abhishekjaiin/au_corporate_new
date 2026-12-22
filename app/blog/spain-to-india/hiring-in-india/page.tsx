@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/spain-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Spanish companies" },
   { id: "route", label: "Choosing the hiring route" },
+  { id: "what-does-an-employer-contribute-in-india", label: "What does an employer contribute in India?" },
   { id: "contract", label: "Contracts and policies" },
   { id: "salary", label: "Salary structure and deductions" },
   { id: "codes", label: "The four labour codes" },
@@ -30,7 +31,7 @@ const toc = [
 const faqs = [
   { q: "Can a Spanish company hire in India without a subsidiary?", a: "Yes, through an employer of record or as contractors, but the employer-of-record fee and the permanent establishment risk need to be managed." },
   { q: "What deductions does an Indian employer make?", a: "Tax on salary, provident fund, state insurance for lower wages and professional tax in some states." },
-  { q: "When are the labour codes in force?", a: "They were reported in force from 21 November 2025, with rules and state implementation still developing. Confirm the current position." },
+  { q: "When are the labour codes in force?", a: "They came into force on 21 November 2025. The final central rules were notified in May 2026; state rules differ, so check the state where your staff work." },
   { q: "When is payroll tax due?", a: "By the 7th of the next month. Provident fund and state insurance are due by the 15th." },
   { q: "Is a non-compete enforceable in India?", a: "Post-employment non-competes are narrowly enforced. Confidentiality and intellectual property clauses are enforceable." },
   { q: "Do I need an employee handbook?", a: "Policies on conduct, anti-bribery and harassment are required or advisable, and an internal committee is needed above a size threshold." },
@@ -51,10 +52,10 @@ export default function HiringInIndiaPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Hiring Staff in India from Spain: Employment Contracts, Provident Fund, State Insurance, the Four Labour Codes, Notice Periods and the Employer-of-Record Option"
-        description="How a Spanish company hires in India: the entity or employer-of-record choice, offer letters and contracts, salary structure, payroll deductions, the labour codes reported in force from 21 November 2025, notice and termination, share awards and the differences that surprise Spanish managers."
+        headline="Hiring Staff in India from Spain"
+        description="How a Spanish company hires in India: the entity or employer-of-record choice, offer letters and contracts, salary structure, payroll deductions, the labour codes in force since 21 November 2025, notice and termination, share awards and the differences that surprise Spanish managers."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-ES"
       />
@@ -69,22 +70,22 @@ export default function HiringInIndiaPage() {
 
       <GuideHero
         eyebrow="People: hiring"
-        title="Hiring Staff in India from Spain: Employment Contracts, Provident Fund, State Insurance, the Four Labour Codes, Notice Periods and the Employer-of-Record Option"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Hiring Staff in India from Spain"
+        updated="22 December 2026"
+        answer={
+          <>
           A Spanish company can hire in India through its own Indian company or through an employer of record
           that employs the staff on its behalf. With a subsidiary, the company is the employer, deducts tax from
           salary, contributes to the provident fund and, above the wage limit, to state insurance, and follows
-          state shops and establishment rules. India has consolidated its labour laws into four codes, reported
-          in force from 21 November 2025, and some rules and state implementation are still being finalised, so
+          state shops and establishment rules. India has consolidated its labour laws into four codes, in force since 21 November 2025, and some rules and state implementation are still being finalised, so
           confirm the current position. Spanish managers should expect differences in notice, probation, bonus,
           working hours and termination. Hiring before the subsidiary is registered for payroll is a common
           cause of penalties.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -102,7 +103,7 @@ export default function HiringInIndiaPage() {
               {[
                 ["Hiring routes", "Own Indian company or an employer of record"],
                 ["Employer deductions", "Tax on salary (Section 392), provident fund, state insurance above the wage limit, professional tax in some states"],
-                ["Labour codes", "Wages, Industrial Relations, Social Security and Occupational Safety codes, reported in force 21 November 2025"],
+                ["Labour codes", "Wages, Industrial Relations, Social Security and Occupational Safety codes, in force since 21 November 2025"],
                 ["Payroll dates", "TDS by the 7th; provident fund and state insurance by the 15th"],
                 ["Contract basics", "Offer letter, employment agreement, confidentiality, intellectual property assignment, notice and probation"],
                 ["Termination", "Notice and, for larger establishments, retrenchment rules"],
@@ -147,6 +148,11 @@ export default function HiringInIndiaPage() {
           </table>
         </div>
 
+        <h2 id="what-does-an-employer-contribute-in-india" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does an employer contribute in India?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          The employer contributes 12% of provident fund wages (compulsory from 20 employees) and 3.25% of wages to Employees&apos; State Insurance for staff earning up to ₹21,000 a month (from 10 employees), and sets aside gratuity. The four labour codes have been in force since 21 November 2025; final central rules followed in May 2026 and state rules differ.
+        </p>
+
         <h2 id="contract" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Contracts and policies</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           An Indian employment contract should state the role, place of work, salary components, probation,
@@ -171,7 +177,7 @@ export default function HiringInIndiaPage() {
         <h2 id="codes" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The four labour codes</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           India&apos;s 29 central labour laws have been combined into four codes: wages, industrial relations,
-          social security and occupational safety and working conditions. They were reported in force from 21
+          social security and occupational safety and working conditions. They came into force on 21
           November 2025, with rules and state-level rules following. The codes change the definition of wages,
           introduce fixed-term employment on equal terms, expand social security to gig and platform workers and
           change thresholds for retrenchment and standing orders. For a small foreign-owned company the
@@ -212,7 +218,7 @@ export default function HiringInIndiaPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -222,6 +228,7 @@ export default function HiringInIndiaPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["social-security", "wages", "immigration", "dpdp"]} />
 
         <GuideServiceBox path="/spain-to-india/hiring-in-india" />
         <GuideCTA
@@ -230,12 +237,7 @@ export default function HiringInIndiaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/spain-to-india/faq"
-          seeAllLabel="See all 179 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -258,7 +260,7 @@ export default function HiringInIndiaPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and Spanish
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Spanish
           rules change often; confirm current requirements before acting.
         </p>
       </article>

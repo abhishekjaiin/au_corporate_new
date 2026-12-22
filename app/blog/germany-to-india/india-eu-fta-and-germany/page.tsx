@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -27,7 +27,7 @@ const toc = [
 ]
 
 const faqs = [
-  { q: "Is the India-EU free trade agreement in force?", a: "Not yet. It was concluded on 27 January 2026. The Commission asked the Council on 11 September 2026 to authorise signing, signature is being reported for December 2026, and entry into force is targeted for early 2027." },
+  { q: "Is the India-EU free trade agreement in force?", a: "Not yet. It was concluded on 27 January 2026. The Commission asked the Council on 11 September 2026 to authorise signing, the agreement was signed in Brussels on 16 December 2026, and entry into force is expected in 2027 after European Parliament consent and Indian ratification." },
   { q: "Does the India-EU FTA change how a German company sets up an Indian subsidiary?", a: "No. Company law, FEMA, the FDI Policy and tax rules for the subsidiary are unchanged. The FTA affects tariffs, services access and staff mobility." },
   { q: "Does the FTA protect German investments in India?", a: "No. It has no investment protection chapter. A separate EU-India Investment Protection Agreement is under negotiation, so rely on contracts and arbitration for now." },
   { q: "Will the FTA lower tariffs on German machinery and components?", a: "Yes, over phased periods once it is in force, including automotive components over five to ten years. The detailed schedules decide each product." },
@@ -46,10 +46,10 @@ export default function IndiaEuFtaAndGermanyPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="The India-EU Free Trade Agreement: What It Changes, and What It Leaves Alone, for a German Company Setting Up in India"
+        headline="The India-EU Free Trade Agreement"
         description="Status and content of the India-EU free trade agreement for German companies: services access, staff mobility, tariffs on components, the investment protection gap and what stays under the 1995 tax treaty."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -64,21 +64,21 @@ export default function IndiaEuFtaAndGermanyPage() {
 
       <GuideHero
         eyebrow="Trade: the India-EU FTA"
-        title="The India-EU Free Trade Agreement: What It Changes, and What It Leaves Alone, for a German Company Setting Up in India"
-        updated="26 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="The India-EU Free Trade Agreement"
+        updated="22 December 2026"
+        answer={
+          <>
           Negotiators concluded the India-EU free trade agreement on 27 January 2026, but it is not yet in
           force. On 11 September 2026 the European Commission asked the Council to authorise signing and
-          conclusion, signature is being reported for December 2026, and entry into force is targeted for early
-          2027 after the European Parliament and India complete their steps. When it applies, it should help
+          conclusion, the agreement was signed in Brussels on 16 December 2026, and entry into force is expected in 2027 after European Parliament consent and Indian ratification after the European Parliament and India complete their steps. When it applies, it should help
           German firms through lower tariffs on components and machinery, clearer rules for sending staff, and
           stronger intellectual property enforcement. It will not change how an Indian subsidiary is formed,
           funded or taxed, and there is still no investment protection treaty.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -95,7 +95,7 @@ export default function IndiaEuFtaAndGermanyPage() {
             <tbody>
               {[
                 ["Concluded", "27 January 2026, at the 16th India-EU Summit in New Delhi"],
-                ["Next steps", "Commission request to the Council of 11 September 2026; signing reported for December 2026; European Parliament consent and Indian ratification still needed"],
+                ["Next steps", "Commission request to the Council of 11 September 2026; signed 16 December 2026; European Parliament consent and Indian ratification still needed"],
                 ["Target date", "Entry into force reported for early 2027; treat as a target, not a date"],
                 ["Services", "Wider access for EU firms, including financial services and maritime transport, and a temporary-entry annex covering intra-corporate transferees and project professionals"],
                 ["Goods", "Tariff cuts phased over several years, including automotive components (five to ten years), machinery, chemicals and pharmaceuticals"],
@@ -184,7 +184,7 @@ export default function IndiaEuFtaAndGermanyPage() {
         <p className="text-gray-700 mb-4">Record the expected duty savings for each product so the business case can be checked against actual results.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -194,6 +194,7 @@ export default function IndiaEuFtaAndGermanyPage() {
           and the{" "}
           <a href="https://www.bundesbank.de/en" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Deutsche Bundesbank</a>.
         </p>
+        <RuleSources ids={["arbitration", "foreign-investment"]} />
 
         <GuideServiceBox path="/germany-to-india/india-eu-fta-and-germany" />
         <GuideCTA
@@ -202,12 +203,7 @@ export default function IndiaEuFtaAndGermanyPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/germany-to-india/faq"
-          seeAllLabel="See all 146 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -231,7 +227,7 @@ export default function IndiaEuFtaAndGermanyPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and German
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and German
           rules change often; confirm current requirements before acting.
         </p>
       </article>

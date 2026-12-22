@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/germany-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for German companies" },
   { id: "routes", label: "The routes compared" },
+  { id: "when-must-a-declared-dividend-be-paid", label: "When must a declared dividend be paid?" },
   { id: "dividends", label: "Dividends: the standard route" },
   { id: "fees", label: "Fees, royalties and recharges" },
   { id: "limits", label: "Limits and traps" },
@@ -33,11 +34,12 @@ const faqs = [
   { q: "Does the German parent charge VAT on services to the Indian subsidiary?", a: "Generally not. Services to a business customer in India are supplied outside Germany, but keep proof of the customer's status and confirm with your German adviser." },
   { q: "When is Withholding Tax deposited?", a: "By the 7th of the month following the payment or credit." },
   { q: "Can an Indian subsidiary repay a loan from its German parent at any time?", a: "Principal repayment follows the ECB agreement and the RBI's minimum maturity. Early repayment before the minimum maturity needs care." },
-  { q: "Does India limit interest to a foreign parent?", a: "Yes. Interest paid to an associated enterprise abroad is capped under the interest limitation rule and must also meet the RBI cost ceiling and arm's length tests." },
+  { q: "Does India limit interest to a foreign parent?", a: "Yes. Interest paid to an associated enterprise abroad is capped under the interest limitation rule and must also meet the RBI's market-rate rule and arm's length tests." },
   { q: "What is the cheapest repatriation route for a German parent?", a: "Usually a dividend, because the repatriation is taxed once in India at the DTAA rate and often relieved at home; fees and royalties suit groups that can use a foreign tax credit. Compare the after-tax repatriation result for each route before deciding." },
   { q: "How often can profits be repatriated?", a: "A final dividend once a year after the AGM, interim dividends during the year, and regular repatriation through service fees or royalties under signed agreements. Each repatriation payment needs Forms 145 and 146." },
   { q: "Does repatriation need RBI approval?", a: "No. Dividends and current payments are freely repatriable through the AD bank once Indian tax is paid and the paperwork is filed; repatriation of capital follows the FEMA rules for buy-backs, capital reduction or sale." },
   { q: "How long does repatriation to Germany take?", a: "Usually a few days after the Forms 145 and 146 are filed and the bank has the treaty documents; plan the repatriation date around the AGM and the dividend payment deadline." },
+  { q: "Can the Indian subsidiary send profits to Germany freely?", a: "Yes, through dividends, fees, royalties and loan repayments, with the tax and RBI formalities for each route. See our page on getting money out of India." },
 ]
 
 const relatedCards = [
@@ -55,7 +57,7 @@ export default function RepatriatingProfitsPage() {
         headline="Getting Money Out of India to Germany: Dividends, Service Fees, Royalties, Interest and Loan Repayments"
         description="How a German parent receives money from an Indian subsidiary: the flat 10% treaty rate, Section 393 withholding, Forms 41, 145 and 146, German 95% exemption, VAT on service fees and Indian GST reverse charge."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -71,19 +73,20 @@ export default function RepatriatingProfitsPage() {
       <GuideHero
         eyebrow="Money out: repatriation"
         title="Getting Money Out of India to Germany: Dividends, Service Fees, Royalties, Interest and Loan Repayments"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A German parent can take money out of its Indian subsidiary as dividends, service fees, royalties,
           interest, loan repayments, buybacks or sale proceeds. Indian Withholding Tax under Section 393 is
           capped at 10% on dividends, interest, royalties and technical fees under the treaty, but each route
           has its own paperwork and its own German result. Dividends are the cleanest: 10% in India, and for a
           corporation with at least 10% 95% exempt in Germany, which leaves an effective German cost of about
           1.5%.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -132,9 +135,9 @@ export default function RepatriatingProfitsPage() {
                 ["Dividends", "10% under the treaty, against about 20% plus surcharge and cess domestically", "95% exempt if the parent held at least 10% at the start of the year; about 1.5% effective", "Distributable profits; Form 41 before payment"],
                 ["Service fees", "Often nil if not a technical fee and no PE; otherwise 10%", "Taxable business income with credit for Indian tax", "Documented services, arm's length price, GST reverse charge"],
                 ["Royalties", "10%", "Taxable with credit", "Licence agreement, valuation, transfer pricing"],
-                ["Interest", "10% (exempt for some public lenders and Hermes-covered loans, as reported)", "Taxable with credit", "ECB ceiling, Indian interest limitation rule"],
+                ["Interest", "10% (exempt for some public lenders and Hermes-covered loans, as reported)", "Taxable with credit", "ECB rules on market-level interest, Indian interest limitation rule"],
                 ["Loan principal", "No tax on principal", "Not income", "Maturity and registration"],
-                ["Buyback or capital reduction", "Taxed as deemed dividend or capital gain depending on the route", "Depends on the structure and the parent's position", "Companies Act procedure"],
+                ["Buyback or capital reduction", "Buy-back: capital gains tax since 1 April 2026, plus promoter tax where it applies. Capital reduction: deemed dividend up to accumulated profits, then capital gain", "Depends on the structure and the parent's position", "Companies Act procedure"],
                 ["Sale proceeds", "Capital gains per the treaty (open point) and date of acquisition", "Share gains 95% exempt", "Valuation, indirect transfer"],
               ].map((row, i) => (
                 <tr key={row[0]} className={i % 2 === 1 ? "bg-gray-50" : undefined}>
@@ -147,6 +150,14 @@ export default function RepatriatingProfitsPage() {
             </tbody>
           </table>
         </div>
+
+        <h2 id="when-must-a-declared-dividend-be-paid" className="text-2xl font-bold text-gray-900 mt-12 mb-4">When must a declared dividend be paid?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Dividends come only out of profits (section 123 of the Companies Act, 2013) and must be paid within 30 days of declaration (section 127). The Indian company deducts tax before remitting: the domestic rate is 20% plus surcharge and cess unless the treaty rate is lower, supported by a Tax Residency Certificate and Form 41.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          The India-Germany treaty rate is 10%. At 10%, the tax on a dividend of ₹1 crore is ₹10 lakh.
+        </p>
 
         <h2 id="dividends" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Dividends: the standard route</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
@@ -168,7 +179,7 @@ export default function RepatriatingProfitsPage() {
 
         <h2 id="limits" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Limits and traps</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
-          <li><strong>Excess interest:</strong> interest above the ECB ceiling or arm&apos;s length is not deductible and may not be remitted.</li>
+          <li><strong>Excess interest:</strong> interest above the market or arm&apos;s length rate is not deductible and may not be remitted.</li>
           <li><strong>Interest limitation:</strong> interest paid to foreign associated enterprises is capped as a percentage of EBITDA under the Indian interest limitation rule.</li>
           <li><strong>Dividend timing:</strong> declaring a dividend before the accounts are approved invites disputes.</li>
           <li><strong>Missed forms:</strong> a bank may refuse to remit without Form 145 or the right declaration.</li>
@@ -192,7 +203,7 @@ export default function RepatriatingProfitsPage() {
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Dividend</th><td className="border border-gray-300 p-3">10%</td><td className="border border-gray-300 p-3">95% of the dividend is exempt under section 8b for a qualifying corporate holding</td></tr>
               <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Royalty or technical fee</th><td className="border border-gray-300 p-3">10%</td><td className="border border-gray-300 p-3">Must reflect real rights or services, priced at arm&apos;s length</td></tr>
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Interest on a parent loan</th><td className="border border-gray-300 p-3">10%</td><td className="border border-gray-300 p-3">External commercial borrowing rules apply</td></tr>
-              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share buy-back</th><td className="border border-gray-300 p-3">Taxed as a dividend in the shareholder&apos;s hands since 1 October 2024</td><td className="border border-gray-300 p-3">No longer a cheaper route than a dividend</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share buy-back</th><td className="border border-gray-300 p-3">Taxed as a capital gain for the shareholder since 1 April 2026. An additional promoter tax applies where the parent is a promoter, generally from a 10% holding. (From 1 October 2024 to 31 March 2026 the proceeds were taxed as a dividend.)</td><td className="border border-gray-300 p-3">Compare capital gains tax plus promoter tax with the dividend rate under the treaty before choosing</td></tr>
             </tbody>
           </table>
         </div>
@@ -205,7 +216,7 @@ export default function RepatriatingProfitsPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -215,6 +226,7 @@ export default function RepatriatingProfitsPage() {
           and the{" "}
           <a href="https://www.bundesbank.de/en" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Deutsche Bundesbank</a>.
         </p>
+        <RuleSources ids={["ecb", "cgst", "fema-reporting"]} />
 
         <GuideServiceBox path="/germany-to-india/repatriating-profits" />
         <GuideCTA
@@ -223,12 +235,7 @@ export default function RepatriatingProfitsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/germany-to-india/faq"
-          seeAllLabel="See all 146 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -252,7 +259,7 @@ export default function RepatriatingProfitsPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and German
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and German
           rules change often; confirm current requirements before acting.
         </p>
       </article>

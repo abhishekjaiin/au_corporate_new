@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/japan-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Japanese companies" },
   { id: "list", label: "The document checklist" },
+  { id: "which-rule-sets-the-notary-and-apostille-requirement", label: "Which rule sets the notary and apostille requirement?" },
   { id: "process", label: "How the apostille process works in Japan" },
   { id: "rules", label: "Rules to remember" },
   { id: "translation", label: "Translation" },
@@ -44,6 +45,8 @@ const faqs = [
   { q: "Can a Japanese company arrange the apostille without an agent?", a: "Yes. The company can contact the relevant notary and authorities directly. For a private document, the process generally includes notarisation, certification of the notary's seal by the Legal Affairs Bureau, and then an apostille from Japan's Ministry of Foreign Affairs. Check the current requirements for the exact document before proceeding." },
   { q: "What is the difference between notarisation and an apostille?", a: "Notarisation is an act performed by a notary, such as witnessing or authenticating a signature. An apostille is a separate certificate that authenticates the origin of a public document or the relevant official signature and seal for use in another Apostille Convention country. One does not automatically replace the other." },
   { q: "Can notarisation and apostille be completed through a one-stop service in Japan?", a: "Some eligible notaries in certain Japanese prefectures offer a one-stop process for notarisation and the related authentication or apostille steps. Availability depends on the location and document, so confirm eligibility and the current process with the notary before booking." },
+  { q: "How long does an apostille take?", a: "An apostille takes from some days to a few weeks, depending on the documents and the steps involved: private documents need notarization and Legal Affairs Bureau certification before the Ministry of Foreign Affairs apostille, and postal time is added. This is usually the main variable in the overall incorporation timeline." },
+  { q: "What does an apostille cost in Japan?", a: "The Ministry of Foreign Affairs charges a fee per apostille, and notarization, Legal Affairs Bureau certification and English translation are charged separately by the notary, the Bureau and the translator. Confirm the current fees on the Ministry's website before ordering." },
 ]
 
 const relatedCards = [
@@ -61,7 +64,7 @@ export default function DocumentsAndApostillePage() {
         headline="Documents and Apostille for a Japanese Parent: What to Prepare and in What Order"
         description="Which documents a Japanese parent must prepare to incorporate an Indian subsidiary, and how notarization, translation and apostille work in Japan."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -77,19 +80,20 @@ export default function DocumentsAndApostillePage() {
       <GuideHero
         eyebrow="Set up: documents"
         title="Documents and Apostille for a Japanese Parent: What to Prepare and in What Order"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A Japanese parent typically provides its certificate of registered matters, articles of incorporation,
           a board resolution authorizing the investment, a seal certificate or signatory evidence, and identity
           and address proofs for its directors. Public documents such as the registry certificate are apostilled
           by the Ministry of Foreign Affairs of Japan. Private documents such as board resolutions are first
           notarized, then certified by the Legal Affairs Bureau, then apostilled. Documents in Japanese need an
           English translation.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -154,6 +158,14 @@ export default function DocumentsAndApostillePage() {
           The exact checklist depends on the parent&apos;s entity type and the Indian filing. We send a tailored
           list at the start.
         </div>
+
+        <h2 id="which-rule-sets-the-notary-and-apostille-requirement" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Which rule sets the notary and apostille requirement?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Rule 13(5) of the Companies (Incorporation) Rules, 2014 sets how a foreign subscriber&apos;s signature and address are proved. Documents signed in a Hague Apostille Convention country are notarised and apostilled; elsewhere they are notarised and authenticated by the Indian mission. The registrar rejects a filing whose names or addresses do not match across the set.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For Japanese documents the apostille comes from the Ministry of Foreign Affairs, after a notary and the Legal Affairs Bureau have certified the document.
+        </p>
 
         <h2 id="process" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How the apostille process works in Japan</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
@@ -226,7 +238,7 @@ export default function DocumentsAndApostillePage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources: the{" "}
           <a href="https://www.mofa.go.jp/ca/cs/page22e_000418.html" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Foreign Affairs of Japan</a>,
           the{" "}
@@ -234,6 +246,7 @@ export default function DocumentsAndApostillePage() {
           and the{" "}
           <a href="https://www.hcch.net/en/instruments/conventions/specialised-sections/apostille" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Hague Conference apostille page</a>.
         </p>
+        <RuleSources ids={["apostille", "branch-liaison-project"]} />
 
         <GuideServiceBox path="/japan-to-india/documents-and-apostille" />
         <GuideCTA
@@ -242,12 +255,7 @@ export default function DocumentsAndApostillePage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all 217 questions"
-          seeAllDescription="Plain-English answers from pre-incorporation to closure, repatriation, ESOPs, capital increases, sale of business and mergers."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -270,7 +278,7 @@ export default function DocumentsAndApostillePage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

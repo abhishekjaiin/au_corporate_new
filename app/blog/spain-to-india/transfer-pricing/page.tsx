@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/spain-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Spanish companies" },
   { id: "scope", label: "What counts as a transaction" },
+  { id: "which-transfer-pricing-filings-apply-and-when", label: "Which transfer pricing filings apply, and when?" },
   { id: "methods", label: "Choosing and applying a method" },
   { id: "india", label: "India: reporting and documentation" },
   { id: "services", label: "Intra-group services: the benefit test" },
@@ -51,10 +52,10 @@ export default function TransferPricingPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Transfer Pricing for an Indian Subsidiary of a Spanish Group: Arm's Length Rules, Form 3CEB, Local File, Services, Royalties and Loans, and Spain's Own Documentation"
+        headline="Transfer Pricing for an Indian Subsidiary of a Spanish Group"
         description="How India and Spain test related-party prices: methods, thresholds, Form 3CEB, the master and local files, intra-group services and royalties, loans, safe harbours, advance pricing agreements, audits and the match between Indian and Spanish files."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-ES"
       />
@@ -69,12 +70,10 @@ export default function TransferPricingPage() {
 
       <GuideHero
         eyebrow="Tax: transfer pricing"
-        title="Transfer Pricing for an Indian Subsidiary of a Spanish Group: Arm's Length Rules, Form 3CEB, Local File, Services, Royalties and Loans, and Spain's Own Documentation"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Transfer Pricing for an Indian Subsidiary of a Spanish Group"
+        updated="22 December 2026"
+        answer={
+          <>
           Both India and Spain apply the arm&apos;s length principle, so any price between the Spanish group and
           its Indian subsidiary must be one that independent parties would agree. In India, a company with
           international transactions files Form 3CEB, an accountant&apos;s report, with its tax return and keeps
@@ -84,8 +83,11 @@ export default function TransferPricingPage() {
           for moving profit. A consistent approach in both countries, a written agreement for each flow, and a
           benchmarking study updated each year are the best protection. This page is a map for the finance
           team; your transfer pricing adviser sets the actual method and margins.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -127,6 +129,11 @@ export default function TransferPricingPage() {
           subsidiary, almost every payment is in scope. The test is applied transaction by transaction, or on a
           combined basis where the transactions are closely linked. A subsidiary that has no revenue yet still
           has transactions to document, for example the services the parent charges it.
+        </p>
+
+        <h2 id="which-transfer-pricing-filings-apply-and-when" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Which transfer pricing filings apply, and when?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          Every Indian company with cross-border group transactions files the accountant&apos;s report in Form 48 (Form 3CEB before tax year 2026-27). A master file is needed when group turnover is above ₹500 crore and the Indian company&apos;s international transactions cross ₹50 crore (₹10 crore for intangibles). Country-by-country reporting starts at group revenue of ₹6,400 crore.
         </p>
 
         <h2 id="methods" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Choosing and applying a method</h2>
@@ -209,7 +216,7 @@ export default function TransferPricingPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -219,6 +226,7 @@ export default function TransferPricingPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "companies"]} />
 
         <GuideServiceBox path="/spain-to-india/transfer-pricing" />
         <GuideCTA
@@ -227,12 +235,7 @@ export default function TransferPricingPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/spain-to-india/faq"
-          seeAllLabel="See all 179 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -255,7 +258,7 @@ export default function TransferPricingPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and Spanish
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Spanish
           rules change often; confirm current requirements before acting.
         </p>
       </article>

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -44,6 +44,17 @@ const faqs = [
   { q: "How is double taxation relieved?", a: "Mainly by a foreign tax credit in the country of residence, and by lower Withholding Tax at source." },
   { q: "What if a tax authority does not follow the DTAA?", a: "You can request the mutual agreement procedure so that the two tax authorities resolve the case." },
   { q: "Is a US LLC treated as a US resident under the DTAA?", a: "It depends on how the LLC is taxed in the US. A pass-through entity needs specific analysis, so take advice before claiming treaty benefits." },
+  { q: "Does the treaty apply automatically?", a: "No. The recipient must prove residence and meet the conditions of each article." },
+  { q: "Which Indian provision gives effect to tax treaties?", a: "Section 159 of the Income-tax Act, 2025 (previously Sections 90 and 90A of the 1961 Act). The treaty applies to the extent it is more beneficial." },
+  { q: "What taxes does the treaty cover?", a: "Income taxes. US social security taxes are excluded under Article 2." },
+  { q: "What is the US saving clause?", a: "A clause that lets the US tax its own citizens and residents as if the treaty did not exist, with listed exceptions." },
+  { q: "Does the treaty remove the need to file in the US?", a: "No. US citizens and residents still file in the US and use the foreign tax credit or exclusions." },
+  { q: "Do treaty rates apply to capital gains?", a: "No treaty rate cap applies to capital gains. Domestic rules generally apply." },
+  { q: "Does India have a tax treaty with the US?", a: "Yes. The India-US double taxation avoidance agreement (DTAA) covers income tax and can reduce Withholding Tax and relieve double taxation." },
+  { q: "Who can use the India-US tax treaty?", a: "Residents of India or the US as defined in the treaty, including companies and individuals." },
+  { q: "Is a US LLC a treaty resident?", a: "It depends on how the LLC is taxed in the US and on its owners. Take advice before claiming." },
+  { q: "What is the mutual agreement procedure?", a: "A route under Article 27 by which the two tax authorities resolve cases of taxation not in line with the treaty." },
+  { q: "Are there treaty rules on permanent establishment?", a: "Yes. Business profits of a US company are taxable in India only if it has a permanent establishment there. See the PE guide." },
 ]
 
 const relatedCards = [
@@ -61,7 +72,7 @@ export default function IndiaUsDtaaGuidePage() {
         headline="The India-US Tax Treaty (DTAA) Explained: Scope, Residency and Relief from Double Tax"
         description="How the India-US tax treaty works: who qualifies, which taxes it covers, how treaty and domestic law interact, residency, relief from double tax and disputes."
         datePublished="2026-10-14"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
       />
 
@@ -77,17 +88,18 @@ export default function IndiaUsDtaaGuidePage() {
       <GuideHero
         eyebrow="Treaties: DTAA"
         title="The India-US Tax Treaty (DTAA) Explained: Scope, Residency and Relief from Double Tax"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           The India-US tax treaty (DTAA) divides taxing rights between the two countries so that income is not
           taxed twice. It applies to residents of either country, covers income taxes only, and lets you use the
           treaty or domestic law, whichever is more beneficial. Relief comes through lower Withholding Tax at
           source, exemptions for some income, and a foreign tax credit in the country of residence.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -397,7 +409,7 @@ export default function IndiaUsDtaaGuidePage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources: the{" "}
           <a href="https://incometaxindia.gov.in/Pages/international-taxation/dtaa.aspx" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department&apos;s treaty page</a>,
           the{" "}
@@ -405,6 +417,7 @@ export default function IndiaUsDtaaGuidePage() {
           and the{" "}
           <a href="https://www.irs.gov/pub/irs-trty/inditech.pdf" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">IRS technical explanation of the India-US treaty</a>.
         </p>
+        <RuleSources ids={["treaty-usa"]} />
 
         <GuideServiceBox path="/usa-to-india/tax-and-social-security-treaties/india-us-dtaa-guide" />
         <GuideCTA
@@ -413,12 +426,7 @@ export default function IndiaUsDtaaGuidePage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/tax-and-social-security-treaties/faq"
-          seeAllLabel="Treaty and social security FAQs"
-          seeAllDescription="50 plain answers on the India-US tax treaty, withholding rates, expat tax and social security."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -443,7 +451,7 @@ export default function IndiaUsDtaaGuidePage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -35,6 +35,11 @@ const faqs = [
   { q: "Does the agreement cover health insurance?", a: "No. It covers pensions only." },
   { q: "Can periods in both countries be added together?", a: "Yes, for pension benefits. The Indian EPS pension needs 10 years of coverage and Japanese periods can be added to reach it. EPF periods are not totalized." },
   { q: "Can an EPF balance be withdrawn?", a: "Japanese commentary notes the balance can generally be withdrawn on retirement or resignation in India whatever the age. Confirm the current rule." },
+  { q: "What does the agreement do?", a: "It lets a detached worker stay in the home pension system and allows pension periods in both countries to be combined." },
+  { q: "Who decides the structure?", a: "HR, finance and tax together, with Indian and Japanese advisers, before the assignment begins." },
+  { q: "Is there a Japan-India social security agreement?", a: "Yes. The Agreement between Japan and India on Social Security has been in force since 1 October 2016." },
+  { q: "How long is the detached worker period?", a: "Initially five years. Extensions are possible if the institutions of both countries agree." },
+  { q: "Who applies for the certificate?", a: "The Japanese employer, through the Japan Pension Service route, before the employee leaves." },
 ]
 
 const relatedCards = [
@@ -52,7 +57,7 @@ export default function IndiaJapanSocialSecurityAgreementPage() {
         headline="The Japan-India Social Security Agreement: Detached Workers, Certificate of Coverage and Totalization"
         description="How the Japan-India Social Security Agreement works: detached workers, five-year coverage, Certificate of Coverage, pension systems covered and totalization."
         datePublished="2026-10-20"
-        dateModified="2026-10-20"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -69,18 +74,19 @@ export default function IndiaJapanSocialSecurityAgreementPage() {
       <GuideHero
         eyebrow="Treaties: social security"
         title="The Japan-India Social Security Agreement: Detached Workers, Certificate of Coverage and Totalization"
-        updated="20 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           The Agreement between Japan and India on Social Security, in force since 1 October 2016, stops a
           worker paying pension contributions to both countries. A Japanese employee sent to India by a Japanese
           employer generally stays in the Japanese pension system for an initial five years, extendable by
           agreement, and is exempt from Indian provident fund if a Certificate of Coverage is in place. Periods
           in both countries can also be added up to qualify for benefits.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -219,7 +225,7 @@ export default function IndiaJapanSocialSecurityAgreementPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources: the{" "}
           <a href="https://www.nenkin.go.jp/international/agreement/noteseach/notesindia.html" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Japan Pension Service</a>,
           the{" "}
@@ -227,6 +233,7 @@ export default function IndiaJapanSocialSecurityAgreementPage() {
           and the{" "}
           <a href="https://www.epfindia.gov.in" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Employees&apos; Provident Fund Organisation</a>.
         </p>
+        <RuleSources ids={["social-security"]} />
 
         <GuideServiceBox path="/japan-to-india/tax-and-social-security-treaties/india-japan-social-security-agreement" />
         <GuideCTA
@@ -235,12 +242,7 @@ export default function IndiaJapanSocialSecurityAgreementPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/tax-and-social-security-treaties/faq"
-          seeAllLabel="Treaty and social security FAQs"
-          seeAllDescription="50 plain answers on the India-Japan tax treaty, withholding rates, expat tax and the social security agreement."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -265,7 +267,7 @@ export default function IndiaJapanSocialSecurityAgreementPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 20 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

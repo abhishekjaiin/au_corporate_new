@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/uk-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for UK companies" },
   { id: "setup", label: "Setup mistakes" },
+  { id: "what-does-the-most-common-mistake-cost", label: "What does the most common mistake cost?" },
   { id: "money", label: "Money and RBI mistakes" },
   { id: "tax", label: "Tax mistakes" },
   { id: "people", label: "People and data mistakes" },
@@ -48,7 +49,7 @@ export default function CommonMistakesPage() {
         headline="13 Costly Mistakes UK Companies Make When Setting Up in India"
         description="The 13 most common and costly mistakes UK companies make setting up an Indian subsidiary, with the fix for each and a pre-filing checklist."
         datePublished="2026-10-19"
-        dateModified="2026-10-19"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-GB"
       />
@@ -64,18 +65,19 @@ export default function CommonMistakesPage() {
       <GuideHero
         eyebrow="Mistakes: UK companies"
         title="13 Costly Mistakes UK Companies Make When Setting Up in India"
-        updated="19 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           The costliest mistakes UK companies make in India are starting the UK paperwork late, missing the
           60-day allotment and 30-day FC-GPR deadlines, skipping the valuation, assuming UK transfer pricing
           exemptions apply in India, letting UK staff drift into a permanent establishment, sending data without
           a transfer mechanism, and forgetting that UK bribery and fraud-prevention laws follow the group into
           India.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -110,6 +112,14 @@ export default function CommonMistakesPage() {
           <li><strong>Mismatched names and addresses.</strong> Differences between the Companies House record, passports and resolutions cause rejections and repeated notarisation.</li>
           <li><strong>Overlooking the Resident Director rule.</strong> Plan the director who has spent 182 days in India before you file. See <Link href="/uk-to-india/structure-options" className="text-blue-800 font-semibold hover:underline">structure options</Link>.</li>
         </ol>
+
+        <h2 id="what-does-the-most-common-mistake-cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does the most common mistake cost?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The most common miss is a late FC-GPR. The Late Submission Fee is ₹7,500 plus 0.025% of the amount for each year of delay. FEMA contraventions that cannot be fixed that way go to compounding, and the penalty in law can reach three times the sum involved (section 13 of FEMA, 1999).
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          On a GBP 200,000 share issue reported two years late, the fee would be ₹7,500 plus about GBP 100. Diary the 30 days on the day the shares are allotted, not the day the money arrives.
+        </p>
 
         <h2 id="money" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Money and RBI mistakes</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
@@ -155,7 +165,7 @@ export default function CommonMistakesPage() {
         <p className="text-gray-700 mb-4">Late FEMA filings are among the most frequent problems. A delayed FC-GPR can usually be regularised with a late submission fee, but repeated or unreported delays can lead to FEMA penalties or compounding with the RBI, which takes time and fees that a simple diary would have avoided.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -165,6 +175,7 @@ export default function CommonMistakesPage() {
           and the{" "}
           <a href="https://www.gov.uk/get-document-legalised" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">UK legalisation service for apostilles</a>.
         </p>
+        <RuleSources ids={["fema-reporting", "foreign-investment", "apostille", "fema", "late-fee"]} />
 
         <GuideServiceBox path="/uk-to-india/common-mistakes" />
         <GuideCTA
@@ -173,12 +184,7 @@ export default function CommonMistakesPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/uk-to-india/faq"
-          seeAllLabel="See all 122 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -202,7 +208,7 @@ export default function CommonMistakesPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 19 October 2026. General information only, not legal or tax advice. Indian and UK rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and UK rules
           change often; confirm current requirements before acting.
         </p>
       </article>

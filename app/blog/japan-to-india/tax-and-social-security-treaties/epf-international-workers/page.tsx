@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -35,6 +35,12 @@ const faqs = [
   { q: "What happens if contributions were missed?", a: "Arrears can be claimed with interest and damages, so take advice before regularising." },
   { q: "When are contributions deposited?", a: "By the 15th of the following month, with the monthly return." },
   { q: "What is the 12% contribution for international workers?", a: "Employer and employee each contribute 12% of basic wages, with no wage ceiling for international workers unless a social security agreement and Certificate of Coverage apply." },
+  { q: "Is Indian ESI relevant for expats?", a: "ESI applies only below its wage ceiling and is outside the agreement. Most expats arrange private cover." },
+  { q: "Does an international worker in India contribute to EPF?", a: "Generally yes on full salary, unless excluded under an agreement with a Certificate of Coverage." },
+  { q: "Is there a wage ceiling for international workers?", a: "No. They contribute on full salary." },
+  { q: "Does a local hire by the Indian subsidiary qualify?", a: "No. The detached worker rule is for employees sent by an employer with a place of business in Japan." },
+  { q: "What did the High Courts decide on international workers?", a: "The Karnataka High Court struck the provisions down in 2024. The Delhi High Court upheld them on 4 November 2025. We are not aware of a final Supreme Court ruling." },
+  { q: "Does an Employer of Record avoid Indian provident fund?", a: "No. The EOR is the employer and provident fund rules apply, subject to any exclusion." },
 ]
 
 const relatedCards = [
@@ -52,7 +58,7 @@ export default function EpfInternationalWorkersPage() {
         headline="EPF for International Workers in India: What Japanese Expats and Their Employers Must Know"
         description="How Indian provident fund applies to foreign nationals: international worker rules, no wage ceiling, the Japan agreement exclusion and the 2026 EPF Scheme."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -69,14 +75,15 @@ export default function EpfInternationalWorkersPage() {
       <GuideHero
         eyebrow="Treaties: Indian provident fund"
         title="EPF for International Workers in India: What Japanese Expats and Their Employers Must Know"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          Foreign nationals on an Indian payroll are &apos;international workers&apos; for provident fund purposes and generally contribute on their full salary, with no wage ceiling. A Japanese employee is the main exception: with a Certificate of Coverage issued by the Japan Pension Service under the India-Japan Social Security Agreement, he or she is an excluded employee and stays in Japanese pension insurance instead, for up to five years. Without the certificate, Indian contributions start from the first salary.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Foreign nationals on an Indian payroll are &apos;international workers&apos; for provident fund purposes and generally contribute on their full salary, with no wage ceiling. A Japanese employee is the main exception: with a Certificate of Coverage issued by the Japan Pension Service under the India-Japan Social Security Agreement, he or she is an excluded employee and stays in Japanese pension insurance instead, for up to five years. Without the certificate, Indian contributions start from the first salary.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -185,12 +192,7 @@ export default function EpfInternationalWorkersPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all Japanese FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Japanese parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -198,6 +200,7 @@ export default function EpfInternationalWorkersPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["social-security", "immigration"]} />
         <GuideSources
           sources={[
             { label: "Employees' Provident Fund Organisation", href: "https://www.epfindia.gov.in" },
@@ -213,7 +216,7 @@ export default function EpfInternationalWorkersPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

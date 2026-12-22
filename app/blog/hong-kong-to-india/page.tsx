@@ -1,3 +1,4 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
@@ -57,7 +58,6 @@ const seriesCards = [
   { title: "Selling, restructuring or closing", desc: "Options, FEMA pricing and tax on exit.", href: "/hong-kong-to-india/exit-and-restructuring" },
   { title: "12 common mistakes", desc: "And the fix for each.", href: "/hong-kong-to-india/common-mistakes" },
   { title: "Goods via Hong Kong", desc: "Origin, customs value and procurement limits.", href: "/hong-kong-to-india/goods-via-hong-kong-origin-customs-and-procurement" },
-  { title: "157 FAQs on setting up an India subsidiary", desc: "From pre-incorporation to closure.", href: "/hong-kong-to-india/faq" },
 ]
 
 const faqs = [
@@ -75,6 +75,7 @@ const faqs = [
   { q: "Can a Hong Kong arbitral award be enforced in India?", a: "Yes. India has notified Hong Kong for the New York Convention route, so an award with a Hong Kong seat is enforced as a foreign award, subject to the limited grounds for refusal." },
   { q: "How can a Hong Kong company fund its Indian subsidiary?", a: "By equity, compulsorily convertible preference shares or a compliant external commercial borrowing, always through a bank." },
   { q: "What is the withholding tax on dividends paid from India to a Hong Kong parent?", a: "5% of the gross amount under the treaty if the Hong Kong company is the beneficial owner and the paperwork is in place. The domestic rate on dividends to non-residents is about 20% plus surcharge and cess." },
+  { q: "Does AU Corporate have a partner firm in Hong Kong?", a: "Yes. UniproAsia is an independent corporate services firm based in Hong Kong. It looks after the Hong Kong company, including accounting, tax and corporate maintenance, while we handle incorporation, FEMA and tax in India." },
 ]
 
 export default function HongKongToIndiaHubPage() {
@@ -85,7 +86,7 @@ export default function HongKongToIndiaHubPage() {
         headline="Set Up a Subsidiary in India from Hong Kong"
         description="How Hong Kong companies set up a subsidiary in India: Press Note 3 approval, structure, incorporation, FEMA filings, the India-Hong Kong tax treaty, documents, staff and compliance. By a Chartered Accountant."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en-HK"
       />
 
@@ -99,11 +100,9 @@ export default function HongKongToIndiaHubPage() {
         eyebrow="India Entry Services for Hong Kong Companies"
         title="Set Up a Subsidiary in India from Hong Kong"
         dek="We handle Press Note 3 checks, incorporation, FEMA/RBI filings, the India-Hong Kong treaty and the Hong Kong apostille for Hong Kong companies entering India."
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="The short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A Hong Kong company can set up an Indian subsidiary, but should plan for government approval.
           India&apos;s Press Note 3 (2020) requires prior approval for investors from countries sharing a land
           border with India, and India treats Hong Kong together with China: after the March 2026 Cabinet
@@ -114,8 +113,11 @@ export default function HongKongToIndiaHubPage() {
           a bank account, and capital remitted from Hong Kong and reported to the RBI. The 2018 tax treaty caps
           Indian withholding at 5% on dividends and 10% on interest, royalties and technical fees. There is no
           social security agreement.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -181,7 +183,7 @@ export default function HongKongToIndiaHubPage() {
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
           <li><strong>Press Note 3 easing:</strong> the March 2026 amendments, with the FEMA rules reported as amended on 1 May 2026, add a beneficial-owner definition and a 10% test. Hong Kong-registered firms were reported to be outside the relief.</li>
           <li><strong>New Indian tax law:</strong> the Income-tax Act, 2025 applies from 1 April 2026, so sections and form names have changed (Section 393 for withholding, Section 392 for salary).</li>
-          <li><strong>Labour codes:</strong> reported in force from 21 November 2025; confirm state rules.</li>
+          <li><strong>Labour codes:</strong> in force since 21 November 2025; confirm state rules.</li>
           <li><strong>Data:</strong> India&apos;s DPDP Rules were notified on 13 November 2025, with main duties from 13 May 2027, alongside Hong Kong&apos;s PDPO. See <Link href="/hong-kong-to-india/data-protection-pdpo-dpdp" className="text-blue-800 font-semibold hover:underline">Data protection: PDPO and DPDP</Link>.</li>
           <li><strong>Hong Kong tax:</strong> the foreign-sourced income exemption regime and the Hong Kong Minimum Top-up Tax affect how a Hong Kong parent receives Indian income; ask your Hong Kong adviser.</li>
         </ul>
@@ -438,7 +440,7 @@ export default function HongKongToIndiaHubPage() {
           <strong>Setup fee (all-inclusive):</strong> AU Corporate&apos;s fee for setting up the subsidiary is USD
           750 to USD 1,000 for share capital up to ₹10 lakh (about HK$83,000 at an indicative ₹12.07 per Hong
           Kong dollar, 15 October 2026 rate). The costing depends on your plan, and it does not include the
-          Press Note 3 approval work, which depends on the sector and structure. You get the best pricing, better work support and a free first consultation.
+          Press Note 3 approval work, which depends on the sector and structure. You get a fixed written fee, and the first consultation is free.
         </p>
 
         <div className="flex flex-wrap gap-4 items-center justify-between bg-[#fffbe6] border border-gold-dark rounded-xl p-5 mb-10">
@@ -533,8 +535,15 @@ export default function HongKongToIndiaHubPage() {
           regulatory advice come from your Hong Kong advisers, and we coordinate with them.
         </p>
 
-        <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
+          Also written for Hong Kong companies: <Link href="/hong-kong-to-india/data-protection-pdpo-dpdp" className="text-blue-800 font-semibold hover:underline">Data Protection for Hong Kong Groups in India</Link>,{" "}
+          <Link href="/hong-kong-to-india/goods-via-hong-kong-origin-customs-and-procurement" className="text-blue-800 font-semibold hover:underline">Shipping Goods Through Hong Kong to India</Link>,{" "}
+          <Link href="/hong-kong-to-india/hong-kong-parent-obligations" className="text-blue-800 font-semibold hover:underline">What a Hong Kong Parent Must Do at Home</Link>{" "}
+          and <Link href="/hong-kong-to-india/structure-options" className="text-blue-800 font-semibold hover:underline">Choosing an Indian Structure for a Hong Kong Parent</Link>.
+        </p>
+
+        <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -544,6 +553,7 @@ export default function HongKongToIndiaHubPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "social-security", "apostille", "fema-reporting", "arbitration"]} />
 
         <GuideServiceBox path="/hong-kong-to-india" />
         <GuideCTA
@@ -552,12 +562,7 @@ export default function HongKongToIndiaHubPage() {
         />
 
         <h2 id="faq" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/hong-kong-to-india/faq"
-          seeAllLabel="See all 157 questions"
-          seeAllDescription="Plain answers from pre-incorporation to closure, including Press Note 3, the treaty, documents, staff, data and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources and how this page is maintained</h2>
         <GuideSources
@@ -573,7 +578,7 @@ export default function HongKongToIndiaHubPage() {
         />
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
       </article>

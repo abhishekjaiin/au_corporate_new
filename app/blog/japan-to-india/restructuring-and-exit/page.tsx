@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -38,6 +38,8 @@ const faqs = [
   { q: "How is the final surplus sent to Japan?", a: "After taxes and creditors are paid and the accounts are final, the bank remits the surplus with Forms 145 and 146 (previously 15CA and 15CB), and the change is reported to the RBI." },
   { q: "Does selling the Japanese parent create Indian tax?", a: "It can. India's indirect transfer rules can tax a sale of a foreign company whose value comes substantially from Indian assets, so a group-level transaction needs an Indian review." },
   { q: "What is the fastest exit for a dormant Indian company?", a: "A strike-off under Section 248, once liabilities are cleared and the bank account is closed; a trading company usually needs voluntary liquidation as its exit route." },
+  { q: "Can the Indian subsidiary acquire another Indian company?", a: "Yes. Downstream investment by a foreign-owned Indian company follows FEMA pricing and reporting rules." },
+  { q: "What happens if the subsidiary stops trading?", a: "It must keep filing until it is struck off or liquidated; late filing fees accrue and directors can be disqualified for continued non-filing." },
 ]
 
 const relatedCards = [
@@ -55,7 +57,7 @@ export default function RestructuringAndExitPage() {
         headline="Restructuring, Mergers and Exit: Your Options for a Japanese-Owned Indian Subsidiary"
         description="How a Japanese group restructures, sells, merges or closes its Indian subsidiary: regional holding moves, share sales, slump sales, mergers, strike-off and liquidation."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -71,17 +73,18 @@ export default function RestructuringAndExitPage() {
       <GuideHero
         eyebrow="Scale and exit"
         title="Restructuring, Mergers and Exit: Your Options for a Japanese-Owned Indian Subsidiary"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Japanese groups most often restructure an Indian subsidiary for one of three reasons: to bring it under
           a regional holding company, to combine two Indian entities after an acquisition, or to wind down a unit
           that no longer fits. The tools are a share transfer, a merger scheme, a slump sale, strike-off or
           voluntary liquidation, and each carries its own Indian tax and FEMA steps and a separate Japanese result.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -191,13 +194,14 @@ export default function RestructuringAndExitPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the current rules at the{" "}
           <a href="https://www.mca.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Corporate Affairs</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>{" "}
           and the{" "}
           <a href="https://ibbi.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Insolvency and Bankruptcy Board of India</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "insolvency", "fema-reporting"]} />
 
         <GuideServiceBox path="/japan-to-india/restructuring-and-exit" />
         <GuideCTA
@@ -206,12 +210,7 @@ export default function RestructuringAndExitPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all Japan FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Japanese parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -235,7 +234,7 @@ export default function RestructuringAndExitPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

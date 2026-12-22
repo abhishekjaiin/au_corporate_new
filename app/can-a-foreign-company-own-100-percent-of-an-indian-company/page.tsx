@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -36,6 +36,9 @@ const relatedCards = [
   { title: "India subsidiary registration", desc: "Incorporating a wholly owned subsidiary.", href: "/india-subsidiary-registration" },
   { title: "FEMA and RBI compliance", desc: "FC-GPR, FLA and other filings.", href: "/fema-rbi-compliance" },
   { title: "Cost of setting up a subsidiary", desc: "One-time and annual costs.", href: "/cost-of-setting-up-a-subsidiary-in-india" },
+  { title: "Nominee shareholder", desc: "How 100% ownership works with two shareholders.", href: "/nominee-shareholder-india" },
+  { title: "Compare structures", desc: "Subsidiary, branch, liaison office or LLP.", href: "/subsidiary-vs-branch-vs-liaison-office-vs-llp" },
+  { title: "Joint venture company", desc: "If you plan to share ownership.", href: "/joint-venture-company-in-india" },
 ]
 
 export default function CanAForeignCompanyOwn100PercentOfAnIndianCompanyPage() {
@@ -46,19 +49,21 @@ export default function CanAForeignCompanyOwn100PercentOfAnIndianCompanyPage() {
         headline={"Can a Foreign Company Own 100% of an Indian Company? 100% FDI in India Explained"}
         description={"Yes, in most sectors. How 100% FDI works in India: the Automatic Route, sectors with caps or approval, Press Note 3, the two-shareholder rule and the filings after investment."}
         datePublished="2026-11-07"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en"
       />
 
       <Breadcrumb items={[{ label: "Can a Foreign Company Own 100%?" }]} />
 
-      <GuideHero eyebrow={"FDI rules"} title={"Can a Foreign Company Own 100% of an Indian Company? 100% FDI in India Explained"} updated="13 November 2026" />
+      <GuideHero eyebrow={"FDI rules"} title={"Can a Foreign Company Own 100% of an Indian Company? 100% FDI in India Explained"} updated="22 December 2026"
+        answer={
+          <>
+          Yes. A foreign company can own 100% of an Indian company in most sectors under the Automatic Route, with no prior government approval. A few sectors cap foreign ownership or need government approval, some activities are closed to foreign investment, and any investor from a country sharing a land border with India needs approval under Press Note 3. Because an Indian private limited company needs at least two shareholders, a wholly owned subsidiary usually has the parent holding all but one share and a nominee, often a group company, holding one share on its behalf. The investment is then reported to the RBI in Form FC-GPR within 30 days of allotting the shares.
+          </>
+        }
+      />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Yes. A foreign company can own 100% of an Indian company in most sectors under the Automatic Route, with no prior government approval. A few sectors cap foreign ownership or need government approval, some activities are closed to foreign investment, and any investor from a country sharing a land border with India needs approval under Press Note 3. Because an Indian private limited company needs at least two shareholders, a wholly owned subsidiary usually has the parent holding all but one share and a nominee, often a group company, holding one share on its behalf. The investment is then reported to the RBI in Form FC-GPR within 30 days of allotting the shares.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <h2 id="automatic" className="text-2xl font-bold text-gray-900 mt-12 mb-4">100% FDI under the Automatic Route</h2>
@@ -115,7 +120,7 @@ export default function CanAForeignCompanyOwn100PercentOfAnIndianCompanyPage() {
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate helps</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          AU Corporate is a pan-India firm of Chartered Accountants and Company Secretaries, serving foreign companies since 2016. We handle the Indian side end to end, with the best pricing, better work support and a free first consultation.
+          AU Corporate is a pan-India firm of Chartered Accountants and Company Secretaries, serving foreign companies since 2016. We handle the Indian side end to end, with a fixed written fee and a free first consultation.
         </p>
         <GuideCTA title={"Planning a 100% Owned Indian Company?"} description={"Tell us your sector and where the parent is based, and we will confirm the FDI route in a free consultation."} />
 
@@ -128,6 +133,7 @@ export default function CanAForeignCompanyOwn100PercentOfAnIndianCompanyPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["foreign-investment", "fema-reporting"]} />
         <GuideSources
           sources={[
             { label: "DPIIT: FDI Policy", href: "https://dpiit.gov.in/" },
@@ -137,7 +143,7 @@ export default function CanAForeignCompanyOwn100PercentOfAnIndianCompanyPage() {
         />
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
         </p>
       </article>
 

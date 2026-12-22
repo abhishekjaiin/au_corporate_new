@@ -1,3 +1,6 @@
+import { RuleSources } from "@/components/guide/RuleSources"
+import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
+import { SERVICE_AREA } from "@/lib/guides/guide-services"
 import Link from "@/components/SiteLink"
 import { InquiryTrigger } from "@/components/InquiryTrigger"
 import { Breadcrumb } from "@/components/Breadcrumb"
@@ -99,7 +102,10 @@ export default function ForeignCompanyRocCompliancePage() {
               <h1 className="mb-4 mt-3 text-4xl font-bold md:text-5xl leading-tight">
                 ROC Compliance for the India Branch Office of a Foreign Company
               </h1>
-              <p className="mb-6 text-xl leading-relaxed text-white/85 max-w-2xl">
+              <GuideAnswerBox title="Short answer">
+              A foreign company that sets up a branch office in India must file Form FC-1 with the Registrar of Companies within 30 days, name an authorised representative resident in India, and then file its financial statements in Form FC-3 within six months and its annual return in Form FC-4 within 60 days of its year end. AU Corporate, a pan-India firm of Company Secretaries and Chartered Accountants, runs all of this.
+              </GuideAnswerBox>
+              <p className="mb-6 text-lg leading-relaxed text-white/85 max-w-2xl">
                 Form FC-1 registration, annual accounts (FC-3), annual return (FC-4), changes and authorised representative for foreign companies in India.
               </p>
               <div className="flex flex-wrap gap-3 mb-6">
@@ -132,15 +138,9 @@ export default function ForeignCompanyRocCompliancePage() {
       {/* QUICK ANSWER + INTRO */}
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4">
-          <div className="rounded-r-xl border-l-4 border-gold bg-[#fffbe6] p-6 mb-12">
-            <h2 className="text-xl font-bold text-gray-900 mb-2">ROC Compliance for a Branch Office: The Short Answer</h2>
-            <p className="text-gray-700 leading-relaxed">
-              A foreign company that sets up a branch office in India must file Form FC-1 with the Registrar of Companies within 30 days, name an authorised representative resident in India, and then file its financial statements in Form FC-3 within six months and its annual return in Form FC-4 within 60 days of its year end. AU Corporate, a pan-India firm of Company Secretaries and Chartered Accountants, runs all of this.
-            </p>
-            <p className="mt-3 text-sm text-gray-500">
+          <p className="mb-10 text-sm text-gray-600">
               Written and reviewed by <AuthorLink className="font-semibold text-gray-700 hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) · Last reviewed: 9 October 2026
             </p>
-          </div>
           <div className="grid sm:grid-cols-2 gap-10">
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-4">Company Law Compliance for a Foreign Company, Handled from India</h2>
@@ -310,6 +310,12 @@ export default function ForeignCompanyRocCompliancePage() {
         </div>
       </section>
 
+      <section className="bg-white py-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <RuleSources heading="Sources" ids={["branch-liaison-project", "foreign-investment"]} />
+        </div>
+      </section>
+
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -320,9 +326,9 @@ export default function ForeignCompanyRocCompliancePage() {
             name: "ROC Compliance for Foreign Companies",
             description:
               "Form FC-1 registration, FC-2 changes, FC-3 accounts, FC-4 annual return, authorised representative and CSR check for the India branch office of a foreign company.",
-            provider: { "@type": "Organization", name: "AU Corporate", url: "https://www.theaucorp.com" },
+            provider: { "@id": "https://www.theaucorp.com/#organization" },
             url: "https://www.theaucorp.com/foreign-company-roc-compliance",
-            areaServed: "India",
+            areaServed: SERVICE_AREA,
             serviceType: "ROC Compliance for Foreign Companies",
           }),
         }}

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -40,16 +40,21 @@ const faqs = [
   { q: "Which bank account should an NRI use to invest?", a: "An NRE account or a direct remittance from abroad for a repatriation-basis investment; an NRO account for a non-repatriation investment." },
   { q: "How long does company registration take for an NRI?", a: "About 4 to 6 weeks from complete documents, including bank account opening." },
   { q: "How is a dividend to an NRI taxed?", a: "In India at about 20% plus surcharge and cess, or the lower tax treaty rate with a tax residency certificate and Form 41." },
-  { q: "How much does company registration cost?", a: "AU Corporate offers the best pricing with better work support, and the first consultation is free." },
+  { q: "How much does company registration cost?", a: "AU Corporate gives you a fixed fee in writing before work starts, and the first consultation is free." },
   { q: "Can an NRI change from non-repatriation to repatriation basis later?", a: "Not simply by declaration; the treatment follows how the investment was made and funded, so choose the basis at the start and take advice before any later restructuring." },
   { q: "Can an OCI cardholder be a director?", a: "Yes. OCI cardholders can be directors with a DIN and digital signature; the resident director rule still needs one director who stayed in India for 182 days." },
 ]
 
 const relatedCards = [
+  { title: "Company registration in India", desc: "All company types compared.", href: "/company-registration-in-india" },
+  { title: "LLP registration", desc: "Rules for foreign partners.", href: "/llp-registration-in-india" },
   { title: "Resident director services", desc: "A professional resident director for your Indian company.", href: "/resident-director-services-india" },
   { title: "India subsidiary registration", desc: "Incorporation for foreign companies.", href: "/india-subsidiary-registration" },
   { title: "FEMA and RBI compliance", desc: "FC-GPR, FLA and other filings.", href: "/fema-rbi-compliance" },
   { title: "NRI and OCI founders of US companies", desc: "When a US company founded by NRIs invests in India.", href: "/usa-to-india/nri-and-oci-founders-of-us-companies-investing-in-india" },
+  { title: "Bank account for the company", desc: "What banks ask foreign owners.", href: "/bank-account-for-indian-subsidiary" },
+  { title: "India-UAE tax treaty", desc: "For founders with a UAE company.", href: "/uae-to-india/india-uae-dtaa" },
+  { title: "Malaysia to India", desc: "Investing personally or through a Sdn Bhd.", href: "/malaysia-to-india" },
 ]
 
 export default function CompanyRegistrationInIndiaForNriPage() {
@@ -60,19 +65,21 @@ export default function CompanyRegistrationInIndiaForNriPage() {
         headline={"Company Registration in India for NRIs and Foreign Nationals: Structures, Documents, FEMA and Tax"}
         description={"How NRIs, OCIs and foreign nationals register a company in India: private limited, OPC or LLP, repatriation vs non-repatriation investment, documents, PAN, bank accounts, the resident director rule and tax."}
         datePublished="2026-11-07"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en"
       />
 
       <Breadcrumb items={[{ label: "Company Registration for NRIs" }]} />
 
-      <GuideHero eyebrow={"Service: company registration for NRIs"} title={"Company Registration in India for NRIs and Foreign Nationals: Structures, Documents, FEMA and Tax"} updated="13 November 2026" />
+      <GuideHero eyebrow={"Service: company registration for NRIs"} title={"Company Registration in India for NRIs and Foreign Nationals: Structures, Documents, FEMA and Tax"} updated="22 December 2026"
+        answer={
+          <>
+          An NRI, an OCI cardholder or a foreign national can register a company in India and own up to 100% of it in most sectors. The usual vehicle is a private limited company, and NRIs can also form a One Person Company. The key decision for an NRI is whether the investment is made on a repatriation basis, treated as foreign investment and reported to the RBI, or on a non-repatriation basis, treated like domestic investment. Every company still needs a director who stayed in India for 182 days in the financial year. Documents are signed abroad and authenticated, the company is incorporated online in about 4 to 6 weeks, and AU Corporate handles the filings, FEMA reporting and the first year&apos;s compliance.
+          </>
+        }
+      />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          An NRI, an OCI cardholder or a foreign national can register a company in India and own up to 100% of it in most sectors. The usual vehicle is a private limited company, and NRIs can also form a One Person Company. The key decision for an NRI is whether the investment is made on a repatriation basis, treated as foreign investment and reported to the RBI, or on a non-repatriation basis, treated like domestic investment. Every company still needs a director who stayed in India for 182 days in the financial year. Documents are signed abroad and authenticated, the company is incorporated online in about 4 to 6 weeks, and AU Corporate handles the filings, FEMA reporting and the first year&apos;s compliance.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <h2 id="who" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Who this applies to</h2>
@@ -129,7 +136,7 @@ export default function CompanyRegistrationInIndiaForNriPage() {
         <h2 id="documents" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Documents an NRI or foreign national needs</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
           <li>Passport, with proof of address abroad, such as a bank statement or utility bill.</li>
-          <li>PAN: Indian citizens apply on Form 49A, foreign nationals and OCIs on Form 49AA.</li>
+          <li>PAN: Indian citizens apply on Form 93; foreign nationals and OCIs on Form 95. These replaced Forms 49A and 49AA from 1 April 2026.</li>
           <li>OCI card, where applicable.</li>
           <li>Photograph and contact details.</li>
           <li>Proof of the Indian registered office: a utility bill not older than two months and the owner&apos;s consent.</li>
@@ -202,7 +209,7 @@ export default function CompanyRegistrationInIndiaForNriPage() {
         </p>
         <h2 id="timeline-fees" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Timeline and fees</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          Incorporation usually takes 4 to 6 weeks from complete documents. AU Corporate offers the best pricing with better work support, and the first consultation is free. See <Link href="/cost-of-setting-up-a-subsidiary-in-india" className="text-blue-800 font-semibold hover:underline">the cost guide</Link>.
+          Incorporation usually takes 4 to 6 weeks from complete documents. AU Corporate gives you a fixed fee in writing before work starts, and the first consultation is free. See <Link href="/cost-of-setting-up-a-subsidiary-in-india" className="text-blue-800 font-semibold hover:underline">the cost guide</Link>.
         </p>
 
 
@@ -227,7 +234,7 @@ export default function CompanyRegistrationInIndiaForNriPage() {
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate helps</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          AU Corporate is a pan-India firm of Chartered Accountants and Company Secretaries, serving foreign companies since 2016. We handle the Indian side end to end, with the best pricing, better work support and a free first consultation.
+          AU Corporate is a pan-India firm of Chartered Accountants and Company Secretaries, serving foreign companies since 2016. We handle the Indian side end to end, with a fixed written fee and a free first consultation.
         </p>
         <GuideCTA title={"Registering a Company in India as an NRI?"} description={"Tell us where you live, what the company will do and whether you plan to repatriate profits, and we will recommend the structure in a free consultation."} />
 
@@ -240,6 +247,7 @@ export default function CompanyRegistrationInIndiaForNriPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["companies", "fema-reporting", "foreign-investment", "apostille"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs (India)", href: "https://www.mca.gov.in/" },
@@ -249,7 +257,7 @@ export default function CompanyRegistrationInIndiaForNriPage() {
         />
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
         </p>
       </article>
 

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -39,6 +39,11 @@ const faqs = [
   { q: "Can families join?", a: "Yes, on dependant status linked to the employee's own permission to stay." },
   { q: "Is Indian tax due from the first day?", a: "Yes, on salary for work done in India." },
   { q: "When does a Russian employee become tax resident in India?", a: "Usually after 182 days in an Indian financial year, which runs from 1 April to 31 March." },
+  { q: "Do Russian staff need to register in India?", a: "A foreign national staying more than 180 days must register with the FRRO within 14 days of arrival." },
+  { q: "Can I use a business visa to run the Indian subsidiary?", a: "No. A business visa covers meetings and negotiations, not employment or management work." },
+  { q: "Do dependants get a visa?", a: "Yes. Dependant visas follow the employment visa with proof of relationship." },
+  { q: "How do relocated staff send money home?", a: "Through banks and routes acceptable on both sides. Plan this before the move." },
+  { q: "Do I need tax clearance on exit?", a: "Not in every case, but long stays and large equity payouts should be planned with a tax adviser." },
 ]
 
 const relatedCards = [
@@ -56,7 +61,7 @@ export default function RelocateRussianStaffPage() {
         headline="Moving Russian Employees to India: Employment Visa, FRRO Registration, Dependants and Practicalities"
         description="How to relocate Russian staff to an Indian subsidiary: e-visa and business visa limits, employment visa and the salary floor, FRRO registration within 14 days for stays over 180 days, dependants, tax and exit."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -72,14 +77,15 @@ export default function RelocateRussianStaffPage() {
       <GuideHero
         eyebrow="People: relocation"
         title="Moving Russian Employees to India: Employment Visa, FRRO Registration, Dependants and Practicalities"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          A Russian employee moving to India for work needs an Employment Visa sponsored by the Indian company, with a minimum salary of USD 25,000 a year, and FRRO registration within 14 days of arrival for stays over 180 days. No land-border security clearance is needed by nationality. Practical issues often matter more: opening an Indian bank account, paying rent and school fees, and moving personal funds from Russia.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          A Russian employee moving to India for work needs an Employment Visa sponsored by the Indian company, with a minimum salary of USD 25,000 a year, and FRRO registration within 14 days of arrival for stays over 180 days. No land-border security clearance is needed by nationality. Practical issues often matter more: opening an Indian bank account, paying rent and school fees, and moving personal funds from Russia.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -219,12 +225,7 @@ export default function RelocateRussianStaffPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/russia-to-india/faq"
-          seeAllLabel="See all Russian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Russian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -232,6 +233,7 @@ export default function RelocateRussianStaffPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["immigration", "social-security"]} />
         <GuideSources
           sources={[
             { label: "Bureau of Immigration, India", href: "https://boi.gov.in" },
@@ -246,7 +248,7 @@ export default function RelocateRussianStaffPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

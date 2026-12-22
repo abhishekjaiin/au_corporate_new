@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/australia-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Australian companies" },
   { id: "layers", label: "Two audits, two year ends" },
+  { id: "does-the-icfr-opinion-apply-to-a-small-private-subsidiary", label: "Does the ICFR opinion apply to a small private subsidiary?" },
   { id: "group", label: "Group audit instructions" },
   { id: "controls", label: "Controls the Australian parent relies on" },
   { id: "standards", label: "Indian accounts and the group pack" },
@@ -56,7 +57,7 @@ export default function AuditIcofrPage() {
         headline="Audit and Internal Controls for an Indian Subsidiary of an Australian Group"
         description="Statutory audit, tax audit, GST audit and internal controls over financial reporting for an Indian subsidiary of an Australian group. What to expect and how to prepare."
         datePublished="2026-10-15"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-AU"
       />
@@ -72,14 +73,15 @@ export default function AuditIcofrPage() {
       <GuideHero
         eyebrow="Assure: audit and controls"
         title="Audit and Internal Controls for an Indian Subsidiary of an Australian Group"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          Every Indian subsidiary is audited each year by an Indian Chartered Accountant, whatever firm audits the Australian group. For an ASX-listed parent, the CEO and CFO declaration under section 295A of the Corporations Act relies on the controls of material subsidiaries, and the group auditor directs component auditors under ASA 600, so the Indian audit often runs alongside group audit instructions on a 30 June timetable.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Every Indian subsidiary is audited each year by an Indian Chartered Accountant, whatever firm audits the Australian group. For an ASX-listed parent, the CEO and CFO declaration under section 295A of the Corporations Act relies on the controls of material subsidiaries, and the group auditor directs component auditors under ASA 600, so the Indian audit often runs alongside group audit instructions on a 30 June timetable.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -145,6 +147,11 @@ export default function AuditIcofrPage() {
             </tbody>
           </table>
         </div>
+        <h2 id="does-the-icfr-opinion-apply-to-a-small-private-subsidiary" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Does the ICFR opinion apply to a small private subsidiary?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          Section 143(3)(i) of the Companies Act, 2013 asks the auditor to report on internal financial controls. A private company is exempt if its turnover is below ₹50 crore and its borrowings stayed below ₹25 crore during the year (MCA notification G.S.R. 583(E), 13 June 2017). Every company needs a statutory audit, whatever its size.
+        </p>
+
         <h2 id="group" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Group audit instructions</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           The Australian group auditor sends instructions to the component auditor in India under ASA 600, with materiality, reporting deadlines and specific procedures. Because the group year ends on 30 June, component work often covers a period different from the Indian statutory year, so the Indian team prepares two sets of closing figures.
@@ -205,12 +212,7 @@ export default function AuditIcofrPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/australia-to-india/faq"
-          seeAllLabel="See all Australian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Australian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -218,6 +220,7 @@ export default function AuditIcofrPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["companies"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
@@ -233,7 +236,7 @@ export default function AuditIcofrPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

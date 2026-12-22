@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/usa-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for US companies" },
   { id: "steps", label: "The eight steps in detail" },
+  { id: "what-must-be-filed-after-the-certificate-of-incorporation", label: "What must be filed after the certificate of incorporation?" },
   { id: "timeline", label: "What drives the 4 to 6 weeks" },
   { id: "first90", label: "Your first 90 days after incorporation" },
   { id: "us-parent", label: "What this means for a US parent" },
@@ -39,6 +40,16 @@ const faqs = [
   { q: "What is the annual compliance cost of an Indian subsidiary?", a: "The annual compliance cost of an Indian subsidiary depends on its size and scope. It covers bookkeeping, statutory audit, income tax and ROC filings, GST returns, payroll compliance, RBI reporting and, where there are transactions with the US parent, a transfer pricing report. Pricing a fixed annual scope up front is practical, because missed filings cost more than staying current." },
   { q: "What are the MCA fee and stamp duty for incorporating a company in India?", a: "The MCA filing fee for SPICe+ is nil where the authorized capital is up to ₹15 lakh, and slab fees apply above that. Name reservation costs ₹1,000 for up to two names, PAN and TAN are issued through SPICe+, and stamp duty on the Memorandum and Articles is a state levy, for example ₹1,010 in Rajasthan and ₹620 in Gujarat at ₹1 lakh of authorized capital." },
   { q: "How long does the MCA take to incorporate a company in India?", a: "The MCA stage of incorporating a company in India typically takes 7 to 15 working days, covering digital signatures, name approval, filing SPICe+ and receiving the Certificate of Incorporation. The overall timeline is usually 4 to 6 weeks, because the apostilled US documents, the bank account and the FEMA steps run alongside." },
+  { q: "Why do US companies set up subsidiaries in India?", a: "US companies set up subsidiaries in India for access to a large pool of engineering, finance and support talent, lower operating costs, round-the-clock coverage across time zones, and the Indian market itself. Many groups build a Global Capability Center that works as an extension of the US team under their own control." },
+  { q: "What should we decide before starting incorporation?", a: "Before starting incorporation, a US company should decide the business activity in India, which group entity will hold the shares, how much it will fund, who the directors will be (including one resident in India), the registered office address and the first hires. Having these ready avoids rework when forms are filed." },
+  { q: "Does the company need a Company Secretary?", a: "Smaller private companies do not need a whole-time Company Secretary. One becomes mandatory above a paid-up capital threshold, which you should confirm with your adviser. A practicing professional is still needed for certain filings and certificates, such as those for RBI reporting." },
+  { q: "Can we hold the Indian subsidiary through a holding company in another country?", a: "A foreign group can hold an Indian subsidiary through a holding company in another country, and many groups use a regional holding company. Tax residence, treaty access, substance and anti-avoidance rules need review, and the choice affects how dividends and exit gains are taxed, so it should be decided before capital goes in." },
+  { q: "What are the Memorandum and Articles of Association?", a: "The Memorandum of Association states the company's name, objects, registered office and capital. The Articles of Association set the internal rules, such as board powers, share transfers and parent approval rights, and can be drafted so that parent controls are built in." },
+  { q: "What kind of address can be the registered office?", a: "Any premises in India that you own or lease, with proof such as a rent agreement and a utility bill. Virtual and shared offices can work if they meet MCA and GST address requirements. The state of the address also affects stamp duty and registrations." },
+  { q: "What do we receive when the company is incorporated?", a: "On incorporation, the company receives the Certificate of Incorporation with the Corporate Identification Number (CIN), the company's PAN and TAN, and the filed Memorandum and Articles. The bank account, share capital transfer and RBI reporting follow." },
+  { q: "Can we send money before the company is incorporated?", a: "A US parent cannot send money before the Indian company is incorporated, because foreign investment can only be received by an existing company. Funds sent early may have to be returned and can create a reporting problem, so the parent should wait until the bank account is open." },
+  { q: "How does striking off a company work?", a: "A company that has not carried on business for the previous two financial years can apply to the Registrar for removal, after clearing its dues and filing pending returns. The Registrar publishes a notice and, if there is no objection, removes the name from the register." },
+  { q: "How do we open the bank account?", a: "An Indian subsidiary opens its bank account after incorporation with an authorized dealer bank, using the company's documents and the directors' and parent's KYC. The bank should be able to receive foreign inward remittances and issue the remittance certificate needed for reporting." },
 ]
 
 const relatedCards = [
@@ -59,7 +70,7 @@ export default function IncorporationProcessPage() {
         headline="Incorporation Process for a US-Owned Indian Subsidiary, Step by Step"
         description="The eight steps to incorporate a wholly owned subsidiary in India from the USA: forms, order of steps, typical 4 to 6 week timeline and first 90 days."
         datePublished="2026-10-07"
-        dateModified="2026-10-14"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
       />
 
@@ -74,17 +85,18 @@ export default function IncorporationProcessPage() {
       <GuideHero
         eyebrow="Enter: incorporation"
         title="Incorporation Process for a US-Owned Indian Subsidiary, Step by Step"
-        updated="14 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Incorporating an Indian subsidiary takes eight steps: confirm FDI eligibility, prepare apostilled US
           documents, obtain digital signatures, file SPICe+ with the MCA, open the bank account, transfer the
           funds for share capital, allot shares and report to the RBI, then begin operations. The typical
           timeline is 4 to 6 weeks from receipt of complete documents.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -128,9 +140,17 @@ export default function IncorporationProcessPage() {
           <li><strong>Reserve the name and file SPICe+.</strong> The name is approved on the MCA portal, and the SPICe+ form is filed with the Memorandum and Articles. A registered office address in India with proof is required. At least one director must be resident in India. See <Link href="/usa-to-india/resident-director" className="text-blue-800 font-semibold hover:underline">Resident Director rules</Link>.</li>
           <li><strong>Receive the Certificate of Incorporation.</strong> The MCA issues it with the Corporate Identification Number (CIN), and the company receives its PAN and TAN.</li>
           <li><strong>Open the bank account and transfer the funds for share capital.</strong> The US parent transfers the subscription money by inward remittance through an authorized dealer bank, which issues the foreign inward remittance certificate.</li>
-          <li><strong>Allot shares and report to the RBI.</strong> Allot shares within 60 days of receiving the funds. File Form FC-GPR within 30 days of allotment with a valuation certificate and a Company Secretary&apos;s certificate. See <Link href="/usa-to-india/funding-fema-fc-gpr" className="text-blue-800 font-semibold hover:underline">funding and FC-GPR</Link>.</li>
+          <li><strong>Allot shares and report to the RBI.</strong> Allot shares within 60 days of receiving the funds. File Form FC-GPR within 30 days of allotment with a Company Secretary&apos;s certificate and, where the pricing rules call for one, a valuation certificate (shares subscribed at face value in the Memorandum at incorporation do not need it). See <Link href="/usa-to-india/funding-fema-fc-gpr" className="text-blue-800 font-semibold hover:underline">funding and FC-GPR</Link>.</li>
           <li><strong>Commence business.</strong> File Form INC-20A within 180 days, appoint the first Auditor, hold the first board meeting and complete GST, payroll and other registrations that apply.</li>
         </ol>
+
+        <h2 id="what-must-be-filed-after-the-certificate-of-incorporation" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What must be filed after the certificate of incorporation?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Three deadlines start at incorporation: appoint the first auditor within 30 days (section 139(6)), issue share certificates within two months (section 56(4)) and file Form INC-20A within 180 days, after the subscribers have paid for their shares (section 10A). Until INC-20A is filed the company cannot start business or borrow.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For a US parent the money is the usual cause of delay. The Inc. or LLC that subscribes must pay for the shares from its own bank account, and only then can Form INC-20A be filed.
+        </p>
 
         <h2 id="timeline" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What drives the 4 to 6 weeks</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -177,7 +197,7 @@ export default function IncorporationProcessPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources:{" "}
           <a href="https://www.mca.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Corporate Affairs</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -185,6 +205,7 @@ export default function IncorporationProcessPage() {
           and the{" "}
           <a href="https://www.gst.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">GST portal</a>.
         </p>
+        <RuleSources ids={["apostille", "fema-reporting", "foreign-investment", "companies", "cgst"]} />
 
         <GuideServiceBox path="/usa-to-india/incorporation-process" />
         <GuideCTA
@@ -193,12 +214,7 @@ export default function IncorporationProcessPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 320 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -222,7 +238,7 @@ export default function IncorporationProcessPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -50,7 +50,7 @@ export default function IndiaJapanCepaPage() {
         headline={"The India-Japan CEPA Explained for Japanese Companies: Tariffs, Rules of Origin, Services and Investment"}
         description={"How the India-Japan Comprehensive Economic Partnership Agreement affects Japanese companies: tariff cuts, rules of origin, certificates, services, investment and what it does not change."}
         datePublished="2026-11-13"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -63,13 +63,15 @@ export default function IndiaJapanCepaPage() {
         ]}
       />
 
-      <GuideHero eyebrow={"Trade: India-Japan CEPA"} title={"The India-Japan CEPA Explained for Japanese Companies: Tariffs, Rules of Origin, Services and Investment"} updated="13 November 2026" />
+      <GuideHero eyebrow={"Trade: India-Japan CEPA"} title={"The India-Japan CEPA Explained for Japanese Companies: Tariffs, Rules of Origin, Services and Investment"} updated="22 December 2026"
+        answer={
+          <>
+          The India-Japan Comprehensive Economic Partnership Agreement (CEPA) was signed on 16 February 2011 and has been in force since 1 August 2011. It removes or reduces customs duties on most goods traded between the two countries, sets rules of origin that decide which goods qualify, and covers trade in services, investment, the movement of business people, intellectual property and customs cooperation. For a Japanese company it matters most when importing components or machinery into India, or exporting Indian-made goods to Japan. It does not change how an Indian subsidiary is formed, funded or taxed: the Companies Act, FEMA and the India-Japan tax treaty still decide those.
+          </>
+        }
+      />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          The India-Japan Comprehensive Economic Partnership Agreement (CEPA) was signed on 16 February 2011 and has been in force since 1 August 2011. It removes or reduces customs duties on most goods traded between the two countries, sets rules of origin that decide which goods qualify, and covers trade in services, investment, the movement of business people, intellectual property and customs cooperation. For a Japanese company it matters most when importing components or machinery into India, or exporting Indian-made goods to Japan. It does not change how an Indian subsidiary is formed, funded or taxed: the Companies Act, FEMA and the India-Japan tax treaty still decide those.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -148,13 +150,13 @@ export default function IndiaJapanCepaPage() {
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          We check whether your products qualify for CEPA tariff rates, coordinate certificates of origin with your customs broker, set up the Indian company&apos;s GST and customs-facing records, and price group supplies consistently for customs and transfer pricing. We offer the best pricing with better work support, and the first consultation is free.
+          We check whether your products qualify for CEPA tariff rates, coordinate certificates of origin with your customs broker, set up the Indian company&apos;s GST and customs-facing records, and price group supplies consistently for customs and transfer pricing. You get a fixed fee in writing before work starts, and the first consultation is free.
         </p>
         <GuideServiceBox path="/japan-to-india/india-japan-cepa" />
         <GuideCTA title={"Importing into India from Japan?"} description={"Tell us your products and supply chain, and we will check the CEPA position in a free consultation."} />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList faqs={faqs} seeAllHref="/japan-to-india/faq" seeAllLabel="See all the FAQs" seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit." />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -162,6 +164,7 @@ export default function IndiaJapanCepaPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["foreign-investment", "immigration"]} />
         <GuideSources
           sources={[
             { label: "Department of Commerce, India (trade agreements)", href: "https://commerce.gov.in/" },
@@ -174,7 +177,7 @@ export default function IndiaJapanCepaPage() {
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">&larr; Back to India Entry Services for Japanese Companies</Link>
         </p>
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Rules change often; confirm current requirements before acting.
+          Last updated 22 December 2026. General information only, not legal or tax advice. Rules change often; confirm current requirements before acting.
         </p>
       </article>
 

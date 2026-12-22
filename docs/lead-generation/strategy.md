@@ -18,7 +18,7 @@ it is: USD 750â€“1,000 for incorporating a subsidiary with share capital up to â
 
 | Point | Where | Status |
 |---|---|---|
-| **Timed popup after 6 seconds** | Money pages (below) | **New.** Desktop opens the form; phones get a small bottom card with a "Get free advice" button |
+| **Automatic short enquiry popup** | Every page except those listed below | Opens after 8 seconds on desktop; on phones, after 8 seconds and halfway down the page |
 | **/free-consultation landing page** | Header "Get Started" button, footer, ads, emails, LinkedIn, partners | **New.** Full form, outcomes, three-step process, case studies, FAQs, USD fee guide |
 | Click-to-open enquiry popup | Every "Talk to an Expert" and enquiry button | Existing |
 | Mobile sticky bar | All pages on phones | Existing |
@@ -27,18 +27,15 @@ it is: USD 750â€“1,000 for incorporating a subsidiary with share capital up to â
 
 ### Popup rules (lib/lead-popup.ts)
 
-- **Shows on:** home, /free-consultation, all service pages (including the branch, liaison and project
-  office sub-pages), the compliance calendar, case studies, the 11 country hubs, the cost, timeline,
-  NRI, resident director, hiring-cost, benefits, manufacturing, Press Note 3, valuation, ESOP and
-  funding pages, the city pages, and both Japan alliance pages.
-- **Not shown on:** blog guide posts, legal pages, contact, careers or insights. Readers there are
-  researching, and a popup would hurt reading time and risk Google's mobile intrusive-interstitial
-  penalty.
-- **Frequency:** once per browser every 7 days. Never again after the visitor has sent an enquiry. It
-  never interrupts someone already typing into a form or with another popup open.
-- **Tracking:** GA4 events `lead_popup_shown` (with `popup_mode` = modal or mobile_card) and
-  `lead_popup_open`. Submissions arrive as `generate_lead` with `form_location` = popup or page.
-- **To change the delay or the page list,** edit `AUTO_POPUP_DELAY_MS` and `LEAD_PAGES` in
+- **Shows on:** every page except contact, free consultation, careers, privacy, terms and admin.
+- **Fields:** full name, company, email, country code and phone, message.
+- **Frequency:** once per page in each visit. Never again after the visitor has sent an enquiry. It
+  waits if someone is typing in a form, using a menu or has another popup open.
+- **Phones:** it waits until halfway down the page, to lower the risk of Google's mobile
+  intrusive-interstitial penalty.
+- **Tracking:** GA4 event `lead_popup_shown`. Submissions arrive as `generate_lead` with
+  `form_location` = auto_popup.
+- **To change it,** edit `POPUP_DELAY_SECONDS`, `POPUP_MAX_PER_VISIT` and `NO_POPUP` in
   lib/lead-popup.ts.
 
 ## 3. Channels

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -42,6 +42,10 @@ const faqs = [
   { q: "Do I need a certificate from the Chinese tax office?", a: "Yes. A certificate of tax residence is the basic document for the DTAA claim, together with Form 41 and a no-PE declaration." },
   { q: "Does Press Note 3 apply even though a treaty exists?", a: "Yes. The DTAA deals with tax. Press Note 3 is a separate foreign investment approval rule and applies whatever the DTAA says." },
   { q: "Where can I read the DTAA text?", a: "On the Income Tax Department of India website under tax treaties, and the Chinese State Taxation Administration site. Use the consolidated version with all protocols." },
+  { q: "Is there an India-China free trade agreement or investment treaty?", a: "There is no free trade agreement. Whether any investment treaty still protects a Chinese investment in India must be checked on the facts, because India terminated many older treaties from 2016 and 2017." },
+  { q: "What is the Indian withholding rate on dividends paid to a Chinese parent under the treaty?", a: "10% of the gross amount, on receipt of the Chinese tax residence certificate, Form 41 and other declarations." },
+  { q: "Does the treaty exempt share gains?", a: "Sources differ on Article 13. Domestic law taxes long-term gains on unlisted shares at 12.5%. Confirm the treaty position with the official text before planning an exit." },
+  { q: "Where can I read the treaty text?", a: "On the Income Tax Department of India website under tax treaties, and the Chinese State Taxation Administration site. Use the consolidated version with all protocols." },
 ]
 
 const relatedCards = [
@@ -56,10 +60,10 @@ export default function IndiaChinaDtaaPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="India-China Double Taxation Avoidance Agreement Explained: Rates, Permanent Establishment and Relief for a Chinese Parent"
+        headline="India-China Double Taxation Avoidance Agreement Explained"
         description="The India-China DTAA explained for a Chinese parent: 10% rates on dividends, interest, royalties and technical fees, permanent establishment rules, business profits, share gains, employment income, relief from double tax and how to claim treaty rates."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-CN"
       />
@@ -74,12 +78,10 @@ export default function IndiaChinaDtaaPage() {
 
       <GuideHero
         eyebrow="Tax: DTAA"
-        title="India-China Double Taxation Avoidance Agreement Explained: Rates, Permanent Establishment and Relief for a Chinese Parent"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="India-China Double Taxation Avoidance Agreement Explained"
+        updated="22 December 2026"
+        answer={
+          <>
           The India-China treaty was signed in New Delhi on 18 July 1994 and entered into force in November
           1994. Read with India as the source state and China as the residence state, it caps Indian tax on
           dividends, interest, royalties and fees for technical services at 10% of the gross amount, taxes
@@ -87,8 +89,11 @@ export default function IndiaChinaDtaaPage() {
           China to give credit for the Indian tax. Protocols, including one signed on 26 November 2018, updated
           the exchange of information and other provisions. Confirm the current consolidated text and the effect
           of the Multilateral Instrument before you rely on any clause.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -136,7 +141,7 @@ export default function IndiaChinaDtaaPage() {
             <tbody>
               {[
                 ["Article 10", "Dividends", "10% of the gross amount", "About 20% plus surcharge and cess for a non-resident company"],
-                ["Article 11", "Interest", "10%; exemptions for specified government and central bank lenders", "About 20% plus surcharge and cess; ECB cost limits also apply"],
+                ["Article 11", "Interest", "10%; exemptions for specified government and central bank lenders", "About 20% plus surcharge and cess; ECB rules also apply"],
                 ["Article 12", "Royalties", "10% of the gross amount", "Domestic rate under Section 393 of the Income-tax Act, 2025; confirm the current rate"],
                 ["Article 12", "Fees for technical services", "10% of the gross amount (managerial, technical or consultancy services)", "Domestic rate under Section 393; confirm the current rate"],
                 ["Article 7", "Business profits without a PE", "Not taxable in India", "Taxable in India if business connection, subject to the DTAA"],
@@ -292,7 +297,7 @@ export default function IndiaChinaDtaaPage() {
         <p className="text-gray-600 leading-relaxed mb-10">For a royalty paid to a Chinese parent, the treaty caps Indian withholding at 10%, provided the parent is the beneficial owner and the Indian payer holds its tax residency certificate and Form 41.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -302,6 +307,7 @@ export default function IndiaChinaDtaaPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment"]} />
 
         <GuideServiceBox path="/china-to-india/india-china-dtaa" />
         <GuideCTA
@@ -310,12 +316,7 @@ export default function IndiaChinaDtaaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/china-to-india/faq"
-          seeAllLabel="See all 147 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -339,7 +340,7 @@ export default function IndiaChinaDtaaPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Chinese
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Chinese
           rules change often; confirm current requirements before acting.
         </p>
       </article>

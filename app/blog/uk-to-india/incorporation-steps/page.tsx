@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/uk-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for UK companies" },
   { id: "plan", label: "The plan, week by week" },
+  { id: "what-must-be-filed-after-the-certificate-of-incorporation", label: "What must be filed after the certificate of incorporation?" },
   { id: "details", label: "What happens in each stage, and what the UK parent should expect" },
   { id: "first-90", label: "The first 90 days after incorporation" },
   { id: "cost", label: "Cost and how to avoid delay" },
@@ -31,6 +32,13 @@ const faqs = [
   { q: "How soon must shares be allotted after funds arrive from the UK?", a: "Within 60 days of receiving the money, otherwise the funds generally have to be refunded and a delay needs RBI approval. Form FC-GPR is due within 30 days of allotment." },
   { q: "What is INC-20A and when is it due?", a: "The declaration of commencement of business, filed within 180 days of incorporation by a company that has issued shares, confirming that subscribers have paid for them." },
   { q: "Does the UK parent need a registered office in India?", a: "The subsidiary does. The registered office is a physical address in India, and it can be a serviced office if the owner consents and the documents are in order." },
+  { q: "Can a UK director be a director of an Indian company?", a: "Yes, once they have a Director Identification Number and Digital Signature Certificate. The company still needs at least one Resident Director." },
+  { q: "What accounting standards does an Indian subsidiary follow?", a: "The Companies Act, 2013 and, for companies above the thresholds, Indian Accounting Standards (Ind AS), which are converged with IFRS. The UK parent bridges to UK-adopted IFRS or FRS 102 for consolidation." },
+  { q: "Does the India-UK trade agreement change how I set up?", a: "No. The CETA improves services access and staff mobility, but company law, FEMA and tax rules for the subsidiary are unchanged." },
+  { q: "Can the Indian subsidiary employ UK nationals?", a: "Yes, with an employment visa and registration, and with attention to tax and social security. See the guides on relocating UK staff and the Double Contributions Convention." },
+  { q: "What happens if the Indian subsidiary is sued?", a: "The claim is against the subsidiary, not the UK parent, subject to the usual exceptions. Contract terms, insurance and the arbitration clause determine how the dispute is handled." },
+  { q: "What is a Resident Director?", a: "A director who has stayed in India for 182 days or more in the financial year. Every Indian company needs at least one." },
+  { q: "What is SPICe+?", a: "The integrated online incorporation form of the Ministry of Corporate Affairs, which can also apply for PAN, TAN and other registrations together." },
 ]
 
 const relatedCards = [
@@ -48,7 +56,7 @@ export default function IncorporationStepsPage() {
         headline="Incorporating an Indian Subsidiary from the UK: A Week-by-Week Plan"
         description="A week-by-week plan for a UK company to incorporate a wholly owned Indian subsidiary: documents, DSC and DIN, SPICe+, bank account, FC-GPR, first board meeting and the first 90 days."
         datePublished="2026-10-19"
-        dateModified="2026-10-19"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-GB"
       />
@@ -64,18 +72,19 @@ export default function IncorporationStepsPage() {
       <GuideHero
         eyebrow="Incorporation: UK parent"
         title="Incorporating an Indian Subsidiary from the UK: A Week-by-Week Plan"
-        updated="19 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A UK parent can usually incorporate an Indian private limited company in 4 to 6 weeks once the
           apostilled documents are ready, and be fully operational within 12 weeks. The sequence is fixed:
           confirm the sector rules, legalise the UK papers, obtain digital signatures and DINs, reserve the name
           and file SPICe+, open the bank account, send the capital, allot shares within 60 days, and report to
           the RBI within 30 days of allotment.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -142,6 +151,14 @@ export default function IncorporationStepsPage() {
           </table>
         </div>
 
+        <h2 id="what-must-be-filed-after-the-certificate-of-incorporation" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What must be filed after the certificate of incorporation?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Three deadlines start at incorporation: appoint the first auditor within 30 days (section 139(6)), issue share certificates within two months (section 56(4)) and file Form INC-20A within 180 days, after the subscribers have paid for their shares (section 10A). Until INC-20A is filed the company cannot start business or borrow.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For a UK parent the money is the usual cause of delay. The Ltd or PLC that subscribes must pay for the shares from its own bank account, and only then can Form INC-20A be filed.
+        </p>
+
         <h2 id="details" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What happens in each stage, and what the UK parent should expect</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
           <li><strong>Pre-checks:</strong> a UK company can own up to 100% in most sectors under the Automatic Route. A few sectors have caps, conditions or need approval, so check before choosing a business description.</li>
@@ -180,7 +197,7 @@ export default function IncorporationStepsPage() {
         <p className="text-gray-700 mb-4">Once the documents are ready, scan them and send the copies to India for checking before the originals are couriered. A second pair of eyes on spellings, dates and signatures at this stage avoids the most common delay, which is a rejected filing that sends the parent back to the notary.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -190,6 +207,7 @@ export default function IncorporationStepsPage() {
           and the{" "}
           <a href="https://www.gov.uk/get-document-legalised" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">UK legalisation service for apostilles</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "companies", "apostille", "fema-reporting", "social-security"]} />
 
         <GuideServiceBox path="/uk-to-india/incorporation-steps" />
         <GuideCTA
@@ -198,12 +216,7 @@ export default function IncorporationStepsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/uk-to-india/faq"
-          seeAllLabel="See all 122 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -227,7 +240,7 @@ export default function IncorporationStepsPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 19 October 2026. General information only, not legal or tax advice. Indian and UK rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and UK rules
           change often; confirm current requirements before acting.
         </p>
       </article>

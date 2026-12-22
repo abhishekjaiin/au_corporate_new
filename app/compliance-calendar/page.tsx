@@ -1,4 +1,6 @@
 import Link from "@/components/SiteLink"
+import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
+import { PrintButton } from "@/components/PrintButton"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { Table, TableHeader, TableBody, TableRow, TableHead, TableCell } from "@/components/ui/table"
 
@@ -82,8 +84,8 @@ const eventRows: Row[] = [
   ["Shares issued to the parent (including at incorporation)", "FC-GPR on the FIRMS portal", "Within 30 days of allotment", "RBI (FEMA)"],
   ["Shares allotted after incorporation", "PAS-3, return of allotment", "Within 30 days of allotment", "ROC"],
   ["Shares transferred between a resident and a non-resident", "FC-TRS", "Within 60 days of transfer or receipt of payment, whichever is earlier", "RBI (FEMA)"],
-  ["Foreign loan from the parent (ECB)", "ECB-2 monthly return", "7th of the following month", "RBI via bank"],
-  ["Payment to a non-resident (fees, royalty, reimbursements)", "Form 15CA, and 15CB where applicable", "Before making the remittance", "Income Tax Department"],
+  ["Foreign loan from the parent (ECB)", "Form ECB 2, for any month with a drawdown, payment or change", "Within 7 days of the month end", "RBI via bank"],
+  ["Payment to a non-resident (fees, royalty, reimbursements)", "Form 145, and Form 146 where applicable (previously 15CA and 15CB)", "Before making the remittance", "Income Tax Department"],
   ["Director appointed or resigns", "DIR-12", "Within 30 days", "ROC"],
   ["Change in a director's mobile number or email", "DIR-3 KYC", "Within 30 days", "Ministry of Corporate Affairs"],
   ["Registered office shifted", "INC-22", "Within 30 days", "ROC"],
@@ -94,15 +96,28 @@ const eventRows: Row[] = [
 export default function ComplianceCalendarPage() {
   return (
     <div className="min-h-screen pt-20">
+      <Breadcrumb items={[{ label: "Compliance Calendar" }]} />
       <div className="mx-auto max-w-4xl px-4">
-        <Breadcrumb items={[{ label: "Compliance Calendar" }]} />
-
         <header className="mb-8 mt-2">
           <h1 className="font-heading text-3xl font-bold sm:text-4xl" style={{ color: NAVY }}>
             India Subsidiary Compliance Calendar
           </h1>
-          <p className="mt-3 text-sm text-gray-500">Last updated: 7 October 2026 · AU Corporate</p>
+          <p className="mt-3 text-sm text-gray-600">Last updated: 22 December 2026 · AU Corporate</p>
         </header>
+
+        <GuideAnswerBox title="Short answer">
+          An Indian subsidiary of a foreign company files something almost every month. The main dates are TDS by the 7th, GST returns by the 11th and 20th, advance tax on 15 June, 15 September, 15 December and 15 March, the FLA return by 15 July, the AGM by 30 September, Form AOC-4 within 30 days of the AGM and Form MGT-7 within 60 days.
+        </GuideAnswerBox>
+        <div className="mb-8 flex flex-wrap items-center gap-3 print:hidden">
+          <a
+            href="/india-compliance-calendar.ics"
+            download
+            className="inline-flex items-center rounded-lg bg-[#081a42] px-5 py-3 text-sm font-bold text-white hover:bg-[#0d2a5c]"
+          >
+            Add the dates to your calendar (.ics)
+          </a>
+          <PrintButton className="inline-flex items-center rounded-lg border-2 border-[#081a42] px-5 py-3 text-sm font-bold text-[#081a42] hover:bg-[#081a42]/5" />
+        </div>
 
         <p className="mb-4 text-lg leading-relaxed text-gray-700">
           An Indian private limited company owned by a foreign parent has filings every month, every quarter, every year, and whenever certain events happen. This calendar lists the common ones for a company with a 31 March financial year end (1 April to 31 March).
@@ -167,7 +182,7 @@ export default function ComplianceCalendarPage() {
           Our country guides map these dates against the parent&apos;s own year end, for example the 
           <Link href="/usa-to-india/compliance-calendar" className="font-semibold text-[#0E1B4D] underline hover:no-underline">compliance calendar for US companies</Link>, the 
           <Link href="/germany-to-india/compliance-calendar" className="font-semibold text-[#0E1B4D] underline hover:no-underline">calendar for German groups</Link> and the 
-          <Link href="/japan-to-india/compliance-calendar" className="font-semibold text-[#0E1B4D] underline hover:no-underline">calendar for Japanese groups</Link>.
+          <Link href="/japan-to-india/compliance-calendar" className="font-semibold text-[#0E1B4D] underline hover:no-underline">calendar for Japanese groups</Link>. Missed a date? See <Link href="/fc-gpr-filing" className="font-semibold text-[#0E1B4D] underline hover:no-underline">FC-GPR late fees</Link> and <Link href="/switch-compliance-provider-india" className="font-semibold text-[#0E1B4D] underline hover:no-underline">fixing missed filings</Link>.
         </p>
 
         <h2 className="mb-2 font-heading text-2xl font-bold" style={{ color: NAVY }}>

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/germany-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for German companies" },
   { id: "list", label: "Mistakes and fixes" },
+  { id: "what-does-the-most-common-mistake-cost", label: "What does the most common mistake cost?" },
   { id: "mindset", label: "Three habits that avoid most of these" },
   { id: "early-warning", label: "Early warning signs" },
   { id: "fema-mistakes", label: "What a FEMA mistake costs" },
@@ -48,7 +49,7 @@ export default function CommonMistakesPage() {
         headline="Common Mistakes German Companies Make in India and How to Avoid Them"
         description="The most frequent mistakes German companies make when setting up in India: late FEMA filings, missing forms for treaty relief, works council surprises, apostille errors, PE creation and transfer pricing gaps."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -64,17 +65,18 @@ export default function CommonMistakesPage() {
       <GuideHero
         eyebrow="Risks: mistakes"
         title="Common Mistakes German Companies Make in India and How to Avoid Them"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Most problems for German companies in India are procedural, not strategic: shares allotted late, a
           form missing when the dividend is paid, a document apostilled but not translated, a secondment that
           creates a permanent establishment, or an intercompany charge with no contract. The list below groups
           the common ones by area, with the fix for each.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -182,6 +184,14 @@ export default function CommonMistakesPage() {
           </table>
         </div>
 
+        <h2 id="what-does-the-most-common-mistake-cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does the most common mistake cost?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The most common miss is a late FC-GPR. The Late Submission Fee is ₹7,500 plus 0.025% of the amount for each year of delay. FEMA contraventions that cannot be fixed that way go to compounding, and the penalty in law can reach three times the sum involved (section 13 of FEMA, 1999).
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          On a EUR 200,000 share issue reported two years late, the fee would be ₹7,500 plus about EUR 100. Diary the 30 days on the day the shares are allotted, not the day the money arrives.
+        </p>
+
         <h2 id="mindset" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Three habits that avoid most of these</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
           <li><strong>Documents first:</strong> collect corporate and tax documents from Germany before any filing begins.</li>
@@ -204,7 +214,7 @@ export default function CommonMistakesPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -214,6 +224,7 @@ export default function CommonMistakesPage() {
           and the{" "}
           <a href="https://www.bundesbank.de/en" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Deutsche Bundesbank</a>.
         </p>
+        <RuleSources ids={["apostille", "fema-reporting", "immigration", "foreign-investment", "fema"]} />
 
         <GuideServiceBox path="/germany-to-india/common-mistakes" />
         <GuideCTA
@@ -222,12 +233,7 @@ export default function CommonMistakesPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/germany-to-india/faq"
-          seeAllLabel="See all 146 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -251,7 +257,7 @@ export default function CommonMistakesPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and German
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and German
           rules change often; confirm current requirements before acting.
         </p>
       </article>

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -47,10 +47,10 @@ export default function DataProtectionPdpoDpdpPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Data Protection for Hong Kong Groups in India: PDPO Principles, the DPDP Act and Rules, Cross-Border Transfers and Penalties"
+        headline="Data Protection for Hong Kong Groups in India"
         description="How Hong Kong's Personal Data (Privacy) Ordinance and India's Digital Personal Data Protection Act apply to a group with staff and customers in both: consent, notice, cross-border transfer, processors, breach notification and penalties of up to INR 250 crore."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -65,12 +65,10 @@ export default function DataProtectionPdpoDpdpPage() {
 
       <GuideHero
         eyebrow="Compliance: data protection"
-        title="Data Protection for Hong Kong Groups in India: PDPO Principles, the DPDP Act and Rules, Cross-Border Transfers and Penalties"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Data Protection for Hong Kong Groups in India"
+        updated="22 December 2026"
+        answer={
+          <>
           A Hong Kong group with an Indian subsidiary will handle personal data under two regimes: Hong
           Kong&apos;s Personal Data (Privacy) Ordinance (PDPO), built on six data protection principles, and
           India&apos;s Digital Personal Data Protection Act, 2023, whose Rules were notified on 13 November 2025
@@ -79,8 +77,11 @@ export default function DataProtectionPdpoDpdpPage() {
           to INR 250 crore. Cross-border transfers from India are allowed except to countries the government
           restricts; Hong Kong&apos;s cross-border transfer section of the PDPO has not been brought into force.
           Map data flows, prepare notices and agreements, and review before May 2027.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -181,7 +182,7 @@ export default function DataProtectionPdpoDpdpPage() {
         <p className="text-gray-600 leading-relaxed mb-10">Hong Kong&apos;s PDPO, the EU GDPR and India&apos;s DPDP Act share notice and purpose-limitation principles, but India&apos;s law relies more on consent and creates a Data Protection Board with power to impose large penalties.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -191,6 +192,7 @@ export default function DataProtectionPdpoDpdpPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["dpdp", "wages", "social-security", "arbitration"]} />
 
         <GuideServiceBox path="/hong-kong-to-india/data-protection-pdpo-dpdp" />
         <GuideCTA
@@ -199,12 +201,7 @@ export default function DataProtectionPdpoDpdpPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/hong-kong-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -227,7 +224,7 @@ export default function DataProtectionPdpoDpdpPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
       </article>

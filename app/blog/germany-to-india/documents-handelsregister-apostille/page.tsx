@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/germany-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for German companies" },
   { id: "list", label: "The document set for the parent" },
+  { id: "which-rule-sets-the-notary-and-apostille-requirement", label: "Which rule sets the notary and apostille requirement?" },
   { id: "apostille", label: "Notary, apostille and translation: how it works in Germany" },
   { id: "directors", label: "Directors: identity, address and signatures" },
   { id: "beneficial", label: "Showing who owns the parent" },
@@ -46,10 +47,10 @@ export default function DocumentsHandelsregisterApostillePage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Documents a German Company Must Prepare to Set Up an Indian Subsidiary: Handelsregister, Notary, Apostille and Translation"
+        headline="Documents a German Company Must Prepare to Set Up an Indian Subsidiary"
         description="The document checklist for a German parent forming an Indian subsidiary: Handelsregister extract, articles of association, shareholder resolution, certificate of representation by a notary, apostille from the Landgericht and English translation."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -64,20 +65,21 @@ export default function DocumentsHandelsregisterApostillePage() {
 
       <GuideHero
         eyebrow="Setup: documents and apostille"
-        title="Documents a German Company Must Prepare to Set Up an Indian Subsidiary: Handelsregister, Notary, Apostille and Translation"
-        updated="26 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Documents a German Company Must Prepare to Set Up an Indian Subsidiary"
+        updated="22 December 2026"
+        answer={
+          <>
           A German parent needs a certified set of company documents for the Indian incorporation: a current
           Handelsregister extract, the articles of association, a resolution approving the investment, and
           identity and address proof for each foreign director, notarised and apostilled. Germany has no central
           apostille office, so the Landgericht for the notary&apos;s or register&apos;s district issues it, and
           because German-language records need an English version, a sworn translation is usually the last step.
           Start this early, because translation and court processing can set the pace.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -140,6 +142,14 @@ export default function DocumentsHandelsregisterApostillePage() {
           </table>
         </div>
 
+        <h2 id="which-rule-sets-the-notary-and-apostille-requirement" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Which rule sets the notary and apostille requirement?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Rule 13(5) of the Companies (Incorporation) Rules, 2014 sets how a foreign subscriber&apos;s signature and address are proved. Documents signed in a Hague Apostille Convention country are notarised and apostilled; elsewhere they are notarised and authenticated by the Indian mission. The registrar rejects a filing whose names or addresses do not match across the set.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For German notarial documents the apostille normally comes from the president of the regional court (Landgericht); for Handelsregister extracts it also comes from the court side.
+        </p>
+
         <h2 id="apostille" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Notary, apostille and translation: how it works in Germany</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           Germany has no central apostille authority. Each Bundesland handles documents from its own courts, and
@@ -190,7 +200,7 @@ export default function DocumentsHandelsregisterApostillePage() {
         <p className="text-gray-600 leading-relaxed mb-10">In practice the German file has three parts: notarisation of the board resolution and signatures by a German notary, an apostille from the competent German authority, and the KYC documents the Indian bank will ask for. Because both countries belong to the Hague Apostille Convention, consularisation at the Indian embassy is not needed.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -200,6 +210,7 @@ export default function DocumentsHandelsregisterApostillePage() {
           and the{" "}
           <a href="https://www.bundesbank.de/en" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Deutsche Bundesbank</a>.
         </p>
+        <RuleSources ids={["apostille", "branch-liaison-project"]} />
 
         <GuideServiceBox path="/germany-to-india/documents-handelsregister-apostille" />
         <GuideCTA
@@ -208,12 +219,7 @@ export default function DocumentsHandelsregisterApostillePage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/germany-to-india/faq"
-          seeAllLabel="See all 146 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -238,7 +244,7 @@ export default function DocumentsHandelsregisterApostillePage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and German
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and German
           rules change often; confirm current requirements before acting.
         </p>
       </article>

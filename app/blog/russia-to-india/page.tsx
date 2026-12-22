@@ -1,3 +1,4 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
@@ -58,7 +59,6 @@ const seriesCards = [
   { title: "Selling, restructuring or closing", desc: "Options, FEMA pricing and tax on exit.", href: "/russia-to-india/exit-and-restructuring" },
   { title: "12 common mistakes", desc: "And the fix for each.", href: "/russia-to-india/common-mistakes" },
   { title: "Goods, trade and the EAEU talks", desc: "Customs, origin, sensitive sectors and procurement.", href: "/russia-to-india/goods-trade-customs-and-eaeu-fta" },
-  { title: "157 FAQs on setting up an India subsidiary", desc: "From pre-incorporation to closure.", href: "/russia-to-india/faq" },
 ]
 
 const faqs = [
@@ -86,7 +86,7 @@ export default function RussiaToIndiaHubPage() {
         headline="Set Up a Subsidiary in India from Russia"
         description="How Russian companies set up a subsidiary in India: FDI route, sanctions and banking, structure, incorporation, FEMA filings, the India-Russia tax treaty, documents, staff and compliance. By a Chartered Accountant."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en-RU"
       />
 
@@ -100,11 +100,9 @@ export default function RussiaToIndiaHubPage() {
         eyebrow="India Entry Services for Russian Companies"
         title="Set Up a Subsidiary in India from Russia"
         dek="We handle the FDI route, banking, incorporation, FEMA/RBI filings, the India-Russia treaty and the apostille for Russian companies entering India."
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="The short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A Russian company can set up an Indian subsidiary under India&apos;s normal FDI rules. Russia does not
           share a land border with India, so Press Note 3 (2020) does not apply to a Russian investor by
           nationality, and most sectors allow 100% investment under the Automatic Route, with approval needed
@@ -117,8 +115,11 @@ export default function RussiaToIndiaHubPage() {
           SPICe+ filing, a bank account and capital reported to the RBI. The 1997 tax treaty caps Indian
           withholding at 10% on dividends, interest, royalties and technical fees. There is no social security
           agreement.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -457,7 +458,7 @@ export default function RussiaToIndiaHubPage() {
           <strong>Setup fee (all-inclusive):</strong> AU Corporate&apos;s fee for setting up the subsidiary is USD
           750 to USD 1,000 for share capital up to ₹10 lakh (about RUB 845,000 at an indicative ₹1.18 per
           rouble, 27 October 2026 rate). The costing depends on your plan, and it does not include sanctions,
-          banking or approval work, which depends on the sector, structure and parties. You get the best pricing, better work support and a free first consultation.
+          banking or approval work, which depends on the sector, structure and parties. You get a fixed written fee, and the first consultation is free.
         </p>
 
         <div className="flex flex-wrap gap-4 items-center justify-between bg-[#fffbe6] border border-gold-dark rounded-xl p-5 mb-10">
@@ -551,8 +552,12 @@ export default function RussiaToIndiaHubPage() {
           and we coordinate with them.
         </p>
 
-        <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
+          Also written for Russian companies: <Link href="/russia-to-india/structure-options" className="text-blue-800 font-semibold hover:underline">Choosing an Indian Structure for a Russian Parent</Link>.
+        </p>
+
+        <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -562,6 +567,7 @@ export default function RussiaToIndiaHubPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "social-security", "apostille", "fema-reporting", "arbitration"]} />
 
         <GuideServiceBox path="/russia-to-india" />
         <GuideCTA
@@ -570,12 +576,7 @@ export default function RussiaToIndiaHubPage() {
         />
 
         <h2 id="faq" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/russia-to-india/faq"
-          seeAllLabel="See all 157 questions"
-          seeAllDescription="Plain answers from pre-incorporation to closure, including the FDI route, sanctions, the treaty, documents, staff, data and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources and how this page is maintained</h2>
         <GuideSources
@@ -591,7 +592,7 @@ export default function RussiaToIndiaHubPage() {
         />
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Russian
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Russian
           rules change often; confirm current requirements before acting.
         </p>
       </article>

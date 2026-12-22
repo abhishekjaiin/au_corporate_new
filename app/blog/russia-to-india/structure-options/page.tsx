@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/russia-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Russian companies" },
   { id: "options", label: "The options compared" },
+  { id: "which-registration-does-each-structure-need", label: "Which registration does each structure need?" },
   { id: "bank-test", label: "The banking test" },
   { id: "jv", label: "Joint ventures with Indian partners" },
   { id: "project", label: "Project offices for contracts" },
@@ -45,6 +46,16 @@ const faqs = [
   { q: "Can a Russian company invest in an Indian LLP?", a: "Yes, on the Automatic Route, but only in sectors open to 100% foreign investment without performance conditions." },
   { q: "Can a Russian company open a branch office in India?", a: "Yes, through an AD bank on Form FNC, if the parent has a five-year profit record and net worth of at least USD 100,000. The branch is taxed at the foreign company rate and the parent is directly liable for it." },
   { q: "Is a joint venture easier to bank than a wholly owned company?", a: "Often, yes. An established Indian partner with an existing banking relationship can make account opening and payment reviews smoother, provided the ownership chain is fully disclosed." },
+  { q: "What is the Automatic Route?", a: "The route under the FDI Policy that lets a foreign investor invest in a permitted sector without government approval, subject to reporting to the RBI. It is generally available to Russian investors." },
+  { q: "Which sectors restrict foreign investment in India?", a: "Some sectors have caps or need approval for all foreign investors, such as defence above 74%, multi-brand retail and certain media and financial activities. Some are prohibited." },
+  { q: "What do I need for a branch office?", a: "A net worth of USD 100,000 and a profit record for the preceding five years, with RBI approval." },
+  { q: "Is a joint venture easier?", a: "It can open access to a partner, licences and a market, but needs strong governance and sanctions terms." },
+  { q: "Why is a branch harder to bank?", a: "The Russian parent itself is the account holder, which attracts the strongest due diligence." },
+  { q: "How are branches taxed?", a: "As foreign companies on Indian profits at a higher rate, with surcharge and cess; check the current rates." },
+  { q: "Can a Russian company own 100% of an Indian subsidiary?", a: "Yes, in sectors that allow 100% foreign investment under the Automatic Route. Russia does not share a land border with India, so Press Note 3 does not apply by nationality. Sector caps still apply, for example defence above 74% needs approval." },
+  { q: "What is the best structure for a Russian company in India?", a: "For most, a wholly owned private limited company, because it limits liability and is easier to bank, fund and exit." },
+  { q: "What do I need for a liaison office?", a: "A net worth of USD 50,000 and a profit record for three years, with RBI approval. It cannot earn income." },
+  { q: "Can I use an LLP?", a: "In sectors with 100% automatic FDI and no performance-linked conditions." },
 ]
 
 const relatedCards = [
@@ -59,10 +70,10 @@ export default function StructureOptionsPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Choosing an Indian Structure for a Russian Parent: Private Limited, LLP, Branch, Liaison Office, Project Office and Joint Venture"
+        headline="Choosing an Indian Structure for a Russian Parent"
         description="Compare Indian structures for a Russian company: wholly owned private limited company, LLP, branch, liaison and project office, and joint venture, with tax, approval, liability, sanctions and exit points."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -77,15 +88,16 @@ export default function StructureOptionsPage() {
 
       <GuideHero
         eyebrow="Setup: structure"
-        title="Choosing an Indian Structure for a Russian Parent: Private Limited, LLP, Branch, Liaison Office, Project Office and Joint Venture"
-        updated="13 November 2026"
+        title="Choosing an Indian Structure for a Russian Parent"
+        updated="22 December 2026"
+        answer={
+          <>
+          Most Russian companies use a private limited subsidiary in India, often wholly owned, sometimes as a joint venture with an Indian partner in energy, engineering or pharmaceuticals. Press Note 3 does not apply to Russia, so the subsidiary can use the Automatic Route in most sectors. Branch, liaison and project offices need RBI approval, and for a Russian parent the practical test for any structure is whether Indian banks will open and operate its accounts.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Most Russian companies use a private limited subsidiary in India, often wholly owned, sometimes as a joint venture with an Indian partner in energy, engineering or pharmaceuticals. Press Note 3 does not apply to Russia, so the subsidiary can use the Automatic Route in most sectors. Branch, liaison and project offices need RBI approval, and for a Russian parent the practical test for any structure is whether Indian banks will open and operate its accounts.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -166,6 +178,14 @@ export default function StructureOptionsPage() {
             </tbody>
           </table>
         </div>
+        <h2 id="which-registration-does-each-structure-need" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Which registration does each structure need?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A subsidiary is a new Indian company incorporated under the Companies Act, 2013. A branch, liaison or project office is the Russian company itself: it applies in Form FNC under the FEMA (Establishment in India of a Branch Office, Liaison Office, Project Office or any other Place of Business) Regulations, 2016, then files Form FC-1 with the Registrar within 30 days under section 380. An LLP needs a sector with 100% automatic-route investment.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For example, an OOO or AO that only wants to meet customers can use a liaison office. One that will hire engineers or invoice Indian customers normally needs the subsidiary.
+        </p>
+
         <h2 id="bank-test" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The banking test</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           For a Russian parent the entity choice is also a banking choice. A subsidiary or joint venture is an Indian company that opens its own accounts, with the Russian ownership disclosed and screened. Branch and liaison offices are part of the Russian company, so the bank screens the parent directly for every operation. Most Russian groups find a subsidiary easier to bank, especially with an Indian partner or a clear ownership chart.
@@ -261,12 +281,7 @@ export default function StructureOptionsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/russia-to-india/faq"
-          seeAllLabel="See all Russian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Russian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -274,6 +289,7 @@ export default function StructureOptionsPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["branch-liaison-project", "foreign-investment"]} />
         <GuideSources
           sources={[
             { label: "DPIIT: Consolidated FDI Policy", href: "https://dpiit.gov.in" },
@@ -289,7 +305,7 @@ export default function StructureOptionsPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

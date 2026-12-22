@@ -1,19 +1,19 @@
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: { absolute: "Company Registration in Mumbai for Foreign Companies" },
-  description: "How a foreign company registers a company in Mumbai: the Registrar, Maharashtra shops and establishments and professional tax rules, offices, talent and timeline.",
+  title: { absolute: "Company Registration in Mumbai: ROC, Licences and Rules" },
+  description: "Company registration in Mumbai for foreign companies: Mumbai-I or Navi Mumbai Registrar, RBI, SEBI and IRDAI licences, professional tax and office areas.",
   alternates: { canonical: "https://www.theaucorp.com/company-registration-in-mumbai" },
   openGraph: {
     type: "article",
-    images: [{ url: "https://www.theaucorp.com/og?title=Company%20Registration%20in%20Mumbai%20for%20Foreign%20Companies", width: 1200, height: 630, alt: "Company Registration in Mumbai for Foreign Companies" }],
+    images: [{ url: "https://www.theaucorp.com/og?title=Company%20Registration%20in%20Mumbai%3A%20ROC%2C%20Licences%20and%20Rules", width: 1200, height: 630, alt: "Company Registration in Mumbai: ROC, Licences and Rules" }],
     siteName: "AU Corporate",
-    title: "Company Registration in Mumbai for Foreign Companies",
-    description: "How a foreign company registers a company in Mumbai: the Registrar, Maharashtra shops and establishments and professional tax rules, offices, talent and timeline.",
+    title: "Company Registration in Mumbai: ROC, Licences and Rules",
+    description: "Company registration in Mumbai for foreign companies: Mumbai-I or Navi Mumbai Registrar, RBI, SEBI and IRDAI licences, professional tax and office areas.",
     url: "https://www.theaucorp.com/company-registration-in-mumbai",
     locale: "en_IN",
   },
-  twitter: { card: "summary_large_image", title: "Company Registration in Mumbai for Foreign Companies", description: "How a foreign company registers a company in Mumbai: the Registrar, Maharashtra shops and establishments and professional tax rules, offices, talent and timeline." },
+  twitter: { card: "summary_large_image", title: "Company Registration in Mumbai: ROC, Licences and Rules", description: "Company registration in Mumbai for foreign companies: Mumbai-I or Navi Mumbai Registrar, RBI, SEBI and IRDAI licences, professional tax and office areas." },
 }
 
 export default function Layout({ children }: { children: React.ReactNode }) {

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -39,6 +39,7 @@ const relatedCards = [
   { title: "Payroll and expat services", desc: "Payroll, provident fund, ESI and expat tax.", href: "/payroll-expat-services" },
   { title: "Cost of hiring employees in India", desc: "What an employee costs on top of salary.", href: "/cost-of-hiring-employees-in-india" },
   { title: "Labour codes for US employers", desc: "Comparison with US practice.", href: "/usa-to-india/indian-labour-codes-for-us-employers" },
+  { title: "Terminating employees in India", desc: "Notice, 15 days' pay a year and final settlement.", href: "/terminating-employees-in-india" },
 ]
 
 export default function NewLabourCodesIndia50PercentWageRuleGratuityPage() {
@@ -49,19 +50,21 @@ export default function NewLabourCodesIndia50PercentWageRuleGratuityPage() {
         headline={"India's New Labour Codes for Employers: The 50% Wage Rule, Gratuity and What Changed"}
         description={"What India's four labour codes, in force since 21 November 2025, mean for employers: the 50% wage rule, gratuity for fixed-term staff, wage payment deadlines, working hours and retrenchment thresholds."}
         datePublished="2026-11-07"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en"
       />
 
       <Breadcrumb items={[{ label: "New Labour Codes" }]} />
 
-      <GuideHero eyebrow={"Employment law update"} title={"India's New Labour Codes for Employers: The 50% Wage Rule, Gratuity and What Changed"} updated="13 November 2026" />
+      <GuideHero eyebrow={"Employment law update"} title={"India's New Labour Codes for Employers: The 50% Wage Rule, Gratuity and What Changed"} updated="22 December 2026"
+        answer={
+          <>
+          India&apos;s four labour codes, on wages, industrial relations, social security, and occupational safety and working conditions, replaced 29 older labour laws and have been in force since 21 November 2025, with central and state rules following. The change most employers notice first is the 50% wage rule: if allowances excluded from wages exceed half of total remuneration, the excess counts as wages, which raises provident fund and gratuity costs for many salary structures. Fixed-term employees now earn gratuity after one year, wages must be paid by set deadlines, final settlements are due within two working days of exit, and the threshold for prior approval of layoffs and closures rises to establishments with 300 workers.
+          </>
+        }
+      />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          India&apos;s four labour codes, on wages, industrial relations, social security, and occupational safety and working conditions, replaced 29 older labour laws and have been in force since 21 November 2025, with central and state rules following. The change most employers notice first is the 50% wage rule: if allowances excluded from wages exceed half of total remuneration, the excess counts as wages, which raises provident fund and gratuity costs for many salary structures. Fixed-term employees now earn gratuity after one year, wages must be paid by set deadlines, final settlements are due within two working days of exit, and the threshold for prior approval of layoffs and closures rises to establishments with 300 workers.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <h2 id="four-codes" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The four labour codes</h2>
@@ -152,7 +155,7 @@ export default function NewLabourCodesIndia50PercentWageRuleGratuityPage() {
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate helps</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          AU Corporate is a pan-India firm of Chartered Accountants and Company Secretaries, serving foreign companies since 2016. We handle the Indian side end to end, with the best pricing, better work support and a free first consultation.
+          AU Corporate is a pan-India firm of Chartered Accountants and Company Secretaries, serving foreign companies since 2016. We handle the Indian side end to end, with a fixed written fee and a free first consultation.
         </p>
         <GuideCTA title={"Updating Your Payroll for the Labour Codes?"} description={"Send us your salary structures and we will check them against the 50% wage rule and estimate the effect on gratuity and provident fund."} />
 
@@ -165,6 +168,7 @@ export default function NewLabourCodesIndia50PercentWageRuleGratuityPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["social-security", "wages"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Labour and Employment", href: "https://labour.gov.in/" },
@@ -173,7 +177,7 @@ export default function NewLabourCodesIndia50PercentWageRuleGratuityPage() {
         />
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
         </p>
       </article>
 

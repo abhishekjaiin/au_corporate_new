@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const HUB_URL = "https://www.theaucorp.com/australia-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Australian companies" },
   { id: "list", label: "Document checklist" },
+  { id: "which-rule-sets-the-notary-and-apostille-requirement", label: "Which rule sets the notary and apostille requirement?" },
   { id: "sequence", label: "Notarise first, then apostille" },
   { id: "states", label: "Notaries, states and territories" },
   { id: "tips", label: "Practical tips" },
@@ -62,7 +63,7 @@ export default function DocumentsAndApostillePage() {
         headline="Documents Required from the Australian Parent, and How to Get Them Apostilled"
         description="Which documents an Australian parent must prepare to incorporate an Indian subsidiary, and how notarisation and DFAT apostille work for Australian company documents."
         datePublished="2026-10-15"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={HUB_URL}
         inLanguage="en-AU"
       />
@@ -78,18 +79,19 @@ export default function DocumentsAndApostillePage() {
       <GuideHero
         eyebrow="Enter: documents"
         title="Documents Required from the Australian Parent, and How to Get Them Apostilled"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           An Australian parent typically provides its ASIC company extract (or Certificate of Registration),
           constitution, a directors&apos; resolution authorising the investment and the signatory, and identity
           and address proofs of its signatory and directors. These Australian documents are notarised and then
           apostilled by the Department of Foreign Affairs and Trade (DFAT) before use in India. Apostille
           preparation is usually the longest step of incorporation, so start it first.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -149,6 +151,14 @@ export default function DocumentsAndApostillePage() {
             </tbody>
           </table>
         </div>
+
+        <h2 id="which-rule-sets-the-notary-and-apostille-requirement" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Which rule sets the notary and apostille requirement?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Rule 13(5) of the Companies (Incorporation) Rules, 2014 sets how a foreign subscriber&apos;s signature and address are proved. Documents signed in a Hague Apostille Convention country are notarised and apostilled; elsewhere they are notarised and authenticated by the Indian mission. The registrar rejects a filing whose names or addresses do not match across the set.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For Australian documents the apostille comes from the Department of Foreign Affairs and Trade (DFAT).
+        </p>
 
         <h2 id="sequence" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Notarise first, then apostille</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -225,7 +235,7 @@ export default function DocumentsAndApostillePage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources:{" "}
           <a href="https://www.mca.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Corporate Affairs</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -233,6 +243,7 @@ export default function DocumentsAndApostillePage() {
           and the{" "}
           <a href="https://www.gst.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">GST portal</a>.
         </p>
+        <RuleSources ids={["apostille", "fema-reporting", "branch-liaison-project"]} />
 
         <GuideServiceBox path="/australia-to-india/documents-and-apostille" />
         <GuideCTA
@@ -241,7 +252,7 @@ export default function DocumentsAndApostillePage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList faqs={faqs} seeAllHref="/australia-to-india/faq" seeAllCount={266} />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -266,7 +277,7 @@ export default function DocumentsAndApostillePage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Australian
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Australian
           rules change often; confirm current requirements before acting.
         </p>
       </article>

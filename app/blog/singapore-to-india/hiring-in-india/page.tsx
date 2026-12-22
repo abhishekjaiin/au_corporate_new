@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -34,7 +34,7 @@ const faqs = [
   { q: "What benefits should a Singapore company offer employees in India?", a: "The statutory benefits are provident fund (Singapore citizens are exempt under the CECA, but Singapore permanent residents and Indian staff are not), ESI health cover for employees earning up to ₹21,000 a month, gratuity after five years' service and paid leave under state law. CPF and MediSave do not carry over, so most Singapore companies also add group health insurance for the employee and family, plus term life and accident cover, to match the Indian market." },
   { q: "What is gratuity?", a: "A lump sum paid on exit after a minimum period of continuous service, calculated from the last drawn basic pay and years of service." },
   { q: "Do Indian employees need ESI?", a: "Employees below the wage ceiling in covered areas are covered by the ESI scheme, with contributions from employer and employee." },
-  { q: "When did the labour codes come into force?", a: "The four labour codes were reported to have come into force on 21 November 2025. Rules and state implementation are still developing, so confirm the current position." },
+  { q: "When did the labour codes come into force?", a: "The four labour codes came into force on 21 November 2025. The final central rules were notified in May 2026; state rules differ, so check the state where your staff work." },
   { q: "Can I give Indian employees shares in the Singapore parent?", a: "Yes, subject to the foreign investment rules for residents. They are taxed as a perquisite on exercise, and the employee reports foreign assets in the Indian return." },
   { q: "Is an Employer of Record a long-term solution?", a: "Not usually. It suits a pilot. For a stable team, a subsidiary gives control, brand and a clean legal position." },
   { q: "Can the Indian payroll be outsourced?", a: "Yes. Many {a}-owned companies outsource payroll processing, statutory filings and payslips to an Indian firm, while HR decisions stay in-house." },
@@ -56,7 +56,7 @@ export default function HiringInIndiaPage() {
         headline="Hiring in India as a Singapore Employer: What Changes from Singapore Practice"
         description="A comparison for Singapore HR teams hiring in India: employment contracts, provident fund, ESI, gratuity, labour codes, notice and termination, payroll tax and share plans, set against Singapore practice."
         datePublished="2026-10-21"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-SG"
       />
@@ -72,19 +72,20 @@ export default function HiringInIndiaPage() {
       <GuideHero
         eyebrow="People: hiring in India"
         title="Hiring in India as a Singapore Employer: What Changes from Singapore Practice"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Hiring in India works differently from Singapore: the contract is regulated by statute and state
           rules, provident fund and ESI are mandatory for most employees, gratuity builds after service, and
           notice and termination follow the labour codes, shops and establishment laws and the contract. An
           Indian subsidiary is the usual employer, running payroll with monthly Withholding Tax on salary,
           provident fund and ESI. Singapore teams used to CPF and the Employment Act should plan for more
           statutory components, not fewer.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -105,7 +106,7 @@ export default function HiringInIndiaPage() {
                 ["Provident fund", "Employer and employee contributions through the EPFO for covered establishments and employees"],
                 ["ESI", "Health insurance scheme for employees below the wage ceiling, in covered areas"],
                 ["Gratuity", "Lump sum after continuous service, payable on exit, with a minimum service period"],
-                ["Labour codes", "The four labour codes were reported to be brought into force on 21 November 2025; state rules and transition steps continue"],
+                ["Labour codes", "The four labour codes came into force on 21 November 2025; state rules and transition steps continue"],
                 ["Payroll tax", "Withholding Tax on salary under Section 392 of the Income-tax Act, 2025, deposited by the 7th of the following month"],
                 ["Equity", "Parent shares or options can be offered; taxed as a perquisite on exercise and capital gains on sale"],
               ].map(([k, v]) => (
@@ -173,7 +174,7 @@ export default function HiringInIndiaPage() {
         <h2 id="labour-codes" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The labour codes</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           India has consolidated twenty-nine central labour laws into four codes: wages, industrial relations,
-          social security and occupational safety. They were reported to have come into force on 21 November
+          social security and occupational safety. They came into force on 21 November
           2025, with rules and state implementation still developing. Singapore HR teams should assume rules for
           wages, overtime, fixed-term employment and gratuity are being updated, and ask the payroll provider
           for a short list of changes each quarter.
@@ -230,7 +231,7 @@ export default function HiringInIndiaPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -240,6 +241,7 @@ export default function HiringInIndiaPage() {
           and the{" "}
           <a href="https://www.sal.org.sg/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Singapore Academy of Law (apostilles)</a>.
         </p>
+        <RuleSources ids={["social-security", "wages", "immigration", "dpdp"]} />
 
         <GuideServiceBox path="/singapore-to-india/hiring-in-india" />
         <GuideCTA
@@ -248,12 +250,7 @@ export default function HiringInIndiaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/singapore-to-india/faq"
-          seeAllLabel="See all 143 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -277,7 +274,7 @@ export default function HiringInIndiaPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Singapore
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
       </article>

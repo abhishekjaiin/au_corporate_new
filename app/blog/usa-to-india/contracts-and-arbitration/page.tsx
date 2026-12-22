@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/usa-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for US companies" },
   { id: "which", label: "Which contracts an Indian subsidiary needs" },
+  { id: "can-a-us-court-judgment-be-enforced-directly-in-india", label: "Can a US court judgment be enforced directly in India?" },
   { id: "clause", label: "Writing a good arbitration clause" },
   { id: "enforce", label: "Enforcing an award" },
   { id: "seat", label: "Seat in India or abroad" },
@@ -40,6 +41,7 @@ const faqs = [
   { q: "Can an intercompany loan be repaid to the US parent?", a: "An intercompany loan can be repaid to the US parent under the ECB terms. Principal and interest are paid through the bank, interest attracts Withholding Tax subject to treaty relief, and the repayment is reported to the RBI. Repaying outside the approved terms can be a FEMA violation, so the schedule should be followed." },
   { q: "Does the subsidiary reimburse the parent for ESOP costs?", a: "An Indian subsidiary often reimburses the parent for ESOP costs through a cost recharge under an agreement. Deductibility, transfer pricing and Withholding Tax on these recharges are frequently disputed, so the arrangement should be documented carefully from the start." },
   { q: "Is there a time limit for arbitration awards in India?", a: "A domestic arbitration award in India must be made within 12 months of the completion of pleadings, extendable by 6 months with the parties' consent (Section 29A of the Arbitration and Conciliation Act, 1996). International commercial arbitration is not covered by this limit." },
+  { q: "Why do we need a contract with the US parent?", a: "A contract with the US parent is needed because an intercompany agreement is the foundation for deductions, transfer pricing, GST, FEMA compliance and any later tax dispute. It should cover the scope of services, pricing, IP ownership, payment terms, confidentiality and termination, be signed before services begin, and match what actually happens." },
 ]
 
 const relatedCards = [
@@ -60,7 +62,7 @@ export default function ContractsAndArbitrationPage() {
         headline="Contracts and Arbitration in India for US Companies"
         description="Intercompany and customer contracts for an Indian subsidiary, governing law, arbitration clauses, the New York Convention and enforcing awards in India."
         datePublished="2026-10-07"
-        dateModified="2026-10-14"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
       />
 
@@ -75,17 +77,18 @@ export default function ContractsAndArbitrationPage() {
       <GuideHero
         eyebrow="Defend: contracts and arbitration"
         title="Contracts and Arbitration in India for US Companies"
-        updated="14 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Put the key terms in writing before work starts: an intercompany agreement with the parent, customer
           and vendor contracts, and employment and IP terms. Use an arbitration clause that names the seat, the
           rules and the language. India is a party to the New York Convention, which helps foreign awards be
           enforced here, subject to the conditions of Indian law.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -152,6 +155,11 @@ export default function ContractsAndArbitrationPage() {
           </table>
         </div>
 
+        <h2 id="can-a-us-court-judgment-be-enforced-directly-in-india" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Can a US court judgment be enforced directly in India?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          No. The USA is not a notified reciprocating territory under section 44A of the Code of Civil Procedure, 1908, so the winner files a fresh suit in India on the judgment, within three years. An arbitral award made in a New York Convention country that India has notified is enforced directly under Part II of the Arbitration and Conciliation Act, 1996, which is why most contracts choose arbitration.
+        </p>
+
         <h2 id="clause" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Writing a good arbitration clause</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
           <li>Name the seat of arbitration; it decides which court supervises the process.</li>
@@ -205,7 +213,7 @@ export default function ContractsAndArbitrationPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources:{" "}
           <a href="https://www.mca.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Corporate Affairs</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -213,6 +221,7 @@ export default function ContractsAndArbitrationPage() {
           and the{" "}
           <a href="https://www.gst.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">GST portal</a>.
         </p>
+        <RuleSources ids={["arbitration", "cgst", "social-security", "civil-procedure"]} />
 
         <GuideServiceBox path="/usa-to-india/contracts-and-arbitration" />
         <GuideCTA
@@ -221,12 +230,7 @@ export default function ContractsAndArbitrationPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 320 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -250,7 +254,7 @@ export default function ContractsAndArbitrationPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

@@ -9,7 +9,7 @@ export function InquiryForm({
   eyebrow = 'Talk to us',
   checklist = [
     'Entry structure recommendation',
-    'Documents and steps from the US parent',
+    'Documents your parent company must sign, notarise and apostille',
     'Compliance and tax overview for your case',
   ],
 }: {

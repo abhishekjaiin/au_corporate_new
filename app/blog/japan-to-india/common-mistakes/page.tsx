@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/japan-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Japanese companies" },
   { id: "ten", label: "The ten mistakes" },
+  { id: "what-does-the-most-common-mistake-cost", label: "What does the most common mistake cost?" },
   { id: "approvals", label: "Fitting Indian deadlines into Japanese approvals" },
   { id: "before-filing", label: "Before you file anything" },
   { id: "fema-penalties", label: "What a FEMA mistake costs" },
@@ -53,7 +54,7 @@ export default function CommonMistakesPage() {
         headline="Ten Mistakes Japanese Companies Make When Setting Up in India, and How to Avoid Them"
         description="The ten most common and costly mistakes Japanese companies make when setting up an Indian subsidiary, and how to avoid each. Includes a pre-filing checklist."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -69,14 +70,15 @@ export default function CommonMistakesPage() {
       <GuideHero
         eyebrow="Avoid the pitfalls"
         title="Ten Mistakes Japanese Companies Make When Setting Up in India, and How to Avoid Them"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          The ten mistakes we see most often from Japanese parents are not about Indian law being hard; they come from carrying Japanese habits into a different system. Slow internal approvals collide with fixed Indian deadlines, documents are prepared in the wrong order for the apostille, chuzaiin cross into permanent establishment territory, and Japanese employment and pricing practices are copied without change. Each is avoidable with a plan made before incorporation.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          The ten mistakes we see most often from Japanese parents are not about Indian law being hard; they come from carrying Japanese habits into a different system. Slow internal approvals collide with fixed Indian deadlines, documents are prepared in the wrong order for the apostille, chuzaiin cross into permanent establishment territory, and Japanese employment and pricing practices are copied without change. Each is avoidable with a plan made before incorporation.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -171,6 +173,14 @@ export default function CommonMistakesPage() {
             </tbody>
           </table>
         </div>
+        <h2 id="what-does-the-most-common-mistake-cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does the most common mistake cost?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The most common miss is a late FC-GPR. The Late Submission Fee is ₹7,500 plus 0.025% of the amount for each year of delay. FEMA contraventions that cannot be fixed that way go to compounding, and the penalty in law can reach three times the sum involved (section 13 of FEMA, 1999).
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          On a JPY 30,000,000 share issue reported two years late, the fee would be ₹7,500 plus about JPY 15,000. Diary the 30 days on the day the shares are allotted, not the day the money arrives.
+        </p>
+
         <h2 id="approvals" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Fitting Indian deadlines into Japanese approvals</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Indian timelines start from events: receipt of money, allotment, incorporation, year end. Japanese approvals start from the calendar of meetings. The fix is to approve a package once, covering the capital, the valuation range, the board authority to allot and the bank mandate, so that local management can act within the Indian clocks without returning to Tokyo for each step.
@@ -193,6 +203,13 @@ export default function CommonMistakesPage() {
         </p>
 
 
+        <p className="text-gray-600 leading-relaxed mb-10">
+          To avoid the less obvious mistakes, read <Link href="/japan-to-india/data-protection-appi-dpdp" className="text-blue-800 font-semibold hover:underline">Data Protection for Japanese Companies in India</Link>,{" "}
+          <Link href="/japan-to-india/esop" className="text-blue-800 font-semibold hover:underline">ESOPs for Indian Employees of a Japanese Parent</Link>,{" "}
+          <Link href="/japan-to-india/global-vat" className="text-blue-800 font-semibold hover:underline">Global VAT for Japanese Companies</Link>{" "}
+          and <Link href="/japan-to-india/india-japan-cepa" className="text-blue-800 font-semibold hover:underline">The India-Japan CEPA Explained for Japanese Companies</Link> as well.
+        </p>
+
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           We plan the incorporation around your internal approval cycle, prepare the document checklist in the order MOFA and the Indian Registrar expect, and run the filings and deadlines after incorporation.
@@ -208,12 +225,7 @@ export default function CommonMistakesPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all Japanese FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Japanese parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -221,6 +233,7 @@ export default function CommonMistakesPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["fema-reporting", "social-security", "fema", "apostille", "wages"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
@@ -236,7 +249,7 @@ export default function CommonMistakesPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

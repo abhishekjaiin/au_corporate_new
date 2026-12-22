@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/hong-kong-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Hong Kong companies" },
   { id: "steps", label: "Steps in order" },
+  { id: "what-must-be-filed-after-the-certificate-of-incorporation", label: "What must be filed after the certificate of incorporation?" },
   { id: "time", label: "Timeline" },
   { id: "director", label: "Directors and the resident director" },
   { id: "costs", label: "Cost planning" },
@@ -29,12 +30,16 @@ const toc = [
 const faqs = [
   { q: "How long does it take to set up an Indian company from Hong Kong?", a: "After the approval and documents are ready, about two to three weeks for incorporation. The Press Note 3 approval is the long step." },
   { q: "What form is used to incorporate?", a: "SPICe+ with AGILE-PRO-S, which also gives PAN, TAN, GST, EPFO and ESIC registrations where applicable." },
-  { q: "Do I need a resident director?", a: "Yes. At least one director must have stayed in India for 182 days or more in the previous financial year." },
+  { q: "Do I need a resident director?", a: "Yes. At least one director must have stayed in India for 182 days or more during the financial year." },
   { q: "Can a Hong Kong company be the shareholder?", a: "Yes, subject to the sector cap and Press Note 3 approval. A private limited company needs at least two shareholders." },
   { q: "When must shares be allotted after the money arrives?", a: "Within 60 days of receipt. Form FC-GPR is due within 30 days of allotment." },
   { q: "When is the declaration of commencement due?", a: "Form INC-20A within 180 days of incorporation, before starting business or using the subscription money." },
   { q: "Do directors need a DIN and DSC?", a: "Yes. Each director needs a Director Identification Number and a Digital Signature Certificate." },
   { q: "Can a branch be used instead of a subsidiary?", a: "Only with a large track record and Reserve Bank approval. See the structure options." },
+  { q: "Can a Hong Kong resident be a director of an Indian company?", a: "Yes, with a Director Identification Number and a Digital Signature Certificate. Clearance requirements for land-border country citizens should be confirmed for the director's passport." },
+  { q: "What accounting standards does an Indian subsidiary follow?", a: "The Companies Act, 2013 and, above the thresholds, Indian Accounting Standards (Ind AS), which are converged with IFRS. A Hong Kong parent reporting under Hong Kong Financial Reporting Standards will need a bridge for consolidation." },
+  { q: "Can the Indian subsidiary employ Hong Kong nationals?", a: "Yes, with an employment visa (salary floor USD 25,000 a year, with exceptions) and registration. A business visa is not for hands-on work. See our page on relocating staff." },
+  { q: "What is SPICe+?", a: "The integrated online incorporation form of the Ministry of Corporate Affairs, which can also apply for PAN, TAN and other registrations together." },
 ]
 
 const relatedCards = [
@@ -49,10 +54,10 @@ export default function IncorporationStepsPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="How to Incorporate a Private Limited Company in India as a Hong Kong Parent: Approval, SPICe+, Bank Account and Post-Incorporation Filings"
+        headline="How to Incorporate a Private Limited Company in India as a Hong Kong Parent"
         description="Step-by-step route for a Hong Kong parent to set up an Indian private limited company: Press Note 3 approval, name, SPICe+, DIN and DSC, resident director, PAN and TAN, bank account, capital inflow, FC-GPR and first filings."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -67,20 +72,21 @@ export default function IncorporationStepsPage() {
 
       <GuideHero
         eyebrow="Setup: step by step"
-        title="How to Incorporate a Private Limited Company in India as a Hong Kong Parent: Approval, SPICe+, Bank Account and Post-Incorporation Filings"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="How to Incorporate a Private Limited Company in India as a Hong Kong Parent"
+        updated="22 December 2026"
+        answer={
+          <>
           A Hong Kong parent normally sets up a wholly owned private limited company. Plan first for the Press
           Note 3 approval, then the Indian steps: reserve the name, file SPICe+ with a resident director, open
           the bank account and receive the capital, allot shares within 60 days and file Form FC-GPR within 30
           days of allotment. After the Indian approval is in hand, incorporation takes about two to three weeks;
           the approval, not the incorporation, is the long part. Foreign nationals can be directors, but at
           least one director must have stayed in India for 182 days or more in the previous year.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -126,6 +132,14 @@ export default function IncorporationStepsPage() {
           <li><strong>Post-incorporation.</strong> Appoint the first auditor within 30 days, hold the first board meeting within 30 days, file INC-20A within 180 days, set up registers and payroll. See <Link href="/hong-kong-to-india/compliance-calendar" className="text-blue-800 font-semibold hover:underline">compliance calendar</Link>.</li>
         </ol>
 
+        <h2 id="what-must-be-filed-after-the-certificate-of-incorporation" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What must be filed after the certificate of incorporation?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Three deadlines start at incorporation: appoint the first auditor within 30 days (section 139(6)), issue share certificates within two months (section 56(4)) and file Form INC-20A within 180 days, after the subscribers have paid for their shares (section 10A). Until INC-20A is filed the company cannot start business or borrow.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For a Hong Kong parent the money is the usual cause of delay. The Limited company that subscribes must pay for the shares from its own bank account, and only then can Form INC-20A be filed.
+        </p>
+
         <h2 id="time" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Timeline</h2>
         <div className="overflow-x-auto mb-8">
           <table className="w-full border-collapse border border-gray-300 text-sm">
@@ -156,7 +170,7 @@ export default function IncorporationStepsPage() {
 
         <h2 id="director" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Directors and the resident director</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
-          <li>A private company needs at least two directors. At least one must be resident in India, meaning 182 days or more in the previous financial year.</li>
+          <li>A private company needs at least two directors. At least one must be resident in India, meaning 182 days or more during the financial year.</li>
           <li>Citizens of land-border countries need Ministry of Home Affairs clearance. Plan for it if any director holds a PRC passport.</li>
           <li>Foreign directors need a registered office address in India for the company, not their own.</li>
           <li>Appoint an Indian resident director early. A relocated manager or an adviser-nominated director are common routes.</li>
@@ -205,7 +219,7 @@ export default function IncorporationStepsPage() {
         <p className="text-gray-700 mb-4">Keep a second certified set of documents for the bank.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -215,6 +229,7 @@ export default function IncorporationStepsPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "companies", "fema-reporting", "cgst", "apostille"]} />
 
         <GuideServiceBox path="/hong-kong-to-india/incorporation-steps" />
         <GuideCTA
@@ -223,12 +238,7 @@ export default function IncorporationStepsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/hong-kong-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -251,7 +261,7 @@ export default function IncorporationStepsPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
       </article>

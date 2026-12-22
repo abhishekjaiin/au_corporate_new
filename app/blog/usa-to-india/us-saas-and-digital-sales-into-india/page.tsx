@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -51,10 +51,10 @@ export default function UsSaasAndDigitalSalesIntoIndiaPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Selling Software and Online Services from the US to Indian Customers: OIDAR GST Registration, Reverse Charge, Withholding Tax, Royalty Characterisation and the End of the Equalisation Levy"
+        headline="Selling Software and Online Services from the US to Indian Customers"
         description="How a US software or digital business is taxed when it sells to India without a local entity: GST on online information and database access services, B2B reverse charge, income tax withholding and the royalty question, the abolition of the equalisation levy, significant economic presence and when to add a local company."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-US"
       />
@@ -69,12 +69,10 @@ export default function UsSaasAndDigitalSalesIntoIndiaPage() {
 
       <GuideHero
         eyebrow="Tax: digital sales"
-        title="Selling Software and Online Services from the US to Indian Customers: OIDAR GST Registration, Reverse Charge, Withholding Tax, Royalty Characterisation and the End of the Equalisation Levy"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Selling Software and Online Services from the US to Indian Customers"
+        updated="22 December 2026"
+        answer={
+          <>
           A US company that sells software as a service, apps, online content or other digital services to
           customers in India must look at three taxes. Goods and services tax applies to online information and
           database access or retrieval services, called OIDAR, and a foreign supplier selling to non-taxable
@@ -86,8 +84,11 @@ export default function UsSaasAndDigitalSalesIntoIndiaPage() {
           abolished, with the 6% levy removed from 1 April 2025 and the 2% levy from 1 August 2024. If the
           volume of Indian customers grows, a local company may still be worth it for invoicing, support and
           contract reasons.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -231,7 +232,7 @@ export default function UsSaasAndDigitalSalesIntoIndiaPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -241,6 +242,7 @@ export default function UsSaasAndDigitalSalesIntoIndiaPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["cgst", "igst"]} />
 
         <GuideServiceBox path="/usa-to-india/us-saas-and-digital-sales-into-india" />
         <GuideCTA
@@ -249,12 +251,7 @@ export default function UsSaasAndDigitalSalesIntoIndiaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all the FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -277,7 +274,7 @@ export default function UsSaasAndDigitalSalesIntoIndiaPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and US rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and US rules
           change often; confirm current requirements before acting.
         </p>
       </article>

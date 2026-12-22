@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/spain-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Spanish companies" },
   { id: "monthly", label: "Monthly and quarterly Indian dates" },
+  { id: "what-does-a-late-roc-filing-cost", label: "What does a late ROC filing cost?" },
   { id: "annual", label: "The Indian annual cycle" },
   { id: "spain", label: "The Spanish parent's dates" },
   { id: "collide", label: "Where the two calendars collide" },
@@ -41,7 +42,7 @@ const faqs = [
 const relatedCards = [
   { title: "Resident Director for an Indian Subsidiary of a Spanish Company: The 182-Day Rule, Who Can Fill the Role, Duties, Liability and Alternatives", desc: "Every Indian company needs a director who has lived in India for 182 days. This page explains the rule, the four ways a Spanish group can meet it, the duties and personal liability that come with the seat, what a professional or nominee arrangement must and must not do, and a checklist for appointing one.", href: "/spain-to-india/resident-director-service-for-spanish-companies" },
   { title: "What a Spanish Parent Must Do at Home: Registro de Inversiones Exteriores Filings, Participation Exemption, CFC Rules and Corporate Records", desc: "The Spanish-side steps for a parent investing in India: declarations to the Registro de Inversiones Exteriores (forms D-5A and D-8), board and notarial formalities, the participation exemption, CFC rules, related-party documentation and the beneficial ownership register.", href: "/spain-to-india/spanish-parent-obligations" },
-  { title: "Hiring Staff in India from Spain: Employment Contracts, Provident Fund, State Insurance, the Four Labour Codes, Notice Periods and the Employer-of-Record Option", desc: "How a Spanish company hires in India: the entity or employer-of-record choice, offer letters and contracts, salary structure, payroll deductions, the labour codes reported in force from 21 November 2025, notice and termination, share awards and the differences that surprise Spanish managers.", href: "/spain-to-india/hiring-in-india" },
+  { title: "Hiring Staff in India from Spain: Employment Contracts, Provident Fund, State Insurance, the Four Labour Codes, Notice Periods and the Employer-of-Record Option", desc: "How a Spanish company hires in India: the entity or employer-of-record choice, offer letters and contracts, salary structure, payroll deductions, the labour codes in force since 21 November 2025, notice and termination, share awards and the differences that surprise Spanish managers.", href: "/spain-to-india/hiring-in-india" },
   { title: "Transfer Pricing for an Indian Subsidiary of a Spanish Group: Arm's Length Rules, Form 3CEB, Local File, Services, Royalties and Loans, and Spain's Own Documentation", desc: "How India and Spain test related-party prices: methods, thresholds, Form 3CEB, the master and local files, intra-group services and royalties, loans, safe harbours, advance pricing agreements, audits and the match between Indian and Spanish files.", href: "/spain-to-india/transfer-pricing" },
 ]
 
@@ -50,10 +51,10 @@ export default function ComplianceCalendarPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Two-Country Compliance Calendar: Indian Company Filings, Tax, Payroll and RBI Returns, Plus the Spanish Parent's D-8, Tax and Documentation Dates"
+        headline="Two-Country Compliance Calendar"
         description="One calendar for the whole year showing what the Indian subsidiary files with Indian authorities and what the Spanish parent files in Spain, with the Indian financial year of April to March set against the Spanish calendar year and the points where they collide."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-ES"
       />
@@ -68,12 +69,10 @@ export default function ComplianceCalendarPage() {
 
       <GuideHero
         eyebrow="Compliance: calendar"
-        title="Two-Country Compliance Calendar: Indian Company Filings, Tax, Payroll and RBI Returns, Plus the Spanish Parent's D-8, Tax and Documentation Dates"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Two-Country Compliance Calendar"
+        updated="22 December 2026"
+        answer={
+          <>
           An Indian subsidiary of a Spanish group works to two calendars. The Indian financial year runs from 1
           April to 31 March, so its annual meeting is due by 30 September, its company filings follow within 30
           and 60 days, its tax return is due on 31 October (30 November if transfer pricing applies), and its
@@ -82,8 +81,11 @@ export default function ComplianceCalendarPage() {
           state insurance. The Spanish parent, with a calendar year, has its own tax return and foreign
           investment reports: the D-8 report is due within seven months of the Indian year end, which is 31
           October. Put both calendars in one file with an owner against every line.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -105,7 +107,7 @@ export default function ComplianceCalendarPage() {
                 ["Annual", "AGM by 30 September; AOC-4 within 30 days and MGT-7 within 60 days of the AGM; tax return by 31 October"],
                 ["Reserve Bank", "FC-GPR within 30 days of allotment; FLA return by 15 July"],
                 ["Spanish parent", "D-8 report within seven months of the Indian year end; corporate tax return in Spain; related-party files"],
-                ["Directors", "Annual director KYC by 30 September"],
+                ["Directors", "Director KYC by 30 June, once every three financial years"],
                 ["Note", "Dates can be extended by notification; confirm before the date"],
               ].map(([k, v]) => (
                 <tr key={k} className="odd:bg-secondary/30">
@@ -146,6 +148,14 @@ export default function ComplianceCalendarPage() {
           </table>
         </div>
 
+        <h2 id="what-does-a-late-roc-filing-cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does a late ROC filing cost?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Form AOC-4 is due within 30 days of the AGM (section 137) and Form MGT-7 within 60 days (section 92). Late filing adds ₹100 per day for each form with no upper limit, and further penalties can follow. Director KYC (Form DIR-3 KYC) is now due once every three financial years, by 30 June.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          A form filed 60 days late therefore costs ₹6,000 on top of the normal fee. Most Spanish groups close on 31 December, so the Indian year has to be cut at that date.
+        </p>
+
         <h2 id="annual" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The Indian annual cycle</h2>
         <div className="overflow-x-auto mb-8">
           <table className="w-full border-collapse border border-gray-300 text-sm">
@@ -160,7 +170,7 @@ export default function ComplianceCalendarPage() {
               {[
                 ["31 March", "Financial year ends", "Books closed for audit"],
                 ["15 July", "Foreign Liabilities and Assets return to the Reserve Bank", "Covers the year to 31 March"],
-                ["By 30 September", "Annual general meeting; director KYC", "Six months from year end"],
+                ["By 30 September", "Annual general meeting", "Six months from year end"],
                 ["Within 30 days of the AGM", "AOC-4 financial statements", "Includes the auditor report"],
                 ["Within 60 days of the AGM", "MGT-7 annual return", "Shareholders and directors list"],
                 ["31 October", "Income tax return and audit report; accountant report", "Extended for transfer pricing cases to 30 November"],
@@ -235,7 +245,7 @@ export default function ComplianceCalendarPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -245,6 +255,7 @@ export default function ComplianceCalendarPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["companies", "foreign-investment", "fema-reporting", "wages", "social-security"]} />
 
         <GuideServiceBox path="/spain-to-india/compliance-calendar" />
         <GuideCTA
@@ -253,12 +264,7 @@ export default function ComplianceCalendarPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/spain-to-india/faq"
-          seeAllLabel="See all 179 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -281,7 +287,7 @@ export default function ComplianceCalendarPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and Spanish
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Spanish
           rules change often; confirm current requirements before acting.
         </p>
       </article>

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -44,6 +44,9 @@ const relatedCards = [
   { title: "India subsidiary registration", desc: "Incorporating the manufacturing company.", href: "/india-subsidiary-registration" },
   { title: "100% FDI in India", desc: "Which sectors allow full foreign ownership.", href: "/can-a-foreign-company-own-100-percent-of-an-indian-company" },
   { title: "US manufacturers: PLI, SEZ and incentives", desc: "Incentives in detail.", href: "/usa-to-india/us-manufacturers-pli-sez-and-incentives" },
+  { title: "Joint venture company", desc: "Control, terms and exit with an Indian partner.", href: "/joint-venture-company-in-india" },
+  { title: "Import export code", desc: "Needed before the first machine arrives.", href: "/import-export-code-india" },
+  { title: "Buying an Indian company", desc: "Take over a running plant.", href: "/acquire-indian-company" },
 ]
 
 export default function ManufacturingCompanySetupInIndiaPage() {
@@ -54,19 +57,21 @@ export default function ManufacturingCompanySetupInIndiaPage() {
         headline={"Manufacturing Company Setup in India for Foreign Companies: Structure, Land, Approvals and Incentives"}
         description={"How a foreign company sets up manufacturing in India: own factory or contract manufacturing, FDI route, land, factory and pollution approvals, BIS and import-export registration, PLI incentives and tax."}
         datePublished="2026-11-07"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en"
       />
 
       <Breadcrumb items={[{ label: "Manufacturing Company Setup" }]} />
 
-      <GuideHero eyebrow={"Service: manufacturing setup"} title={"Manufacturing Company Setup in India for Foreign Companies: Structure, Land, Approvals and Incentives"} updated="13 November 2026" />
+      <GuideHero eyebrow={"Service: manufacturing setup"} title={"Manufacturing Company Setup in India for Foreign Companies: Structure, Land, Approvals and Incentives"} updated="22 December 2026"
+        answer={
+          <>
+          A foreign company can set up a manufacturing company in India with 100% foreign ownership in most sectors under the Automatic Route. The usual structure is a private limited company that leases or buys industrial land, often in a state industrial park, then obtains building, factory, fire and pollution approvals before production starts. Product certification under Indian standards, an import-export code and GST registration follow. Many groups start with contract manufacturing through an Indian partner while their own plant is built. Production-linked incentive schemes and state incentives can reduce the cost in eligible sectors, and the Indian company pays corporate tax of about 25.17% under the concessional regime.
+          </>
+        }
+      />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          A foreign company can set up a manufacturing company in India with 100% foreign ownership in most sectors under the Automatic Route. The usual structure is a private limited company that leases or buys industrial land, often in a state industrial park, then obtains building, factory, fire and pollution approvals before production starts. Product certification under Indian standards, an import-export code and GST registration follow. Many groups start with contract manufacturing through an Indian partner while their own plant is built. Production-linked incentive schemes and state incentives can reduce the cost in eligible sectors, and the Indian company pays corporate tax of about 25.17% under the concessional regime.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <h2 id="routes" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Own factory, contract manufacturing or joint venture</h2>
@@ -222,7 +227,7 @@ export default function ManufacturingCompanySetupInIndiaPage() {
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate helps</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          AU Corporate is a pan-India firm of Chartered Accountants and Company Secretaries, serving foreign companies since 2016. We handle the Indian side end to end, with the best pricing, better work support and a free first consultation.
+          AU Corporate is a pan-India firm of Chartered Accountants and Company Secretaries, serving foreign companies since 2016. We handle the Indian side end to end, with a fixed written fee and a free first consultation.
         </p>
         <GuideCTA title={"Planning a Manufacturing Plant in India?"} description={"Tell us your product, target state and timeline, and we will map the structure, approvals and compliance plan."} />
 
@@ -235,6 +240,7 @@ export default function ManufacturingCompanySetupInIndiaPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["foreign-investment", "cgst", "social-security", "branch-liaison-project"]} />
         <GuideSources
           sources={[
             { label: "DPIIT", href: "https://dpiit.gov.in/" },
@@ -245,7 +251,7 @@ export default function ManufacturingCompanySetupInIndiaPage() {
         />
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
         </p>
       </article>
 

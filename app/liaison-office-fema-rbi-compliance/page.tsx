@@ -1,3 +1,6 @@
+import { RuleSources } from "@/components/guide/RuleSources"
+import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
+import { SERVICE_AREA } from "@/lib/guides/guide-services"
 import Link from "@/components/SiteLink"
 import { InquiryTrigger } from "@/components/InquiryTrigger"
 import { Breadcrumb } from "@/components/Breadcrumb"
@@ -99,7 +102,10 @@ export default function LiaisonOfficeFemaRbiCompliancePage() {
               <h1 className="mb-4 mt-3 text-4xl font-bold md:text-5xl leading-tight">
                 FEMA and RBI Compliance for Your India Liaison Office
               </h1>
-              <p className="mb-6 text-xl leading-relaxed text-white/85 max-w-2xl">
+              <GuideAnswerBox title="Short answer">
+              A liaison office in India operates under FEMA and the terms of its Form FNC approval. It must carry out only liaison tasks, earn no income, fund all expenses by inward remittance through banks, file an Annual Activity Certificate from a Chartered Accountant with its AD bank each year, and extend its approval before it expires. AU Corporate, a pan-India firm of Chartered Accountants and Company Secretaries, prepares and files all of this.
+              </GuideAnswerBox>
+              <p className="mb-6 text-lg leading-relaxed text-white/85 max-w-2xl">
                 Form FNC, Annual Activity Certificate, extension of approval, compounding and closure for the liaison office of your foreign company.
               </p>
               <div className="flex flex-wrap gap-3 mb-6">
@@ -132,15 +138,9 @@ export default function LiaisonOfficeFemaRbiCompliancePage() {
       {/* QUICK ANSWER + INTRO */}
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4">
-          <div className="rounded-r-xl border-l-4 border-gold bg-[#fffbe6] p-6 mb-12">
-            <h2 className="text-xl font-bold text-gray-900 mb-2">FEMA and RBI Compliance for a Liaison Office: The Short Answer</h2>
-            <p className="text-gray-700 leading-relaxed">
-              A liaison office in India operates under FEMA and the terms of its Form FNC approval. It must carry out only liaison tasks, earn no income, fund all expenses by inward remittance through banks, file an Annual Activity Certificate from a Chartered Accountant with its AD bank each year, and extend its approval before it expires. AU Corporate, a pan-India firm of Chartered Accountants and Company Secretaries, prepares and files all of this.
-            </p>
-            <p className="mt-3 text-sm text-gray-500">
+          <p className="mb-10 text-sm text-gray-600">
               Written and reviewed by <AuthorLink className="font-semibold text-gray-700 hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) · Last reviewed: 9 October 2026
             </p>
-          </div>
           <div className="grid sm:grid-cols-2 gap-10">
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-4">FEMA Compliance Without the Penalties</h2>
@@ -312,6 +312,12 @@ export default function LiaisonOfficeFemaRbiCompliancePage() {
         </div>
       </section>
 
+      <section className="bg-white py-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <RuleSources heading="Sources" ids={["branch-liaison-project", "fema", "companies"]} />
+        </div>
+      </section>
+
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -322,9 +328,9 @@ export default function LiaisonOfficeFemaRbiCompliancePage() {
             name: "Liaison Office FEMA and RBI Compliance",
             description:
               "Form FNC, UIN, Annual Activity Certificate, extension, additional offices, compounding and closure for the India liaison office of a foreign company.",
-            provider: { "@type": "Organization", name: "AU Corporate", url: "https://www.theaucorp.com" },
+            provider: { "@id": "https://www.theaucorp.com/#organization" },
             url: "https://www.theaucorp.com/liaison-office-fema-rbi-compliance",
-            areaServed: "India",
+            areaServed: SERVICE_AREA,
             serviceType: "Liaison Office FEMA and RBI Compliance",
           }),
         }}

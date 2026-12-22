@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -52,10 +52,10 @@ export default function UsManufacturersPliSezAndIncentivesPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Manufacturing in India as a US Company: Production-Linked Incentives, SEZ and Export Units, Duty on Machinery, BIS and Quality Control Orders, Land, Power and the Supply Chain"
+        headline="Manufacturing in India as a US Company"
         description="What a US manufacturer should check before building or contracting a plant in India: how PLI and zone incentives work and what they require, customs and GST on machinery, product standards and quality control orders, land and power, labour rules, tax rate choices and a project checklist."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-US"
       />
@@ -70,12 +70,10 @@ export default function UsManufacturersPliSezAndIncentivesPage() {
 
       <GuideHero
         eyebrow="Operations: manufacturing"
-        title="Manufacturing in India as a US Company: Production-Linked Incentives, SEZ and Export Units, Duty on Machinery, BIS and Quality Control Orders, Land, Power and the Supply Chain"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Manufacturing in India as a US Company"
+        updated="22 December 2026"
+        answer={
+          <>
           A US company that wants to manufacture in India faces a different set of questions from a software
           company. Incentives such as production-linked incentive schemes reward sales and investment above a
           base year in selected sectors, special economic zones offer duty-free imports and export-oriented
@@ -86,8 +84,11 @@ export default function UsManufacturersPliSezAndIncentivesPage() {
           skilled workforce. This page is a checklist for those questions. We state scheme features from public
           descriptions; the terms change often, so confirm them with the administering ministry before relying
           on any.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -210,7 +211,7 @@ export default function UsManufacturersPliSezAndIncentivesPage() {
         </ol>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -220,6 +221,7 @@ export default function UsManufacturersPliSezAndIncentivesPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["cgst"]} />
 
         <GuideServiceBox path="/usa-to-india/us-manufacturers-pli-sez-and-incentives" />
         <GuideCTA
@@ -228,12 +230,7 @@ export default function UsManufacturersPliSezAndIncentivesPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all the FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -256,7 +253,7 @@ export default function UsManufacturersPliSezAndIncentivesPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and US rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and US rules
           change often; confirm current requirements before acting.
         </p>
       </article>

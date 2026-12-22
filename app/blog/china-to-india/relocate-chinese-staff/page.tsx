@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -50,7 +50,7 @@ export default function RelocateChineseStaffPage() {
         headline="Relocating Chinese Staff to India: Employment Visa, Business Visa, Clearance and Registration"
         description="What a Chinese company must plan when sending staff to India: business visa limits, employment visa rules and salary floor, security clearance, the reported 2025 visa facilitation, FRRO registration, family visas and directors."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-CN"
       />
@@ -66,11 +66,9 @@ export default function RelocateChineseStaffPage() {
       <GuideHero
         eyebrow="People: relocation and visas"
         title="Relocating Chinese Staff to India: Employment Visa, Business Visa, Clearance and Registration"
-        updated="26 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Visas are the practical bottleneck for sending Chinese staff to India. A business visa is for meetings
           and talks, not for productive work on site. An employment visa needs a skilled role, a contract and a
           salary above a floor of USD 25,000 a year, and applications from Chinese nationals receive additional
@@ -78,8 +76,11 @@ export default function RelocateChineseStaffPage() {
           for Chinese professionals to about four weeks and widened e-visa access for company-sponsored
           professionals, but the scope of the change appears limited. Plan for delay, and match the visa
           category to the real work.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -186,7 +187,7 @@ export default function RelocateChineseStaffPage() {
         <p className="text-gray-600 leading-relaxed mb-10">For tax, a Chinese employee is resident in India if present for 182 days or more in the tax year. Tax residency in both countries is resolved by the treaty tie-breaker.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -196,6 +197,7 @@ export default function RelocateChineseStaffPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["immigration", "social-security"]} />
 
         <GuideServiceBox path="/china-to-india/relocate-chinese-staff" />
         <GuideCTA
@@ -204,12 +206,7 @@ export default function RelocateChineseStaffPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/china-to-india/faq"
-          seeAllLabel="See all 147 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -233,7 +230,7 @@ export default function RelocateChineseStaffPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Chinese
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Chinese
           rules change often; confirm current requirements before acting.
         </p>
       </article>

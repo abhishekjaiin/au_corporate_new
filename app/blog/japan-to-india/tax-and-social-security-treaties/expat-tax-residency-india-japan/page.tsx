@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -16,6 +16,7 @@ const PARENT_URL = "https://www.theaucorp.com/japan-to-india/tax-and-social-secu
 
 const toc = [
   { id: "india", label: "Indian residency in brief" },
+  { id: "when-does-a-posted-employee-join-the-indian-provident-fund", label: "When does a posted employee join the Indian provident fund?" },
   { id: "japan", label: "Japanese tax residency in brief" },
   { id: "treaty", label: "Where the treaty helps individuals" },
   { id: "secondment", label: "Secondments and who bears the cost" },
@@ -35,6 +36,9 @@ const faqs = [
   { q: "What is the treaty tie-breaker?", a: "A set of tests that decide which country is the treaty residence when a person is resident in both." },
   { q: "Do expats need to file an Indian return?", a: "Generally yes if resident or with Indian-source income above the filing limits, even if tax was withheld." },
   { q: "Who handles the Japanese return?", a: "A Japanese tax adviser. AU Corporate handles Indian filings and coordinates with them." },
+  { q: "Can a Japanese employee on assignment remain a Japanese tax resident?", a: "Yes, depending on Japanese rules and where the person's home and family are. Confirm each case with a Japanese adviser." },
+  { q: "How is double tax relieved for a Japanese employee in India?", a: "Mainly through the treaty and the foreign tax credit in Japan." },
+  { q: "Can a short trip create PE risk for the Japanese parent?", a: "Yes, if the visitor negotiates or concludes contracts or works from a fixed place in India." },
 ]
 
 const relatedCards = [
@@ -52,7 +56,7 @@ export default function ExpatTaxResidencyIndiaJapanPage() {
         headline="Tax Residency for Japanese Expats in India: Residency Tests, Treaty Rules and Double Tax Relief"
         description="Which country taxes a Japanese expat in India: Indian residency tests, Japanese residency, treaty tie-breaker, the 183-day rule and foreign tax credit."
         datePublished="2026-10-20"
-        dateModified="2026-10-20"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -69,18 +73,19 @@ export default function ExpatTaxResidencyIndiaJapanPage() {
       <GuideHero
         eyebrow="Treaties: expat tax"
         title="Tax Residency for Japanese Expats in India: Residency Tests, Treaty Rules and Double Tax Relief"
-        updated="20 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A Japanese employee working in India is taxed in India on income from work done there, and may also
           remain taxable in Japan depending on Japanese residency. Relief comes from the treaty&apos;s rules on
           employment income and tie-breaker, and from the foreign tax credit in Japan. Residency in India
           depends mainly on days of stay: 182 days in a tax year, or 60 days plus 365 days in the four preceding
           years.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -140,6 +145,11 @@ export default function ExpatTaxResidencyIndiaJapanPage() {
           Days are counted by presence, so board meetings, project visits and long business trips all count.
           Keep a travel log for every expat and visitor.
         </div>
+
+        <h2 id="when-does-a-posted-employee-join-the-indian-provident-fund" className="text-2xl font-bold text-gray-900 mt-12 mb-4">When does a posted employee join the Indian provident fund?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          A foreign national working for an establishment covered by the provident fund is an international worker and contributes on full salary, with no wage ceiling as generally applied, unless a certificate of coverage under a social security agreement exempts them.
+        </p>
 
         <h2 id="japan" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Japanese tax residency in brief</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -205,12 +215,13 @@ export default function ExpatTaxResidencyIndiaJapanPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources: the{" "}
           <a href="https://www.incometax.gov.in" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department</a>{" "}
           and Japan&apos;s{" "}
           <a href="https://www.nta.go.jp/english/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">National Tax Agency</a>.
         </p>
+        <RuleSources ids={["social-security", "foreign-investment", "immigration"]} />
 
         <GuideServiceBox path="/japan-to-india/tax-and-social-security-treaties/expat-tax-residency-india-japan" />
         <GuideCTA
@@ -219,12 +230,7 @@ export default function ExpatTaxResidencyIndiaJapanPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/tax-and-social-security-treaties/faq"
-          seeAllLabel="Treaty and social security FAQs"
-          seeAllDescription="50 plain answers on the India-Japan tax treaty, withholding rates, expat tax and the social security agreement."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -248,7 +254,7 @@ export default function ExpatTaxResidencyIndiaJapanPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 20 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

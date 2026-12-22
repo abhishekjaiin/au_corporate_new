@@ -4,15 +4,12 @@
  * run JavaScript, and by the browser's find-in-page) while still showing
  * collapsed to visitors. Needs no client JavaScript.
  */
-export function FaqItem({ q, a, compact, id, n }: { q: string; a: string; compact?: boolean; id?: string; n?: number }) {
-  // Styles live in globals.css (.faq-i): short markup keeps long FAQ pages light.
+export function FaqItem({ q, a, compact }: { q: string; a: string; compact?: boolean }) {
+  // Styles live in globals.css (.faq-i): short markup keeps long FAQ lists light.
   return (
-    <details id={id} className={compact ? "faq-i faq-c" : "faq-i"}>
+    <details className={compact ? "faq-i faq-c" : "faq-i"}>
       <summary>
-        <b>
-          {n !== undefined && <i>{n}.</i>}
-          {q}
-        </b>
+        <b>{q}</b>
         <s aria-hidden="true" />
       </summary>
       <p>{a}</p>

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -16,6 +16,7 @@ const PARENT_URL = "https://www.theaucorp.com/usa-to-india/tax-and-social-securi
 
 const toc = [
   { id: "india", label: "Indian residency in brief" },
+  { id: "when-does-a-posted-employee-join-the-indian-provident-fund", label: "When does a posted employee join the Indian provident fund?" },
   { id: "us", label: "US taxation of citizens abroad" },
   { id: "treaty", label: "Where the treaty helps individuals" },
   { id: "short", label: "Short business trips" },
@@ -35,6 +36,14 @@ const faqs = [
   { q: "Does the treaty exempt short business trips?", a: "It can exempt short stays for employees of a non-resident employer if the conditions are met, but the visit can still create permanent establishment risk." },
   { q: "Do green card holders count as US citizens for these purposes?", a: "For US worldwide taxation, yes: US residents are taxed on worldwide income. Treaty residence rules may differ, so take advice." },
   { q: "Does an expat need to file in both countries?", a: "Usually yes, if resident in India or earning Indian-source income and a US citizen or resident." },
+  { q: "What is the Indian tax year?", a: "1 April to 31 March. The Income-tax Act, 2025 uses the term tax year." },
+  { q: "Can a short trip create PE risk for the US parent?", a: "Yes, if the visitor negotiates or concludes contracts or works from a fixed place in India." },
+  { q: "Do expats need to file an Indian return?", a: "Generally yes if resident or with Indian-source income above the filing limits, even if tax was withheld." },
+  { q: "Is salary paid from the US taxable in India?", a: "It can be if the work is performed in India, subject to the treaty rule for short stays. Take advice." },
+  { q: "Who handles the US return?", a: "A US CPA. AU Corporate handles Indian filings and coordinates with them." },
+  { q: "When is a foreign national resident in India for tax?", a: "Generally with 182 days or more in India in the tax year, or 60 days or more plus 365 days or more in the four preceding years, with exceptions." },
+  { q: "How is double tax relieved for a US citizen in India?", a: "Mainly through the foreign tax credit (Form 1116) or the foreign earned income exclusion (Form 2555)." },
+  { q: "Can a short business trip create Indian tax for an employee?", a: "It can be exempt under the treaty if its conditions are met, but check the days test and who bears the cost." },
 ]
 
 const relatedCards = [
@@ -52,7 +61,7 @@ export default function ExpatTaxResidencyIndiaUsPage() {
         headline="Tax Residency for US Expats in India: Residency Tests, Treaty Tie-Breaker and Double Tax Relief"
         description="Which country taxes a US expat in India: Indian residency tests, US worldwide tax, the treaty tie-breaker, foreign tax credit and exclusion."
         datePublished="2026-10-14"
-        dateModified="2026-10-14"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
       />
 
@@ -68,17 +77,18 @@ export default function ExpatTaxResidencyIndiaUsPage() {
       <GuideHero
         eyebrow="Treaties: expat tax"
         title="Tax Residency for US Expats in India: Residency Tests, Treaty Tie-Breaker and Double Tax Relief"
-        updated="14 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A US citizen working in India is usually taxed twice in principle: India taxes income earned or
           received in India, and the US taxes its citizens on worldwide income. Relief comes from the foreign
           tax credit or the foreign earned income exclusion in the US, and, if the person is a resident of both
           countries, from the treaty tie-breaker. Residency in India depends mainly on days of stay.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -139,6 +149,11 @@ export default function ExpatTaxResidencyIndiaUsPage() {
           Days are counted by presence, so board meetings, project visits and long business trips all count.
           Keep a travel log for every expat and visitor.
         </div>
+
+        <h2 id="when-does-a-posted-employee-join-the-indian-provident-fund" className="text-2xl font-bold text-gray-900 mt-12 mb-4">When does a posted employee join the Indian provident fund?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          A foreign national working for an establishment covered by the provident fund is an international worker and contributes on full salary, with no wage ceiling as generally applied, unless a certificate of coverage under a social security agreement exempts them.
+        </p>
 
         <h2 id="us" className="text-2xl font-bold text-gray-900 mt-12 mb-4">US taxation of citizens abroad</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -229,12 +244,13 @@ export default function ExpatTaxResidencyIndiaUsPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources: the{" "}
           <a href="https://www.incometax.gov.in" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department</a>{" "}
           and the{" "}
           <a href="https://www.irs.gov" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Internal Revenue Service</a>.
         </p>
+        <RuleSources ids={["treaty-usa", "social-security", "immigration", "foreign-investment"]} />
 
         <GuideServiceBox path="/usa-to-india/tax-and-social-security-treaties/expat-tax-residency-india-us" />
         <GuideCTA
@@ -243,12 +259,7 @@ export default function ExpatTaxResidencyIndiaUsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/tax-and-social-security-treaties/faq"
-          seeAllLabel="Treaty and social security FAQs"
-          seeAllDescription="50 plain answers on the India-US tax treaty, withholding rates, expat tax and social security."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -272,7 +283,7 @@ export default function ExpatTaxResidencyIndiaUsPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

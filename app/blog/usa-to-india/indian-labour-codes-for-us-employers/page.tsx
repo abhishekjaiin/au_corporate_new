@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/usa-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for US companies" },
   { id: "why", label: "Why the codes matter to a US employer" },
+  { id: "what-does-an-employer-contribute-in-india", label: "What does an employer contribute in India?" },
   { id: "wages", label: "The wage definition and the 50% rule" },
   { id: "fixed", label: "Fixed-term employment" },
   { id: "terminate", label: "Termination, retrenchment and notice" },
@@ -30,7 +31,7 @@ const toc = [
 
 const faqs = [
   { q: "Is there at-will employment in India?", a: "No. Notice, cause and, for larger establishments, formal procedure apply, depending on the contract, the role and the state." },
-  { q: "When did the labour codes come into force?", a: "They were reported in force from 21 November 2025, with central and state rules still developing. Confirm the current position." },
+  { q: "When did the labour codes come into force?", a: "They came into force on 21 November 2025. The final central rules were notified in May 2026; state rules differ, so check the state where your staff work." },
   { q: "What is the 50% wage rule?", a: "Excluded allowances are capped so that wages make up at least half of total remuneration, which raises the base for provident fund, gratuity and bonus." },
   { q: "Can I hire staff on fixed-term contracts?", a: "Yes, with wages and benefits equal to permanent staff and gratuity after one year. Do not use them to avoid permanent status for ongoing roles." },
   { q: "What is the retrenchment threshold?", a: "The industrial relations code, as reported, requires prior government permission for lay-off, retrenchment and closure in establishments with 300 or more workers." },
@@ -52,10 +53,10 @@ export default function IndianLabourCodesForUsEmployersPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="India's Four Labour Codes Explained for a US Employer: The 50% Wage Rule, Fixed-Term Staff, Retrenchment Thresholds, Overtime and How India Differs from At-Will Employment"
+        headline="India's Four Labour Codes Explained for a US Employer"
         description="What a US company used to at-will employment needs to know about India's consolidated labour codes: the wage definition and its effect on provident fund and gratuity, fixed-term contracts, the 300-worker threshold for retrenchment permission, working hours, overtime, social security and a practical checklist."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-US"
       />
@@ -70,14 +71,12 @@ export default function IndianLabourCodesForUsEmployersPage() {
 
       <GuideHero
         eyebrow="People: labour law"
-        title="India's Four Labour Codes Explained for a US Employer: The 50% Wage Rule, Fixed-Term Staff, Retrenchment Thresholds, Overtime and How India Differs from At-Will Employment"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="India's Four Labour Codes Explained for a US Employer"
+        updated="22 December 2026"
+        answer={
+          <>
           India replaced 29 central labour laws with four codes on wages, industrial relations, social security
-          and occupational safety, reported in force from 21 November 2025, with rules and state-level
+          and occupational safety, in force since 21 November 2025, with rules and state-level
           implementation still being finalised. For a US employer, three differences matter most. There is no
           at-will employment: notice, cause and, for larger establishments, formal procedure apply to
           termination. The definition of wages now requires that wages make up at least half of total
@@ -85,8 +84,11 @@ export default function IndianLabourCodesForUsEmployersPage() {
           allowances are restructured. And fixed-term employment is recognised on terms equal to permanent
           staff, with gratuity after one year. Treat the numbers on this page as a summary from secondary
           reports and check the current rules and your state&apos;s notification before you issue contracts.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -101,7 +103,7 @@ export default function IndianLabourCodesForUsEmployersPage() {
           <table className="w-full border-collapse border border-gray-300 text-sm">
             <tbody>
               {[
-                ["Status", "Four codes reported in force from 21 November 2025; central and state rules still developing"],
+                ["Status", "Four codes in force since 21 November 2025; central and state rules still developing"],
                 ["At-will employment", "Not available; notice, cause and procedure depend on the contract, the establishment size and the role"],
                 ["Wage definition", "Wages should be at least 50% of total remuneration; excluded allowances are capped; affects provident fund, gratuity and bonus"],
                 ["Fixed-term", "Allowed with benefits equal to permanent staff; gratuity after one year of service"],
@@ -128,6 +130,11 @@ export default function IndianLabourCodesForUsEmployersPage() {
           termination clause may not give the procedural protection that Indian law requires. And an offer
           letter that is silent on working hours, leave and overtime leaves the company exposed to claims. A
           one-time review at the start, repeated when rules change, costs far less than a claim.
+        </p>
+
+        <h2 id="what-does-an-employer-contribute-in-india" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does an employer contribute in India?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          The employer contributes 12% of provident fund wages (compulsory from 20 employees) and 3.25% of wages to Employees&apos; State Insurance for staff earning up to ₹21,000 a month (from 10 employees), and sets aside gratuity. The four labour codes have been in force since 21 November 2025; final central rules followed in May 2026 and state rules differ.
         </p>
 
         <h2 id="wages" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The wage definition and the 50% rule</h2>
@@ -233,7 +240,7 @@ export default function IndianLabourCodesForUsEmployersPage() {
         </ul>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -243,6 +250,7 @@ export default function IndianLabourCodesForUsEmployersPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["social-security", "wages", "immigration"]} />
 
         <GuideServiceBox path="/usa-to-india/indian-labour-codes-for-us-employers" />
         <GuideCTA
@@ -251,12 +259,7 @@ export default function IndianLabourCodesForUsEmployersPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all the FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -279,7 +282,7 @@ export default function IndianLabourCodesForUsEmployersPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and US rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and US rules
           change often; confirm current requirements before acting.
         </p>
       </article>

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/spain-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Spanish companies" },
   { id: "three", label: "Three budgets, not one" },
+  { id: "what-is-the-total-first-year-budget", label: "What is the total first-year budget?" },
   { id: "onetime", label: "One-time set-up costs, line by line" },
   { id: "running", label: "First-year running costs" },
   { id: "capital", label: "Sizing the share capital" },
@@ -53,10 +54,10 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromSpainPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="What It Costs a Spanish Company to Set Up a Subsidiary in India: Professional Fees, Government Charges, Capital, Banking and the First-Year Running Budget"
+        headline="What It Costs a Spanish Company to Set Up a Subsidiary in India"
         description="A budgeting guide for Spanish groups: what the one-time set-up costs, the first-year running costs and the money you must fund as share capital. Includes a cost table by stage, a worked first-year budget template and the questions to ask any adviser before you accept a quote."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-ES"
       />
@@ -71,12 +72,10 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromSpainPage() {
 
       <GuideHero
         eyebrow="Cost: budget"
-        title="What It Costs a Spanish Company to Set Up a Subsidiary in India: Professional Fees, Government Charges, Capital, Banking and the First-Year Running Budget"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="What It Costs a Spanish Company to Set Up a Subsidiary in India"
+        updated="22 December 2026"
+        answer={
+          <>
           The cost of an Indian subsidiary has three parts that should never be added together without labels:
           the one-time cost of setting up the company, the recurring cost of keeping it compliant, and the
           capital you put in to fund the business. AU Corporate&apos;s fee for setting up the subsidiary is USD
@@ -86,8 +85,11 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromSpainPage() {
           figure depends on your structure, state and sector. This page gives you the framework and a template
           to build your own budget, and it tells you which lines are fixed, which are variable and which are
           most often forgotten.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -138,6 +140,11 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromSpainPage() {
           to over-fund the company or to approve too little and starve it. Treat the set-up cost as a decision
           about adviser quality, the running cost as a decision about how much work you will hand to advisers, and the
           capital as a decision about how long you are willing to wait for revenue.
+        </p>
+
+        <h2 id="what-is-the-total-first-year-budget" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What is the total first-year budget?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          Fixed incorporation fee: USD 750 to 1,000, including Indian government fees and stamp duty for share capital up to ₹10 lakh. Accounting starts at USD 240 a month, or USD 2,880 a year. Add notary and apostille at home, statutory audit, tax and ROC filings, and a resident director or registered office if you need them.
         </p>
 
         <h2 id="onetime" className="text-2xl font-bold text-gray-900 mt-12 mb-4">One-time set-up costs, line by line</h2>
@@ -303,7 +310,7 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromSpainPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -313,6 +320,7 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromSpainPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["fema-reporting", "companies", "apostille", "cgst", "social-security"]} />
 
         <GuideServiceBox path="/spain-to-india/cost-of-setting-up-a-subsidiary-in-india-from-spain" />
         <GuideCTA
@@ -321,12 +329,7 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromSpainPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/spain-to-india/faq"
-          seeAllLabel="See all 179 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -349,7 +352,7 @@ export default function CostOfSettingUpASubsidiaryInIndiaFromSpainPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and Spanish
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Spanish
           rules change often; confirm current requirements before acting.
         </p>
       </article>

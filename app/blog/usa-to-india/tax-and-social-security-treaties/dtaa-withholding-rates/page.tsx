@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -36,6 +36,9 @@ const faqs = [
   { q: "Which Indian section governs the deduction?", a: "Section 393 of the Income-tax Act, 2025 (previously Section 195 of the 1961 Act)." },
   { q: "Which forms accompany the remittance?", a: "Form 145 (previously Form 15CA) and, where required, a Chartered Accountant's Form 146 (previously Form 15CB)." },
   { q: "Are capital gains covered by the rate caps?", a: "No. The treaty has no rate cap for capital gains, and domestic rules generally apply." },
+  { q: "Which Indian section covers Withholding Tax on payments to non-residents?", a: "Section 393 of the Income-tax Act, 2025 (previously Section 195)." },
+  { q: "What is the treaty rate on dividends to a US parent?", a: "15% if the US company holds at least 10% of the voting stock of the payer, otherwise 25%." },
+  { q: "Are treaty rates caps or fixed rates?", a: "Caps. The rate applied is the lower of the treaty and domestic rate." },
 ]
 
 const relatedCards = [
@@ -53,7 +56,7 @@ export default function DtaaWithholdingRatesPage() {
         headline="India-US DTAA Withholding Tax Rates: Dividends, Interest, Royalties and Fees for Included Services"
         description="Treaty rates for payments from India to the US: dividends 15% or 25%, interest 10% or 15%, royalties and fees 10% or 15%. Conditions and how to apply them."
         datePublished="2026-10-14"
-        dateModified="2026-10-14"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
       />
 
@@ -69,17 +72,18 @@ export default function DtaaWithholdingRatesPage() {
       <GuideHero
         eyebrow="Treaties: withholding rates"
         title="India-US DTAA Withholding Tax Rates: Dividends, Interest, Royalties and Fees for Included Services"
-        updated="14 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Under the India-US treaty, Indian Withholding Tax on payments to a US resident is generally capped at
           15% on dividends (25% if the recipient holds less than 10% of the voting stock), 10% or 15% on
           interest, and 10% or 15% on royalties and fees for included services. The cap applies only if you hold
           the right documents, and surcharge and cess rules should be checked with your adviser.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -218,7 +222,7 @@ export default function DtaaWithholdingRatesPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rates can be verified at the primary sources: the{" "}
           <a href="https://www.indianembassyusa.gov.in/taxdata?id=9" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Embassy of India, Washington table of Indo-US DTAA rates</a>,
           the{" "}
@@ -226,6 +230,7 @@ export default function DtaaWithholdingRatesPage() {
           and the{" "}
           <a href="https://www.irs.gov/pub/irs-trty/inditech.pdf" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">IRS technical explanation of the treaty</a>.
         </p>
+        <RuleSources ids={["treaty-usa", "ecb"]} />
 
         <GuideServiceBox path="/usa-to-india/tax-and-social-security-treaties/dtaa-withholding-rates" />
         <GuideCTA
@@ -234,12 +239,7 @@ export default function DtaaWithholdingRatesPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/tax-and-social-security-treaties/faq"
-          seeAllLabel="Treaty and social security FAQs"
-          seeAllDescription="50 plain answers on the India-US tax treaty, withholding rates, expat tax and social security."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -263,7 +263,7 @@ export default function DtaaWithholdingRatesPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

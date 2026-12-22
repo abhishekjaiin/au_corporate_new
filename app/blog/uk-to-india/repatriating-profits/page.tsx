@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -31,11 +31,12 @@ const faqs = [
   { q: "Are service fees to a UK parent taxed in India?", a: "Not unless the parent has a permanent establishment in India, or the fee makes technical knowledge available, in which case up to 15% applies under the treaty. The fee must also be at arm's length and attract GST under reverse charge." },
   { q: "What are Forms 145 and 146?", a: "Form 145 (previously Form 15CA) is the remitter's declaration for foreign payments. Form 146 (previously Form 15CB) is a Chartered Accountant's certificate on the nature of the payment, the tax and the treaty position." },
   { q: "Can the Indian subsidiary repay a loan to the UK parent?", a: "Yes, within the repayment schedule and the RBI's ECB rules. The principal is not taxed, while interest bears Withholding Tax at up to 15% under the treaty." },
-  { q: "How is a share buyback by the Indian subsidiary taxed?", a: "Since October 2024 buyback proceeds are taxed as a dividend in the shareholder's hands, with a capital loss on the shares that the shareholder may be able to use. The treaty rate and the UK treatment should be reviewed first." },
+  { q: "How is a share buyback by the Indian subsidiary taxed?", a: "Since 1 April 2026 buy-back proceeds are taxed as capital gains, not as a dividend. An additional promoter tax applies where the parent is a promoter, generally from a 10% holding. The treaty rate and the UK treatment should be reviewed first." },
   { q: "What is the cheapest repatriation route for a UK parent?", a: "Usually a dividend, because the repatriation is taxed once in India at the DTAA rate and often relieved at home; fees and royalties suit groups that can use a foreign tax credit. Compare the after-tax repatriation result for each route before deciding." },
   { q: "How often can profits be repatriated?", a: "A final dividend once a year after the AGM, interim dividends during the year, and regular repatriation through service fees or royalties under signed agreements. Each repatriation payment needs Forms 145 and 146." },
   { q: "Does repatriation need RBI approval?", a: "No. Dividends and current payments are freely repatriable through the AD bank once Indian tax is paid and the paperwork is filed; repatriation of capital follows the FEMA rules for buy-backs, capital reduction or sale." },
   { q: "How long does repatriation to the UK take?", a: "Usually a few days once Forms 145 and 146 are filed and the bank has the HMRC certificate of residence and Form 41; plan the repatriation date around the AGM." },
+  { q: "Can the Indian subsidiary send profits to the UK freely?", a: "Yes, through dividends, fees, royalties and loan repayments, with the tax and RBI formalities in each route. See our page on getting money out of India." },
 ]
 
 const relatedCards = [
@@ -53,7 +54,7 @@ export default function RepatriatingProfitsPage() {
         headline="Getting Money Out of India: How a UK Parent Receives Dividends, Service Fees, Royalties and Loan Repayments"
         description="The routes a UK parent has for taking money out of its Indian subsidiary, with the Indian tax, UK tax, forms and timing for each route."
         datePublished="2026-10-19"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-GB"
       />
@@ -69,18 +70,19 @@ export default function RepatriatingProfitsPage() {
       <GuideHero
         eyebrow="Repatriation: UK parent"
         title="Getting Money Out of India: How a UK Parent Receives Dividends, Service Fees, Royalties and Loan Repayments"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A UK parent can take money out of its Indian subsidiary by dividend, service fees, royalties, interest
           and loan repayment, buyback or capital reduction. Each route has a different Indian Withholding Tax, a
           different UK result and different paperwork. Dividends cost up to 10% in India and are normally exempt
           in the UK; service fees can bear no Indian tax without a permanent establishment but must be priced at
           arm&apos;s length and carry GST.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -129,9 +131,9 @@ export default function RepatriatingProfitsPage() {
                 ["Dividend", "10% under the treaty (domestic rate 20% plus surcharge and cess without documents)", "Normally exempt (distribution exemption)", "Out of distributable profits; board recommends, shareholders approve; Forms 145 and 146; certificate of residence and Form 41"],
                 ["Service fees", "Nil without a PE (or 15% if technical knowledge is made available)", "Taxable; Indian tax credited if any", "Written agreement, benefit test, arm's length mark-up; GST on reverse charge; Forms 145 and 146"],
                 ["Royalties for IP or software licences", "15% (equipment 10%)", "Taxable; credit for Indian tax", "Licence agreement defining the IP and rate; transfer pricing support"],
-                ["Interest on a parent loan", "15% (10% to banks)", "Taxable; credit for Indian tax", "ECB compliance; monthly RBI reporting; thin documentation is a transfer pricing risk"],
+                ["Interest on a parent loan", "15% (10% to banks)", "Taxable; credit for Indian tax", "ECB compliance; RBI reporting for months with a transaction; thin documentation is a transfer pricing risk"],
                 ["Loan principal repayment", "No tax on principal", "Not income", "Within the agreed maturity under the ECB rules"],
-                ["Share buyback or capital reduction", "Buyback proceeds are taxed as a dividend in the shareholder's hands from October 2024, with a capital loss on the shares", "Depends on the structure; plan with the UK adviser", "Companies Act process; High Court or tribunal approval for capital reduction"],
+                ["Share buyback or capital reduction", "Buy-back proceeds are taxed as capital gains since 1 April 2026, with an additional promoter tax where the parent is a promoter", "Depends on the structure; plan with the UK adviser", "Companies Act process; High Court or tribunal approval for capital reduction"],
               ].map((row, i) => (
                 <tr key={row[0]} className={i % 2 === 1 ? "bg-gray-50" : undefined}>
                   <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">{row[0]}</th>
@@ -189,7 +191,7 @@ export default function RepatriatingProfitsPage() {
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Dividend</th><td className="border border-gray-300 p-3">10%</td><td className="border border-gray-300 p-3">Most uk companies receive the dividend exempt under the uk dividend exemption</td></tr>
               <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Royalty or technical fee</th><td className="border border-gray-300 p-3">15% (10% for equipment royalties)</td><td className="border border-gray-300 p-3">Must reflect real rights or services, priced at arm&apos;s length</td></tr>
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Interest on a parent loan</th><td className="border border-gray-300 p-3">15% (10% for banks)</td><td className="border border-gray-300 p-3">External commercial borrowing rules apply</td></tr>
-              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share buy-back</th><td className="border border-gray-300 p-3">Taxed as a dividend in the shareholder&apos;s hands since 1 October 2024</td><td className="border border-gray-300 p-3">No longer a cheaper route than a dividend</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share buy-back</th><td className="border border-gray-300 p-3">Taxed as a capital gain for the shareholder since 1 April 2026. An additional promoter tax applies where the parent is a promoter, generally from a 10% holding. (From 1 October 2024 to 31 March 2026 the proceeds were taxed as a dividend.)</td><td className="border border-gray-300 p-3">Compare capital gains tax plus promoter tax with the dividend rate under the treaty before choosing</td></tr>
             </tbody>
           </table>
         </div>
@@ -202,7 +204,7 @@ export default function RepatriatingProfitsPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -212,6 +214,7 @@ export default function RepatriatingProfitsPage() {
           and the{" "}
           <a href="https://www.gov.uk/get-document-legalised" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">UK legalisation service for apostilles</a>.
         </p>
+        <RuleSources ids={["treaty-uk", "ecb", "cgst", "companies", "foreign-investment"]} />
 
         <GuideServiceBox path="/uk-to-india/repatriating-profits" />
         <GuideCTA
@@ -220,12 +223,7 @@ export default function RepatriatingProfitsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/uk-to-india/faq"
-          seeAllLabel="See all 122 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -249,7 +247,7 @@ export default function RepatriatingProfitsPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and UK rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and UK rules
           change often; confirm current requirements before acting.
         </p>
       </article>

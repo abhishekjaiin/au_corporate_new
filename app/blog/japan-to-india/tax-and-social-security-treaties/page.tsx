@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -47,7 +47,6 @@ const faqs = [
   { q: "Which Indian section gives effect to tax treaties now?", a: "Section 159 of the Income-tax Act, 2025 (previously Sections 90 and 90A of the 1961 Act). A treaty applies where it is more beneficial to the taxpayer." },
   { q: "Where should a Japanese company start?", a: "With the payments to the parent: obtain the Japanese certificate of residence and Form 41 before the first remittance. Then plan expat employment and the Certificate of Coverage." },
   { q: "Do these rules change often?", a: "Yes. Rates, forms and provident fund rules change, and the Income-tax Act, 2025 has renamed many sections and forms. Confirm current rules before acting." },
-  { q: "Are there more answers on this topic?", a: "Yes. See the dedicated treaty and social security FAQ page, which answers 50 questions." },
 ]
 
 const relatedCards2 = [
@@ -65,7 +64,7 @@ export default function TaxAndSocialSecurityTreatiesPage() {
         headline="India-Japan Tax Treaty and Social Security Agreement for Japanese Companies and Expats"
         description="The India-Japan tax treaty (DTAA) and Social Security Agreement for Japanese companies and expats: 10% treaty rates, residency, EPF and pensions."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -81,18 +80,19 @@ export default function TaxAndSocialSecurityTreatiesPage() {
       <GuideHero
         eyebrow="Treaties: tax and social security"
         title="India-Japan Tax Treaty and Social Security Agreement for Japanese Companies and Expats"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           India and Japan have both a tax treaty (DTAA) and a social security agreement. The treaty caps Indian
           Withholding Tax at 10% on dividends, interest, royalties and fees for technical services paid to a
           Japanese parent, and relieves double tax on expats. The social security agreement lets a Japanese
           employee sent to India stay in the Japanese pension system for an initial five years and avoid Indian
           provident fund contributions, if the right certificate is in place.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -159,10 +159,6 @@ export default function TaxAndSocialSecurityTreatiesPage() {
                 <tr>
                   <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">What happens to Japanese social insurance when someone is sent to India?</th>
                   <td className="border border-gray-300 p-3"><Link href="/japan-to-india/tax-and-social-security-treaties/japan-social-insurance-for-expats-in-india" className="text-blue-800 font-semibold hover:underline">Japanese social insurance for expats in India</Link></td>
-                </tr>
-                <tr className="bg-gray-50">
-                  <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Where are the quick answers?</th>
-                  <td className="border border-gray-300 p-3"><Link href="/japan-to-india/tax-and-social-security-treaties/faq" className="text-blue-800 font-semibold hover:underline">Treaty and social security FAQs</Link></td>
                 </tr>
             </tbody>
           </table>
@@ -236,7 +232,7 @@ export default function TaxAndSocialSecurityTreatiesPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources: the{" "}
           <a href="https://www.incometax.gov.in" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department</a>,
           Japan&apos;s{" "}
@@ -246,6 +242,7 @@ export default function TaxAndSocialSecurityTreatiesPage() {
           and the{" "}
           <a href="https://www.epfindia.gov.in" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Employees&apos; Provident Fund Organisation</a>.
         </p>
+        <RuleSources ids={["social-security", "immigration"]} />
 
         <GuideServiceBox path="/japan-to-india/tax-and-social-security-treaties" />
         <GuideCTA
@@ -254,12 +251,7 @@ export default function TaxAndSocialSecurityTreatiesPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/tax-and-social-security-treaties/faq"
-          seeAllLabel="Treaty and social security FAQs"
-          seeAllDescription="50 plain answers on the India-Japan tax treaty, withholding rates, expat tax and the social security agreement."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -284,7 +276,7 @@ export default function TaxAndSocialSecurityTreatiesPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

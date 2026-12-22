@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/usa-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for US companies" },
   { id: "list", label: "Document checklist" },
+  { id: "which-rule-sets-the-notary-and-apostille-requirement", label: "Which rule sets the notary and apostille requirement?" },
   { id: "sequence", label: "Notarize first, then apostille" },
   { id: "states", label: "State differences" },
   { id: "tips", label: "Practical tips" },
@@ -40,6 +41,7 @@ const faqs = [
   { q: "How long does incorporation take?", a: "Incorporation of an Indian subsidiary typically takes 4 to 6 weeks from receipt of complete documents. The main variable is how quickly the apostilled US documents are ready." },
   { q: "What is the cost of incorporating a subsidiary company in India?", a: "The cost of incorporating a subsidiary in India has three parts: government fees (MCA filing fees and state stamp duty, which depend on the authorized capital and the state), the cost of notarizing and apostilling US documents, and professional fees. AU Corporate's setup fee is USD 750 to USD 1,000 for share capital up to ₹10 lakh (about USD 10,300), all-inclusive of the government fees and our professional fees, so only the US notary and apostille costs are separate. Annual running costs are additional." },
   { q: "What does an apostille cost in the US?", a: "A US state apostille typically costs $10 to $20 per document (for example $15 in Texas, $20 in California and $10 in New York), and a federal document costs $20 at the US Department of State. Processing ranges from same-day at some state counters to 20 or more business days by mail." },
+  { q: "What is an apostille and how do we get one?", a: "An apostille is a certificate under the Hague Convention that makes a US public document valid in India. State-issued documents are apostilled by the Secretary of State, and federal documents by the US Department of State. Notarized documents are apostilled by the Secretary of State of the notary's state." },
 ]
 
 const relatedCards = [
@@ -57,7 +59,7 @@ export default function DocumentsAndApostillePage() {
         headline="Documents Required from the US Parent, and How to Get Them Apostilled"
         description="Which documents a US parent must prepare to incorporate an Indian subsidiary, and how notarization and apostille work for US state and federal documents."
         datePublished="2026-10-07"
-        dateModified="2026-10-14"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
       />
 
@@ -72,17 +74,18 @@ export default function DocumentsAndApostillePage() {
       <GuideHero
         eyebrow="Enter: documents"
         title="Documents Required from the US Parent, and How to Get Them Apostilled"
-        updated="14 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A US parent typically provides its Certificate of Incorporation and good standing, a board resolution,
           charter documents and identity and address proofs of its signatory and directors. These foreign
           documents are notarized and apostilled before use in India. Apostille preparation is usually the
           longest part of the timeline, so start it first.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -144,6 +147,14 @@ export default function DocumentsAndApostillePage() {
           </table>
         </div>
 
+        <h2 id="which-rule-sets-the-notary-and-apostille-requirement" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Which rule sets the notary and apostille requirement?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Rule 13(5) of the Companies (Incorporation) Rules, 2014 sets how a foreign subscriber&apos;s signature and address are proved. Documents signed in a Hague Apostille Convention country are notarised and apostilled; elsewhere they are notarised and authenticated by the Indian mission. The registrar rejects a filing whose names or addresses do not match across the set.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For US documents the apostille comes from the Secretary of State of the state where the notary is commissioned; federal documents go to the US Department of State.
+        </p>
+
         <h2 id="sequence" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Notarize first, then apostille</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           An apostille is a certificate under the Hague Convention that confirms the authenticity of the
@@ -197,7 +208,7 @@ export default function DocumentsAndApostillePage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources:{" "}
           <a href="https://www.mca.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Corporate Affairs</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -205,6 +216,7 @@ export default function DocumentsAndApostillePage() {
           and the{" "}
           <a href="https://www.gst.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">GST portal</a>.
         </p>
+        <RuleSources ids={["apostille", "fema-reporting", "branch-liaison-project"]} />
 
         <GuideServiceBox path="/usa-to-india/documents-and-apostille" />
         <GuideCTA
@@ -213,12 +225,7 @@ export default function DocumentsAndApostillePage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 320 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -242,7 +249,7 @@ export default function DocumentsAndApostillePage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

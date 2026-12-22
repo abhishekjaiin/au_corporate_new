@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/australia-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Australian companies" },
   { id: "plan-types", label: "Australian plan types and Indian treatment" },
+  { id: "which-rules-govern-an-indian-company-s-esop", label: "Which rules govern an Indian company's ESOP?" },
   { id: "conversion", label: "Valuing ASX shares for Indian tax" },
   { id: "withholding", label: "Withholding through Indian payroll" },
   { id: "recharge", label: "Recharging the cost to India" },
@@ -57,7 +58,7 @@ export default function EsopPage() {
         headline="ESOPs for Indian Employees of an Australian Parent: FEMA, Tax and Cost Recharge"
         description="How ESOPs and RSUs work for employees of an Indian subsidiary: FEMA reporting, employee tax, valuation, cost recharge and transfer pricing for an Australian parent."
         datePublished="2026-10-15"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-AU"
       />
@@ -73,14 +74,15 @@ export default function EsopPage() {
       <GuideHero
         eyebrow="Scale: equity for employees"
         title="ESOPs for Indian Employees of an Australian Parent: FEMA, Tax and Cost Recharge"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          Indian employees of an Australian group usually participate in the parent&apos;s employee share scheme. India taxes the benefit as salary at exercise of an option, or at vesting of a right or RSU, converting the Australian dollar value to rupees at the SBI telegraphic transfer buying rate, and the Indian employer withholds the tax. The parent&apos;s securities-law position on offering shares to Indian staff should be confirmed by Australian counsel.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Indian employees of an Australian group usually participate in the parent&apos;s employee share scheme. India taxes the benefit as salary at exercise of an option, or at vesting of a right or RSU, converting the Australian dollar value to rupees at the SBI telegraphic transfer buying rate, and the Indian employer withholds the tax. The parent&apos;s securities-law position on offering shares to Indian staff should be confirmed by Australian counsel.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -146,6 +148,11 @@ export default function EsopPage() {
             </tbody>
           </table>
         </div>
+        <h2 id="which-rules-govern-an-indian-company-s-esop" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Which rules govern an Indian company&apos;s ESOP?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          An Indian private company issues options under section 62(1)(b) of the Companies Act, 2013 and Rule 12 of the Companies (Share Capital and Debentures) Rules, 2014: shareholder approval, and at least one year between grant and vesting. Options granted to a non-resident employee are reported to the RBI in Form ESOP within 30 days.
+        </p>
+
         <h2 id="conversion" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Valuing ASX shares for Indian tax</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           For shares listed on the ASX, the fair market value is taken from the market price on the tax date and converted into rupees at the State Bank of India telegraphic transfer buying rate prescribed by the Indian rules. Unlisted Australian shares need a valuation by a merchant banker. Keep the conversion rate and date with each award record.
@@ -211,12 +218,7 @@ export default function EsopPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/australia-to-india/faq"
-          seeAllLabel="See all Australian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Australian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -224,6 +226,7 @@ export default function EsopPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["foreign-investment"]} />
         <GuideSources
           sources={[
             { label: "Income Tax Department", href: "https://www.incometax.gov.in" },
@@ -239,7 +242,7 @@ export default function EsopPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

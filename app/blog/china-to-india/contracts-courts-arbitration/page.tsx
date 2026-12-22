@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/china-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Chinese companies" },
   { id: "choices", label: "Choosing law and seat" },
+  { id: "can-a-chinese-court-judgment-be-enforced-directly-in-india", label: "Can a Chinese court judgment be enforced directly in India?" },
   { id: "awards", label: "Enforcing an arbitral award in India" },
   { id: "judgments", label: "Court judgments between India and China" },
   { id: "stamp", label: "Stamp duty and signing" },
@@ -47,10 +48,10 @@ export default function ContractsCourtsArbitrationPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Contracts, Courts and Arbitration: Choosing Law and Seat and Enforcing Awards and Judgments Between China and India"
+        headline="Contracts, Courts and Arbitration"
         description="How a Chinese parent protects its Indian subsidiary contracts: choice of law and seat, CIETAC, HKIAC and SIAC arbitration, enforcement of awards under the New York Convention, judgments, stamping and the investment protection position."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-CN"
       />
@@ -65,20 +66,21 @@ export default function ContractsCourtsArbitrationPage() {
 
       <GuideHero
         eyebrow="Disputes: contracts and arbitration"
-        title="Contracts, Courts and Arbitration: Choosing Law and Seat and Enforcing Awards and Judgments Between China and India"
-        updated="26 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Contracts, Courts and Arbitration"
+        updated="22 December 2026"
+        answer={
+          <>
           A Chinese parent can choose Chinese or Indian law and a neutral arbitration seat, such as Hong Kong or
           Singapore, for shareholder, supply and licence agreements. India notified China, Hong Kong and Macao
           as New York Convention territories on 19 March 2012, so a qualifying award made there can be enforced
           in India as a foreign award, on narrow grounds. Court judgments travel less well: mainland China is
           not among the territories whose decrees Indian courts execute directly, and Chinese courts recognise
           foreign judgments only on reciprocity, so arbitration is the safer route.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -139,6 +141,11 @@ export default function ContractsCourtsArbitrationPage() {
           </table>
         </div>
 
+        <h2 id="can-a-chinese-court-judgment-be-enforced-directly-in-india" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Can a Chinese court judgment be enforced directly in India?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          No. China is not a notified reciprocating territory under section 44A of the Code of Civil Procedure, 1908, so the winner files a fresh suit in India on the judgment, within three years. An arbitral award made in a New York Convention country that India has notified is enforced directly under Part II of the Arbitration and Conciliation Act, 1996, which is why most contracts choose arbitration.
+        </p>
+
         <h2 id="awards" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Enforcing an arbitral award in India</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
           <li>Obtain the award and a certified copy of the arbitration agreement, with certified English translations if needed.</li>
@@ -189,7 +196,7 @@ export default function ContractsCourtsArbitrationPage() {
         <p className="text-gray-600 leading-relaxed mb-10">Where a neutral seat is wanted, Chinese and Indian parties commonly choose SIAC or HKIAC, and sometimes LCIA in London. Indian courts enforce awards from these seats under the New York Convention, subject to the usual public policy grounds.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -199,6 +206,7 @@ export default function ContractsCourtsArbitrationPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["arbitration", "foreign-investment", "civil-procedure", "companies"]} />
 
         <GuideServiceBox path="/china-to-india/contracts-courts-arbitration" />
         <GuideCTA
@@ -207,12 +215,7 @@ export default function ContractsCourtsArbitrationPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/china-to-india/faq"
-          seeAllLabel="See all 147 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -236,7 +239,7 @@ export default function ContractsCourtsArbitrationPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Chinese
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Chinese
           rules change often; confirm current requirements before acting.
         </p>
       </article>

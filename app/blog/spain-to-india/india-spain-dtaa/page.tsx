@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -56,10 +56,10 @@ export default function IndiaSpainDtaaPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="India-Spain Double Taxation Agreement Explained: 15% Dividends, 10% Royalties and Technical Fees, the 6-Month Site PE, the 10% Share-Gain Rule and the MLI"
+        headline="India-Spain Double Taxation Agreement Explained"
         description="The India-Spain tax treaty explained for a Spanish parent with India as source state and Spain as residence state: dividend, interest, royalty and technical fee rates, permanent establishment, capital gains on Indian shares, credit and participation exemption, limitation of benefits, the MLI principal purpose test and how to claim relief."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-ES"
       />
@@ -74,12 +74,10 @@ export default function IndiaSpainDtaaPage() {
 
       <GuideHero
         eyebrow="Tax: DTAA"
-        title="India-Spain Double Taxation Agreement Explained: 15% Dividends, 10% Royalties and Technical Fees, the 6-Month Site PE, the 10% Share-Gain Rule and the MLI"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="India-Spain Double Taxation Agreement Explained"
+        updated="22 December 2026"
+        answer={
+          <>
           The India-Spain tax treaty was signed on 8 February 1993 and entered into force on 12 January 1995,
           and it has since been amended by a 2012 Protocol and modified by the Multilateral Instrument. Read
           with India as the source state and Spain as the residence state, it limits Indian withholding tax to
@@ -91,8 +89,11 @@ export default function IndiaSpainDtaaPage() {
           holdings are taxed only in Spain. Spain then relieves Indian tax by credit and, for qualifying
           holdings, by its participation exemption. Treat the figures here as a guide from secondary summaries
           and confirm them against the treaty text and the current Indian notification before you pay or file.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -209,7 +210,7 @@ export default function IndiaSpainDtaaPage() {
         <p className="text-gray-600 leading-relaxed mb-4">
           Interest on a shareholder loan is limited to 15%, and the 0% rate does not extend to ordinary Spanish
           banks, so a loan from a Spanish group company is taxed at 15% under the treaty and also needs to
-          satisfy the Reserve Bank&apos;s external commercial borrowing rules on lender, cost and use. Royalties
+          satisfy the Reserve Bank&apos;s external commercial borrowing rules on term, cost and use. Royalties
           and fees for technical services are both capped at 10%. The point to watch is characterisation. Indian
           tax law treats many cross-border services as fees for technical services even when no technology is
           transferred, and Spanish groups that recharge management time, IT support or engineering hours often
@@ -333,7 +334,7 @@ export default function IndiaSpainDtaaPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -343,6 +344,7 @@ export default function IndiaSpainDtaaPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["social-security"]} />
 
         <GuideServiceBox path="/spain-to-india/india-spain-dtaa" />
         <GuideCTA
@@ -351,12 +353,7 @@ export default function IndiaSpainDtaaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/spain-to-india/faq"
-          seeAllLabel="See all 179 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -366,7 +363,7 @@ export default function IndiaSpainDtaaPage() {
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
         <GuideSources
           sources={[
-            { label: "Beacon Filing: DTAA benefits for Spanish companies in India", href: "https://beaconfiling.com/dtaa/dtaa-benefits-spain-companies-india" },
+            { label: "Income Tax Department (India): tax treaty texts", href: "https://incometaxindia.gov.in/Pages/international-taxation/dtaa.aspx" },
             { label: "India Briefing: India-Spain DTAA notification and lowered rates", href: "https://www.india-briefing.com/news/india-spain-dtaa-notification-lowered-tax-rates-and-key-provisions-31735.html/" },
             { label: "Agencia Tributaria (Spain)", href: "https://sede.agenciatributaria.gob.es/" },
           ]}
@@ -379,7 +376,7 @@ export default function IndiaSpainDtaaPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and Spanish
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Spanish
           rules change often; confirm current requirements before acting.
         </p>
       </article>

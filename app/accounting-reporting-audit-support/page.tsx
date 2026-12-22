@@ -1,3 +1,6 @@
+import { RuleSources } from "@/components/guide/RuleSources"
+import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
+import { ACCOUNTING_OFFER, SERVICE_AREA } from "@/lib/guides/guide-services"
 import Link from "@/components/SiteLink"
 import { InquiryTrigger } from "@/components/InquiryTrigger"
 import { Check } from "lucide-react"
@@ -16,7 +19,6 @@ const heroFacts = [
 ]
 
 const quickAnswer = {
-  heading: "Accounting, Reporting and Audit Support for an Indian Subsidiary: The Short Answer",
   text: "An Indian subsidiary of a foreign company needs monthly bookkeeping under Indian accounting standards, bank and party reconciliations, a fixed asset register, TDS and GST workings, a monthly reporting pack for the parent in US GAAP or IFRS, and a statutory audit every year. AU Corporate, a pan-India firm of Chartered Accountants and CPAs serving foreign parents since 2016, handles the seven monthly steps for a fixed monthly fee starting at USD 240, from bookkeeping and reconciliations to TDS and GST workings and parent reporting, with onboarding in 3 days.",
 }
 
@@ -150,13 +152,14 @@ export default function AccountingReportingAuditSupportPage() {
       {/* HERO */}
       <section className="bg-gradient-to-r from-[#081a42] to-[#0d2a5c] text-white py-14 md:py-16">
         <div className="max-w-6xl mx-auto px-4">
-          <div className="flex flex-col lg:flex-row gap-10 lg:items-center">
+          <div className="flex flex-col lg:flex-row gap-10 lg:items-start">
             <div className="flex-[1.4] min-w-0">
               <span className="text-sm font-semibold uppercase tracking-wider text-gold">Foreign Subsidiary in India</span>
               <h1 className="mb-5 mt-3 text-4xl font-bold md:text-5xl leading-tight">
                 Accounting, Reporting and Audit Support for Your India Subsidiary
               </h1>
-              <p className="mb-6 text-xl leading-relaxed text-white/85 max-w-2xl">
+              <GuideAnswerBox title="Short answer">{quickAnswer.text}</GuideAnswerBox>
+              <p className="mb-6 text-lg leading-relaxed text-white/85 max-w-2xl">
                 Monthly accounting, reconciliations, fixed assets, TDS and GST workings and reporting for the parent in US GAAP or IFRS, plus audit support, with onboarding in 3 days.
               </p>
               <div className="flex flex-wrap gap-3 mb-6">
@@ -187,13 +190,9 @@ export default function AccountingReportingAuditSupportPage() {
       {/* QUICK ANSWER + INTRO */}
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4">
-          <div className="mb-14 rounded-r-xl border-l-4 border-gold bg-[#fffbe6] p-6 md:p-7">
-            <h2 className="text-xl font-bold text-gray-900 mb-3">{quickAnswer.heading}</h2>
-            <p className="text-gray-700 leading-relaxed mb-3">{quickAnswer.text}</p>
-            <p className="text-sm text-gray-600">
+          <p className="mb-10 text-sm text-gray-600">
               Written and reviewed by <AuthorLink className="font-semibold text-[#081a42] hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) &middot; Last reviewed: <time dateTime="2026-10-09">9 October 2026</time>
             </p>
-          </div>
           <div className="grid md:grid-cols-2 gap-10">
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">Clean Books in India, Reporting Your Parent Understands</h2>
@@ -388,6 +387,9 @@ export default function AccountingReportingAuditSupportPage() {
               ))}
             </div>
           </div>
+          <p className="mt-6 text-gray-600 leading-relaxed">
+            Useful guides: <Link href="/annual-cost-of-running-a-subsidiary-in-india" className="text-blue-800 font-semibold hover:underline">annual cost of running a subsidiary</Link>{" "}·{" "}<Link href="/switch-compliance-provider-india" className="text-blue-800 font-semibold hover:underline">changing your accountant in India</Link>{" "}·{" "}<Link href="/taxes-for-indian-subsidiary" className="text-blue-800 font-semibold hover:underline">taxes and due dates</Link>{" "}·{" "}<Link href="/accounting-outsourcing-india" className="text-blue-800 font-semibold hover:underline">hire an accountant or outsource</Link>{" "}·{" "}<Link href="/statutory-audit-indian-subsidiary" className="text-blue-800 font-semibold hover:underline">statutory audit rules and dates</Link>{" "}·{" "}<Link href="/internal-audit-india" className="text-blue-800 font-semibold hover:underline">internal audit</Link>
+          </p>
         </div>
       </section>
 
@@ -473,6 +475,12 @@ export default function AccountingReportingAuditSupportPage() {
         </div>
       </section>
 
+      <section className="bg-white py-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <RuleSources heading="Sources" ids={["cgst", "companies", "fema-reporting"]} />
+        </div>
+      </section>
+
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -483,9 +491,10 @@ export default function AccountingReportingAuditSupportPage() {
             name: "Accounting, Reporting and Audit Support",
             description:
               "Monthly accounting and bookkeeping, bank and vendor reconciliation, fixed assets, TDS and GST liability calculation, reporting for the parent in US GAAP or IFRS, and audit support for Indian subsidiaries.",
-            provider: { "@type": "Organization", name: "AU Corporate", url: "https://www.theaucorp.com" },
+            provider: { "@id": "https://www.theaucorp.com/#organization" },
             url: "https://www.theaucorp.com/accounting-reporting-audit-support",
-            areaServed: "India",
+            areaServed: SERVICE_AREA,
+            offers: ACCOUNTING_OFFER,
             serviceType: "Accounting, Reporting and Audit Coordination for Indian Subsidiaries",
           }),
         }}

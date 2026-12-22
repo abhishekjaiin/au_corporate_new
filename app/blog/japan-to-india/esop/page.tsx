@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/japan-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Japanese companies" },
   { id: "choices", label: "Parent plan or Indian plan" },
+  { id: "which-rules-govern-an-indian-company-s-esop", label: "Which rules govern an Indian company's ESOP?" },
   { id: "tax-events", label: "When Indian employees are taxed" },
   { id: "payroll", label: "What the Indian payroll must do" },
   { id: "recharge", label: "Recharging the cost from Japan" },
@@ -57,7 +58,7 @@ export default function EsopPage() {
         headline="ESOPs for Indian Employees of a Japanese Parent: FEMA, Tax and Cost Recharge"
         description="How ESOPs and RSUs work for employees of an Indian subsidiary: FEMA reporting, employee tax, valuation, cost recharge and transfer pricing for a Japanese parent."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -73,14 +74,15 @@ export default function EsopPage() {
       <GuideHero
         eyebrow="Scale: equity for employees"
         title="ESOPs for Indian Employees of a Japanese Parent: FEMA, Tax and Cost Recharge"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          Indian employees of a Japanese group usually receive equity through the parent&apos;s own plan, such as stock options or restricted stock units, rather than a separate Indian scheme. India taxes the benefit as salary when the employee exercises an option or an RSU vests, and the Indian employer must withhold that tax even though the shares come from Japan. If the parent recharges the cost to the subsidiary, the recharge needs a written agreement and transfer pricing support.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Indian employees of a Japanese group usually receive equity through the parent&apos;s own plan, such as stock options or restricted stock units, rather than a separate Indian scheme. India taxes the benefit as salary when the employee exercises an option or an RSU vests, and the Indian employer must withhold that tax even though the shares come from Japan. If the parent recharges the cost to the subsidiary, the recharge needs a written agreement and transfer pricing support.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -146,6 +148,11 @@ export default function EsopPage() {
             </tbody>
           </table>
         </div>
+        <h2 id="which-rules-govern-an-indian-company-s-esop" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Which rules govern an Indian company&apos;s ESOP?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          An Indian private company issues options under section 62(1)(b) of the Companies Act, 2013 and Rule 12 of the Companies (Share Capital and Debentures) Rules, 2014: shareholder approval, and at least one year between grant and vesting. Options granted to a non-resident employee are reported to the RBI in Form ESOP within 30 days.
+        </p>
+
         <h2 id="tax-events" className="text-2xl font-bold text-gray-900 mt-12 mb-4">When Indian employees are taxed</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Tax arises twice. When the employee exercises an option, or an RSU vests, the difference between the fair market value on that date and any amount paid is taxed as salary. When the shares are later sold, the gain over that fair market value is a capital gain, taxed at 12.5% if the shares were held for more than 24 months. For shares listed in Japan, the value is taken from the Japanese market price converted into rupees.
@@ -211,12 +218,7 @@ export default function EsopPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all Japanese FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Japanese parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -224,6 +226,7 @@ export default function EsopPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["foreign-investment"]} />
         <GuideSources
           sources={[
             { label: "Income Tax Department", href: "https://www.incometax.gov.in" },
@@ -239,7 +242,7 @@ export default function EsopPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/usa-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for US companies" },
   { id: "routes", label: "The main routes" },
+  { id: "when-must-a-declared-dividend-be-paid", label: "When must a declared dividend be paid?" },
   { id: "steps", label: "How a remittance is processed" },
   { id: "contract", label: "Why a contract with the US parent matters" },
   { id: "treaty", label: "Treaty relief and the US credit" },
@@ -64,7 +65,7 @@ export default function RepatriatingProfitsPage() {
         headline="Repatriating Profits to the US: Dividends, Fees, Royalties, Loans and the Paperwork"
         description="How a US parent receives money from its Indian subsidiary: dividends, service fees, royalties, loans. Forms 145 and 146, Withholding Tax and DTAA relief."
         datePublished="2026-10-07"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
       />
 
@@ -79,17 +80,18 @@ export default function RepatriatingProfitsPage() {
       <GuideHero
         eyebrow="Repatriate: moving money back"
         title="Repatriating Profits to the US: Dividends, Fees, Royalties, Loans and the Paperwork"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A US parent receives money from its Indian subsidiary as dividends, service fees, royalties, interest
           and loan repayments. Each route has its own Withholding Tax, transfer pricing and documentation.
           Remittances abroad typically need Form 145 and, where required, a Chartered Accountant&apos;s Form 146
           (previously Forms 15CA and 15CB), and the India-US treaty can reduce Withholding Tax.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -151,6 +153,14 @@ export default function RepatriatingProfitsPage() {
             </tbody>
           </table>
         </div>
+
+        <h2 id="when-must-a-declared-dividend-be-paid" className="text-2xl font-bold text-gray-900 mt-12 mb-4">When must a declared dividend be paid?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Dividends come only out of profits (section 123 of the Companies Act, 2013) and must be paid within 30 days of declaration (section 127). The Indian company deducts tax before remitting: the domestic rate is 20% plus surcharge and cess unless the treaty rate is lower, supported by a Tax Residency Certificate and Form 41.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          The India-USA treaty rate is 15% where the parent owns at least 10% of the voting shares, and 25% otherwise. At 15%, the tax on a dividend of ₹1 crore is ₹15 lakh.
+        </p>
 
         <h2 id="steps" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How a remittance is processed</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
@@ -214,7 +224,7 @@ export default function RepatriatingProfitsPage() {
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Dividend</th><td className="border border-gray-300 p-3">15% with a holding of at least 10% (25% otherwise)</td><td className="border border-gray-300 p-3">The us taxes the dividend under its own rules, with a foreign tax credit where available</td></tr>
               <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Royalty or technical fee</th><td className="border border-gray-300 p-3">15% (10% in some cases)</td><td className="border border-gray-300 p-3">Must reflect real rights or services, priced at arm&apos;s length</td></tr>
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Interest on a parent loan</th><td className="border border-gray-300 p-3">10% or 15%</td><td className="border border-gray-300 p-3">External commercial borrowing rules apply</td></tr>
-              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share buy-back</th><td className="border border-gray-300 p-3">Taxed as a dividend in the shareholder&apos;s hands since 1 October 2024</td><td className="border border-gray-300 p-3">No longer a cheaper route than a dividend</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share buy-back</th><td className="border border-gray-300 p-3">Taxed as a capital gain for the shareholder since 1 April 2026. An additional promoter tax applies where the parent is a promoter, generally from a 10% holding. (From 1 October 2024 to 31 March 2026 the proceeds were taxed as a dividend.)</td><td className="border border-gray-300 p-3">Compare capital gains tax plus promoter tax with the dividend rate under the treaty before choosing</td></tr>
             </tbody>
           </table>
         </div>
@@ -237,7 +247,7 @@ export default function RepatriatingProfitsPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources:{" "}
           <a href="https://www.mca.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Corporate Affairs</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -245,6 +255,7 @@ export default function RepatriatingProfitsPage() {
           and the{" "}
           <a href="https://www.gst.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">GST portal</a>.
         </p>
+        <RuleSources ids={["treaty-usa", "cgst", "ecb", "fema-reporting"]} />
 
         <GuideServiceBox path="/usa-to-india/repatriating-profits" />
         <GuideCTA
@@ -253,12 +264,7 @@ export default function RepatriatingProfitsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 320 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -282,7 +288,7 @@ export default function RepatriatingProfitsPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

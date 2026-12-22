@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -42,6 +42,13 @@ const faqs = [
   { q: "What documents are needed for FC-GPR?", a: "The bank's foreign inward remittance certificate and KYC report, the valuation certificate, the allotment resolution and the return of allotment." },
   { q: "Does each capital injection need its own FC-GPR?", a: "Yes. Every allotment of shares to the Australian parent is reported in its own FC-GPR within 30 days." },
   { q: "Can the Australian parent send capital in Australian dollars?", a: "Yes. The Indian bank converts it to rupees, and the rupee amount on the inward remittance certificate is the amount reported in FC-GPR." },
+  { q: "How does the parent add capital later?", a: "Through a further share issue at no less than fair value, allotted within 60 days and reported in FC-GPR." },
+  { q: "Can the subsidiary borrow locally?", a: "Yes, from Indian banks, often with a parent guarantee that needs transfer pricing support." },
+  { q: "Can capital be returned without closing the company?", a: "Through a buyback or capital reduction within company-law limits, or dividends from profits." },
+  { q: "Does selling the Indian company need RBI approval?", a: "Usually not; the sale follows FEMA pricing and is reported in Form FC-TRS." },
+  { q: "Does a capital increase need a new valuation?", a: "Yes, each issue to the Australian parent needs one." },
+  { q: "Can the Australian parent guarantee the subsidiary's bank loans?", a: "Yes, subject to FEMA rules and an arm's length guarantee fee." },
+  { q: "Who handles the final remittance to Australia?", a: "The Indian bank, with Forms 145 and 146 and an RBI report." },
 ]
 
 const relatedCards = [
@@ -59,7 +66,7 @@ export default function FundingFemaFcGprPage() {
         headline="Funding the Indian Subsidiary of an Australian Company: FEMA Rules, Share Allotment and Form FC-GPR"
         description="How an Australian parent invests in an Indian subsidiary: equity, CCPS, ECB, the 60-day allotment rule, pricing, and RBI reporting through Form FC-GPR on FIRMS."
         datePublished="2026-10-15"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-AU"
       />
@@ -75,14 +82,15 @@ export default function FundingFemaFcGprPage() {
       <GuideHero
         eyebrow="Fund: capital infusion"
         title="Funding the Indian Subsidiary of an Australian Company: FEMA Rules, Share Allotment and Form FC-GPR"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          An Australian Pty Ltd normally funds its Indian subsidiary by subscribing for equity shares, sent in Australian or US dollars through the banking channel. The Indian company must allot the shares within 60 days of receipt at no less than fair value, and report the issue to the RBI in Form FC-GPR within 30 days of allotment. A parent loan is possible as an external commercial borrowing, but India caps interest deductions on related-party debt at 30% of EBITDA.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          An Australian Pty Ltd normally funds its Indian subsidiary by subscribing for equity shares, sent in Australian or US dollars through the banking channel. The Indian company must allot the shares within 60 days of receipt at no less than fair value, and report the issue to the RBI in Form FC-GPR within 30 days of allotment. A parent loan is possible as an external commercial borrowing, but India caps interest deductions on related-party debt at 30% of EBITDA.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -162,7 +170,7 @@ export default function FundingFemaFcGprPage() {
         </p>
         <h2 id="debt-or-equity" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Equity or a loan from Australia</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
-          Equity is the usual first round: no repayment schedule, simple reporting and a clean base for later dividends that can be non-assessable non-exempt income in Australia. A loan from the parent is an external commercial borrowing, with conditions on the lender, maturity, cost ceiling and end use. Interest paid to Australia bears Indian Withholding Tax at up to 15% under the India-Australia treaty, India limits the deduction to 30% of EBITDA, and Australia&apos;s thin capitalisation rules look at the parent&apos;s own debt, so a mostly-debt structure rarely helps a start-up subsidiary.
+          Equity is the usual first round: no repayment schedule, simple reporting and a clean base for later dividends that can be non-assessable non-exempt income in Australia. A loan from the parent is an external commercial borrowing, with a three-year minimum average maturity in most cases, market-level interest and limits on end use. Interest paid to Australia bears Indian Withholding Tax at up to 15% under the India-Australia treaty, India limits the deduction to 30% of EBITDA, and Australia&apos;s thin capitalisation rules look at the parent&apos;s own debt, so a mostly-debt structure rarely helps a start-up subsidiary.
         </p>
         <h2 id="currency" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Managing the AUD-rupee movement</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -225,12 +233,7 @@ export default function FundingFemaFcGprPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/australia-to-india/faq"
-          seeAllLabel="See all Australian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Australian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -238,6 +241,7 @@ export default function FundingFemaFcGprPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["fema-reporting", "foreign-investment", "ecb", "late-fee", "fema"]} />
         <GuideSources
           sources={[
             { label: "Reserve Bank of India (FEMA and FIRMS)", href: "https://www.rbi.org.in" },
@@ -253,7 +257,7 @@ export default function FundingFemaFcGprPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

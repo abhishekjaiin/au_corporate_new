@@ -21,11 +21,16 @@ export function GuideServiceBox({ path }: { path: string }) {
         </Link>
       </p>
       <p className="text-sm text-gray-700">
-        Client result:{" "}
-        <Link href={service.caseStudy.href} className="font-semibold text-blue-800 hover:underline">
-          {service.caseStudy.label}
-        </Link>
-        . Chartered Accountants serving foreign companies across India since 2016.
+        {service.caseStudy && (
+          <>
+            Client result:{" "}
+            <Link href={service.caseStudy.href} className="font-semibold text-blue-800 hover:underline">
+              {service.caseStudy.label}
+            </Link>
+            .{" "}
+          </>
+        )}
+        Chartered Accountants serving foreign companies across India since 2016.
       </p>
       {path.startsWith("/japan-to-india") && (
         <p className="text-sm text-gray-700 mt-3 pt-3 border-t border-gold/60">

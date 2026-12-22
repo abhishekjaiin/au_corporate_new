@@ -1,5 +1,5 @@
 import { canonicalPublicUrl } from "@/lib/seo/public-path"
-import { guideServiceFor, guideServiceSchemaId } from "@/lib/guides/guide-services"
+import { ACCOUNTING_OFFER, DIGITAL_TAX_AREA, SERVICE_AREA, SUBSIDIARY_OFFER, guideServiceFor, guideServiceSchemaId } from "@/lib/guides/guide-services"
 
 /**
  * WebPage + Article JSON-LD for a guide page.
@@ -61,7 +61,9 @@ export function GuideArticleSchema({
         name: service.name,
         url: `https://www.theaucorp.com${service.path}`,
         provider: { "@id": "https://www.theaucorp.com/#organization" },
-        areaServed: "India",
+        areaServed: service.key === "digitaltax" ? DIGITAL_TAX_AREA : SERVICE_AREA,
+        ...(service.key === "subsidiary" ? { offers: SUBSIDIARY_OFFER } : {}),
+        ...(service.key === "accounting" ? { offers: ACCOUNTING_OFFER } : {}),
       },
     ],
   }

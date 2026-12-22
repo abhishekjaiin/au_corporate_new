@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/hong-kong-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Hong Kong companies" },
   { id: "monthly", label: "Monthly and quarterly rhythm" },
+  { id: "what-does-a-late-roc-filing-cost", label: "What does a late ROC filing cost?" },
   { id: "annual", label: "Annual cycle" },
   { id: "events", label: "Event-driven filings" },
   { id: "hk", label: "The Hong Kong side of the calendar" },
@@ -36,6 +37,9 @@ const faqs = [
   { q: "Do approval conditions need tracking?", a: "Yes. If the Press Note 3 approval attached conditions, such as reporting or shareholding terms, track them on the same calendar as statutory filings." },
   { q: "What happens if a compliance date is missed?", a: "Usually a late fee and interest, and for some filings a penalty; repeated compliance failures can lead to notices and difficulties with banks. A shared compliance calendar avoids most of them." },
   { q: "Can the Hong Kong parent outsource Indian compliance?", a: "Yes. Most groups outsource accounting, tax, GST, payroll and secretarial compliance to an Indian firm, with a monthly compliance report to the parent." },
+  { q: "What corporate tax rate does an Indian subsidiary pay?", a: "Under the concessional regime without incentives, a domestic company pays 22% plus surcharge and cess, about 25.17%. Other regimes and rates apply to specific cases." },
+  { q: "Must the Indian subsidiary register for GST?", a: "Registration is required above turnover thresholds and in some other cases, such as interstate supplies and reverse-charge liabilities. Services exported to the Hong Kong parent can be zero-rated where the conditions are met." },
+  { q: "Does an Indian subsidiary need an audit?", a: "Yes. Every company must have its accounts audited by a Chartered Accountant firm each year, whatever its size, and appoint the auditor within 30 days of incorporation." },
 ]
 
 const relatedCards = [
@@ -53,7 +57,7 @@ export default function ComplianceCalendarPage() {
         headline="Compliance Calendar: Indian Deadlines and the Hong Kong Filings They Feed"
         description="A month-by-month compliance calendar for an Indian subsidiary of a Hong Kong parent: TDS, GST, PF and ESI, advance tax, AGM, AOC-4, MGT-7, FLA return, approval conditions and the Hong Kong-side annual return and profits tax filings."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -69,11 +73,9 @@ export default function ComplianceCalendarPage() {
       <GuideHero
         eyebrow="Calendar: compliance"
         title="Compliance Calendar: Indian Deadlines and the Hong Kong Filings They Feed"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           An Indian subsidiary runs on a fixed rhythm: TDS by the 7th, PF and ESI by the 15th, GST on the 11th
           and 20th, advance tax on 15 June, 15 September, 15 December and 15 March, then the AGM within six
           months of the 31 March year end, AOC-4 within 30 days and MGT-7 within 60 days of the AGM, and the FLA
@@ -81,8 +83,11 @@ export default function ComplianceCalendarPage() {
           Note 3 approval and the parent&apos;s own Hong Kong annual return, audited accounts and profits tax
           return. Put them on one calendar so the Indian numbers reach Hong Kong in time. Hong Kong&apos;s year
           end is often 31 December or 31 March, so check alignment.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -145,6 +150,14 @@ export default function ComplianceCalendarPage() {
           </table>
         </div>
 
+        <h2 id="what-does-a-late-roc-filing-cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does a late ROC filing cost?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Form AOC-4 is due within 30 days of the AGM (section 137) and Form MGT-7 within 60 days (section 92). Late filing adds ₹100 per day for each form with no upper limit, and further penalties can follow. Director KYC (Form DIR-3 KYC) is now due once every three financial years, by 30 June.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          A form filed 60 days late therefore costs ₹6,000 on top of the normal fee. Hong Kong companies often close on 31 March or 31 December; a 31 March close matches India.
+        </p>
+
         <h2 id="annual" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Annual cycle</h2>
         <div className="overflow-x-auto mb-8">
           <table className="w-full border-collapse border border-gray-300 text-sm">
@@ -164,7 +177,7 @@ export default function ComplianceCalendarPage() {
                 ["AGM + 30 days", "AOC-4 financial statements", "File with the Registrar"],
                 ["AGM + 60 days", "MGT-7 annual return", "File with the Registrar"],
                 ["Tax return", "Income tax return and Form 48 where applicable", "Check the current due date under the Income-tax Act, 2025"],
-                ["Before year end", "Director KYC and board meetings", "At least four board meetings a year, no more than 120 days apart"],
+                ["Before year end", "Board meetings", "At least four board meetings a year, no more than 120 days apart"],
               ].map((row, i) => (
                 <tr key={row[0]} className={i % 2 === 1 ? "bg-gray-50" : undefined}>
                   <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">{row[0]}</th>
@@ -223,7 +236,7 @@ export default function ComplianceCalendarPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -233,6 +246,7 @@ export default function ComplianceCalendarPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "companies", "fema-reporting", "cgst", "wages"]} />
 
         <GuideServiceBox path="/hong-kong-to-india/compliance-calendar" />
         <GuideCTA
@@ -241,12 +255,7 @@ export default function ComplianceCalendarPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/hong-kong-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -269,7 +278,7 @@ export default function ComplianceCalendarPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
       </article>

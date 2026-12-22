@@ -1,4 +1,6 @@
+import { SERVICE_AREA, SUBSIDIARY_OFFER } from "@/lib/guides/guide-services"
 import Link from "@/components/SiteLink"
+import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { InquiryTrigger } from "@/components/InquiryTrigger"
 import { Check, ArrowRight } from "lucide-react"
 import { Breadcrumb } from "@/components/Breadcrumb"
@@ -64,6 +66,25 @@ const countryGuides = [
   { label: "Russia", href: "/russia-to-india" },
   { label: "Spain", href: "/spain-to-india" },
   { label: "UAE", href: "/uae-to-india" },
+  { label: "Netherlands", href: "/netherlands-to-india" },
+  { label: "France", href: "/france-to-india" },
+  { label: "Switzerland", href: "/switzerland-to-india" },
+  { label: "Canada", href: "/canada-to-india" },
+  { label: "South Korea", href: "/south-korea-to-india" },
+  { label: "Taiwan", href: "/taiwan-to-india" },
+  { label: "Austria", href: "/austria-to-india" },
+  { label: "Italy", href: "/italy-to-india" },
+  { label: "Belgium", href: "/belgium-to-india" },
+  { label: "Ireland", href: "/ireland-to-india" },
+  { label: "Sweden", href: "/sweden-to-india" },
+  { label: "Denmark", href: "/denmark-to-india" },
+  { label: "Norway", href: "/norway-to-india" },
+  { label: "Finland", href: "/finland-to-india" },
+  { label: "Poland", href: "/poland-to-india" },
+  { label: "Israel", href: "/israel-to-india" },
+  { label: "New Zealand", href: "/new-zealand-to-india" },
+  { label: "Malaysia", href: "/malaysia-to-india" },
+  { label: "Saudi Arabia", href: "/saudi-arabia-to-india" },
   { label: "Europe", href: "/europe-to-india" },
 ]
 
@@ -77,7 +98,7 @@ const afterLinks = [
 
 const faqs = [
   { q: "How much does it cost to register a subsidiary in India?", a: "With AU Corporate, registration costs USD 750–1,000, all-inclusive. The fee covers government fees and our professional fees for a company with INR 10 lakh share capital. Larger share capital or some states cost more, and we confirm a fixed quote before we start." },
-  { q: "How long does it take to register a subsidiary in India?", a: "Registration typically takes 4–6 weeks from the day we receive your signed and authenticated documents. Notarising and apostilling documents in your own country is usually the longest step, so we prepare the Indian filings in parallel." },
+  { q: "How long does it take to register a subsidiary in India?", a: "Registration takes 4 to 6 weeks from the day we hold your complete, apostilled documents: 7 to 15 working days for the MCA stage, and the rest to open the bank account. Allow 1 to 3 weeks before that to sign and apostille the documents. Notarising and apostilling documents in your own country is usually the longest step, so we prepare the Indian filings in parallel." },
   { q: "What is included in AU Corporate's subsidiary registration fee?", a: "Our fee includes structure and FDI advice, digital signatures and director IDs, name approval, incorporation with PAN and TAN, bank account opening support, share issue to the parent, share certificates and the FC-GPR filing with the RBI." },
   { q: "What is not included in the price?", a: "The price does not include notary and apostille fees in your country, courier costs, or compliance after incorporation. Ongoing compliance is available from AU Corporate as a separate fixed monthly or annual package." },
   { q: "Which company in India can help a foreign company set up a subsidiary?", a: "AU Corporate is a CA-led firm, serving clients pan India since 2016, that helps foreign companies from the USA, the UK, Japan, Singapore, Germany, Australia and other countries with company registration in India, from incorporating the Indian subsidiary to running its compliance. We handle name approval, the parent's documents, SPICe+ incorporation, PAN and TAN, the bank account, the share issue and the FC-GPR filing for USD 750–1,000 all-inclusive, with the bank account typically open within 4–6 weeks of signed documents. For one US client, we incorporated the subsidiary in 14 days." },
@@ -114,13 +135,16 @@ export default function IndiaSubsidiaryRegistrationPage() {
       {/* HERO */}
       <section className="bg-gradient-to-r from-[#081a42] to-[#0d2a5c] text-white py-14 md:py-16">
         <div className="max-w-6xl mx-auto px-4">
-          <div className="flex flex-col lg:flex-row gap-10 lg:items-center">
+          <div className="flex flex-col lg:flex-row gap-10 lg:items-start">
             <div className="flex-[1.4] min-w-0">
               <span className="text-sm font-semibold uppercase tracking-wider text-gold">Foreign Subsidiary in India</span>
               <h1 className="mb-5 mt-3 text-4xl font-bold md:text-5xl leading-tight">
                 India Subsidiary Registration for Foreign Companies
               </h1>
-              <p className="mb-6 text-xl leading-relaxed text-white/85 max-w-2xl">
+              <GuideAnswerBox title="Short answer">
+                A foreign company registers an Indian subsidiary by forming a private limited company through the SPICe+ filing on the MCA portal. It needs two shareholders, two directors (one who stays in India 182 days or more in the year) and an Indian registered office. It takes 4 to 6 weeks from complete, apostilled documents, and AU Corporate&apos;s fixed fee is USD 750 to 1,000. Share capital is then reported to the RBI in Form FC-GPR within 30 days of allotment.
+              </GuideAnswerBox>
+              <p className="mb-6 text-lg leading-relaxed text-white/85 max-w-2xl">
                 Incorporation of your wholly owned subsidiary or joint venture, including name approval, PAN and TAN, bank account opening, share issue to the parent and FC-GPR filing.
               </p>
               <div className="flex flex-wrap gap-3 mb-6">
@@ -263,7 +287,7 @@ export default function IndiaSubsidiaryRegistrationPage() {
             </table>
           </div>
           <p className="text-gray-600 leading-relaxed">
-            Most foreign companies choose the private limited company for their company setup in India, because it pays the domestic tax rate, limits liability and can later be sold or merged. See <Link href="/branch-office-registration" className="text-gold-dark font-semibold hover:underline">branch office registration</Link>, <Link href="/liaison-office-registration" className="text-gold-dark font-semibold hover:underline">liaison office registration</Link>, <Link href="/project-office-registration" className="text-gold-dark font-semibold hover:underline">project office registration</Link> and <Link href="/can-a-foreign-company-own-100-percent-of-an-indian-company" className="text-gold-dark font-semibold hover:underline">100% foreign ownership</Link>.
+            Most foreign companies choose the private limited company for their company setup in India, because it pays the domestic tax rate, limits liability and can later be sold or merged. For all company types, see <Link href="/company-registration-in-india" className="text-gold-dark font-semibold hover:underline">company registration in India</Link>, or read the <Link href="/company-incorporation-in-india" className="text-gold-dark font-semibold hover:underline">incorporation forms</Link> one by one. For an office instead of a company, see <Link href="/branch-office-registration" className="text-gold-dark font-semibold hover:underline">branch office registration</Link>, <Link href="/liaison-office-registration" className="text-gold-dark font-semibold hover:underline">liaison office registration</Link>, <Link href="/project-office-registration" className="text-gold-dark font-semibold hover:underline">project office registration</Link> and <Link href="/can-a-foreign-company-own-100-percent-of-an-indian-company" className="text-gold-dark font-semibold hover:underline">100% foreign ownership</Link>.
           </p>
         </div>
       </section>
@@ -327,6 +351,26 @@ export default function IndiaSubsidiaryRegistrationPage() {
               ))}
             </div>
           </div>
+          <p className="mt-6 text-gray-600 leading-relaxed">
+            Useful guides: <Link href="/documents-required-to-register-subsidiary-in-india" className="text-blue-800 font-semibold hover:underline">documents checklist</Link>{" "}·{" "}<Link href="/share-capital-for-indian-subsidiary" className="text-blue-800 font-semibold hover:underline">share capital</Link>{" "}·{" "}<Link href="/bank-account-for-indian-subsidiary" className="text-blue-800 font-semibold hover:underline">bank account</Link>{" "}·{" "}<Link href="/registered-office-service-india" className="text-blue-800 font-semibold hover:underline">registered office</Link>{" "}·{" "}<Link href="/subsidiary-vs-branch-vs-liaison-office-vs-llp" className="text-blue-800 font-semibold hover:underline">compare structures</Link>{" "}·{" "}<Link href="/annual-cost-of-running-a-subsidiary-in-india" className="text-blue-800 font-semibold hover:underline">annual running cost</Link>
+          </p>
+        </div>
+      </section>
+
+      <section className="bg-white pb-4 pt-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <p className="text-gray-600 leading-relaxed mb-10">
+            Not setting up a subsidiary? We also handle <Link href="/company-registration-in-india-for-nri" className="text-blue-800 font-semibold hover:underline">company registration for NRIs and foreign nationals</Link>,{" "}
+            <Link href="/liaison-office-accounting-audit" className="text-blue-800 font-semibold hover:underline">accounting and audit for a liaison office</Link>,{" "}
+            <Link href="/liaison-office-fema-rbi-compliance" className="text-blue-800 font-semibold hover:underline">FEMA and RBI compliance for a liaison office</Link>,{" "}
+            <Link href="/liaison-office-payroll-compliance" className="text-blue-800 font-semibold hover:underline">payroll compliance for a liaison office</Link>,{" "}
+            <Link href="/liaison-office-tax-compliance" className="text-blue-800 font-semibold hover:underline">tax compliance for a liaison office</Link>,{" "}
+            <Link href="/oidar-gst-registration-india" className="text-blue-800 font-semibold hover:underline">OIDAR GST registration for AI and SaaS sellers</Link>,{" "}
+            <Link href="/project-office-accounting-audit" className="text-blue-800 font-semibold hover:underline">accounting and audit for a project office</Link>,{" "}
+            <Link href="/project-office-fema-rbi-compliance" className="text-blue-800 font-semibold hover:underline">FEMA and RBI compliance for a project office</Link>,{" "}
+            <Link href="/project-office-payroll-compliance" className="text-blue-800 font-semibold hover:underline">payroll compliance for a project office</Link>{" "}
+            and <Link href="/project-office-tax-gst-transfer-pricing" className="text-blue-800 font-semibold hover:underline">tax, GST and transfer pricing for a project office</Link>.
+          </p>
         </div>
       </section>
 
@@ -427,9 +471,10 @@ export default function IndiaSubsidiaryRegistrationPage() {
             name: "India Subsidiary Registration",
             description:
               "Incorporation of a wholly owned subsidiary or joint venture in India, including name approval, PAN and TAN, bank account opening, share issue to the parent and FC-GPR filing.",
-            provider: { "@type": "Organization", name: "AU Corporate", url: "https://www.theaucorp.com" },
+            provider: { "@id": "https://www.theaucorp.com/#organization" },
             url: "https://www.theaucorp.com/india-subsidiary-registration",
-            areaServed: "India",
+            areaServed: SERVICE_AREA,
+            offers: SUBSIDIARY_OFFER,
             serviceType: "Incorporation of Indian Subsidiaries for Foreign Companies",
           }),
         }}

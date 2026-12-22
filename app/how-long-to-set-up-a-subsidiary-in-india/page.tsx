@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -25,8 +25,8 @@ const toc = [
 ]
 
 const faqs = [
-  { q: "How long does it take to set up a subsidiary in India?", a: "About 4 to 6 weeks from complete authenticated documents, and two to three months from board decision to an operating company." },
-  { q: "How long does SPICe+ incorporation take?", a: "About one to two weeks once the file is complete." },
+  { q: "How long does it take to set up a subsidiary in India?", a: "4 to 6 weeks from complete, apostilled documents, or 5 to 9 weeks including the time to sign and apostille them." },
+  { q: "How long does SPICe+ incorporation take?", a: "7 to 15 working days once the file is complete." },
   { q: "What is the slowest step?", a: "Usually the bank account and the parent's document authentication." },
   { q: "Can a subsidiary be set up in two weeks?", a: "Yes, when documents are ready and queries are answered quickly; we incorporated one US company's subsidiary in 14 days." },
   { q: "Do directors need to travel to India?", a: "No. Documents are signed and authenticated abroad and the filings are online." },
@@ -39,6 +39,8 @@ const relatedCards = [
   { title: "14-day incorporation case study", desc: "How a US company was incorporated in 14 days.", href: "/case-studies/us-longevity-company-india-subsidiary-14-days" },
   { title: "India subsidiary registration", desc: "Our incorporation service.", href: "/india-subsidiary-registration" },
   { title: "Resident director services", desc: "If you have no director in India.", href: "/resident-director-services-india" },
+  { title: "Documents checklist", desc: "Everything to collect, with a printable list.", href: "/documents-required-to-register-subsidiary-in-india" },
+  { title: "Opening the bank account", desc: "What the bank asks and why it stalls.", href: "/bank-account-for-indian-subsidiary" },
 ]
 
 export default function HowLongToSetUpASubsidiaryInIndiaPage() {
@@ -49,19 +51,21 @@ export default function HowLongToSetUpASubsidiaryInIndiaPage() {
         headline={"How Long Does It Take to Set Up a Subsidiary in India? A Week-by-Week Timeline"}
         description={"How long it takes a foreign company to set up a subsidiary in India: documents and apostille, SPICe+ incorporation, bank account, capital and FC-GPR, with what speeds it up and a 14-day case study."}
         datePublished="2026-11-07"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en"
       />
 
       <Breadcrumb items={[{ label: "How Long to Set Up a Subsidiary" }]} />
 
-      <GuideHero eyebrow={"Timeline"} title={"How Long Does It Take to Set Up a Subsidiary in India? A Week-by-Week Timeline"} updated="13 November 2026" />
+      <GuideHero eyebrow={"Timeline"} title={"How Long Does It Take to Set Up a Subsidiary in India? A Week-by-Week Timeline"} updated="22 December 2026"
+        answer={
+          <>
+          Setting up a subsidiary in India takes 4 to 6 weeks from complete, apostilled documents. Allow 1 to 3 weeks before that to sign and apostille them, so 5 to 9 weeks from a standing start. The MCA stage takes 7 to 15 working days, and the bank account takes most of the rest. Our fastest was 14 days to incorporation, for a US company.
+          </>
+        }
+      />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Setting up a subsidiary in India usually takes 4 to 6 weeks from the day complete, authenticated documents reach India, and about two to three months from a board decision to a company that can hire and invoice. The parent&apos;s documents and apostille take one to three weeks depending on the country; the Indian incorporation through SPICe+ takes about one to two weeks once the file is complete; and the bank account and first capital remittance often take one to four weeks. After the money arrives, shares must be allotted within 60 days and FC-GPR filed within 30 days of allotment. With documents ready and a prompt bank, it can be much faster: we incorporated one US company&apos;s subsidiary in 14 days.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <h2 id="overview" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The timeline at a glance</h2>
@@ -72,7 +76,7 @@ export default function HowLongToSetUpASubsidiaryInIndiaPage() {
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Decision and planning</th><td className="border border-gray-300 p-3">About 1 week</td><td className="border border-gray-300 p-3">Structure, resident director, share capital and state chosen</td></tr>
               <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Documents and apostille in the parent&apos;s country</th><td className="border border-gray-300 p-3">1 to 3 weeks</td><td className="border border-gray-300 p-3">The country&apos;s notary and apostille process; translations</td></tr>
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Digital signatures and name reservation</th><td className="border border-gray-300 p-3">A few days, in parallel</td><td className="border border-gray-300 p-3">Complete identity documents; an available name</td></tr>
-              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">SPICe+ incorporation</th><td className="border border-gray-300 p-3">About 1 to 2 weeks from a complete file</td><td className="border border-gray-300 p-3">Registrar queries, if any</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">SPICe+ incorporation</th><td className="border border-gray-300 p-3">7 to 15 working days from a complete file</td><td className="border border-gray-300 p-3">Registrar queries, if any</td></tr>
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Bank account</th><td className="border border-gray-300 p-3">1 to 4 weeks</td><td className="border border-gray-300 p-3">The bank&apos;s KYC review of the foreign parent and directors</td></tr>
               <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Capital remittance and allotment</th><td className="border border-gray-300 p-3">Days after the account opens; allotment within 60 days</td><td className="border border-gray-300 p-3">The parent&apos;s treasury process</td></tr>
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">FC-GPR</th><td className="border border-gray-300 p-3">Within 30 days of allotment</td><td className="border border-gray-300 p-3">Complete remittance and valuation papers</td></tr>
@@ -154,7 +158,7 @@ export default function HowLongToSetUpASubsidiaryInIndiaPage() {
         <h2 id="timeline-scenarios" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Three real-world timelines, from fastest to slowest</h2>
         <p className="text-gray-700 mb-4">The headline answer of four to six weeks hides a wide range. The Indian filing itself rarely takes more than two weeks. What moves the date is everything that happens before it, in the parent&apos;s country, and the steps after it that make the company able to operate. The three scenarios below are composites of projects we have run.</p>
         <h3 className="text-xl font-semibold text-gray-900 mt-8 mb-3">Scenario A: about three weeks from instruction to bank account</h3>
-        <p className="text-gray-700 mb-4">A US software company with one shareholder and two directors who already hold passports and proof of address in good order. The parent&apos;s board resolution is signed electronically on day one, documents are notarised and apostilled by the Secretary of State within a week, the name is approved on the first attempt and the SPICe+ form is approved four working days after filing. The bank account opens within a week of incorporation because a director attends a video KYC call. This is close to the fastest realistic timeline.</p>
+        <p className="text-gray-700 mb-4">A US software company with one shareholder and two directors who already hold passports and proof of address in good order. The parent&apos;s board resolution is signed electronically on day one, documents are notarised and apostilled by the Secretary of State within a week, the name is approved on the first attempt and the SPICe+ form is approved four working days after filing. The bank account opens within a week of incorporation because the signatory in India completes the bank&apos;s identity check at once. Banks may not run video checks with someone outside India. This is close to the fastest realistic timeline.</p>
         <h3 className="text-xl font-semibold text-gray-900 mt-8 mb-3">Scenario B: six to seven weeks, the typical case</h3>
         <p className="text-gray-700 mb-4">A UK group with a corporate shareholder, a nominee second shareholder and a director who is also a UK company director. The Companies House documents need certified copies, the first notarised set has a name mismatch with the passport and must be redone, and the proposed name is rejected once for being too close to an existing trademark. None of these is unusual, and together they add about three weeks. The incorporation, PAN, TAN and bank account then follow on the normal schedule.</p>
         <h3 className="text-xl font-semibold text-gray-900 mt-8 mb-3">Scenario C: three months or more</h3>
@@ -180,7 +184,7 @@ export default function HowLongToSetUpASubsidiaryInIndiaPage() {
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate helps</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          AU Corporate is a pan-India firm of Chartered Accountants and Company Secretaries, serving foreign companies since 2016. We handle the Indian side end to end, with the best pricing, better work support and a free first consultation.
+          AU Corporate is a pan-India firm of Chartered Accountants and Company Secretaries, serving foreign companies since 2016. We handle the Indian side end to end, with a fixed written fee and a free first consultation.
         </p>
         <GuideCTA title={"Working to a Launch Date?"} description={"Tell us when you need the Indian company running, and we will build a week-by-week plan from apostille to bank account."} />
 
@@ -193,6 +197,7 @@ export default function HowLongToSetUpASubsidiaryInIndiaPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["apostille", "fema-reporting", "foreign-investment", "companies"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs (India)", href: "https://www.mca.gov.in/" },
@@ -201,7 +206,7 @@ export default function HowLongToSetUpASubsidiaryInIndiaPage() {
         />
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
         </p>
       </article>
 

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/spain-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Spanish companies" },
   { id: "routes", label: "The five routes compared" },
+  { id: "when-must-a-declared-dividend-be-paid", label: "When must a declared dividend be paid?" },
   { id: "dividend", label: "Dividends in practice" },
   { id: "fees", label: "Fees and royalties: what makes them safe" },
   { id: "interest", label: "Loans and interest" },
@@ -51,10 +52,10 @@ export default function RepatriatingProfitsPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Taking Money Out of India to Spain: Dividend, Management Fee, Royalty, Interest and Capital Reduction Routes Compared, with the Treaty Rate and Spanish Relief"
+        headline="Taking Money Out of India to Spain"
         description="A comparison of the five routes a Spanish parent can use to take cash from an Indian subsidiary, with the Indian withholding tax, Indian conditions, Spanish tax treatment, documents, timing and the traps in each route."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-ES"
       />
@@ -69,12 +70,10 @@ export default function RepatriatingProfitsPage() {
 
       <GuideHero
         eyebrow="Money: repatriation"
-        title="Taking Money Out of India to Spain: Dividend, Management Fee, Royalty, Interest and Capital Reduction Routes Compared, with the Treaty Rate and Spanish Relief"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Taking Money Out of India to Spain"
+        updated="22 December 2026"
+        answer={
+          <>
           A Spanish parent can take money from an Indian subsidiary through dividends, service fees, royalties,
           loan interest and repayment, or a capital reduction or buyback. Each route has a different Indian tax
           cost, different documents and a different Spanish treatment. Dividends bear 15% withholding under the
@@ -83,8 +82,11 @@ export default function RepatriatingProfitsPage() {
           pricing and the deductibility test decide how much the subsidiary may pay. Interest bears 15%. A
           dividend needs profit; the other routes need a real service, licence or loan behind them. Plan the mix
           before the first payment, and keep the evidence the Indian bank will ask for.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -149,6 +151,14 @@ export default function RepatriatingProfitsPage() {
             </tbody>
           </table>
         </div>
+
+        <h2 id="when-must-a-declared-dividend-be-paid" className="text-2xl font-bold text-gray-900 mt-12 mb-4">When must a declared dividend be paid?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Dividends come only out of profits (section 123 of the Companies Act, 2013) and must be paid within 30 days of declaration (section 127). The Indian company deducts tax before remitting: the domestic rate is 20% plus surcharge and cess unless the treaty rate is lower, supported by a Tax Residency Certificate and Form 41.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          The India-Spain treaty rate is 15%. At 15%, the tax on a dividend of ₹1 crore is ₹15 lakh.
+        </p>
 
         <h2 id="dividend" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Dividends in practice</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -236,7 +246,7 @@ export default function RepatriatingProfitsPage() {
         </ul>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -246,6 +256,7 @@ export default function RepatriatingProfitsPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["fema-reporting", "ecb"]} />
 
         <GuideServiceBox path="/spain-to-india/repatriating-profits" />
         <GuideCTA
@@ -254,12 +265,7 @@ export default function RepatriatingProfitsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/spain-to-india/faq"
-          seeAllLabel="See all 179 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -282,7 +288,7 @@ export default function RepatriatingProfitsPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and Spanish
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Spanish
           rules change often; confirm current requirements before acting.
         </p>
       </article>

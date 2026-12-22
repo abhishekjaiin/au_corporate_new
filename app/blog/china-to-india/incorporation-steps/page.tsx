@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/china-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Chinese companies" },
   { id: "split", label: "Who does what" },
+  { id: "what-must-be-filed-after-the-certificate-of-incorporation", label: "What must be filed after the certificate of incorporation?" },
   { id: "steps", label: "The steps in order" },
   { id: "details", label: "Points that differ for a Chinese-owned company" },
   { id: "180", label: "The first 180 days" },
@@ -34,6 +35,11 @@ const faqs = [
   { q: "What are the two post-funding clocks?", a: "Allot shares within 60 days of receiving the funds, and file Form FC-GPR within 30 days of the allotment." },
   { q: "What is INC-20A?", a: "The declaration of commencement of business. File it within 180 days of incorporation, after the share capital is paid in." },
   { q: "Does the bank treat a Chinese-owned company differently?", a: "Expect enhanced due diligence on the ownership chain and requests for the approval letter. Prepare the documents early." },
+  { q: "Can a Chinese citizen be a director of an Indian company?", a: "Yes, once they hold a Director Identification Number and a Digital Signature Certificate, but a citizen of a land-border country needs security clearance from the Ministry of Home Affairs before appointment." },
+  { q: "What accounting standards does an Indian subsidiary follow?", a: "The Companies Act, 2013 and, above the thresholds, Indian Accounting Standards (Ind AS), which are converged with IFRS. A Chinese parent reporting under Chinese accounting standards or IFRS will need a bridge for consolidation." },
+  { q: "Can the Indian subsidiary employ Chinese nationals?", a: "Yes, with an employment visa (salary floor USD 25,000 a year, with exceptions), security clearance and registration. A business visa is not for hands-on work. See our page on relocating staff." },
+  { q: "What is a Resident Director?", a: "A director who has stayed in India for 182 days or more in the financial year. Every Indian company needs at least one." },
+  { q: "What is SPICe+?", a: "The integrated online incorporation form of the Ministry of Corporate Affairs, which can also apply for PAN, TAN and other registrations together." },
 ]
 
 const relatedCards = [
@@ -51,7 +57,7 @@ export default function IncorporationStepsPage() {
         headline="Setting Up the Indian Subsidiary After Approval: Step-by-Step Plan for a Chinese Parent"
         description="The step-by-step plan for incorporating an Indian private limited company owned by a Chinese parent: Press Note 3 approval, documents, director clearance, SPICe+, bank account, funding, RBI reporting and the first 180 days."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-CN"
       />
@@ -67,19 +73,20 @@ export default function IncorporationStepsPage() {
       <GuideHero
         eyebrow="Setup: who does what"
         title="Setting Up the Indian Subsidiary After Approval: Step-by-Step Plan for a Chinese Parent"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A Chinese parent forms an Indian private limited company in four to six weeks from complete documents,
           but only after the government approval under Press Note 3 is in hand and the Chinese filings allow the
           remittance. The work splits cleanly: the Chinese side prepares the approvals, documents and funds,
           while the Indian team handles the name, SPICe+, registrations, bank account and RBI reporting. Two
           clocks run after the money arrives: share allotment within 60 days and Form FC-GPR within 30 days of
           allotment.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -142,6 +149,14 @@ export default function IncorporationStepsPage() {
             </tbody>
           </table>
         </div>
+
+        <h2 id="what-must-be-filed-after-the-certificate-of-incorporation" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What must be filed after the certificate of incorporation?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Three deadlines start at incorporation: appoint the first auditor within 30 days (section 139(6)), issue share certificates within two months (section 56(4)) and file Form INC-20A within 180 days, after the subscribers have paid for their shares (section 10A). Until INC-20A is filed the company cannot start business or borrow.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For a Chinese parent the money is the usual cause of delay. The limited company that subscribes must pay for the shares from its own bank account, and only then can Form INC-20A be filed.
+        </p>
 
         <h2 id="steps" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The steps in order</h2>
         <div className="overflow-x-auto mb-8">
@@ -226,7 +241,7 @@ export default function IncorporationStepsPage() {
         <p className="text-gray-700 mb-4">Send scanned copies to India for review before the originals are certified, and keep a second certified set for the bank, which often asks for originals when the account is opened.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -236,6 +251,7 @@ export default function IncorporationStepsPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "fema-reporting", "companies", "cgst", "apostille"]} />
 
         <GuideServiceBox path="/china-to-india/incorporation-steps" />
         <GuideCTA
@@ -244,12 +260,7 @@ export default function IncorporationStepsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/china-to-india/faq"
-          seeAllLabel="See all 147 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -273,7 +284,7 @@ export default function IncorporationStepsPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Chinese
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Chinese
           rules change often; confirm current requirements before acting.
         </p>
       </article>

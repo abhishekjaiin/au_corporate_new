@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/germany-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for German companies" },
   { id: "lksg", label: "The German Supply Chain Act in practice" },
+  { id: "does-the-trade-agreement-change-how-a-company-is-set-up", label: "Does the trade agreement change how a company is set up?" },
   { id: "what-india", label: "What an Indian subsidiary or supplier should prepare" },
   { id: "cbam", label: "CBAM and Indian exporters" },
   { id: "customs", label: "Customs and the free trade agreement" },
@@ -31,7 +32,7 @@ const faqs = [
   { q: "Has the German Supply Chain Act changed?", a: "A cabinet draft of 3 September 2025 proposes to abolish the reporting duty and limit fines. Confirm the current status before building your programme." },
   { q: "What do German customers ask Indian suppliers for?", a: "A supplier code of conduct, records on wages and safety, environmental permits and emission data, a complaints channel and audit reports." },
   { q: "What is CBAM?", a: "The EU Carbon Border Adjustment Mechanism, which puts a carbon price on imports of certain goods such as steel, aluminium, cement, fertilisers, electricity and hydrogen." },
-  { q: "Will the India-EU free trade agreement remove customs duty immediately?", a: "No. The agreement was concluded on 27 January 2026 and is not yet in force. Rely on current duties until it applies and your goods meet its origin rules." },
+  { q: "Will the India-EU free trade agreement remove customs duty immediately?", a: "No. The agreement was signed on 16 December 2026 and is not yet in force. Rely on current duties until it applies and your goods meet its origin rules." },
   { q: "Should a small Indian company prepare an evidence file?", a: "Yes. A single file of policies, audit reports and emission data saves time when several German customers send questionnaires." },
 ]
 
@@ -50,7 +51,7 @@ export default function SupplyChainAndEsgDutiesPage() {
         headline="Supply Chain Due Diligence, Sustainability Reporting and CBAM: How German and EU Rules Reach Indian Operations"
         description="How German and EU supply chain, sustainability and carbon border rules reach an Indian subsidiary or supplier: the German Supply Chain Act (LkSG), EU reporting, CBAM, and what to prepare."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -66,19 +67,20 @@ export default function SupplyChainAndEsgDutiesPage() {
       <GuideHero
         eyebrow="Compliance: supply chain and ESG"
         title="Supply Chain Due Diligence, Sustainability Reporting and CBAM: How German and EU Rules Reach Indian Operations"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           German and EU rules reach beyond Germany&apos;s borders. The German Supply Chain Due Diligence Act
           (LkSG) applies to companies with 1,000 or more employees in Germany and requires risk analysis of
           direct suppliers and, where they have knowledge, indirect ones; a cabinet draft of 3 September 2025
           proposes to abolish the reporting duty and limit fines. EU sustainability reporting and the Carbon
           Border Adjustment Mechanism add data requests that land on Indian suppliers and subsidiaries. Prepare
           a simple evidence file now instead of answering each customer questionnaire from scratch.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -119,6 +121,11 @@ export default function SupplyChainAndEsgDutiesPage() {
           <li><strong>Reform:</strong> a cabinet draft dated 3 September 2025 proposes to abolish the reporting duty and limit fines. Check the status of the draft before building a programme.</li>
         </ul>
 
+        <h2 id="does-the-trade-agreement-change-how-a-company-is-set-up" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Does the trade agreement change how a company is set up?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          No. A trade agreement changes customs duty, services access and business travel. It does not change the Companies Act, FEMA reporting, sector caps for foreign investment or the tax treaty. To claim a lower duty, the goods must meet the rules of origin and travel with a valid certificate or declaration of origin.
+        </p>
+
         <h2 id="what-india" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What an Indian subsidiary or supplier should prepare</h2>
         <div className="overflow-x-auto mb-8">
           <table className="w-full border-collapse border border-gray-300 text-sm">
@@ -157,7 +164,7 @@ export default function SupplyChainAndEsgDutiesPage() {
         <h2 id="customs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Customs and the free trade agreement</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Goods moving between Germany and India pay Indian customs duty and GST on import, and EU duty and VAT
-          on the way back. The India-EU free trade agreement, concluded on 27 January 2026 and not yet in force,
+          on the way back. The India-EU free trade agreement, signed on 16 December 2026 and not yet in force,
           is expected to lower tariffs once it applies. Do not price on assumed preferences until the agreement
           is in force and your product qualifies under its origin rules. See{" "}
           <Link href="/germany-to-india/india-eu-fta-and-germany" className="text-blue-800 font-semibold hover:underline">the India-EU FTA guide</Link>.
@@ -178,7 +185,7 @@ export default function SupplyChainAndEsgDutiesPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -188,6 +195,7 @@ export default function SupplyChainAndEsgDutiesPage() {
           and the{" "}
           <a href="https://www.bundesbank.de/en" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Deutsche Bundesbank</a>.
         </p>
+        <RuleSources ids={["social-security"]} />
 
         <GuideServiceBox path="/germany-to-india/supply-chain-and-esg-duties" />
         <GuideCTA
@@ -196,12 +204,7 @@ export default function SupplyChainAndEsgDutiesPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/germany-to-india/faq"
-          seeAllLabel="See all 146 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -225,7 +228,7 @@ export default function SupplyChainAndEsgDutiesPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and German
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and German
           rules change often; confirm current requirements before acting.
         </p>
       </article>

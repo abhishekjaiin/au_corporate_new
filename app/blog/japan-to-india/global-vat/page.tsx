@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -44,6 +44,8 @@ const relatedCards = [
   { title: "Tax Treaty and PE Risk", desc: "When sales into India create Indian tax.", href: "/japan-to-india/dtaa-pe-risk" },
   { title: "Repatriating Profits to Japan", desc: "Royalties and fees under the treaty.", href: "/japan-to-india/repatriating-profits" },
   { title: "Common Mistakes", desc: "Pitfalls Japanese parents meet in India.", href: "/japan-to-india/common-mistakes" },
+  { title: "VAT and GST for AI and SaaS: all countries compared", desc: "Rates, limits and return dates for 16 places and the EU.", href: "/global-vat-gst-registration-ai-saas" },
+  { title: "South Korea VAT", desc: "10% from the first consumer sale.", href: "/korea-vat-registration-digital-services" },
 ]
 
 export default function GlobalVatPage() {
@@ -54,7 +56,7 @@ export default function GlobalVatPage() {
         headline="Global VAT for Japanese Companies: Registration, Filing and Compliance"
         description="How VAT works for Japanese companies selling digital services and goods into Europe, the UK and beyond: registration, B2B and B2C rules and compliance."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -70,14 +72,15 @@ export default function GlobalVatPage() {
       <GuideHero
         eyebrow="Beyond India: VAT"
         title="Global VAT for Japanese Companies: Registration, Filing and Compliance"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          A Japanese company that sells software, apps or other digital services to consumers abroad usually has to register for the destination country&apos;s VAT or GST, often from the first sale, because the tax follows where the customer is, not where the seller is. In India the same rule applies to online services sold to Indian consumers (OIDAR), at 18% GST. Business customers usually account for the tax themselves under reverse charge.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          A Japanese company that sells software, apps or other digital services to consumers abroad usually has to register for the destination country&apos;s VAT or GST, often from the first sale, because the tax follows where the customer is, not where the seller is. In India the same rule applies to online services sold to Indian consumers (OIDAR), at 18% GST. Business customers usually account for the tax themselves under reverse charge.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -199,12 +202,7 @@ export default function GlobalVatPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all Japanese FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Japanese parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -212,6 +210,7 @@ export default function GlobalVatPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["cgst", "igst"]} />
         <GuideSources
           sources={[
             { label: "GST portal", href: "https://www.gst.gov.in" },
@@ -228,7 +227,7 @@ export default function GlobalVatPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

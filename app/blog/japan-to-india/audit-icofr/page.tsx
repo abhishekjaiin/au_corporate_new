@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/japan-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Japanese companies" },
   { id: "audits", label: "The audits a Japanese-owned subsidiary faces" },
+  { id: "does-the-icfr-opinion-apply-to-a-small-private-subsidiary", label: "Does the ICFR opinion apply to a small private subsidiary?" },
   { id: "statutory", label: "How the statutory audit runs" },
   { id: "jsox", label: "J-SOX and the Indian subsidiary" },
   { id: "gaap", label: "Ind AS, Indian GAAP and the group pack" },
@@ -54,7 +55,7 @@ export default function AuditIcofrPage() {
         headline="Audit and Internal Controls for an Indian Subsidiary of a Japanese Group"
         description="Statutory audit, tax audit, GST audit and internal controls over financial reporting for an Indian subsidiary of a Japanese group. What to expect and how to prepare."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -70,14 +71,15 @@ export default function AuditIcofrPage() {
       <GuideHero
         eyebrow="Assure: audit and controls"
         title="Audit and Internal Controls for an Indian Subsidiary of a Japanese Group"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          Every Indian subsidiary needs a statutory audit each year under the Companies Act, a tax audit once turnover crosses the threshold, and a transfer pricing certification for its dealings with Japan. For a listed Japanese parent, a material Indian subsidiary can also fall within J-SOX internal control reporting, so the Indian controls that the parent&apos;s auditor will test should be documented in the same way as in Japan.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Every Indian subsidiary needs a statutory audit each year under the Companies Act, a tax audit once turnover crosses the threshold, and a transfer pricing certification for its dealings with Japan. For a listed Japanese parent, a material Indian subsidiary can also fall within J-SOX internal control reporting, so the Indian controls that the parent&apos;s auditor will test should be documented in the same way as in Japan.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -148,6 +150,11 @@ export default function AuditIcofrPage() {
             </tbody>
           </table>
         </div>
+        <h2 id="does-the-icfr-opinion-apply-to-a-small-private-subsidiary" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Does the ICFR opinion apply to a small private subsidiary?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          Section 143(3)(i) of the Companies Act, 2013 asks the auditor to report on internal financial controls. A private company is exempt if its turnover is below ₹50 crore and its borrowings stayed below ₹25 crore during the year (MCA notification G.S.R. 583(E), 13 June 2017). Every company needs a statutory audit, whatever its size.
+        </p>
+
         <h2 id="statutory" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How the statutory audit runs</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
           <li>The board appoints the first auditor within 30 days of incorporation; shareholders then appoint the auditor for a five-year term.</li>
@@ -195,12 +202,7 @@ export default function AuditIcofrPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all Japanese FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Japanese parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -208,6 +210,7 @@ export default function AuditIcofrPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["companies"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
@@ -223,7 +226,7 @@ export default function AuditIcofrPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

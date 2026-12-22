@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -46,7 +46,7 @@ export default function DataProtectionAppiDpdpPage() {
         headline={"Data Protection for Japanese Companies in India: APPI Cross-Border Rules and India's DPDP Act"}
         description={"How Japan's APPI and India's DPDP Act apply when a Japanese company runs an Indian subsidiary: transfers to India, contracts, the DPDP Rules 2025 timeline and practical steps."}
         datePublished="2026-11-13"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -55,17 +55,19 @@ export default function DataProtectionAppiDpdpPage() {
         items={[
           { label: "Blog", href: "/blog" },
           { label: "Set Up a Subsidiary in India from Japan: 2026 Guide", href: "/japan-to-india" },
-          { label: "Data Protection for Japanese Companies in India: APPI and DPDP" },
+          { label: "APPI and DPDP: Data Transfers from Japan to India" },
         ]}
       />
 
-      <GuideHero eyebrow={"Data protection: APPI and DPDP"} title={"Data Protection for Japanese Companies in India: APPI Cross-Border Rules and India's DPDP Act"} updated="13 November 2026" />
+      <GuideHero eyebrow={"Data protection: APPI and DPDP"} title={"Data Protection for Japanese Companies in India: APPI Cross-Border Rules and India's DPDP Act"} updated="22 December 2026"
+        answer={
+          <>
+          When a Japanese company sends personal data to its Indian subsidiary, Japan&apos;s Act on the Protection of Personal Information (APPI) treats it as a transfer to a third party in a foreign country. India has no adequacy finding from Japan&apos;s Personal Information Protection Commission, so the transfer usually relies on the individual&apos;s consent after being informed about India&apos;s data protection system, or on the Indian recipient maintaining equivalent protection through contracts and controls. On the Indian side, the Digital Personal Data Protection Act applies to the subsidiary as its duties take effect: the DPDP Rules were notified on 13 November 2025 and the main duties start on 13 May 2027.
+          </>
+        }
+      />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          When a Japanese company sends personal data to its Indian subsidiary, Japan&apos;s Act on the Protection of Personal Information (APPI) treats it as a transfer to a third party in a foreign country. India has no adequacy finding from Japan&apos;s Personal Information Protection Commission, so the transfer usually relies on the individual&apos;s consent after being informed about India&apos;s data protection system, or on the Indian recipient maintaining equivalent protection through contracts and controls. On the Indian side, the Digital Personal Data Protection Act applies to the subsidiary as its duties take effect: the DPDP Rules were notified on 13 November 2025 and the main duties start on 13 May 2027.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -122,13 +124,13 @@ export default function DataProtectionAppiDpdpPage() {
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          We help Japanese groups map the personal data their Indian company handles, align intercompany agreements with APPI transfer requirements, and prepare for India&apos;s DPDP duties with their legal advisers. We offer the best pricing with better work support, and the first consultation is free.
+          We help Japanese groups map the personal data their Indian company handles, align intercompany agreements with APPI transfer requirements, and prepare for India&apos;s DPDP duties with their legal advisers. You get a fixed fee in writing before work starts, and the first consultation is free.
         </p>
         <GuideServiceBox path="/japan-to-india/data-protection-appi-dpdp" />
         <GuideCTA title={"Sending Data from Japan to India?"} description={"Tell us what data your Indian company will handle, and we will map the steps in a free consultation."} />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList faqs={faqs} seeAllHref="/japan-to-india/faq" seeAllLabel="See all the FAQs" seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit." />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -136,6 +138,7 @@ export default function DataProtectionAppiDpdpPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["dpdp", "arbitration"]} />
         <GuideSources
           sources={[
             { label: "Personal Information Protection Commission, Japan", href: "https://www.ppc.go.jp/en/" },
@@ -147,7 +150,7 @@ export default function DataProtectionAppiDpdpPage() {
           <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">&larr; Back to India Entry Services for Japanese Companies</Link>
         </p>
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Rules change often; confirm current requirements before acting.
+          Last updated 22 December 2026. General information only, not legal or tax advice. Rules change often; confirm current requirements before acting.
         </p>
       </article>
 

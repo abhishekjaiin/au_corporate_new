@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -36,6 +36,12 @@ const faqs = [
   { q: "Does J-SOX cover the Indian subsidiary?", a: "For a listed Japanese parent, material subsidiaries are often in scope. We can support process documentation and testing in India." },
   { q: "Who prepares the Japanese filings?", a: "Your Japanese tax adviser. AU Corporate supplies the Indian information and handles Indian filings." },
   { q: "Will the year-end difference cause problems?", a: "Not if aligned. Many Japanese groups close on 31 March, matching India. Otherwise a reporting bridge solves it." },
+  { q: "What does the bank need from the Japanese parent?", a: "KYC documents for the parent and its beneficial owners, the board resolution, and identity documents for the authorised signatories." },
+  { q: "Does a Japanese company have to report its Indian subsidiary to Japan's National Tax Agency?", a: "A Japanese company generally reflects its Indian subsidiary in its Japanese corporate tax return, including tests under the CFC rules, the foreign dividend exemption and transfer pricing documentation. This should be confirmed with a Japanese tax adviser." },
+  { q: "Will the Indian financial year cause problems?", a: "The Indian financial year needs planning, because the Indian year ends 31 March and a Japanese parent often reports on a different year-end. A reporting bridge solves this." },
+  { q: "Who prepares the Japanese filings for an Indian subsidiary?", a: "The Japanese parent's tax adviser (zeirishi) prepares them, because Japanese filings are outside the scope of the Indian adviser. The Indian financial information the Japanese adviser needs is supplied by the subsidiary's accountants." },
+  { q: "Does Japan require reporting of the Indian bank account?", a: "Japan has overseas asset reporting for individuals above specified thresholds, and a company includes the subsidiary and its accounts in its financial statements and tax return. Whether any separate report applies depends on who holds the account and the amounts, so confirm it with a Japanese tax adviser." },
+  { q: "What happens if Japanese reporting on the subsidiary is missed?", a: "Penalties and tax adjustments under Japanese law can apply for missed returns, schedules or documentation, and the amounts depend on the failure. This is why the Japanese side should be set up at the start with a Japanese tax adviser." },
 ]
 
 const relatedCards = [
@@ -55,7 +61,7 @@ export default function JapanParentObligationsPage() {
         headline="Japanese Parent Obligations When You Own an Indian Subsidiary"
         description="Japanese reporting that follows when you own an Indian subsidiary: CFC rules, dividend exemption, transfer pricing documentation, J-SOX and overseas reporting."
         datePublished="2026-10-20"
-        dateModified="2026-10-20"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -71,19 +77,20 @@ export default function JapanParentObligationsPage() {
       <GuideHero
         eyebrow="Japan side: reporting"
         title="Japanese Parent Obligations When You Own an Indian Subsidiary"
-        updated="20 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A Japanese company that owns an Indian subsidiary has Japanese obligations of its own: checking the
           controlled foreign company (CFC) rules, applying the foreign dividend exemption, keeping transfer
           pricing documentation for transactions with the subsidiary, including it in J-SOX internal control
           reporting if the parent is listed, and meeting any outward investment reporting. These are Japanese
           requirements, so your Japanese tax adviser should confirm them; we supply the Indian data so the
           numbers match.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -212,7 +219,7 @@ export default function JapanParentObligationsPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources: Japan&apos;s{" "}
           <a href="https://www.nta.go.jp/english/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">National Tax Agency</a>,
           the{" "}
@@ -220,6 +227,7 @@ export default function JapanParentObligationsPage() {
           and{" "}
           <a href="https://www.jetro.go.jp/en/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">JETRO</a>.
         </p>
+        <RuleSources ids={["fema-reporting", "arbitration"]} />
 
         <GuideServiceBox path="/japan-to-india/japan-parent-obligations" />
         <GuideCTA
@@ -228,12 +236,7 @@ export default function JapanParentObligationsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all 217 questions"
-          seeAllDescription="Plain-English answers from pre-incorporation to closure, repatriation, ESOPs, capital increases, sale of business and mergers."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -257,7 +260,7 @@ export default function JapanParentObligationsPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 20 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

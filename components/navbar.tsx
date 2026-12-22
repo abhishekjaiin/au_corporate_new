@@ -13,10 +13,25 @@ import {
 import { Button } from "@/components/ui/button"
 import { WhatsAppIcon } from "@/components/WhatsAppIcon"
 
-// ── Foreign Company — mega menu, 3 columns ──────────────────────────────────
-type DbiItem = { label: string; href?: string }
+// ── Foreign Company — mega menu, 4 columns ──────────────────────────────────
+type DbiItem = { label: string; href: string }
 
-const dbiColumns: { heading: string; items: DbiItem[] }[] = [
+const dbiColumns: { heading: string; items: DbiItem[]; grid?: boolean }[] = [
+  {
+    heading: "Company Registration",
+    items: [
+      { label: "Company Registration in India", href: "/company-registration-in-india" },
+      { label: "Company Incorporation Process", href: "/company-incorporation-in-india" },
+      { label: "Registration Consultants", href: "/company-registration-consultants-india" },
+      { label: "Private Limited Company", href: "/private-limited-company-registration" },
+      { label: "Foreign Company Registration", href: "/foreign-company-registration-in-india" },
+      { label: "LLP Registration", href: "/llp-registration-in-india" },
+      { label: "Company Name Check", href: "/company-name-registration-india" },
+      { label: "Business Setup in India", href: "/business-setup-in-india" },
+      { label: "India Entry Strategy", href: "/india-entry-strategy" },
+      { label: "Registration for NRIs", href: "/company-registration-in-india-for-nri" },
+    ],
+  },
   {
     heading: "Entity Types & Setup",
     items: [
@@ -24,6 +39,12 @@ const dbiColumns: { heading: string; items: DbiItem[] }[] = [
       { label: "Branch Office", href: "/branch-office-registration" },
       { label: "Liaison Office", href: "/liaison-office-registration" },
       { label: "Project Office", href: "/project-office-registration" },
+      { label: "GCC Setup", href: "/gcc-setup-india" },
+      { label: "Joint Venture", href: "/joint-venture-company-in-india" },
+      { label: "Compare Structures", href: "/subsidiary-vs-branch-vs-liaison-office-vs-llp" },
+      { label: "Resident Director", href: "/resident-director-services-india" },
+      { label: "Registered Office", href: "/registered-office-service-india" },
+      { label: "Bank Account", href: "/bank-account-for-indian-subsidiary" },
     ],
   },
   {
@@ -38,19 +59,40 @@ const dbiColumns: { heading: string; items: DbiItem[] }[] = [
   },
   {
     heading: "Jurisdictions",
+    // A to Z, read down each column.
+    grid: true,
     items: [
-      { label: "USA", href: "/usa-to-india" },
       { label: "Australia", href: "/australia-to-india" },
-      { label: "UK", href: "/uk-to-india" },
-      { label: "Japan", href: "/japan-to-india" },
-      { label: "Singapore", href: "/singapore-to-india" },
-      { label: "Germany", href: "/germany-to-india" },
+      { label: "Austria", href: "/austria-to-india" },
+      { label: "Belgium", href: "/belgium-to-india" },
+      { label: "Canada", href: "/canada-to-india" },
       { label: "China", href: "/china-to-india" },
-      { label: "Hong Kong", href: "/hong-kong-to-india" },
-      { label: "Russia", href: "/russia-to-india" },
-      { label: "Spain", href: "/spain-to-india" },
-      { label: "UAE", href: "/uae-to-india" },
+      { label: "Denmark", href: "/denmark-to-india" },
       { label: "Europe", href: "/europe-to-india" },
+      { label: "Finland", href: "/finland-to-india" },
+      { label: "France", href: "/france-to-india" },
+      { label: "Germany", href: "/germany-to-india" },
+      { label: "Hong Kong", href: "/hong-kong-to-india" },
+      { label: "Ireland", href: "/ireland-to-india" },
+      { label: "Israel", href: "/israel-to-india" },
+      { label: "Italy", href: "/italy-to-india" },
+      { label: "Japan", href: "/japan-to-india" },
+      { label: "Malaysia", href: "/malaysia-to-india" },
+      { label: "Netherlands", href: "/netherlands-to-india" },
+      { label: "New Zealand", href: "/new-zealand-to-india" },
+      { label: "Norway", href: "/norway-to-india" },
+      { label: "Poland", href: "/poland-to-india" },
+      { label: "Russia", href: "/russia-to-india" },
+      { label: "Saudi Arabia", href: "/saudi-arabia-to-india" },
+      { label: "Singapore", href: "/singapore-to-india" },
+      { label: "South Korea", href: "/south-korea-to-india" },
+      { label: "Spain", href: "/spain-to-india" },
+      { label: "Sweden", href: "/sweden-to-india" },
+      { label: "Switzerland", href: "/switzerland-to-india" },
+      { label: "Taiwan", href: "/taiwan-to-india" },
+      { label: "UAE", href: "/uae-to-india" },
+      { label: "UK", href: "/uk-to-india" },
+      { label: "USA", href: "/usa-to-india" },
     ],
   },
 ]
@@ -59,6 +101,10 @@ const dbiColumns: { heading: string; items: DbiItem[] }[] = [
 const insightsLinks = [
   { label: "Blogs", href: "/blog" },
   { label: "Case Studies", href: "/case-studies" },
+  { label: "Setup Cost", href: "/cost-of-setting-up-a-subsidiary-in-india" },
+  { label: "Annual Running Cost", href: "/annual-cost-of-running-a-subsidiary-in-india" },
+  { label: "Taxes in India", href: "/taxes-for-indian-subsidiary" },
+  { label: "Compliance Calendar", href: "/compliance-calendar" },
 ]
 
 const aboutLinks = [
@@ -143,33 +189,27 @@ export function Navbar() {
 
               {activeMenu === "dbi" && (
                 <div
-                  className="fixed left-1/2 top-20 z-50 w-[min(800px,calc(100vw-2rem))] -translate-x-1/2"
+                  className="fixed left-1/2 top-20 z-50 w-[min(1180px,calc(100vw-2rem))] -translate-x-1/2"
                   onMouseEnter={cancelClose}
                   onMouseLeave={scheduleClose}
                 >
                   <div className="overflow-hidden rounded-2xl border bg-white shadow-2xl">
-                    <div className="grid grid-cols-3 gap-0 p-6">
+                    <div className="grid grid-cols-[auto_auto_auto_auto] justify-between p-6">
                       {dbiColumns.map((col, i) => (
-                        <div key={col.heading} className={i > 0 ? "border-l pl-5 ml-5" : ""}>
-                          <h3 className="mb-3 text-sm font-semibold text-[#081a42]">{col.heading}</h3>
-                          <div className="space-y-0.5">
-                            {col.items.map((item) =>
-                              item.href ? (
-                                <Link key={item.label} href={item.href} className="block py-1.5 text-sm leading-snug text-gray-700 hover:text-gold-dark">
-                                  {item.label}
-                                </Link>
-                              ) : (
-                                <span key={item.label} className="block py-1.5 text-sm leading-snug text-gray-400">
-                                  {item.label}
-                                </span>
-                              )
-                            )}
+                        <div key={col.heading} className={i > 0 ? "border-l pl-4 xl:pl-6" : ""}>
+                          <h3 className="mb-3 whitespace-nowrap text-sm font-semibold text-[#081a42]">{col.heading}</h3>
+                          <div className={col.grid ? "grid grid-flow-col grid-rows-[repeat(11,auto)] gap-x-4 xl:gap-x-7" : ""}>
+                            {col.items.map((item) => (
+                              <Link key={item.label} href={item.href} className="block h-8 whitespace-nowrap text-[13px] leading-8 text-gray-700 hover:text-gold-dark xl:text-sm">
+                                {item.label}
+                              </Link>
+                            ))}
                           </div>
                         </div>
                       ))}
                     </div>
                     <Link
-                      href="/contact"
+                      href="/free-consultation"
                       className="flex items-center justify-between px-6 py-3.5 text-sm transition-colors hover:opacity-90"
                       style={{ backgroundColor: "#081a42" }}
                     >
@@ -282,20 +322,16 @@ export function Navbar() {
                       <ChevronDown className={`h-4 w-4 shrink-0 text-gray-400 transition-transform ${subOpen ? "rotate-180" : ""}`} aria-hidden="true" />
                     </button>
                     {subOpen && (
-                      <div className="pb-2">
-                        {col.items.map((item) =>
-                          item.href ? (
-                            <Link key={item.label} href={item.href} onClick={closeMobile} className="block py-1.5 pl-2 text-sm text-gray-600">{item.label}</Link>
-                          ) : (
-                            <span key={item.label} className="block py-1.5 pl-2 text-sm text-gray-400">{item.label}</span>
-                          )
-                        )}
+                      <div className={col.grid ? "grid grid-cols-2 gap-x-4 pb-2" : "pb-2"}>
+                        {col.items.map((item) => (
+                          <Link key={item.label} href={item.href} onClick={closeMobile} className="block py-1.5 pl-2 text-sm text-gray-600">{item.label}</Link>
+                        ))}
                       </div>
                     )}
                   </div>
                 )
               })}
-              <Link href="/contact" onClick={closeMobile} className="mt-4 block rounded-xl p-4 bg-blue">
+              <Link href="/free-consultation" onClick={closeMobile} className="mt-4 block rounded-xl p-4 bg-blue">
                 <span className="block text-sm font-semibold text-white">Not sure which entity type fits?</span>
                 <span className="mt-1 inline-flex items-center gap-1 text-xs font-semibold text-yellow-400">Talk to an expert <ArrowRight className="h-3 w-3" aria-hidden="true" /></span>
               </Link>
@@ -313,7 +349,7 @@ export function Navbar() {
               {aboutLinks.map((item) => <Link key={item.label} href={item.href} onClick={closeMobile} className="block py-2 text-sm">{item.label}</Link>)}
             </MobileGroup>
 
-            <Button asChild className="mt-6 w-full"><Link href="/contact" onClick={closeMobile}>Get Started</Link></Button>
+            <Button asChild className="mt-6 w-full"><Link href="/free-consultation" onClick={closeMobile}>Get Started</Link></Button>
           </div>
         )}
       </nav>
@@ -323,7 +359,7 @@ export function Navbar() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat with AU Corporate on WhatsApp"
-        className="fixed bottom-5 right-5 z-[60] flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition-transform hover:scale-105"
+        className="fixed bottom-5 right-5 z-[60] hidden h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition-transform hover:scale-105 lg:flex"
       >
         <WhatsAppIcon size={30} />
       </a>

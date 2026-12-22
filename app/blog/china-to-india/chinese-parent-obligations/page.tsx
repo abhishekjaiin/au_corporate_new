@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/china-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Chinese companies" },
   { id: "chinese-steps", label: "The Chinese approval steps in order" },
+  { id: "what-must-the-indian-company-send-to-the-chinese-parent-each", label: "What must the Indian company send to the Chinese parent each year?" },
   { id: "india-link", label: "How the Chinese and Indian steps fit together" },
   { id: "technology", label: "Technology, equipment and people" },
   { id: "tax", label: "Chinese tax on the investment (for your Chinese adviser)" },
@@ -33,6 +34,7 @@ const faqs = [
   { q: "Can I send technology or engineers to India freely?", a: "Not always. Controlled technology and some equipment transfers may need authorisation in China, and some manufacturers have reported difficulties. Check before planning delivery." },
   { q: "How is the Indian subsidiary's dividend taxed in China?", a: "Generally taxable, with credit for Indian Withholding Tax and, for qualifying holdings, indirect credit for underlying Indian tax. Your Chinese adviser must confirm the position." },
   { q: "Do state-owned enterprises face extra steps?", a: "Usually yes. The controlling shareholder or SASAC may need to approve overseas investments." },
+  { q: "Does the Chinese parent need approval in China?", a: "Generally yes: NDRC, MOFCOM and SAFE approval, filing or registration for outbound investment, depending on the project. New State Council regulations were reported to take effect on 1 July 2026. Confirm with Chinese counsel." },
 ]
 
 const relatedCards = [
@@ -47,10 +49,10 @@ export default function ChineseParentObligationsPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="What a Chinese Parent Must Do at Home: Outbound Investment Filings, SAFE Registration and Tax Credit for Indian Tax"
+        headline="What a Chinese Parent Must Do at Home"
         description="The Chinese-side steps for a parent investing in India: NDRC and MOFCOM outbound investment approval or filing, SAFE foreign exchange registration through the bank, state-owned enterprise approvals, export controls on technology and tax credit."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-CN"
       />
@@ -65,12 +67,10 @@ export default function ChineseParentObligationsPage() {
 
       <GuideHero
         eyebrow="Chinese side: parent duties"
-        title="What a Chinese Parent Must Do at Home: Outbound Investment Filings, SAFE Registration and Tax Credit for Indian Tax"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="What a Chinese Parent Must Do at Home"
+        updated="22 December 2026"
+        answer={
+          <>
           Before a Chinese company sends money to India it normally has to clear its own outbound investment
           process: an NDRC approval or filing, a MOFCOM approval or filing for the overseas enterprise, and
           foreign exchange registration through its bank under SAFE rules. New State Council regulations on
@@ -78,8 +78,11 @@ export default function ChineseParentObligationsPage() {
           rules. These Chinese steps, the Indian Press Note 3 approval and the Indian incorporation must be
           sequenced, because each depends on the others. Your Chinese counsel must confirm the current Chinese
           requirements for your company type.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -143,6 +146,11 @@ export default function ChineseParentObligationsPage() {
           </table>
         </div>
 
+        <h2 id="what-must-the-indian-company-send-to-the-chinese-parent-each" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What must the Indian company send to the Chinese parent each year?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          The Indian year ends on 31 March. The parent needs the audited accounts, tax paid certificates, the transfer pricing file and the FLA return figures. Fix one reporting date in the group calendar, because the Indian audit is usually signed between July and September.
+        </p>
+
         <h2 id="india-link" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How the Chinese and Indian steps fit together</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
           <li>Decide the sector and structure, and check the Indian cap and Press Note 3 position. See <Link href="/china-to-india/india-press-note-3-and-chinese-investors" className="text-blue-800 font-semibold hover:underline">Press Note 3</Link>.</li>
@@ -188,7 +196,7 @@ export default function ChineseParentObligationsPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -198,6 +206,7 @@ export default function ChineseParentObligationsPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "fema-reporting", "ecb"]} />
 
         <GuideServiceBox path="/china-to-india/chinese-parent-obligations" />
         <GuideCTA
@@ -206,12 +215,7 @@ export default function ChineseParentObligationsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/china-to-india/faq"
-          seeAllLabel="See all 147 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -235,7 +239,7 @@ export default function ChineseParentObligationsPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Chinese
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Chinese
           rules change often; confirm current requirements before acting.
         </p>
       </article>

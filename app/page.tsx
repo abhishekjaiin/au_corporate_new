@@ -83,8 +83,26 @@ const parentCountries = [
   { label: "Hong Kong", href: "/hong-kong-to-india" },
   { label: "Russia", href: "/russia-to-india" },
   { label: "Spain", href: "/spain-to-india" },
-  { label: "France" },
-  { label: "UAE" },
+  { label: "UAE", href: "/uae-to-india" },
+  { label: "Netherlands", href: "/netherlands-to-india" },
+  { label: "France", href: "/france-to-india" },
+  { label: "Switzerland", href: "/switzerland-to-india" },
+  { label: "Canada", href: "/canada-to-india" },
+  { label: "South Korea", href: "/south-korea-to-india" },
+  { label: "Taiwan", href: "/taiwan-to-india" },
+  { label: "Austria", href: "/austria-to-india" },
+  { label: "Italy", href: "/italy-to-india" },
+  { label: "Belgium", href: "/belgium-to-india" },
+  { label: "Ireland", href: "/ireland-to-india" },
+  { label: "Sweden", href: "/sweden-to-india" },
+  { label: "Denmark", href: "/denmark-to-india" },
+  { label: "Norway", href: "/norway-to-india" },
+  { label: "Finland", href: "/finland-to-india" },
+  { label: "Poland", href: "/poland-to-india" },
+  { label: "Israel", href: "/israel-to-india" },
+  { label: "New Zealand", href: "/new-zealand-to-india" },
+  { label: "Malaysia", href: "/malaysia-to-india" },
+  { label: "Saudi Arabia", href: "/saudi-arabia-to-india" },
 ]
 
 /* INDUSTRIES — broad support framing, not claiming deep specialist certification */
@@ -122,6 +140,27 @@ const featuredGuides = [
   },
 ]
 
+/* COMPANY REGISTRATION */
+const registrationPages = [
+  { title: "Company registration in India", text: "Five company types, seven steps, fees and timeline.", href: "/company-registration-in-india" },
+  { title: "Company incorporation process", text: "Every SPICe+ form in order, and why filings are sent back.", href: "/company-incorporation-in-india" },
+  { title: "Company registration consultants", text: "What we do, what we charge and 10 questions to ask anyone.", href: "/company-registration-consultants-india" },
+  { title: "Private limited company", text: "The usual choice for foreign owners and growing teams.", href: "/private-limited-company-registration" },
+  { title: "Foreign company registration", text: "Form an Indian company, or register your own with Form FC-1.", href: "/foreign-company-registration-in-india" },
+  { title: "LLP registration", text: "Tax, filings and the rules for foreign partners.", href: "/llp-registration-in-india" },
+  { title: "Company name check", text: "How to choose a name that is not rejected.", href: "/company-name-registration-india" },
+  { title: "Business setup in India", text: "GST, importer code and licences for the first 90 days.", href: "/business-setup-in-india" },
+  { title: "India entry strategy", text: "Six decisions to make before you register.", href: "/india-entry-strategy" },
+]
+
+/* STRUCTURE COMPARISON */
+const structures = [
+  { name: "Subsidiary (private limited company)", href: "/india-subsidiary-registration", income: "Yes, any business its objects and the FDI rules allow", approval: "None in most sectors (Automatic Route); report to the RBI in Form FC-GPR", best: "Hiring a team, selling, manufacturing or a captive centre" },
+  { name: "Branch office", href: "/branch-office-registration", income: "Yes, for the activities the RBI permits", approval: "AD bank, or the RBI in some cases", best: "Carrying out the parent's own work in India" },
+  { name: "Liaison office", href: "/liaison-office-registration", income: "No; funded by the parent", approval: "AD bank, or the RBI in some cases", best: "Market research and representation" },
+  { name: "Project office", href: "/project-office-registration", income: "Yes, from the one project", approval: "Usually automatic with an Indian contract; otherwise the RBI", best: "Delivering a single contract in India" },
+]
+
 /* WHY FOREIGN COMPANIES CHOOSE AU CORPORATE */
 const pillars = [
   {
@@ -138,7 +177,7 @@ const pillars = [
   },
   {
     title: "Since 2016",
-    description: "Serving clients across India, incorporating and running companies for clients in India and more than 10 countries.",
+    description: "Setting up and running Indian companies for foreign parents from more than 10 countries.",
   },
 ]
 
@@ -158,7 +197,7 @@ const faqs = [
   },
   {
     q: "Does an Indian company need a resident director?",
-    a: "Yes — every Indian company, including a wholly-owned foreign subsidiary, must have at least one director who is both an Indian citizen and resident (present in India for more than 182 days in the previous financial year).",
+    a: "Yes. Under section 149(3) of the Companies Act, 2013, every Indian company needs at least one director who stays in India for 182 days or more during the financial year. The director does not have to be an Indian citizen. A company in its first year counts the days in proportion.",
   },
   {
     q: "Can AU Corporate help with bank account opening and ongoing accounting?",
@@ -174,7 +213,7 @@ const faqs = [
   },
   {
     q: "What does it cost to establish a business in India?",
-    a: "Cost depends on entity structure, sector, number of directors, and ongoing service scope — we scope this precisely on a short consultation rather than quoting a flat number that may not fit your situation.",
+    a: "Our incorporation fee is USD 750 to 1,000, including Indian government fees and stamp duty for share capital up to ₹10 lakh. Monthly accounting starts at USD 240. Notary and apostille charges in your own country, and office rent and salaries, are extra. You get a fixed quote in writing before work starts.",
   },
   {
     q: "What is the minimum capital required to register a company in India?",
@@ -182,7 +221,7 @@ const faqs = [
   },
   {
     q: "How long does company registration in India actually take?",
-    a: "Typically 4 to 6 weeks from receipt of complete documents. The MCA stage (digital signatures, name approval, SPICe+ filing and the Certificate of Incorporation with PAN and TAN) takes 7 to 15 working days, and opening the bank account and the first FEMA steps take the rest. FC-GPR is then filed within 30 days of allotting shares. If the investment needs Government Route approval, for example under Press Note 3, that approval comes first and adds to the timeline.",
+    a: "Incorporation takes 4 to 6 weeks from the day we hold your complete, apostilled documents: 7 to 15 working days for the MCA stage, and the rest to open the bank account. Allow 1 to 3 weeks before that to sign and apostille the documents. FC-GPR is then filed within 30 days of allotting shares. If the investment needs Government Route approval, for example under Press Note 3, that approval comes first and adds to the timeline.",
   },
   {
     q: "What sectors allow 100% foreign investment under the automatic route?",
@@ -198,7 +237,7 @@ const faqs = [
   },
   {
     q: "What is Form FC-GPR and when is it filed?",
-    a: "FC-GPR reports the allotment of shares to a foreign investor to RBI via the FIRMS portal, within a defined window from the allotment date — it's the filing that formally records the foreign investment on RBI's books.",
+    a: "FC-GPR reports the allotment of shares to a foreign investor. It is filed on the RBI's FIRMS portal within 30 days of allotting the shares.",
   },
   {
     q: "Is GST registration mandatory immediately after incorporation?",
@@ -206,7 +245,7 @@ const faqs = [
   },
   {
     q: "What happens if we miss the FC-GPR filing deadline?",
-    a: "A late filing isn't resolved by simply paying a fee — it goes through RBI's compounding process under FEMA, where a compounding amount is calculated and the case is formally closed once it's paid.",
+    a: "A late FC-GPR can usually be fixed by paying the RBI's Late Submission Fee: ₹7,500 plus 0.025% of the amount for each year of delay, available for up to three years from the due date. Older delays, and contraventions other than late reporting, go to the RBI for compounding.",
   },
   {
     q: "Can AU Corporate take over compliance for an already-incorporated subsidiary?",
@@ -227,14 +266,14 @@ const faqs = [
 ]
 
 export const metadata: Metadata = {
-  title: "AU Corporate: Company Registration in India & Compliance",
+  title: "Company Registration & Subsidiary Setup India | AU Corporate",
   description:
-    "CA-led firm for company incorporation and registration in India, serving clients across India and worldwide, with accounting, tax and FEMA compliance.",
+    "AU Corporate is a CA-led firm in New Delhi for company registration in India, subsidiary setup, FEMA, tax and payroll. Fixed fee from USD 750. Free first call.",
   alternates: { canonical: "https://www.theaucorp.com/" },
   twitter: { card: "summary_large_image",
-    title: "AU Corporate: Company Registration in India & Compliance",
+    title: "Company Registration & Subsidiary Setup India | AU Corporate",
     description:
-      "CA-led firm for company incorporation and registration in India, serving clients across India and worldwide, with accounting, tax and FEMA compliance.",
+      "AU Corporate is a CA-led firm in New Delhi for company registration in India, subsidiary setup, FEMA, tax and payroll. Fixed fee from USD 750. Free first call.",
   },
 }
 
@@ -259,6 +298,57 @@ export default function HomePage() {
               <div className="mt-1 text-xs leading-5 text-gray-600 sm:text-sm">{label}</div>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* ================= COMPANY REGISTRATION ================= */}
+      <section className="bg-white px-4 py-12 sm:px-6 sm:py-16">
+        <div className="mx-auto max-w-6xl">
+          <h2 className="font-heading text-2xl font-bold text-[#0E1B4D] sm:text-3xl">Company Registration in India</h2>
+          <p className="mt-3 max-w-3xl text-base leading-7 text-gray-600">
+            Start with what you want to do. Each page gives the steps, the documents and the cost.
+          </p>
+          <ul className="mt-8 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
+            {registrationPages.map((p) => (
+              <li key={p.href} className="border-t border-gray-200 py-4">
+                <Link href={p.href} className="font-semibold text-blue-800 hover:underline">{p.title}</Link>
+                <p className="mt-1 text-sm leading-6 text-gray-600">{p.text}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* ================= STRUCTURE TABLE ================= */}
+      <section className="bg-white pt-16">
+        <div className="mx-auto max-w-6xl px-4">
+          <h2 className="font-heading text-3xl font-bold text-[#0E1B4D]">Which Structure Fits Your Company?</h2>
+          <p className="mb-6 mt-3 max-w-3xl text-gray-600">
+            Most foreign companies that will hire staff or earn revenue in India choose a subsidiary. The three office types suit narrower uses.
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[640px] border-collapse border border-gray-300 text-sm">
+              <thead className="bg-[#0E1B4D] text-white">
+                <tr>
+                  {["Structure", "Can it earn income in India?", "Approval", "Best for"].map((h) => (
+                    <th key={h} scope="col" className="border border-gray-300 p-3 text-left">{h}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {structures.map((s) => (
+                  <tr key={s.href} className="odd:bg-white even:bg-gray-50">
+                    <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">
+                      <Link href={s.href} className="text-blue-800 hover:underline">{s.name}</Link>
+                    </th>
+                    <td className="border border-gray-300 p-3">{s.income}</td>
+                    <td className="border border-gray-300 p-3">{s.approval}</td>
+                    <td className="border border-gray-300 p-3">{s.best}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </div>
       </section>
 

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -37,6 +37,7 @@ const faqs = [
   { q: "Can a chuzaiin create tax risk for the Japanese parent?", a: "Yes, if he or she concludes contracts for the parent in India; the role should be with the Indian company." },
   { q: "Are housing allowances taxable in India?", a: "Generally yes, as perquisites, under the valuation rules for employer-provided accommodation." },
   { q: "Can a chuzaiin be the resident director?", a: "Yes, once he or she meets the 182-day test in the financial year." },
+  { q: "Can chuzaiin start working before their visa?", a: "No. A chuzaiin needs an Employment Visa before starting work in India; business visas do not allow productive work." },
 ]
 
 const relatedCards = [
@@ -54,7 +55,7 @@ export default function ExpatVisaPage() {
         headline="Sending a Japanese Executive to India: Visa, Housing, Banking and Tax"
         description="How to relocate a Japanese executive to India: employment visa, FRRO registration, housing, banking, tax residency and permanent establishment risk for the parent."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -70,14 +71,15 @@ export default function ExpatVisaPage() {
       <GuideHero
         eyebrow="Mobilize: expats"
         title="Sending a Japanese Executive to India: Visa, Housing, Banking and Tax"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          A Japanese chuzaiin moving to India usually needs an Employment Visa sponsored by the Indian subsidiary, registration with the FRRO within 14 days of arrival for stays over 180 days, and a decision on payroll before the move. With a Certificate of Coverage under the India-Japan Social Security Agreement, the employee stays in Japanese pension insurance for up to five years and is exempt from Indian provident fund. Salary for work in India is taxed in India from the start.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          A Japanese chuzaiin moving to India usually needs an Employment Visa sponsored by the Indian subsidiary, registration with the FRRO within 14 days of arrival for stays over 180 days, and a decision on payroll before the move. With a Certificate of Coverage under the India-Japan Social Security Agreement, the employee stays in Japanese pension insurance for up to five years and is exempt from Indian provident fund. Salary for work in India is taxed in India from the start.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -193,12 +195,7 @@ export default function ExpatVisaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all Japanese FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Japanese parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -206,6 +203,7 @@ export default function ExpatVisaPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["immigration", "social-security"]} />
         <GuideSources
           sources={[
             { label: "Bureau of Immigration, India", href: "https://boi.gov.in" },
@@ -221,7 +219,7 @@ export default function ExpatVisaPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

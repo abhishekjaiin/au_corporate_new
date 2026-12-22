@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -50,6 +50,13 @@ const faqs = [
   { q: "What rate applies under the India-Japan DTAA without a Certificate of Residence?", a: "The Indian domestic rate, which for dividends is about 20% plus surcharge and cess." },
   { q: "Does the MLI change the India-Japan DTAA?", a: "Yes. It adds a principal purpose test, which matters mainly for income routed through intermediate holding companies." },
   { q: "Is Indian dividend withholding creditable in Japan?", a: "Generally not, when 95% of the dividend is excluded under the foreign dividend exclusion; it is then a final cost." },
+  { q: "Which Indian provision gives effect to tax treaties?", a: "Section 159 of the Income-tax Act, 2025 (previously Sections 90 and 90A of the 1961 Act). The treaty applies to the extent it is more beneficial." },
+  { q: "What taxes does the treaty cover?", a: "Income taxes. Social security contributions are covered by a separate agreement." },
+  { q: "Does the treaty remove the need to file in Japan?", a: "No. Japanese companies and residents still file in Japan and claim relief under Japanese rules." },
+  { q: "Are capital gains on the Indian subsidiary's shares taxed in India?", a: "Gains on shares of an Indian company are generally taxable in India under the treaty, subject to its conditions." },
+  { q: "Who can use the India-Japan tax treaty?", a: "Residents of India or Japan as defined in the treaty, including companies and individuals." },
+  { q: "What is the mutual agreement procedure?", a: "A route by which the two tax authorities resolve cases of taxation not in line with the treaty." },
+  { q: "Is the Indian subsidiary a permanent establishment of the Japanese parent?", a: "Not by itself. A permanent establishment arises only if the subsidiary acts as a dependent agent or the parent has a fixed place or other presence in India." },
 ]
 
 const relatedCards = [
@@ -67,7 +74,7 @@ export default function IndiaJapanDtaaGuidePage() {
         headline="The India-Japan Tax Treaty (DTAA) Explained: Scope, Residency and Relief from Double Tax"
         description="How the India-Japan tax treaty works: who qualifies, taxes covered, treaty versus domestic law, residency, relief from double tax and disputes."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -84,14 +91,15 @@ export default function IndiaJapanDtaaGuidePage() {
       <GuideHero
         eyebrow="Treaties: DTAA"
         title="The India-Japan Tax Treaty (DTAA) Explained: Scope, Residency and Relief from Double Tax"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          The India-Japan tax treaty, signed in 1989 and amended by a 2006 protocol, decides which country may tax income flowing between the two and caps Indian tax at 10% on dividends, interest, royalties and fees for technical services. It applies alongside Indian domestic law, which India applies only where it is more favourable, and it is claimed with a Japanese Certificate of Residence and Form 41. Disputes between the two tax authorities go to the Mutual Agreement Procedure.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          The India-Japan tax treaty, signed in 1989 and amended by a 2006 protocol, decides which country may tax income flowing between the two and caps Indian tax at 10% on dividends, interest, royalties and fees for technical services. It applies alongside Indian domestic law, which India applies only where it is more favourable, and it is claimed with a Japanese Certificate of Residence and Form 41. Disputes between the two tax authorities go to the Mutual Agreement Procedure.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -346,12 +354,7 @@ export default function IndiaJapanDtaaGuidePage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all Japanese FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Japanese parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -359,6 +362,7 @@ export default function IndiaJapanDtaaGuidePage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["ecb"]} />
         <GuideSources
           sources={[
             { label: "Income Tax Department: tax treaties", href: "https://www.incometaxindia.gov.in" },
@@ -374,7 +378,7 @@ export default function IndiaJapanDtaaGuidePage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

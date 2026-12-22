@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/russia-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Russian companies" },
   { id: "gate", label: "Where sanctions bite" },
+  { id: "what-changed-in-2026", label: "What changed in 2026?" },
   { id: "channels", label: "Settlement channels" },
   { id: "screening", label: "A basic compliance programme" },
   { id: "indian", label: "Indian law and sanctions" },
@@ -48,10 +49,10 @@ export default function SanctionsAndPaymentsForRussianCompaniesPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Sanctions, Banking and Payment Channels for a Russian Parent and Its Indian Subsidiary: Screening, Special Rupee Accounts and Bank Due Diligence"
+        headline="Sanctions, Banking and Payment Channels for a Russian Parent and Its Indian Subsidiary"
         description="The practical gate for Russian investors in India: US, EU and UK sanctions screening, the 50% ownership rule, Indian bank due diligence, settlement channels including rupee vostro accounts, why non-dollar payments are not a safe harbour and a compliance checklist."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -66,12 +67,10 @@ export default function SanctionsAndPaymentsForRussianCompaniesPage() {
 
       <GuideHero
         eyebrow="Banking: sanctions and payments"
-        title="Sanctions, Banking and Payment Channels for a Russian Parent and Its Indian Subsidiary: Screening, Special Rupee Accounts and Bank Due Diligence"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Sanctions, Banking and Payment Channels for a Russian Parent and Its Indian Subsidiary"
+        updated="22 December 2026"
+        answer={
+          <>
           India&apos;s government has not adopted US, EU or UK unilateral sanctions on Russia, but Indian banks,
           auditors, insurers and counterparties with dollar, euro or sterling exposure screen against those
           lists in practice, and secondary sanctions have led Indian banks to refuse some Russia-linked
@@ -79,8 +78,11 @@ export default function SanctionsAndPaymentsForRussianCompaniesPage() {
           and more whether the funds can move, whether the bank will open and keep the account, and whether the
           Indian subsidiary can transact with customers and suppliers. Plan screening, ownership evidence and a
           payment route before incorporation, and take specialist sanctions advice for your facts.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -143,6 +145,11 @@ export default function SanctionsAndPaymentsForRussianCompaniesPage() {
           </table>
         </div>
 
+        <h2 id="what-changed-in-2026" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What changed in 2026?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          Since 1 May 2026 an investor from outside the land-border countries can use the Automatic Route, with reporting, when land-border beneficial ownership is 10% or less and carries no control (Press Note 2 (2026); NDI Amendment Rules, S.O. 2174(E)). Everyone else covered by the land-border rule still needs approval first.
+        </p>
+
         <h2 id="channels" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Settlement channels</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
           <li><strong>Rupee vostro accounts:</strong> since 2022 the RBI has allowed authorised banks to open special rupee vostro accounts for settling trade in rupees with partner countries. Rupee balances built up in them have had limited uses, so check what is currently permitted before planning around them.</li>
@@ -191,7 +198,7 @@ export default function SanctionsAndPaymentsForRussianCompaniesPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -201,6 +208,7 @@ export default function SanctionsAndPaymentsForRussianCompaniesPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "fema-reporting"]} />
 
         <GuideServiceBox path="/russia-to-india/sanctions-and-payments-for-russian-companies" />
         <GuideCTA
@@ -209,12 +217,7 @@ export default function SanctionsAndPaymentsForRussianCompaniesPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/russia-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -237,7 +240,7 @@ export default function SanctionsAndPaymentsForRussianCompaniesPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Russian
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Russian
           rules change often; confirm current requirements before acting.
         </p>
       </article>

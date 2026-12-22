@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -51,7 +51,7 @@ export default function DataProtectionPiplDpdpPage() {
         headline="Moving Personal Data Between China and India: PIPL Cross-Border Routes, Important Data and the DPDP Act"
         description="How China's PIPL, Data Security Law and cross-border data rules apply to a Chinese company with an Indian subsidiary, and how India's Digital Personal Data Protection Act and data restrictions affect the Indian side."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-CN"
       />
@@ -67,11 +67,9 @@ export default function DataProtectionPiplDpdpPage() {
       <GuideHero
         eyebrow="Data: PIPL and DPDP"
         title="Moving Personal Data Between China and India: PIPL Cross-Border Routes, Important Data and the DPDP Act"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Data flows in this corridor are regulated at both ends. China restricts the export of personal
           information and important data through a security assessment, a standard contract filing or a
           certification route, with volume thresholds and special treatment for sensitive information. India has
@@ -79,8 +77,11 @@ export default function DataProtectionPiplDpdpPage() {
           on 13 November 2025 with main duties from 13 May 2027, and it has blocked many Chinese-linked apps
           under the IT Act. A Chinese group running Indian operations needs a clear map of what data crosses the
           border in each direction and on what legal basis.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -195,7 +196,7 @@ export default function DataProtectionPiplDpdpPage() {
         <p className="mb-8">Compared with China&apos;s PIPL and the EU GDPR, India&apos;s DPDP Act is lighter on cross-border transfer formalities: transfers are allowed except to countries the government restricts, without a security assessment or standard contract filing.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -205,6 +206,7 @@ export default function DataProtectionPiplDpdpPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["dpdp", "arbitration", "social-security", "foreign-investment"]} />
 
         <GuideServiceBox path="/china-to-india/data-protection-pipl-dpdp" />
         <GuideCTA
@@ -213,12 +215,7 @@ export default function DataProtectionPiplDpdpPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/china-to-india/faq"
-          seeAllLabel="See all 147 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -242,7 +239,7 @@ export default function DataProtectionPiplDpdpPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Chinese
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Chinese
           rules change often; confirm current requirements before acting.
         </p>
       </article>

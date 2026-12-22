@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -62,8 +62,6 @@ const seriesCards = [
   { title: "India-Japan treaty and social security", desc: "Treaty rates, expat tax and the Certificate of Coverage.", href: "/japan-to-india/tax-and-social-security-treaties" },
   { title: "Japan parent obligations", desc: "CFC rules, dividend exemption and Japanese reporting.", href: "/japan-to-india/japan-parent-obligations" },
   { title: "Compliance calendar", desc: "Indian deadlines against a 31 March group year.", href: "/japan-to-india/compliance-calendar" },
-  { title: "Japan FAQs", desc: "Answers from first planning to exit.", href: "/japan-to-india/faq" },
-  { title: "Treaty and social security FAQs", desc: "The DTAA, expat tax, EPF and the agreement.", href: "/japan-to-india/tax-and-social-security-treaties/faq" },
 ]
 
 const faqs = [
@@ -80,6 +78,7 @@ const faqs = [
   { q: "Is an employer of record a good first step?", a: "For a small pilot team, often yes. Once the team grows, serves Indian customers or needs chuzaiin, a subsidiary is cheaper and avoids permanent establishment questions." },
   { q: "What does the subsidiary file every year?", a: "A statutory audit, AOC-4 and MGT-7 after the AGM, the income tax return with a transfer pricing report where applicable, GST and TDS returns, payroll filings and the RBI's FLA return by 15 July." },
   { q: "Can the subsidiary be sold or closed later?", a: "Yes, by share sale, merger, slump sale, strike-off or voluntary liquidation, each with its own Indian tax and FEMA steps and a separate Japanese tax result." },
+  { q: "What does it cost to set up a subsidiary in India?", a: "USD 750 to 1,000 with AU Corporate, including Indian government fees and stamp duty for share capital up to ₹10 lakh. Notary, apostille and courier charges in Japan are extra, and monthly accounting starts at USD 240." },
 ]
 
 export default function JapanToIndiaHubPage() {
@@ -90,7 +89,7 @@ export default function JapanToIndiaHubPage() {
         headline="Set Up a Subsidiary in India from Japan"
         description="How Japanese companies set up a subsidiary in India: structure, FDI rules, incorporation steps, RBI/FEMA filings, tax and compliance. By a Chartered Accountant."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en-JP"
       />
 
@@ -104,18 +103,19 @@ export default function JapanToIndiaHubPage() {
         eyebrow="India Entry Services for Japanese Companies"
         title="Set Up a Subsidiary in India from Japan"
         dek="We incorporate the Indian subsidiary of your KK or GK and run its FEMA/RBI filings, tax, transfer pricing and compliance, with an optional Japan Desk coordinated with Nihon-bashi."
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="The short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A Japanese KK or GK usually enters India through a wholly owned private limited company. Press Note 3
           does not apply to Japan, so most sectors need no prior approval. The company is incorporated online,
           funded with share capital sent in yen or dollars, and reported to the Reserve Bank of India within 30
           days of allotment. One director must live in India, often a chuzaiin, and profits can return to Japan
           at a 10% treaty rate.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -267,7 +267,7 @@ export default function JapanToIndiaHubPage() {
         <div className="flex flex-wrap gap-4 items-center justify-between bg-[#fffbe6] border border-gold-dark rounded-xl p-5 mb-10">
           <div>
             <strong className="block text-gray-900">Get a costing for your plan</strong>
-            <p className="text-sm text-gray-600 mt-0.5">Tell us what you plan to set up: you get the best pricing, better work support and a free first consultation.</p>
+            <p className="text-sm text-gray-600 mt-0.5">Tell us what you plan to set up: you get a structure, a timeline and a fixed written fee, and the first consultation is free.</p>
           </div>
           <InquiryTrigger className="inline-block rounded-lg bg-gold px-5 py-2.5 text-sm font-bold text-[#081a42] hover:bg-gold-dark transition-colors whitespace-nowrap">
             Discuss your costing with our team
@@ -486,8 +486,15 @@ export default function JapanToIndiaHubPage() {
           The two firms are independent: neither is a branch or subsidiary of the other, and the Japan Desk is optional. The alliance also supports Indian companies entering Japan. Read the details on our <Link href="/partners/nihon-bashi" className="text-blue-800 font-semibold hover:underline">Japan–India alliance page</Link>, read our <Link href="/ja/japan-alliance" className="text-blue-800 font-semibold hover:underline" lang="ja">日本語のお知らせ</Link>, or see Nihon-bashi&apos;s own announcement in <a href="https://www.n-cpa.com/en/au-corporate-alliance-en/" className="text-blue-800 font-semibold hover:underline" rel="noopener">English</a> and <a href="https://www.n-cpa.com/au-corporate-alliance/" className="text-blue-800 font-semibold hover:underline" rel="noopener" lang="ja">Japanese</a>.
         </p>
 
-        <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
+          Also written for Japanese companies: <Link href="/japan-to-india/data-protection-appi-dpdp" className="text-blue-800 font-semibold hover:underline">Data Protection for Japanese Companies in India</Link>,{" "}
+          <Link href="/japan-to-india/esop" className="text-blue-800 font-semibold hover:underline">ESOPs for Indian Employees of a Japanese Parent</Link>,{" "}
+          <Link href="/japan-to-india/global-vat" className="text-blue-800 font-semibold hover:underline">Global VAT for Japanese Companies</Link>{" "}
+          and <Link href="/japan-to-india/india-japan-cepa" className="text-blue-800 font-semibold hover:underline">The India-Japan CEPA Explained for Japanese Companies</Link>.
+        </p>
+
+        <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources:{" "}
           <a href="https://www.mca.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Corporate Affairs</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -495,6 +502,7 @@ export default function JapanToIndiaHubPage() {
           and the{" "}
           <a href="https://www.gst.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">GST portal</a>.
         </p>
+        <RuleSources ids={["fema-reporting", "foreign-investment", "apostille", "cgst", "companies"]} />
 
         <GuideServiceBox path="/japan-to-india" />
         <GuideCTA
@@ -503,12 +511,7 @@ export default function JapanToIndiaHubPage() {
         />
 
         <h2 id="faq" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all Japan FAQs"
-          seeAllDescription="Answers for Japanese parents, from the first plan to closure."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources and how this page is maintained</h2>
         <GuideSources
@@ -524,7 +527,7 @@ export default function JapanToIndiaHubPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -56,7 +56,7 @@ export default function ResidentDirectorPage() {
         headline="Resident Director Rules for a US-Owned Indian Subsidiary: Who Can Be One and How to Plan"
         description="Every Indian company needs a Resident Director who has stayed in India 182 days in the financial year. Who qualifies, options for US parents, and duties."
         datePublished="2026-10-07"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
       />
 
@@ -71,17 +71,18 @@ export default function ResidentDirectorPage() {
       <GuideHero
         eyebrow="Enter: directors"
         title="Resident Director Rules for a US-Owned Indian Subsidiary: Who Can Be One and How to Plan"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Every company in India must have at least one director who has stayed in India for 182 days or more in
           the financial year. A private limited company also needs at least two directors in total. Directors
           can be foreign nationals, but at least one must meet the residency test, so plan this before filing
           the incorporation.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -100,7 +101,7 @@ export default function ResidentDirectorPage() {
                 ["Minimum directors (private company)", "Two (Section 149(1) of the Companies Act, 2013)"],
                 ["Resident Director", "At least one who has stayed in India 182 days or more in the financial year"],
                 ["Foreign nationals as directors", "Allowed, with a Digital Signature Certificate and a Director Identification Number; at least one director must be resident in India, meaning a stay of 182 days or more in the financial year"],
-                ["Annual KYC", "Each director files Form DIR-3 KYC by 30 September every year"],
+                ["Director KYC", "Each director files Form DIR-3 KYC once every three financial years, by 30 June"],
                 ["Who can be the Resident Director", "An Indian resident executive, a hired local executive or a professional Resident Director"],
                 ["Duties", "Statutory duties and liabilities apply to all directors"],
                 ["Basis", "Companies Act, 2013, Section 149"],
@@ -173,7 +174,7 @@ export default function ResidentDirectorPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources:{" "}
           <a href="https://www.mca.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Corporate Affairs</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -181,6 +182,7 @@ export default function ResidentDirectorPage() {
           and the{" "}
           <a href="https://www.gst.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">GST portal</a>.
         </p>
+        <RuleSources ids={["companies", "branch-liaison-project"]} />
 
         <GuideServiceBox path="/usa-to-india/resident-director" />
         <GuideCTA
@@ -189,12 +191,7 @@ export default function ResidentDirectorPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 320 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -216,7 +213,7 @@ export default function ResidentDirectorPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

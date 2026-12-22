@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/usa-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for US companies" },
   { id: "chain", label: "The chain of title, link by link" },
+  { id: "who-owns-code-written-by-an-indian-employee", label: "Who owns code written by an Indian employee?" },
   { id: "copyright", label: "Copyright: the rules that catch US contracts" },
   { id: "patent", label: "Patents: foreign filing permission" },
   { id: "secrets", label: "Trade secrets, confidentiality and non-competes" },
@@ -51,10 +52,10 @@ export default function IpOwnershipAndCopyrightAssignmentForIndianTeamsPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Intellectual Property Created in India for a US Parent: Employer Ownership, Copyright Assignment Terms, Foreign Filing Permission for Patents, Trade Secrets and Open Source"
+        headline="Intellectual Property Created in India for a US Parent"
         description="A guide to making sure the US parent owns what the Indian team creates: employment and assignment contracts, the duration and territory defaults in Indian copyright law, patent inventorship and foreign filing permission under the Patents Act, trade secrets, non-competes, open source and transfer pricing for intellectual property."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-US"
       />
@@ -69,12 +70,10 @@ export default function IpOwnershipAndCopyrightAssignmentForIndianTeamsPage() {
 
       <GuideHero
         eyebrow="Legal: intellectual property"
-        title="Intellectual Property Created in India for a US Parent: Employer Ownership, Copyright Assignment Terms, Foreign Filing Permission for Patents, Trade Secrets and Open Source"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Intellectual Property Created in India for a US Parent"
+        updated="22 December 2026"
+        answer={
+          <>
           A US company that builds software, designs or inventions in India needs a chain of title from the
           individual creator to the US parent. Under Indian copyright law an employer owns works made in the
           course of employment under a contract of service, but any assignment that is not written precisely is
@@ -85,8 +84,11 @@ export default function IpOwnershipAndCopyrightAssignmentForIndianTeamsPage() {
           at least six weeks earlier, and filing without it is an offence. Trade secrets rely on contract and
           confidence, and post-employment non-competes are narrowly enforced. A short checklist of contracts and
           filings closes these gaps before the first line of code is written.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -127,6 +129,11 @@ export default function IpOwnershipAndCopyrightAssignmentForIndianTeamsPage() {
           <li>Each important item (a code base, a design system, a trained model) is listed in a schedule, with a catch-all for everything else.</li>
           <li>The assignment is signed, stamped and kept with the corporate records, and a copy goes to the US group&apos;s legal team.</li>
         </ol>
+
+        <h2 id="who-owns-code-written-by-an-indian-employee" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Who owns code written by an Indian employee?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          Under section 17(c) of the Copyright Act, 1957 the employer owns work made in the course of employment, unless a contract says otherwise. A contractor owns their work until they assign it in writing. Under section 19, an assignment that does not state a period is treated as five years, so state &apos;perpetual&apos; and &apos;worldwide&apos; in the agreement.
+        </p>
 
         <h2 id="copyright" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Copyright: the rules that catch US contracts</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -207,7 +214,7 @@ export default function IpOwnershipAndCopyrightAssignmentForIndianTeamsPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -217,6 +224,7 @@ export default function IpOwnershipAndCopyrightAssignmentForIndianTeamsPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["copyright"]} />
 
         <GuideServiceBox path="/usa-to-india/ip-ownership-and-copyright-assignment-for-indian-teams" />
         <GuideCTA
@@ -225,12 +233,7 @@ export default function IpOwnershipAndCopyrightAssignmentForIndianTeamsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all the FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -253,7 +256,7 @@ export default function IpOwnershipAndCopyrightAssignmentForIndianTeamsPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and US rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and US rules
           change often; confirm current requirements before acting.
         </p>
       </article>

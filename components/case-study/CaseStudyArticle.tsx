@@ -1,3 +1,4 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { AuthorLink } from "@/components/AuthorLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
@@ -140,6 +141,8 @@ function Block({ block }: { block: CaseStudyBlock }) {
 /** Full case study page, rendered from an entry in lib/case-studies.ts. */
 export function CaseStudyArticle({ study }: { study: CaseStudy }) {
   const url = `https://www.theaucorp.com/case-studies/${study.slug}`
+  // The quick answer sits in the hero, directly under the H1.
+  const quickBlock = study.sections.find((section) => section.quick)?.blocks[0]
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -168,10 +171,11 @@ export function CaseStudyArticle({ study }: { study: CaseStudy }) {
       />
 
       <section className="py-16 bg-gradient-to-r from-[#081a42] to-[#0d2a5c] text-white">
-        <div className="max-w-6xl mx-auto px-4 grid gap-10 lg:grid-cols-[3fr_2fr] items-center">
+        <div className="max-w-6xl mx-auto px-4 grid gap-10 lg:grid-cols-[3fr_2fr] items-start">
           <div>
             <span className="text-sm font-semibold uppercase tracking-wider text-gold">{study.tag}</span>
             <h1 className="mt-3 mb-4 text-3xl font-bold leading-tight md:text-4xl">{study.h1}</h1>
+            {quickBlock?.type === "p" && <GuideAnswerBox title="Short answer">{quickBlock.text}</GuideAnswerBox>}
             <p className="text-lg leading-relaxed text-white/85 mb-6">{study.lead}</p>
             <div className="flex flex-wrap gap-3">
               <a
@@ -200,14 +204,9 @@ export function CaseStudyArticle({ study }: { study: CaseStudy }) {
         </div>
       </section>
 
-      {study.sections.map((section) => (
+      {study.sections.filter((section) => !section.quick).map((section) => (
         <section key={section.heading} className={section.alt ? "py-14 bg-secondary/40" : "py-14"}>
           <div className="max-w-6xl mx-auto px-4">
-            {section.quick ? (
-              <GuideAnswerBox title={section.heading}>
-                {section.blocks[0].type === "p" ? section.blocks[0].text : null}
-              </GuideAnswerBox>
-            ) : (
               <>
                 <h2 className="text-2xl font-bold font-heading text-blue mb-2 sm:text-3xl">{section.heading}</h2>
                 {section.sub && <p className="text-gray-500 mb-6">{section.sub}</p>}
@@ -229,7 +228,6 @@ export function CaseStudyArticle({ study }: { study: CaseStudy }) {
                   </div>
                 )}
               </>
-            )}
           </div>
         </section>
       ))}
@@ -247,6 +245,12 @@ export function CaseStudyArticle({ study }: { study: CaseStudy }) {
           <p className="text-xs text-gray-500 mb-6">{study.faq.disclaimer}</p>
           <FaqAccordion faqs={study.faq.items} />
           <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+        </div>
+      </section>
+
+      <section className="pb-10">
+        <div className="max-w-4xl mx-auto px-4">
+          <RuleSources heading="Sources" ids={["fema-reporting", "late-fee", "fema", "companies"]} />
         </div>
       </section>
 

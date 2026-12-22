@@ -1,6 +1,6 @@
 import Image from "next/image"
 import Link from "@/components/SiteLink"
-import { MESSAGING, OFFICES } from "@/lib/site"
+import { ASSOCIATE_CITIES, MESSAGING, OFFICES, PARTNER_FIRMS } from "@/lib/site"
 import { MessagingIcon } from "@/components/MessagingIcon"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { InquiryForm } from "@/components/InquiryForm"
@@ -78,21 +78,29 @@ const faqs = [
   },
 ]
 
+const callTimes = [
+  ["New York", "9:30 am (winter)", "8:00 pm"],
+  ["London", "9:00 am (winter)", "2:30 pm"],
+  ["Berlin", "10:00 am (winter)", "2:30 pm"],
+  ["Dubai", "11:00 am", "12:30 pm"],
+  ["Singapore", "2:30 pm", "12:00 noon"],
+  ["Tokyo", "3:30 pm", "12:00 noon"],
+  ["Sydney", "5:00 pm (summer)", "11:30 am"],
+]
+
 export default function ContactPage() {
   return (
-    <div className="min-h-screen pt-20">
+    <div className="min-h-screen">
 
-      <div className="max-w-7xl mx-auto px-4">
-        <Breadcrumb items={[{ label: "Contact" }]} />
-      </div>
+      <Breadcrumb items={[{ label: "Contact" }]} />
 
       {/* HERO */}
-      <section className="py-16 text-center">
+      <section className="px-4 py-12 text-center">
         <h1 className="text-4xl font-bold">
-          Contact <span style={{ color: "var(--gold-dark)" }}>AU Corporate</span>
+          Talk to Us About Your Company in India
         </h1>
         <p className="text-gray-500 mt-3 max-w-2xl mx-auto">
-          Whether you're incorporating in India for the first time or need ongoing compliance and advisory support, tell us what you're working on and we'll point you to the right next step.
+          Tell us where your company is based and what you want to do in India. A Chartered Accountant replies within 24 hours on business days with the structure, the documents to prepare, a timeline and a fixed fee. The first call is free.
         </p>
       </section>
 
@@ -152,6 +160,57 @@ export default function ContactPage() {
                 </div>
               ))}
             </div>
+
+            <h2 id="associates" className="text-2xl font-bold mt-10 mb-2 scroll-mt-24">Associates in Other Indian Cities</h2>
+            <p className="text-sm text-gray-600 mb-3">Our associates in these cities do local work when a visit is needed. You deal with our team throughout.</p>
+            <ul className="flex flex-wrap gap-2">
+              {ASSOCIATE_CITIES.map((c) => (
+                <li key={c.city}>
+                  <Link href={c.href} className="inline-block px-4 py-2.5 border rounded-xl text-sm font-semibold text-blue-800 hover:underline">{c.city}</Link>
+                </li>
+              ))}
+            </ul>
+
+            <h2 id="partner-firms" className="text-2xl font-bold mt-10 mb-2 scroll-mt-24">Our Partner Firms</h2>
+            <p className="text-sm text-gray-600 mb-4">Independent firms we work with outside India. Contact us first and we will bring them in.</p>
+            <ul className="space-y-4">
+              {PARTNER_FIRMS.map((p) => (
+                <li key={p.name} className="p-4 border rounded-xl">
+                  <h3 className="font-semibold">{p.location}</h3>
+                  <p className="text-sm text-gray-600">
+                    <Link href={p.href} className="font-semibold text-blue-800 hover:underline">{p.name}</Link>: {p.helps}
+                  </p>
+                </li>
+              ))}
+            </ul>
+
+            <h2 id="call-times" className="text-2xl font-bold mt-10 mb-4 scroll-mt-24">Call Times That Work for You</h2>
+            <p className="text-sm text-gray-600 mb-4">
+              India is on one time zone all year. These slots fall in our working day or evening.
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full border-collapse border border-gray-300 text-sm">
+                <thead className="bg-[#081a42] text-white">
+                  <tr>
+                    <th scope="col" className="border border-gray-300 p-2.5 text-left">Your city</th>
+                    <th scope="col" className="border border-gray-300 p-2.5 text-left">Your time</th>
+                    <th scope="col" className="border border-gray-300 p-2.5 text-left">New Delhi</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {callTimes.map(([city, local, delhi]) => (
+                    <tr key={city} className="even:bg-gray-50">
+                      <th scope="row" className="border border-gray-300 p-2.5 text-left font-semibold">{city}</th>
+                      <td className="border border-gray-300 p-2.5">{local}</td>
+                      <td className="border border-gray-300 p-2.5">{delhi}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-2 text-xs text-gray-600">
+              Daylight saving moves New York, London, Berlin and Sydney by one hour for part of the year; the booking page always shows your own time.
+            </p>
 
             <h2 id="messaging" className="text-2xl font-bold mt-10 mb-4 scroll-mt-24">Message Us</h2>
             <p className="text-sm text-gray-600 mb-4">

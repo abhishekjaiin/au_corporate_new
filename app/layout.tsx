@@ -6,7 +6,6 @@ import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
 import { PageTransition } from "@/components/PageTransition"
 import { FloatingInquiryCTA } from "@/components/FloatingInquiryCTA"
-import { FaqHashOpener } from "@/components/FaqHashOpener"
 import { StickyInquirySidebar } from "@/components/StickyInquirySidebar"
 
 import { AUTHOR_LINKEDIN, OFFICE_ADDRESSES_SCHEMA } from "@/lib/site"
@@ -32,7 +31,7 @@ export const metadata: Metadata = {
 
   title: {
     default:
-      "AU Corporate: Company Registration in India & Compliance",
+      "Company Registration & Subsidiary Setup India | AU Corporate",
     template: "%s | AU Corporate",
   },
 
@@ -90,17 +89,17 @@ export const metadata: Metadata = {
 
     siteName: "AU Corporate",
 
-    title: "AU Corporate: Company Registration in India & Compliance",
+    title: "Company Registration & Subsidiary Setup India | AU Corporate",
 
     description:
-      "CA-led firm for company incorporation and registration in India, serving clients across India and worldwide, with accounting, tax and FEMA compliance.",
+      "CA-led firm in New Delhi that sets up and runs Indian subsidiaries for foreign companies: registration, FEMA, tax and payroll. Fixed fee from USD 750.",
 
     images: [
       {
-        url: "https://www.theaucorp.com/og?title=AU%20Corporate%3A%20Company%20Registration%20in%20India%20%26%20Compliance",
+        url: "https://www.theaucorp.com/og?title=Company%20Registration%20%26%20Subsidiary%20Setup%20India%20%7C%20AU%20Corporate",
         width: 1200,
         height: 630,
-        alt: "AU Corporate: Company Registration in India & Compliance",
+        alt: "Company Registration & Subsidiary Setup India | AU Corporate",
       },
     ],
   },
@@ -109,12 +108,12 @@ export const metadata: Metadata = {
     card: "summary_large_image",
 
     title:
-      "AU Corporate: Company Registration in India & Compliance",
+      "Company Registration & Subsidiary Setup India | AU Corporate",
 
     description:
       "AU Corporate is an India-based, CA-led professional services firm supporting foreign companies with India entry, subsidiary setup, tax and ongoing compliance.",
 
-    images: ["https://www.theaucorp.com/og?title=AU%20Corporate%3A%20Company%20Registration%20in%20India%20%26%20Compliance"],
+    images: ["https://www.theaucorp.com/og?title=Company%20Registration%20%26%20Subsidiary%20Setup%20India%20%7C%20AU%20Corporate"],
   },
 }
 
@@ -310,7 +309,6 @@ export default function RootLayout({
           and sticky bar (mobile) that open the enquiry form in a modal on every page,
           not just the handful of pages that already embed it inline. */}
       <FloatingInquiryCTA />
-      <FaqHashOpener />
 
       {/* SITEWIDE LEAD-GENERATION SIDEBAR — a slim, click-to-open "Quick Enquiry"
           tab docked to the right edge on large desktop viewports (2xl+), replacing

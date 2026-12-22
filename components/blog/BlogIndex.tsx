@@ -29,9 +29,7 @@ export function BlogIndex({ guides }: { guides: CountryGuideGroup[] }) {
     <div className="min-h-screen bg-gray-100">
       {/* BREADCRUMB — light strip above the dark masthead */}
       <div className="bg-white border-b">
-        <div className="max-w-7xl mx-auto px-4">
-          <Breadcrumb items={[{ label: "Blog" }]} />
-        </div>
+        <Breadcrumb items={[{ label: "Guides" }]} />
       </div>
 
       {/* ================= MASTHEAD ================= */}
@@ -55,11 +53,11 @@ export function BlogIndex({ guides }: { guides: CountryGuideGroup[] }) {
               className="inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-white"
               style={{ backgroundColor: "rgba(255,255,255,0.1)", border: `1px solid ${GOLD}` }}
             >
-              <Sparkles size={12} style={{ color: GOLD }} /> Insights &amp; Updates
+              <Sparkles size={12} style={{ color: GOLD }} /> Guides by country
             </span>
-            <h1 className="mt-5 text-4xl sm:text-5xl font-bold text-white">Our Blog</h1>
+            <h1 className="mt-5 text-4xl sm:text-5xl font-bold text-white">India Entry Guides for Foreign Companies</h1>
             <p className="mt-3 text-white/70 text-lg">
-              Guides for foreign companies setting up and running a subsidiary in India, country by country.
+              Start with your country. Each guide covers ownership rules, documents, timeline, tax treaty, payroll and how to bring profits home, and is reviewed by a Chartered Accountant.
             </p>
             <a
               href="#country-guides"

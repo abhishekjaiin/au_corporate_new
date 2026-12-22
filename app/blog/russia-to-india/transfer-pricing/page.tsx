@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -45,6 +45,13 @@ const faqs = [
   { q: "How long does an Indian APA last?", a: "Up to five future years, with a rollback of up to four earlier years." },
   { q: "Which transfer pricing method suits an Indian engineering centre for a Russian group?", a: "Usually the transactional net margin method, rewarding the Indian company at cost plus a mark-up tested against independent service companies." },
   { q: "What is a year-end true-up?", a: "An adjustment invoice, issued before the accounts close, that brings the year's margin into the arm's length range so the tax officer does not have to make an adjustment." },
+  { q: "Are management fees to Russia deductible?", a: "Yes if they are for services actually received at an arm's length price, with Withholding Tax and evidence of benefit." },
+  { q: "What report must be filed?", a: "An accountant's report on international transactions in the prescribed form, by the due date. Check the form number and date under the 2025 Act." },
+  { q: "Do I need a master file?", a: "Only if the group meets the revenue and transaction thresholds in the rules. Confirm against your numbers." },
+  { q: "Can I get certainty in advance?", a: "An advance pricing agreement or a safe harbour for eligible transactions can reduce disputes." },
+  { q: "Why does customs value matter?", a: "The price declared at import and the transfer price should be consistent; differences invite questions from both customs and the tax department." },
+  { q: "What if both India and Russia tax the same profit?", a: "The treaty's mutual agreement procedure and the credit method can relieve it. Align the documentation on both sides." },
+  { q: "Does India apply transfer pricing to Russian related parties?", a: "Yes. International transactions with associated enterprises, including Russian affiliates, must be at arm's length and documented." },
 ]
 
 const relatedCards = [
@@ -59,10 +66,10 @@ export default function TransferPricingPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Transfer Pricing between India and Russia: Arm's Length Pricing, Goods and Services Flows, Documentation and Safe Harbours"
+        headline="Transfer Pricing between India and Russia"
         description="Transfer pricing for a Russian group with an Indian subsidiary: arm's length rules, accountant's report, master file and local file, supply of equipment and components, management fees, royalties, advance pricing agreements and safe harbours."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -77,15 +84,16 @@ export default function TransferPricingPage() {
 
       <GuideHero
         eyebrow="Tax: transfer pricing"
-        title="Transfer Pricing between India and Russia: Arm's Length Pricing, Goods and Services Flows, Documentation and Safe Harbours"
-        updated="13 November 2026"
+        title="Transfer Pricing between India and Russia"
+        updated="22 December 2026"
+        answer={
+          <>
+          Every transaction between the Indian subsidiary and its Russian parent or group companies must be priced at arm&apos;s length and documented, with Form 48 certified by a Chartered Accountant. Russian groups often have engineering, supply-chain and services flows with India, and sanctions can change how those flows are invoiced and paid, so the transfer pricing file should explain any change in route, currency or counterparty.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Every transaction between the Indian subsidiary and its Russian parent or group companies must be priced at arm&apos;s length and documented, with Form 48 certified by a Chartered Accountant. Russian groups often have engineering, supply-chain and services flows with India, and sanctions can change how those flows are invoiced and paid, so the transfer pricing file should explain any change in route, currency or counterparty.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -257,12 +265,7 @@ export default function TransferPricingPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/russia-to-india/faq"
-          seeAllLabel="See all Russian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Russian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -270,6 +273,7 @@ export default function TransferPricingPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["foreign-investment", "companies"]} />
         <GuideSources
           sources={[
             { label: "Income Tax Department", href: "https://www.incometax.gov.in" },
@@ -284,7 +288,7 @@ export default function TransferPricingPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

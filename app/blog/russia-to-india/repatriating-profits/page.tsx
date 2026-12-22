@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/russia-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Russian companies" },
   { id: "routes", label: "Routes and treaty rates" },
+  { id: "when-must-a-declared-dividend-be-paid", label: "When must a declared dividend be paid?" },
   { id: "payment", label: "The payment route comes first" },
   { id: "documents", label: "Documents for the treaty rate" },
   { id: "dividend", label: "Paying a dividend" },
@@ -39,10 +40,17 @@ const faqs = [
   { q: "Can a new subsidiary pay dividends?", a: "Only from audited distributable profits." },
   { q: "How does Russia tax foreign dividends?", a: "Possibly at 0% for qualifying holdings, subject to conditions; confirm with a Russian adviser." },
   { q: "When is the Indian tax deposited?", a: "By the 7th of the following month." },
-  { q: "Is a share buy-back still a tax-efficient way to repatriate cash to Russia?", a: "Less than before. Since 1 October 2024 the buy-back amount is taxed as a dividend in the shareholder's hands, so it is taxed much like a dividend under the treaty." },
+  { q: "Is a share buy-back still a tax-efficient way to repatriate cash to Russia?", a: "Less than before. Since 1 April 2026 a buy-back is taxed as a capital gain, not as a dividend. An additional promoter tax applies where the parent is a promoter, generally from a 10% holding, so check the capital gains article of the treaty." },
   { q: "What are Forms 145 and 146?", a: "The online declaration of a payment abroad and the Chartered Accountant's certificate behind it, previously Forms 15CA and 15CB." },
   { q: "What happens if a declared dividend cannot be paid to Russia?", a: "It must be paid within 30 days; any unpaid amount goes to an unpaid dividend account, so confirm the payment route before declaring it." },
   { q: "How long does repatriation to Russia take?", a: "Allow several weeks: the treaty documents, Forms 145 and 146, and the bank's review of the route all come before the money leaves. Repatriation is faster when the route is agreed in advance and used regularly." },
+  { q: "Can the Indian subsidiary send profits to Russia freely?", a: "Yes in law, through dividends, fees, royalties and loan repayments, with the tax and RBI formalities for each route. In practice the receiving bank and payment route must be acceptable to the Indian bank. See our page on getting money out of India." },
+  { q: "Which forms do I need to send money to Russia?", a: "Form 145 for the remittance, and Form 146 where a chartered accountant's certificate is needed, along with Form 41 and the tax residency certificate for treaty rates." },
+  { q: "Can I pay a management fee to Russia?", a: "Yes if it is for real services at an arm's length price, with Withholding Tax at 10% as fees for technical services under the treaty and GST on reverse charge." },
+  { q: "Can the subsidiary pay dividends from capital?", a: "No. Dividends must come from distributable profits as the Companies Act requires." },
+  { q: "Can any bank receive the money in Russia?", a: "The Indian bank must be willing to send to the receiving bank and currency. Sanctions screening can restrict the options." },
+  { q: "What if the Russian company is only a conduit?", a: "The MLI principal purpose test and the general anti-avoidance rule can deny treaty relief. Keep commercial substance in Russia." },
+  { q: "Can I repay a loan to Russia?", a: "Yes, following the registered ECB schedule through the bank. Principal is not taxed, but interest is subject to Withholding Tax." },
 ]
 
 const relatedCards = [
@@ -57,10 +65,10 @@ export default function RepatriatingProfitsPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Getting Money Out of India to a Russian Parent: Dividends at 10%, Service Fees, Royalties, Interest and Loan Repayments"
+        headline="Getting Money Out of India to a Russian Parent"
         description="How a Russian parent receives money from an Indian subsidiary: 10% treaty withholding, Section 393, Forms 41, 145 and 146, Russian tax treatment, payment routes acceptable to banks and the documents banks ask for."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -75,15 +83,16 @@ export default function RepatriatingProfitsPage() {
 
       <GuideHero
         eyebrow="Money out: repatriation"
-        title="Getting Money Out of India to a Russian Parent: Dividends at 10%, Service Fees, Royalties, Interest and Loan Repayments"
-        updated="13 November 2026"
+        title="Getting Money Out of India to a Russian Parent"
+        updated="22 December 2026"
+        answer={
+          <>
+          Money returns to a Russian parent as dividends, fees, royalties, interest or loan repayments, with Indian tax capped at 10% under the India-Russia treaty for dividends, interest, royalties and technical fees. The tax is the easy part. The difficult part is the payment: the receiving bank and currency must pass the Indian bank&apos;s sanctions screening, so agree the route before declaring a dividend or invoicing a fee.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Money returns to a Russian parent as dividends, fees, royalties, interest or loan repayments, with Indian tax capped at 10% under the India-Russia treaty for dividends, interest, royalties and technical fees. The tax is the easy part. The difficult part is the payment: the receiving bank and currency must pass the Indian bank&apos;s sanctions screening, so agree the route before declaring a dividend or invoicing a fee.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -154,6 +163,14 @@ export default function RepatriatingProfitsPage() {
             </tbody>
           </table>
         </div>
+        <h2 id="when-must-a-declared-dividend-be-paid" className="text-2xl font-bold text-gray-900 mt-12 mb-4">When must a declared dividend be paid?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Dividends come only out of profits (section 123 of the Companies Act, 2013) and must be paid within 30 days of declaration (section 127). The Indian company deducts tax before remitting: the domestic rate is 20% plus surcharge and cess unless the treaty rate is lower, supported by a Tax Residency Certificate and Form 41.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          The India-Russia treaty rate is 10%. At 10%, the tax on a dividend of ₹1 crore is ₹10 lakh.
+        </p>
+
         <h2 id="payment" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The payment route comes first</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Before the board approves a dividend or the parent issues an invoice, confirm with the Indian bank that it will pay to the intended Russian bank, in the intended currency, through the intended correspondent. If the route fails after the dividend is declared, the company holds a liability it cannot settle. Specialist sanctions advice is part of planning any regular flow to Russia.
@@ -183,7 +200,7 @@ export default function RepatriatingProfitsPage() {
             <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Route</th><th scope="col" className="border border-gray-300 p-3 text-left">How it works</th><th scope="col" className="border border-gray-300 p-3 text-left">Indian tax position</th></tr></thead>
             <tbody>
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Dividend</th><td className="border border-gray-300 p-3">Paid from audited distributable profits after the AGM, or as an interim dividend by the board</td><td className="border border-gray-300 p-3">10% under the DTAA with the treaty documents; about 20% plus surcharge and cess without them</td></tr>
-              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share buy-back</th><td className="border border-gray-300 p-3">The Indian company buys back part of the parent&apos;s shares, within Companies Act limits and FEMA pricing rules</td><td className="border border-gray-300 p-3">Since 1 October 2024 the buy-back amount is taxed as a dividend in the parent&apos;s hands, so the 10% treaty rate is the usual reference; the cost of the shares becomes a capital loss</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share buy-back</th><td className="border border-gray-300 p-3">The Indian company buys back part of the parent&apos;s shares, within Companies Act limits and FEMA pricing rules</td><td className="border border-gray-300 p-3">Since 1 April 2026 the gain is taxed as a capital gain, with an additional promoter tax where the parent is a promoter; the dividend rate in the treaty no longer applies</td></tr>
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Capital reduction</th><td className="border border-gray-300 p-3">Court or tribunal-approved reduction of share capital, returning surplus cash</td><td className="border border-gray-300 p-3">Treated as a dividend to the extent of accumulated profits; the rest reduces the cost of the shares</td></tr>
               <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Service fees and royalties</th><td className="border border-gray-300 p-3">Paid during the year for real services or a licence, under a signed agreement</td><td className="border border-gray-300 p-3">10% on technical fees and royalties under the DTAA; deductible for the Indian company if priced at arm&apos;s length</td></tr>
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Loan repayment</th><td className="border border-gray-300 p-3">Repays principal and interest under an external commercial borrowing</td><td className="border border-gray-300 p-3">No tax on principal; 10% on interest under the DTAA</td></tr>
@@ -219,7 +236,7 @@ export default function RepatriatingProfitsPage() {
         <p className="text-gray-700 mb-4">Keep a record of each repatriation with the board resolution, the withholding tax calculation, the tax residency certificate, Form 41 and the bank&apos;s remittance advice, so that the Russian parent can claim credit for Indian tax and the auditor can trace every payment.</p>
         <p className="text-gray-700 mb-4">Review the route with the bank each year.</p>
 
-        <p className="text-gray-600 leading-relaxed mb-4">A share buyback is another route to return cash to the Russian parent. Since 1 October 2024, buyback proceeds are taxed in the shareholder&apos;s hands as a deemed dividend, so compare the buyback and dividend routes with the treaty rate before choosing.</p>
+        <p className="text-gray-600 leading-relaxed mb-4">A share buyback is another route to return cash to the Russian parent. Since 1 April 2026, buy-back proceeds are taxed as capital gains, with an additional promoter tax where the parent is a promoter, so compare that total with the treaty rate on dividends before choosing.</p>
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -236,12 +253,7 @@ export default function RepatriatingProfitsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/russia-to-india/faq"
-          seeAllLabel="See all Russian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Russian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -249,6 +261,7 @@ export default function RepatriatingProfitsPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["ecb", "companies", "cgst"]} />
         <GuideSources
           sources={[
             { label: "Income Tax Department", href: "https://www.incometax.gov.in" },
@@ -264,7 +277,7 @@ export default function RepatriatingProfitsPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

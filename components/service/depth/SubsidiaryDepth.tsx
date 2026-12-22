@@ -40,9 +40,7 @@ export function SubsidiaryDepth() {
         <DepthNote>
           <strong>Land-border rule (Press Note 3 of 2020):</strong> if the investor, or the beneficial owner behind it,
           is a resident of or a citizen of a country sharing a land border with India (China, Pakistan, Bangladesh,
-          Nepal, Bhutan, Myanmar or Afghanistan), every investment needs government approval, whatever the sector. A
-          Singapore, Hong Kong or US company with a Chinese ultimate owner is caught too, so we trace the ownership
-          chain at the start. See our <DepthLink href="/china-to-india/india-press-note-3-and-chinese-investors">Press Note 3 guide</DepthLink>{" "}
+          Nepal, Bhutan, Myanmar or Afghanistan), the investment normally needs government approval, whatever the sector. A Singapore, Hong Kong or US company with a Chinese ultimate owner is caught too. Since 1 May 2026 there is one easing: an investor from another country can use the Automatic Route, with reporting, where land-border beneficial ownership is 10% or less and carries no control. We trace the ownership chain at the start. See our <DepthLink href="/china-to-india/india-press-note-3-and-chinese-investors">Press Note 3 guide</DepthLink>{" "}
           for how the approval works.
         </DepthNote>
       </DepthSection>
@@ -130,7 +128,7 @@ export function SubsidiaryDepth() {
             ["Within 30 days", "Board appoints the first statutory auditor, who holds office until the first annual general meeting", "Companies Act, s.139(6)"],
             ["Before receiving capital", "Bank account opened and the Entity Master registered on the RBI's FIRMS portal", "FEMA reporting framework"],
             ["Within 60 days of receiving capital", "Shares allotted to the parent; otherwise the money must be refunded", "FEMA (Non-debt Instruments) Rules"],
-            ["Within 30 days of allotment", "Form FC-GPR reporting the foreign investment, with a valuation certificate and the bank's KYC", "FEMA (Mode of Payment and Reporting) Regulations"],
+            ["Within 30 days of allotment", "Form FC-GPR reporting the foreign investment, with the bank's KYC and, where the pricing rules call for one, a valuation certificate (shares subscribed at face value in the Memorandum at incorporation do not need it)", "FEMA (Mode of Payment and Reporting) Regulations"],
             ["Within 30 days of allotment", "Return of allotment, Form PAS-3, filed with the Registrar", "Companies Act, s.39"],
             ["Within 2 months of incorporation", "Share certificates issued to subscribers", "Companies Act, s.56(4)"],
             ["Within 180 days of incorporation", "Declaration of commencement of business, Form INC-20A, confirming subscribers paid for their shares", "Companies Act, s.10A"],

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -41,6 +41,7 @@ const faqs = [
   { q: "Does the India-UK treaty cap capital gains tax on selling the Indian subsidiary?", a: "No. Article 14 leaves each country to tax capital gains under its own law, so India taxes the gain under the Income-tax Act, 2025. The UK substantial shareholding exemption can make the gain exempt in the UK." },
   { q: "Is there a limitation on benefits article in the India-UK treaty?", a: "There is no separate article. The Multilateral Instrument's principal purpose test now applies, and it can deny a treaty benefit if obtaining it was one of the principal purposes of an arrangement." },
   { q: "How does a UK company get a certificate of residence?", a: "It asks HMRC, which issues a certificate confirming UK residence for a stated period. The certificate, with Form 41, goes to the Indian payer before the first payment at the DTAA rate." },
+  { q: "Is there a tax treaty between India and the UK?", a: "Yes, the 1993 India-UK double taxation convention, modified by the Multilateral Instrument. It caps Indian withholding at 10% on dividends and 15% on interest, royalties and technical fees." },
 ]
 
 const relatedCards = [
@@ -58,7 +59,7 @@ export default function IndiaUkDtaaPage() {
         headline="The India-UK Tax Treaty (DTAA), Article by Article: India as Source State, the UK as Residence State"
         description="The India-UK double taxation convention explained article by article from the UK parent's point of view: rates table, permanent establishment, royalties and fees, gains, employees, relief and how to claim."
         datePublished="2026-10-19"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-GB"
       />
@@ -74,19 +75,20 @@ export default function IndiaUkDtaaPage() {
       <GuideHero
         eyebrow="Tax: the India-UK DTAA"
         title="The India-UK Tax Treaty (DTAA), Article by Article: India as Source State, the UK as Residence State"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Under the India-UK double taxation convention (signed 25 January 1993), India, as the source state,
           may tax a dividend paid to a UK parent at up to 10%, interest at up to 15% (10% for banks), and
           royalties and technical fees at up to 15% (10% for equipment). It taxes the parent&apos;s business
           profits only if the parent has a permanent establishment in India, and the 90-day services test is far
           shorter than in many treaties. The UK, as the residence state, taxes the parent and gives relief, and
           most dividends are exempt under its distribution exemption.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -395,7 +397,7 @@ export default function IndiaUkDtaaPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -405,6 +407,7 @@ export default function IndiaUkDtaaPage() {
           and the{" "}
           <a href="https://www.gov.uk/get-document-legalised" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">UK legalisation service for apostilles</a>.
         </p>
+        <RuleSources ids={["treaty-uk"]} />
 
         <GuideServiceBox path="/uk-to-india/india-uk-dtaa" />
         <GuideCTA
@@ -413,12 +416,7 @@ export default function IndiaUkDtaaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/uk-to-india/faq"
-          seeAllLabel="See all 122 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -442,7 +440,7 @@ export default function IndiaUkDtaaPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and UK rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and UK rules
           change often; confirm current requirements before acting.
         </p>
       </article>

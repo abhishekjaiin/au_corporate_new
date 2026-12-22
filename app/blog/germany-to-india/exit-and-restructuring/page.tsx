@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -33,6 +33,7 @@ const faqs = [
   { q: "How is the gain taxed in Germany?", a: "Gains on shares in a foreign subsidiary are generally 95% exempt for a corporation, subject to the conditions. Confirm with your German adviser." },
   { q: "Is strike off available for an active subsidiary?", a: "No. It is for dormant companies with no assets or liabilities." },
   { q: "What happens to employees on a closure?", a: "Notice, retrenchment compensation and gratuity rules apply, and state rules may add requirements. Plan these costs before deciding to close." },
+  { q: "Can I close the Indian subsidiary later?", a: "Yes, by strike-off for a dormant company or voluntary liquidation for one with assets, after clearing tax, employee and RBI matters." },
 ]
 
 const relatedCards = [
@@ -50,7 +51,7 @@ export default function ExitAndRestructuringPage() {
         headline="Exit and Restructuring: Share Sale, Buyback, Liquidation and Closing a Subsidiary Owned by a German Parent"
         description="How a German parent exits an Indian subsidiary: share sale and FEMA pricing, capital gains and the treaty, buyback, voluntary liquidation, strike off, German effect and employee rules."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -66,19 +67,20 @@ export default function ExitAndRestructuringPage() {
       <GuideHero
         eyebrow="Lifecycle: exit"
         title="Exit and Restructuring: Share Sale, Buyback, Liquidation and Closing a Subsidiary Owned by a German Parent"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A German parent can leave India by selling the shares, having the company buy them back, winding the
           company up, or having it struck off if it is dormant. The sale route is the most common: the price
           must follow FEMA pricing rules, the Indian capital gains tax depends on the holding period (12.5% for
           unlisted shares held more than 24 months) and the treaty position, and the German parent&apos;s gain
           is generally 95% exempt if it is a qualifying corporation. Closing a company is slower and needs
           clearance of tax, labour and company law dues.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -196,7 +198,7 @@ export default function ExitAndRestructuringPage() {
         <p className="text-gray-700 mb-4">A yearly check of these records, done when the Indian accounts are approved, keeps the subsidiary ready for an exit or restructuring at short notice.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -206,6 +208,7 @@ export default function ExitAndRestructuringPage() {
           and the{" "}
           <a href="https://www.bundesbank.de/en" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Deutsche Bundesbank</a>.
         </p>
+        <RuleSources ids={["fema-reporting", "arbitration", "social-security", "foreign-investment", "ecb"]} />
 
         <GuideServiceBox path="/germany-to-india/exit-and-restructuring" />
         <GuideCTA
@@ -214,12 +217,7 @@ export default function ExitAndRestructuringPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/germany-to-india/faq"
-          seeAllLabel="See all 146 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -243,7 +241,7 @@ export default function ExitAndRestructuringPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and German
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and German
           rules change often; confirm current requirements before acting.
         </p>
       </article>

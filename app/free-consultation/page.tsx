@@ -45,7 +45,7 @@ export default function FreeConsultationPage() {
             </h1>
             <p className="mt-5 text-lg leading-relaxed text-white/85">
               Talk to AU Corporate before you commit. In one free call we map your India entry: structure, documents,
-              timeline, compliance and cost, with the best pricing and better work support.
+              timeline, compliance and cost, with a fixed fee in writing.
             </p>
             <ul className="mt-6 space-y-3">
               {outcomes.map((o) => (

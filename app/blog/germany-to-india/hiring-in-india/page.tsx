@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -45,6 +45,13 @@ const faqs = [
   { q: "Does an Indian company need a works council?", a: "No. Indian offices generally have no works council or co-determination, although German group policies may still apply internally." },
   { q: "When are salaries paid in India?", a: "Generally by the 7th of the following month under the labour codes." },
   { q: "Is a probation period allowed?", a: "Yes, commonly three to six months, with a shorter notice period during probation." },
+  { q: "Does an Indian subsidiary need a works council?", a: "No. India has no statutory works council. Trade unions, grievance processes and state inspections take its place, and larger establishments have extra duties." },
+  { q: "Do I need a written employment contract in India?", a: "Yes. Issue a written appointment letter covering role, pay structure, notice, confidentiality and termination, and check state shops and establishment rules." },
+  { q: "What is gratuity?", a: "A lump sum paid on exit after a minimum period of continuous service, calculated from the last drawn basic pay and years of service." },
+  { q: "When did the labour codes come into force?", a: "The four labour codes came into force on 21 November 2025. The final central rules were notified in May 2026; state rules differ, so check the state where your staff work." },
+  { q: "Can I give Indian employees shares in the German parent?", a: "Yes, subject to the foreign investment rules for residents. They are taxed as a perquisite on exercise, and the employee reports foreign assets in the Indian return. Virtual plans are a common alternative." },
+  { q: "Is an Employer of Record a long-term solution?", a: "Not usually. It suits a pilot. For a stable team, a subsidiary gives control, brand and a clean legal position." },
+  { q: "What is the difference between German social insurance and India's provident fund?", a: "Germany has several statutory insurance branches. India's EPF is a retirement and pension scheme for covered employees, with ESI for health cover below a wage ceiling and gratuity paid on exit." },
 ]
 
 const relatedCards = [
@@ -62,7 +69,7 @@ export default function HiringInIndiaPage() {
         headline="Hiring in India as a German Employer: What Changes from German Practice"
         description="A comparison for German HR teams hiring in India: employment contracts, provident fund, ESI, gratuity, labour codes, notice and dismissal, no works council, payroll tax and share plans, set against German practice."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -78,14 +85,15 @@ export default function HiringInIndiaPage() {
       <GuideHero
         eyebrow="People: hiring in India"
         title="Hiring in India as a German Employer: What Changes from German Practice"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          German employers hiring in India meet a different system: no works council, no collective agreements for most office staff, provident fund instead of German social insurance, gratuity after five years, and Indian labour codes with state rules. Notice periods are shorter and job changes more frequent, while documentation for contracts, payroll and statutory registrations is just as important as in Germany.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          German employers hiring in India meet a different system: no works council, no collective agreements for most office staff, provident fund instead of German social insurance, gratuity after five years, and Indian labour codes with state rules. Notice periods are shorter and job changes more frequent, while documentation for contracts, payroll and statutory registrations is just as important as in Germany.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -259,12 +267,7 @@ export default function HiringInIndiaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/germany-to-india/faq"
-          seeAllLabel="See all German FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for German parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -272,6 +275,7 @@ export default function HiringInIndiaPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["social-security", "wages"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Labour and Employment", href: "https://labour.gov.in" },
@@ -287,7 +291,7 @@ export default function HiringInIndiaPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

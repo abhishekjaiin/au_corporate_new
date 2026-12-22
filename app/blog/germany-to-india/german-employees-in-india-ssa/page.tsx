@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -50,7 +50,7 @@ export default function GermanEmployeesInIndiaSsaPage() {
         headline="German Employees Working in India: What the Tax Treaty and the Social Security Agreement Mean"
         description="How income tax and social security apply to German staff in India: the 183-day treaty test, the 2009 social security agreement, the 48-month detachment rule, certificates of coverage and German tax residence."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -66,19 +66,20 @@ export default function GermanEmployeesInIndiaSsaPage() {
       <GuideHero
         eyebrow="People: tax and social security for assignees"
         title="German Employees Working in India: What the Tax Treaty and the Social Security Agreement Mean"
-        updated="26 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A German employee working in India owes Indian tax on pay for work done there unless the treaty&apos;s
           short-stay exemption applies: 183 days or fewer in the fiscal year, an employer outside India, and no
           cost borne by an Indian PE. For social security, the India-Germany agreement, in force since 1 October
           2009, lets a posted worker stay in the German scheme for up to 48 months (extendable by 12) and avoid
           Indian provident fund, but only with a certificate of coverage in hand before the posting begins. A
           German who keeps a home in Germany usually stays German tax resident as well.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -204,7 +205,7 @@ export default function GermanEmployeesInIndiaSsaPage() {
         </ol>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -214,6 +215,7 @@ export default function GermanEmployeesInIndiaSsaPage() {
           and the{" "}
           <a href="https://www.bundesbank.de/en" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Deutsche Bundesbank</a>.
         </p>
+        <RuleSources ids={["social-security", "immigration"]} />
 
         <GuideServiceBox path="/germany-to-india/german-employees-in-india-ssa" />
         <GuideCTA
@@ -222,12 +224,7 @@ export default function GermanEmployeesInIndiaSsaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/germany-to-india/faq"
-          seeAllLabel="See all 146 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -252,7 +249,7 @@ export default function GermanEmployeesInIndiaSsaPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and German
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and German
           rules change often; confirm current requirements before acting.
         </p>
       </article>

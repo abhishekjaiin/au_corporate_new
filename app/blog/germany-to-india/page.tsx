@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -64,7 +64,6 @@ const seriesCards = [
   { title: "Contracts and arbitration", desc: "DIS awards and Section 44A.", href: "/germany-to-india/contracts-courts-arbitration" },
   { title: "Exit and restructuring", desc: "Sale, merger or closure.", href: "/germany-to-india/exit-and-restructuring" },
   { title: "Common mistakes", desc: "Traps for German parents.", href: "/germany-to-india/common-mistakes" },
-  { title: "Germany FAQs", desc: "Answers from first planning to exit.", href: "/germany-to-india/faq" },
 ]
 
 const faqs = [
@@ -79,7 +78,9 @@ const faqs = [
   { q: "Can a German judgment be enforced in India?", a: "Not directly; Germany is not a Section 44A reciprocating territory, so arbitration such as DIS is the safer route." },
   { q: "Can personal data move from Germany to India?", a: "Yes, under standard contractual clauses or binding corporate rules with a transfer impact assessment, as India has no GDPR adequacy decision." },
   { q: "What does AU Corporate charge to incorporate?", a: "An all-inclusive USD 750 to USD 1,000 for share capital up to ₹10 lakh, covering Indian government fees and our professional work." },
-  { q: "Is the India-EU trade agreement in force?", a: "It was concluded on 27 January 2026 but is not yet in force." },
+  { q: "Is the India-EU trade agreement in force?", a: "It was signed on 16 December 2026 but is not yet in force." },
+  { q: "What does it cost to set up a subsidiary in India?", a: "USD 750 to 1,000 with AU Corporate, including Indian government fees and stamp duty for share capital up to ₹10 lakh. Notary, apostille and courier charges in Germany are extra, and monthly accounting starts at USD 240." },
+  { q: "How long does it take to set up an Indian subsidiary from Germany?", a: "Incorporation takes 4 to 6 weeks from the day we hold your complete, apostilled documents: 7 to 15 working days for the MCA stage, and the rest to open the bank account. Allow 1 to 3 weeks before that to sign and apostille the documents." },
 ]
 
 export default function GermanyToIndiaHubPage() {
@@ -90,7 +91,7 @@ export default function GermanyToIndiaHubPage() {
         headline="Set Up a Subsidiary in India from Germany"
         description="How German companies set up a subsidiary in India: structure, FDI rules, incorporation, FEMA filings, the India-Germany tax treaty, social security agreement, staff and compliance. By a Chartered Accountant."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en-DE"
       />
 
@@ -104,18 +105,19 @@ export default function GermanyToIndiaHubPage() {
         eyebrow="India Entry Services for German Companies"
         title="Set Up a Subsidiary in India from Germany"
         dek="We incorporate the Indian subsidiary of your GmbH or AG and run its FEMA/RBI filings, tax, transfer pricing and compliance, including the India-Germany treaty and social security agreement."
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="The short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           German companies usually enter India through a private limited subsidiary owned by the GmbH or AG.
           Press Note 3 does not apply to Germany, so most sectors need no prior approval. Documents are
           notarised, apostilled by the competent Landgericht and given sworn translations; the company is
           incorporated in about 4 to 6 weeks; and dividends return to Germany at a flat 10% treaty rate, 95%
           exempt under Section 8b for a qualifying holding.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -221,7 +223,7 @@ export default function GermanyToIndiaHubPage() {
         <div className="flex flex-wrap gap-4 items-center justify-between bg-[#fffbe6] border border-gold-dark rounded-xl p-5 mb-10">
           <div>
             <strong className="block text-gray-900">Get a costing for your plan</strong>
-            <p className="text-sm text-gray-600 mt-0.5">Tell us what you plan to set up: you get the best pricing, better work support and a free first consultation.</p>
+            <p className="text-sm text-gray-600 mt-0.5">Tell us what you plan to set up: you get a structure, a timeline and a fixed written fee, and the first consultation is free.</p>
           </div>
           <InquiryTrigger className="inline-block rounded-lg bg-gold px-5 py-2.5 text-sm font-bold text-[#081a42] hover:bg-gold-dark transition-colors whitespace-nowrap">
             Discuss your costing with our team
@@ -442,8 +444,7 @@ export default function GermanyToIndiaHubPage() {
         <h2 id="fta" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The India-EU trade agreement: what changes and what does not</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           Negotiators concluded the India-EU free trade agreement on 27 January 2026, but it is not yet in force. On 11
-          September 2026 the European Commission asked the Council to authorise signing and conclusion, signature is
-          being reported for December 2026, and entry into force is targeted for early 2027.
+          September 2026 the European Commission asked the Council to authorise signing and conclusion, the agreement was signed in Brussels on 16 December 2026, and entry into force is expected in 2027 after European Parliament consent and Indian ratification.
         </p>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
           <li><strong>Expected to help:</strong> lower tariffs on components and machinery, clearer rules for sending staff, and stronger intellectual property enforcement.</li>
@@ -556,7 +557,7 @@ export default function GermanyToIndiaHubPage() {
           </table>
         </div>
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -566,6 +567,7 @@ export default function GermanyToIndiaHubPage() {
           and the{" "}
           <a href="https://www.bundesbank.de/en" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Deutsche Bundesbank</a>.
         </p>
+        <RuleSources ids={["apostille", "foreign-investment", "fema-reporting", "arbitration", "social-security"]} />
 
         <GuideServiceBox path="/germany-to-india" />
         <GuideCTA
@@ -574,12 +576,7 @@ export default function GermanyToIndiaHubPage() {
         />
 
         <h2 id="faq" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/germany-to-india/faq"
-          seeAllLabel="See all 146 questions"
-          seeAllDescription="Plain answers from pre-incorporation to closure, including the treaty, the Social Security Agreement, staff, data and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources and how this page is maintained</h2>
         <GuideSources
@@ -596,7 +593,7 @@ export default function GermanyToIndiaHubPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and German
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and German
           rules change often; confirm current requirements before acting.
         </p>
       </article>

@@ -14,7 +14,6 @@ import type { Metadata } from "next"
 
 export type GuideTopic =
   | "hub"
-  | "faq"
   | "incorporation-process"
   | "subsidiary-vs-branch-vs-liaison-office-vs-llp"
   | "documents-and-apostille"
@@ -39,7 +38,6 @@ export type GuideTopic =
   | "india-dtaa"
   | "foreign-employee-treaty-ssa"
   | "treaties-hub"
-  | "treaties-faq"
   | "dtaa-withholding-rates"
   | "epf-international-workers"
   | "expat-tax-residency"
@@ -68,7 +66,7 @@ export type GuideTopic =
   | "digital-sales-gst"
   | "home-country-tax"
 
-export type GuideCountryKey = "usa" | "australia" | "uk" | "japan" | "singapore" | "germany" | "china" | "hongkong" | "russia" | "spain" | "uae"
+export type GuideCountryKey = "usa" | "australia" | "uk" | "japan" | "singapore" | "germany" | "china" | "hongkong" | "russia" | "spain" | "uae" | "netherlands" | "france" | "canada" | "southkorea" | "switzerland" | "taiwan" | "austria" | "italy" | "belgium" | "ireland" | "sweden" | "denmark" | "norway" | "finland" | "poland" | "israel" | "newzealand" | "malaysia" | "saudiarabia"
 
 export type GuideCountry = {
   /** "the USA" / "Australia", as used in "from {name}". */
@@ -105,7 +103,6 @@ const SHARED_TOPICS: GuideTopic[] = [
   "global-vat",
   "hiring-and-payroll",
   "common-mistakes",
-  "faq",
 ]
 
 const sameSlugs = (topics: GuideTopic[]) => Object.fromEntries(topics.map((t) => [t, t]))
@@ -121,7 +118,6 @@ export const GUIDE_COUNTRIES: Record<GuideCountryKey, GuideCountry> = {
       ...sameSlugs(SHARED_TOPICS),
       "parent-obligations": "us-parent-obligations",
       "treaties-hub": "tax-and-social-security-treaties",
-      "treaties-faq": "tax-and-social-security-treaties/faq",
       "india-dtaa": "tax-and-social-security-treaties/india-us-dtaa-guide",
       "dtaa-withholding-rates": "tax-and-social-security-treaties/dtaa-withholding-rates",
       "epf-international-workers": "tax-and-social-security-treaties/epf-international-workers",
@@ -169,7 +165,6 @@ export const GUIDE_COUNTRIES: Record<GuideCountryKey, GuideCountry> = {
     // map to differently named pages rather than reusing the shared slugs.
     slugs: {
       hub: "",
-      faq: "faq",
       "incorporation-process": "incorporation-steps",
       "subsidiary-vs-branch-vs-liaison-office-vs-llp": "structure-options",
       "documents-and-apostille": "documents-companies-house-apostille",
@@ -198,7 +193,6 @@ export const GUIDE_COUNTRIES: Record<GuideCountryKey, GuideCountry> = {
     // Written with its own slugs, like the UK cluster.
     slugs: {
       hub: "",
-      faq: "faq",
       "incorporation-process": "incorporation-steps",
       "subsidiary-vs-branch-vs-liaison-office-vs-llp": "structure-options",
       "documents-and-apostille": "documents-acra-apostille",
@@ -228,7 +222,6 @@ export const GUIDE_COUNTRIES: Record<GuideCountryKey, GuideCountry> = {
     // Written with its own slugs, like the UK and Singapore clusters.
     slugs: {
       hub: "",
-      faq: "faq",
       "incorporation-process": "incorporation-steps",
       "subsidiary-vs-branch-vs-liaison-office-vs-llp": "structure-options",
       "documents-and-apostille": "documents-handelsregister-apostille",
@@ -260,7 +253,6 @@ export const GUIDE_COUNTRIES: Record<GuideCountryKey, GuideCountry> = {
     // rules no other cluster country does.
     slugs: {
       hub: "",
-      faq: "faq",
       "incorporation-process": "incorporation-steps",
       "subsidiary-vs-branch-vs-liaison-office-vs-llp": "structure-options",
       "documents-and-apostille": "documents-notarisation-legalisation",
@@ -293,7 +285,6 @@ export const GUIDE_COUNTRIES: Record<GuideCountryKey, GuideCountry> = {
     // routed via Hong Kong (origin, customs value) is a Hong Kong-only topic.
     slugs: {
       hub: "",
-      faq: "faq",
       "incorporation-process": "incorporation-steps",
       "subsidiary-vs-branch-vs-liaison-office-vs-llp": "structure-options",
       "documents-and-apostille": "documents-hong-kong-apostille",
@@ -324,7 +315,6 @@ export const GUIDE_COUNTRIES: Record<GuideCountryKey, GuideCountry> = {
     // apply to Russia) and sanctions and payments are Russia-only topics.
     slugs: {
       hub: "",
-      faq: "faq",
       "incorporation-process": "incorporation-steps",
       "subsidiary-vs-branch-vs-liaison-office-vs-llp": "structure-options",
       "documents-and-apostille": "documents-apostille-and-translation",
@@ -356,7 +346,6 @@ export const GUIDE_COUNTRIES: Record<GuideCountryKey, GuideCountry> = {
     // and Japan) as regional versions.
     slugs: {
       hub: "",
-      faq: "faq",
       "incorporation-process": "incorporation-steps",
       "subsidiary-vs-branch-vs-liaison-office-vs-llp": "structure-options",
       "documents-and-apostille": "documents-apostille-and-sworn-translation",
@@ -375,6 +364,7 @@ export const GUIDE_COUNTRIES: Record<GuideCountryKey, GuideCountry> = {
       "trade-agreement": "eu-india-fta-and-spanish-exporters",
       "setup-cost": "cost-of-setting-up-a-subsidiary-in-india-from-spain",
       "setup-timeline": "how-long-it-takes-to-set-up-from-spain",
+      "common-mistakes": "common-mistakes",
       "resident-director": "resident-director-service-for-spanish-companies",
     },
   },
@@ -393,7 +383,6 @@ export const GUIDE_COUNTRIES: Record<GuideCountryKey, GuideCountry> = {
       ...sameSlugs(SHARED_TOPICS),
       "parent-obligations": "japan-parent-obligations",
       "treaties-hub": "tax-and-social-security-treaties",
-      "treaties-faq": "tax-and-social-security-treaties/faq",
       "india-dtaa": "tax-and-social-security-treaties/india-japan-dtaa-guide",
       "dtaa-withholding-rates": "tax-and-social-security-treaties/dtaa-withholding-rates",
       "epf-international-workers": "tax-and-social-security-treaties/epf-international-workers",
@@ -408,9 +397,28 @@ export const GUIDE_COUNTRIES: Record<GuideCountryKey, GuideCountry> = {
     adjective: "UAE",
     locale: "en-AE",
     basePath: "/uae-to-india",
-    // Pillar only for now; country posts can be added to slugs as they are written.
-    slugs: { hub: "" },
+    slugs: { hub: "", "documents-and-apostille": "documents", "india-dtaa": "india-uae-dtaa" },
   },
+  // Pillar only for now; country posts can be added to slugs as they are written.
+  netherlands: { name: "the Netherlands", adjective: "Dutch", locale: "en-NL", basePath: "/netherlands-to-india", slugs: { hub: "" } },
+  france: { name: "France", adjective: "French", locale: "en-FR", basePath: "/france-to-india", slugs: { hub: "" } },
+  canada: { name: "Canada", adjective: "Canadian", locale: "en-CA", basePath: "/canada-to-india", slugs: { hub: "" } },
+  southkorea: { name: "South Korea", adjective: "Korean", locale: "en-KR", basePath: "/south-korea-to-india", slugs: { hub: "" } },
+  switzerland: { name: "Switzerland", adjective: "Swiss", locale: "en-CH", basePath: "/switzerland-to-india", slugs: { hub: "" } },
+  taiwan: { name: "Taiwan", adjective: "Taiwanese", locale: "en-TW", basePath: "/taiwan-to-india", slugs: { hub: "" } },
+  austria: { name: "Austria", adjective: "Austrian", locale: "en-AT", basePath: "/austria-to-india", slugs: { hub: "" } },
+  italy: { name: "Italy", adjective: "Italian", locale: "en-IT", basePath: "/italy-to-india", slugs: { hub: "" } },
+  belgium: { name: "Belgium", adjective: "Belgian", locale: "en-BE", basePath: "/belgium-to-india", slugs: { hub: "" } },
+  ireland: { name: "Ireland", adjective: "Irish", locale: "en-IE", basePath: "/ireland-to-india", slugs: { hub: "" } },
+  sweden: { name: "Sweden", adjective: "Swedish", locale: "en-SE", basePath: "/sweden-to-india", slugs: { hub: "" } },
+  denmark: { name: "Denmark", adjective: "Danish", locale: "en-DK", basePath: "/denmark-to-india", slugs: { hub: "" } },
+  norway: { name: "Norway", adjective: "Norwegian", locale: "en-NO", basePath: "/norway-to-india", slugs: { hub: "" } },
+  finland: { name: "Finland", adjective: "Finnish", locale: "en-FI", basePath: "/finland-to-india", slugs: { hub: "" } },
+  poland: { name: "Poland", adjective: "Polish", locale: "en-PL", basePath: "/poland-to-india", slugs: { hub: "" } },
+  israel: { name: "Israel", adjective: "Israeli", locale: "en-IL", basePath: "/israel-to-india", slugs: { hub: "" } },
+  newzealand: { name: "New Zealand", adjective: "New Zealand", locale: "en-NZ", basePath: "/new-zealand-to-india", slugs: { hub: "" } },
+  malaysia: { name: "Malaysia", adjective: "Malaysian", locale: "en-MY", basePath: "/malaysia-to-india", slugs: { hub: "" } },
+  saudiarabia: { name: "Saudi Arabia", adjective: "Saudi", locale: "en-SA", basePath: "/saudi-arabia-to-india", slugs: { hub: "" } },
 }
 
 export function guideUrl(country: GuideCountryKey, topic: GuideTopic): string | undefined {

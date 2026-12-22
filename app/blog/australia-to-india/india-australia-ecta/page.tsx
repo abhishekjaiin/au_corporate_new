@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -33,6 +33,7 @@ const faqs = [
   { q: "Do all Australian goods enter India duty-free?", a: "No. India removed or reduced duties on many lines, with phased schedules and exclusions for sensitive items." },
   { q: "What is CECA?", a: "A broader India-Australia agreement under negotiation to build on ECTA." },
   { q: "Does ECTA cover services as well as goods?", a: "Yes. It includes services commitments, though company formation and investment rules in India are unchanged." },
+  { q: "Can the subsidiary import goods from Australia at ECTA rates?", a: "Yes, if the goods meet the agreement's rules of origin and are supported by origin documents." },
 ]
 
 const relatedCards = [
@@ -50,7 +51,7 @@ export default function IndiaAustraliaEctaPage() {
         headline={"The India-Australia ECTA Explained for Australian Companies: Tariffs, Origin, Services and What Comes Next"}
         description={"How the India-Australia Economic Cooperation and Trade Agreement affects Australian companies: tariff cuts, rules of origin, services, the tax change on technical services and the CECA talks."}
         datePublished="2026-11-13"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-AU"
       />
@@ -63,13 +64,15 @@ export default function IndiaAustraliaEctaPage() {
         ]}
       />
 
-      <GuideHero eyebrow={"Trade: India-Australia ECTA"} title={"The India-Australia ECTA Explained for Australian Companies: Tariffs, Origin, Services and What Comes Next"} updated="13 November 2026" />
+      <GuideHero eyebrow={"Trade: India-Australia ECTA"} title={"The India-Australia ECTA Explained for Australian Companies: Tariffs, Origin, Services and What Comes Next"} updated="22 December 2026"
+        answer={
+          <>
+          The India-Australia Economic Cooperation and Trade Agreement (ECTA) was signed on 2 April 2022 and has been in force since 29 December 2022. Australia removed duties on its tariff lines for Indian goods, most of them immediately, and India removed or reduced duties on a large share of its tariff lines for Australian goods, including many resources, agricultural and industrial products. Goods qualify only if they meet the agreement&apos;s rules of origin. Alongside ECTA, Australia changed its domestic law so that, from 2023, it no longer taxes the offshore technical services income of Indian firms. ECTA does not change how an Indian subsidiary is formed, funded or taxed, and a broader Comprehensive Economic Cooperation Agreement (CECA) has been under negotiation.
+          </>
+        }
+      />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          The India-Australia Economic Cooperation and Trade Agreement (ECTA) was signed on 2 April 2022 and has been in force since 29 December 2022. Australia removed duties on its tariff lines for Indian goods, most of them immediately, and India removed or reduced duties on a large share of its tariff lines for Australian goods, including many resources, agricultural and industrial products. Goods qualify only if they meet the agreement&apos;s rules of origin. Alongside ECTA, Australia changed its domestic law so that, from 2023, it no longer taxes the offshore technical services income of Indian firms. ECTA does not change how an Indian subsidiary is formed, funded or taxed, and a broader Comprehensive Economic Cooperation Agreement (CECA) has been under negotiation.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -146,13 +149,13 @@ export default function IndiaAustraliaEctaPage() {
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          We check whether your products qualify for ECTA tariff rates, coordinate certificates of origin with your customs broker, set up the Indian company&apos;s GST and customs-facing records, and price group supplies consistently for customs and transfer pricing. We offer the best pricing with better work support, and the first consultation is free.
+          We check whether your products qualify for ECTA tariff rates, coordinate certificates of origin with your customs broker, set up the Indian company&apos;s GST and customs-facing records, and price group supplies consistently for customs and transfer pricing. You get a fixed fee in writing before work starts, and the first consultation is free.
         </p>
         <GuideServiceBox path="/australia-to-india/india-australia-ecta" />
         <GuideCTA title={"Trading Between Australia and India?"} description={"Tell us your products or services, and we will check the ECTA position in a free consultation."} />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList faqs={faqs} seeAllHref="/australia-to-india/faq" seeAllLabel="See all the FAQs" seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit." />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -160,6 +163,7 @@ export default function IndiaAustraliaEctaPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["cgst", "foreign-investment"]} />
         <GuideSources
           sources={[
             { label: "Department of Commerce, India (trade agreements)", href: "https://commerce.gov.in/" },
@@ -172,7 +176,7 @@ export default function IndiaAustraliaEctaPage() {
           <Link href="/australia-to-india" className="text-blue-800 font-semibold hover:underline">&larr; Back to India Entry Services for Australian Companies</Link>
         </p>
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Rules change often; confirm current requirements before acting.
+          Last updated 22 December 2026. General information only, not legal or tax advice. Rules change often; confirm current requirements before acting.
         </p>
       </article>
 

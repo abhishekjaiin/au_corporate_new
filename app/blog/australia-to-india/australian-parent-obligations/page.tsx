@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -34,6 +34,7 @@ const faqs = [
   { q: "Are dividends from an Indian subsidiary taxable in Australia?", a: "Dividends from a foreign company in which an Australian company holds a direct voting interest of at least 10% are generally non-assessable non-exempt income (section 768-5, Income Tax Assessment Act 1997), so they are not taxed in Australia. The Indian Withholding Tax on them is therefore usually a final cost. Confirm with your Australian tax adviser." },
   { q: "Is an Indian subsidiary a controlled foreign company?", a: "An Indian subsidiary controlled by Australian entities is a controlled foreign company. Whether any of its income is attributed to the Australian parent depends on the active income test and the tainted income categories. India is not a listed country, so the full tests apply and a captive services company should be reviewed." },
   { q: "Does the ATO apply transfer pricing rules to payments to an Indian subsidiary?", a: "Yes. Division 815 of the Income Tax Assessment Act 1997 applies the arm's length principle to cross-border dealings between related parties, and documentation requirements apply. Large groups also file the local file, master file and country-by-country report. A fair, documented price protects you in both countries." },
+  { q: "What does the bank need from the Australian parent?", a: "KYC on the parent and its beneficial owners, the board resolution and identity documents of signatories." },
 ]
 
 const relatedCards = [
@@ -53,7 +54,7 @@ export default function AustralianParentObligationsPage() {
         headline="Australian Parent Obligations When You Own an Indian Subsidiary"
         description="Australian tax reporting that follows when you own an Indian subsidiary: CFC rules, the International Dealings Schedule, foreign income tax offsets, transfer pricing and thin capitalisation. A guide for Australian finance teams."
         datePublished="2026-10-15"
-        dateModified="2026-10-15"
+        dateModified="2026-12-22"
         isPartOfUrl={HUB_URL}
         inLanguage="en-AU"
       />
@@ -69,19 +70,20 @@ export default function AustralianParentObligationsPage() {
       <GuideHero
         eyebrow="Australia side: reporting"
         title="Australian Parent Obligations When You Own an Indian Subsidiary"
-        updated="15 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           An Australian company that owns an Indian subsidiary generally has to consider the controlled foreign
           company (CFC) rules, report international related-party dealings in the International Dealings
           Schedule (IDS) with its company tax return, claim any foreign income tax offset for Indian tax, and
           keep transfer pricing documentation. Dividends from a wholly owned Indian subsidiary are usually
           exempt in Australia. These are Australian requirements, so confirm them with your Australian tax
           adviser.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -206,7 +208,7 @@ export default function AustralianParentObligationsPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources:{" "}
           <a href="https://www.mca.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Corporate Affairs</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -214,6 +216,7 @@ export default function AustralianParentObligationsPage() {
           and the{" "}
           <a href="https://www.gst.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">GST portal</a>.
         </p>
+        <RuleSources ids={["arbitration"]} />
 
         <GuideServiceBox path="/australia-to-india/australian-parent-obligations" />
         <GuideCTA
@@ -222,7 +225,7 @@ export default function AustralianParentObligationsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList faqs={faqs} seeAllHref="/australia-to-india/faq" seeAllCount={266} />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -246,7 +249,7 @@ export default function AustralianParentObligationsPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 15 October 2026. General information only, not legal or tax advice. Indian and Australian
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Australian
           rules change often; confirm current requirements before acting.
         </p>
       </article>

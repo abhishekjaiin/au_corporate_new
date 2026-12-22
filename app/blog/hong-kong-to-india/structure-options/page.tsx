@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/hong-kong-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Hong Kong companies" },
   { id: "compare", label: "Comparison" },
+  { id: "which-registration-does-each-structure-need", label: "Which registration does each structure need?" },
   { id: "subsidiary", label: "Wholly owned subsidiary" },
   { id: "branch", label: "Branch, liaison and project offices" },
   { id: "jv", label: "Joint venture" },
@@ -39,6 +40,9 @@ const faqs = [
   { q: "How are branches taxed?", a: "As foreign companies on Indian profits at the higher foreign company rate, with surcharge and cess; check the current rates." },
   { q: "Does a Hong Kong company need approval to open a branch in India?", a: "Yes. It goes through the RBI route with security review." },
   { q: "Can a Hong Kong group use an LLP in India?", a: "Only in sectors open to 100% automatic foreign investment, and Press Note 3 approval is still needed where it applies." },
+  { q: "What is the Automatic Route?", a: "The route under the FDI Policy that lets a foreign investor invest in a permitted sector without government approval, subject to reporting to the RBI. A Hong Kong-registered investor should not assume it is available." },
+  { q: "Which sectors restrict foreign investment in India?", a: "Some sectors have caps or need approval for all foreign investors, such as defence, insurance, multi-brand retail, some media, and certain financial and telecom activities. Press Note 3 applies on top for Hong Kong investors." },
+  { q: "Can a Hong Kong company own 100% of an Indian subsidiary?", a: "Yes, in sectors that allow 100% foreign investment, but a Hong Kong-registered investor is reported to need the Government of India's prior approval under Press Note 3, because India treats Hong Kong with China. The sector cap still applies." },
 ]
 
 const relatedCards = [
@@ -53,10 +57,10 @@ export default function StructureOptionsPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Choosing an Indian Structure for a Hong Kong Parent: Private Limited, LLP, Branch, Liaison Office, Project Office and Joint Venture"
+        headline="Choosing an Indian Structure for a Hong Kong Parent"
         description="Compare Indian structures for a Hong Kong company: wholly owned private limited company, LLP, branch, liaison and project office, and joint venture, with tax, approval, liability and exit points."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -71,20 +75,21 @@ export default function StructureOptionsPage() {
 
       <GuideHero
         eyebrow="Setup: structure"
-        title="Choosing an Indian Structure for a Hong Kong Parent: Private Limited, LLP, Branch, Liaison Office, Project Office and Joint Venture"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Choosing an Indian Structure for a Hong Kong Parent"
+        updated="22 December 2026"
+        answer={
+          <>
           For most Hong Kong companies the wholly owned private limited company is the practical choice:
           separate legal entity, limited liability, flexible funding and a clean exit. A liaison or branch
           office can suit a narrow purpose, but the RBI conditions are strict (a branch needs a USD 100,000 net
           worth and a five-year profit record; a liaison office USD 50,000 and three years), and the Press Note
           3 approval route applies whichever structure you pick. A joint venture adds a partner and governance
           terms. Choose on liability, tax, approval, funding and exit, not on set-up speed.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -150,6 +155,14 @@ export default function StructureOptionsPage() {
             </tbody>
           </table>
         </div>
+
+        <h2 id="which-registration-does-each-structure-need" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Which registration does each structure need?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A subsidiary is a new Indian company incorporated under the Companies Act, 2013. A branch, liaison or project office is the Hong Kong company itself: it applies in Form FNC under the FEMA (Establishment in India of a Branch Office, Liaison Office, Project Office or any other Place of Business) Regulations, 2016, then files Form FC-1 with the Registrar within 30 days under section 380. An LLP needs a sector with 100% automatic-route investment.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For example, a Limited company that only wants to meet customers can use a liaison office. One that will hire engineers or invoice Indian customers normally needs the subsidiary.
+        </p>
 
         <h2 id="subsidiary" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Wholly owned subsidiary</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
@@ -220,7 +233,7 @@ export default function StructureOptionsPage() {
         <p className="text-gray-700 mb-4">Two further points often decide the matter. If Indian staff are to receive share options, a company makes this much simpler than an office. And if the Indian business may later raise outside capital, be sold or be merged into another group company, a subsidiary is the only structure that allows it directly. Hong Kong groups expecting either outcome usually choose a company from the start, accepting the longer approval timeline in exchange for flexibility later.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -230,6 +243,7 @@ export default function StructureOptionsPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "branch-liaison-project", "fema-reporting", "arbitration", "ecb"]} />
 
         <GuideServiceBox path="/hong-kong-to-india/structure-options" />
         <GuideCTA
@@ -238,12 +252,7 @@ export default function StructureOptionsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/hong-kong-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -266,7 +275,7 @@ export default function StructureOptionsPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
       </article>

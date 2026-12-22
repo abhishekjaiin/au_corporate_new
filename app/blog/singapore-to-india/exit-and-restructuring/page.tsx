@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -36,6 +36,7 @@ const faqs = [
   { q: "Is a group reorganisation tax free?", a: "Not automatically. Exemptions exist for certain intra-group transfers and mergers, but the conditions are strict and must be tested first." },
   { q: "Which exit route is fastest?", a: "A share sale is usually the fastest exit for a trading company; a strike-off is the fastest exit for a dormant one. A liquidation is the slowest exit route." },
   { q: "Is an exit by a Singapore parent taxed in India?", a: "Usually yes: gains on Indian shares are taxed in India, at 12.5% for unlisted shares held more than 24 months, subject to the DTAA. Plan the exit tax position before signing." },
+  { q: "Can I close the Indian subsidiary later?", a: "Yes, by strike-off for a dormant company or voluntary liquidation for one with assets, after clearing tax, employee and RBI matters." },
 ]
 
 const relatedCards = [
@@ -53,7 +54,7 @@ export default function ExitAndRestructuringPage() {
         headline="Selling, Restructuring or Closing an Indian Subsidiary Held from Singapore: Tax, FEMA and Treaty Steps"
         description="Exit routes for a Singapore parent: sale of Indian shares and treaty position by acquisition date, FEMA pricing and reporting, indirect transfer, buyback, strike-off, voluntary liquidation and group restructuring."
         datePublished="2026-10-21"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-SG"
       />
@@ -69,19 +70,20 @@ export default function ExitAndRestructuringPage() {
       <GuideHero
         eyebrow="Exit: sale, restructure, close"
         title="Selling, Restructuring or Closing an Indian Subsidiary Held from Singapore: Tax, FEMA and Treaty Steps"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A Singapore parent can sell the Indian subsidiary&apos;s shares, sell the Singapore holding company,
           buy back shares, merge or reorganise, or close the company by strike-off or voluntary liquidation.
           India taxes the gain on shares acquired on or after 1 April 2017 at domestic rates (12.5% for unlisted
           shares held more than 24 months, plus surcharge and cess), while shares acquired earlier are protected
           by the treaty if the seller is not a shell company. Singapore has no capital gains tax, so the Indian
           tax is usually the main cost.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -129,7 +131,7 @@ export default function ExitAndRestructuringPage() {
               {[
                 ["Sell the Indian shares", "Singapore parent sells to a buyer", "Capital gains per treaty and acquisition date; buyer withholds", "Valuation, SPA, FC-TRS, lower deduction certificate, treaty papers"],
                 ["Sell the Singapore holdco", "Buyer purchases the holding company", "Indirect transfer rules may apply", "Test the substantial value and thresholds; get advice early"],
-                ["Buyback", "Company repurchases shares", "Taxed as capital gain or deemed dividend depending on the route", "Companies Act procedure; solvency tests; FEMA reporting"],
+                ["Buyback", "Company repurchases shares", "Buy-back: capital gains tax since 1 April 2026, plus promoter tax where it applies. Capital reduction: deemed dividend up to accumulated profits, then capital gain", "Companies Act procedure; solvency tests; FEMA reporting"],
                 ["Merger or demerger", "Court-approved scheme or fast-track", "Tax-neutral if conditions are met", "NCLT or Regional Director route; valuation; stamp duty"],
                 ["Group reorganisation", "Move shares between group companies", "Exemptions may apply for intra-group transfers; conditions are strict", "Test before moving; avoid triggering a gain"],
                 ["Strike-off", "Dormant company applies to be struck off", "Not a taxable sale", "Clear liabilities and filings first"],
@@ -206,7 +208,7 @@ export default function ExitAndRestructuringPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -216,6 +218,7 @@ export default function ExitAndRestructuringPage() {
           and the{" "}
           <a href="https://www.sal.org.sg/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Singapore Academy of Law (apostilles)</a>.
         </p>
+        <RuleSources ids={["fema-reporting", "foreign-investment", "social-security", "arbitration"]} />
 
         <GuideServiceBox path="/singapore-to-india/exit-and-restructuring" />
         <GuideCTA
@@ -224,12 +227,7 @@ export default function ExitAndRestructuringPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/singapore-to-india/faq"
-          seeAllLabel="See all 143 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -253,7 +251,7 @@ export default function ExitAndRestructuringPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Singapore
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
       </article>

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/russia-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Russian companies" },
   { id: "route", label: "Choosing the remittance route" },
+  { id: "what-does-a-late-fc-gpr-cost", label: "What does a late FC-GPR cost?" },
   { id: "rules", label: "The FEMA rules" },
   { id: "instruments", label: "Equity, convertibles or a loan" },
   { id: "evidence", label: "Evidence the Indian bank will ask for" },
@@ -42,8 +43,18 @@ const faqs = [
   { q: "What evidence will the Indian bank want?", a: "Ownership chart, source of funds, screening confirmation and business rationale." },
   { q: "Is there a minimum share capital for a Russian-owned Indian company?", a: "No. Indian law sets no minimum; plan enough capital for the first 12 to 18 months." },
   { q: "What are the FEMA pricing guidelines?", a: "Shares issued to a non-resident must be priced at no less than fair value, certified by a Chartered Accountant, a SEBI-registered merchant banker or a practising cost accountant." },
-  { q: "Can the Russian parent fund the Indian company through a loan instead of shares?", a: "Yes, as an external commercial borrowing under the RBI's framework, through the AD bank, with a loan registration number obtained before drawdown and monthly reporting afterwards. Interest is taxed at up to 10% under the treaty. For a Russian lender, repayments must later cross the same banking route, which is why equity is usually simpler." },
+  { q: "Can the Russian parent fund the Indian company through a loan instead of shares?", a: "Yes, as an external commercial borrowing under the RBI's framework, through the AD bank, with a loan registration number obtained before drawdown and Form ECB 2 for each month with a transaction. Interest is taxed at up to 10% under the treaty. For a Russian lender, repayments must later cross the same banking route, which is why equity is usually simpler." },
   { q: "What happens if shares are not allotted within 60 days?", a: "The money must be refunded to the Russian parent within the following 15 days. If it is neither allotted nor refunded in time, the delay is a FEMA contravention that usually needs compounding, so we fix the allotment date before the remittance is sent." },
+  { q: "Who files the RBI forms for the investment?", a: "The Indian subsidiary files Form FC-GPR with its authorised dealer bank and advisers, using the documents the Russian parent provides. The annual FLA return is filed by 15 July." },
+  { q: "How soon must shares be allotted?", a: "Within 60 days of receiving the money." },
+  { q: "When is FC-GPR due?", a: "Within 30 days of allotment of shares." },
+  { q: "What is the FLA return?", a: "An annual return on foreign liabilities and assets filed by 15 July with the RBI." },
+  { q: "Is there a pricing rule?", a: "Yes. An issue or sale of shares to a non-resident cannot be below fair value, and a purchase from a non-resident cannot be above it." },
+  { q: "Can money come from any Russian bank?", a: "It should come from the parent's own account through a bank the Indian bank accepts. Sanctions and correspondent banking constraints can limit the choice." },
+  { q: "Can a Russian group company lend to the Indian subsidiary?", a: "Yes if it meets the external commercial borrowing conditions, passes sanctions screening and the loan is priced at arm's length with Withholding Tax on interest." },
+  { q: "Can money come from a third party?", a: "No. It should come from the Russian parent's own account to avoid KYC and reporting problems." },
+  { q: "Is there a minimum share capital for an Indian private limited company?", a: "No statutory minimum. The practical amount depends on your first 12 to 18 months of costs and on any sector rule." },
+  { q: "How can a Russian company fund its Indian subsidiary?", a: "By equity, compulsorily convertible preference shares or a compliant external commercial borrowing, always through a bank." },
 ]
 
 const relatedCards = [
@@ -58,10 +69,10 @@ export default function FundingAndFemaPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Funding Your Indian Subsidiary from Russia: Equity, Preference Shares, External Borrowing, FEMA Reporting and the Remittance Route"
+        headline="Funding Your Indian Subsidiary from Russia"
         description="How a Russian parent can fund an Indian company: equity and preference share pricing, 60-day allotment and FC-GPR rules, ECB, loans, FLA return, the remittance route through banks acceptable to India and Russian clearance."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -76,15 +87,16 @@ export default function FundingAndFemaPage() {
 
       <GuideHero
         eyebrow="Money: funding and FEMA"
-        title="Funding Your Indian Subsidiary from Russia: Equity, Preference Shares, External Borrowing, FEMA Reporting and the Remittance Route"
-        updated="13 November 2026"
+        title="Funding Your Indian Subsidiary from Russia"
+        updated="22 December 2026"
+        answer={
+          <>
+          A Russian parent funds its Indian subsidiary with equity, convertible instruments or an external commercial borrowing, under the usual FEMA rules: allot within 60 days, price at no less than fair value, file FC-GPR within 30 days. What differs is the route: the remitting bank must be one the Indian bank will accept, many Russian banks are sanctioned or off SWIFT, and Bank of Russia approval is reportedly needed above RUB 30 million per counterparty.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          A Russian parent funds its Indian subsidiary with equity, convertible instruments or an external commercial borrowing, under the usual FEMA rules: allot within 60 days, price at no less than fair value, file FC-GPR within 30 days. What differs is the route: the remitting bank must be one the Indian bank will accept, many Russian banks are sanctioned or off SWIFT, and Bank of Russia approval is reportedly needed above RUB 30 million per counterparty.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -120,6 +132,14 @@ export default function FundingAndFemaPage() {
         <p className="text-gray-600 leading-relaxed mb-10">
           Before any amount is approved in Moscow, agree with the Indian bank which remitting banks, currencies and correspondent routes it will accept. Options can include remitting from a non-sanctioned bank, using a third currency, or using the rupee vostro arrangements some banks operate, but none of these is a sanctions safe harbour. Specialist sanctions counsel should review the route.
         </p>
+        <h2 id="what-does-a-late-fc-gpr-cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does a late FC-GPR cost?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A late FC-GPR costs a Late Submission Fee of ₹7,500 plus 0.025% of the amount reported for each year of delay, and the option is open for up to three years from the due date (RBI A.P. (DIR Series) Circular No. 16 of 30 September 2022). Shares must be issued within 60 days of receiving the money, or it is refunded within the next 15 days.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For example, if a Russian parent invests RUB 40,000,000 and the form is one year late, the fee is ₹7,500 plus about RUB 10,000. The fee is small; the time lost explaining the delay to the bank before the next remittance is not.
+        </p>
+
         <h2 id="rules" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The FEMA rules</h2>
         <div className="overflow-x-auto mb-8">
           <table className="w-full border-collapse border border-gray-300 text-sm">
@@ -153,7 +173,7 @@ export default function FundingAndFemaPage() {
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
           <li><strong>Equity</strong> is simplest and avoids repayment flows that would need to cross the same banking channels later.</li>
           <li><strong>Compulsorily convertible instruments</strong> suit staged funding, with the conversion price fixed at issue.</li>
-          <li><strong>A parent loan</strong> is an external commercial borrowing with conditions on the lender, maturity, cost and use; interest to Russia bears Indian tax of up to 10% under the treaty, and every repayment needs a working payment route.</li>
+          <li><strong>A parent loan</strong> is an external commercial borrowing with conditions on maturity, cost and use; interest to Russia bears Indian tax of up to 10% under the treaty, and every repayment needs a working payment route.</li>
         </ul>
         <h2 id="evidence" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Evidence the Indian bank will ask for</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
@@ -231,12 +251,7 @@ export default function FundingAndFemaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/russia-to-india/faq"
-          seeAllLabel="See all Russian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Russian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -244,6 +259,7 @@ export default function FundingAndFemaPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["fema-reporting", "foreign-investment", "ecb", "fema"]} />
         <GuideSources
           sources={[
             { label: "Reserve Bank of India", href: "https://www.rbi.org.in" },
@@ -259,7 +275,7 @@ export default function FundingAndFemaPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

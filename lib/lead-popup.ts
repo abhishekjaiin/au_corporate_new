@@ -1,89 +1,62 @@
 /**
- * Timed lead popup: on money pages the sitewide enquiry form opens by itself
- * after AUTO_POPUP_DELAY_MS. Shown at most once per POPUP_COOLDOWN_DAYS per
- * browser, and never again once the visitor has sent an enquiry. Blog posts,
- * legal pages and the contact page are left alone.
+ * Short enquiry popup: opens by itself once on each page during a visit.
+ * On desktop it opens after POPUP_DELAY_SECONDS. On phones it waits until the
+ * visitor has also scrolled halfway, because Google can rank a page lower when
+ * a popup covers the content as soon as someone arrives from search. It never
+ * opens again in a browser that has already sent an enquiry.
  */
-export const AUTO_POPUP_DELAY_MS = 6000
-export const POPUP_COOLDOWN_DAYS = 7
+export const POPUP_DELAY_SECONDS = 8
 
-const SEEN_KEY = "au_lead_popup_seen"
+/** Most popups one visitor sees per visit. Set to 1 to show it on the first page only. */
+export const POPUP_MAX_PER_VISIT = Infinity
+
+const SEEN_KEY = "au_lead_popup_pages"
 const SUBMITTED_KEY = "au_lead_submitted"
 
-/** Service, entry and commercial pages (exact paths). */
-const LEAD_PAGES = new Set([
-  "/",
-  "/free-consultation",
-  "/india-subsidiary-registration",
-  "/branch-office-registration",
-  "/liaison-office-registration",
-  "/project-office-registration",
-  "/foreign-company-roc-compliance",
-  "/accounting-reporting-audit-support",
-  "/fema-rbi-compliance",
-  "/corporate-tax-gst-transfer-pricing",
-  "/oidar-gst-registration-india",
-  "/secretarial-roc-compliance",
-  "/payroll-expat-services",
-  "/gcc-setup-india",
-  "/compliance-calendar",
-  "/case-studies",
-  "/resident-director-services-india",
-  "/company-registration-in-india-for-nri",
-  "/cost-of-setting-up-a-subsidiary-in-india",
-  "/how-long-to-set-up-a-subsidiary-in-india",
-  "/can-a-foreign-company-own-100-percent-of-an-indian-company",
-  "/cost-of-hiring-employees-in-india",
-  "/employee-benefits-in-india-for-foreign-companies",
-  "/manufacturing-company-setup-in-india",
-  "/press-note-3-approval-india",
-  "/share-valuation-india-registered-valuer-fema",
-  "/esop-india-foreign-owned-companies",
-  "/funding-instruments-india-ccd-ccps-convertible-notes",
-  "/partners/nihon-bashi",
-  "/ja/japan-alliance",
-])
+/** Pages that are already a form, plus legal and staff pages. */
+const NO_POPUP = ["/contact", "/free-consultation", "/career", "/privacy", "/terms", "/admin", "/login"]
 
-/** True on the pages where the timed popup should run. */
-export function isLeadPage(pathname: string): boolean {
-  const path = pathname.replace(/\/+$/, "") || "/"
-  if (LEAD_PAGES.has(path)) return true
-  // Branch / liaison / project office service sub-pages
-  if (/^\/(branch|liaison|project)-office-[a-z-]+$/.test(path)) return true
-  // City registration pages
-  if (/^\/company-registration-in-[a-z-]+$/.test(path)) return true
-  // Country hubs only (e.g. /japan-to-india), not the guide posts beneath them
-  if (/^\/[a-z-]+-to-india$/.test(path)) return true
-  return false
+function clean(pathname: string): string {
+  return pathname.replace(/\/+$/, "") || "/"
 }
 
-function read(key: string): string | null {
+/** True on the pages where the popup should run. */
+export function isPopupPage(pathname: string): boolean {
+  const path = clean(pathname)
+  return !NO_POPUP.some((p) => path === p || path.startsWith(`${p}/`) || path.startsWith(`${p}-`))
+}
+
+function seenPages(): string[] {
   try {
-    return window.localStorage.getItem(key)
+    return JSON.parse(window.sessionStorage.getItem(SEEN_KEY) || "[]")
   } catch {
-    return null
+    return []
   }
 }
 
-function write(key: string, value: string) {
+/** Whether the popup should still open on this page in this visit. */
+export function shouldAutoPopup(pathname: string): boolean {
   try {
-    window.localStorage.setItem(key, value)
+    if (window.localStorage.getItem(SUBMITTED_KEY)) return false
+  } catch {
+    /* storage blocked: carry on */
+  }
+  const seen = seenPages()
+  return seen.length < POPUP_MAX_PER_VISIT && !seen.includes(clean(pathname))
+}
+
+export function markPopupSeen(pathname: string) {
+  try {
+    window.sessionStorage.setItem(SEEN_KEY, JSON.stringify([...seenPages(), clean(pathname)]))
   } catch {
     /* storage blocked: the popup may show again, which is acceptable */
   }
 }
 
-/** Whether this browser should see the timed popup now. */
-export function shouldAutoPopup(): boolean {
-  if (read(SUBMITTED_KEY)) return false
-  const seen = Number(read(SEEN_KEY) || 0)
-  return !seen || Date.now() - seen > POPUP_COOLDOWN_DAYS * 86_400_000
-}
-
-export function markPopupSeen() {
-  write(SEEN_KEY, String(Date.now()))
-}
-
 export function markLeadSubmitted() {
-  write(SUBMITTED_KEY, String(Date.now()))
+  try {
+    window.localStorage.setItem(SUBMITTED_KEY, String(Date.now()))
+  } catch {
+    /* storage blocked */
+  }
 }

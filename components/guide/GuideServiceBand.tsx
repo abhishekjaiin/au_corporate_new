@@ -28,6 +28,25 @@ const HUBS: Record<string, string> = {
   "/spain-to-india": "Spanish",
   "/uae-to-india": "UAE",
   "/europe-to-india": "European",
+  "/netherlands-to-india": "Dutch",
+  "/france-to-india": "French",
+  "/canada-to-india": "Canadian",
+  "/south-korea-to-india": "Korean",
+  "/switzerland-to-india": "Swiss",
+  "/taiwan-to-india": "Taiwanese",
+  "/austria-to-india": "Austrian",
+  "/italy-to-india": "Italian",
+  "/belgium-to-india": "Belgian",
+  "/ireland-to-india": "Irish",
+  "/sweden-to-india": "Swedish",
+  "/denmark-to-india": "Danish",
+  "/norway-to-india": "Norwegian",
+  "/finland-to-india": "Finnish",
+  "/poland-to-india": "Polish",
+  "/israel-to-india": "Israeli",
+  "/new-zealand-to-india": "New Zealand",
+  "/malaysia-to-india": "Malaysian",
+  "/saudi-arabia-to-india": "Saudi",
 }
 
 const SERVICES = [
@@ -53,6 +72,15 @@ const STEPS = [
 // companies need before committing; linking them here gives every one of them
 // contextual links from all country pages.
 const PLAN: Record<string, { label: string; href: string }> = {
+  registration: { label: "Company registration in India", href: "/company-registration-in-india" },
+  incorporation: { label: "Company incorporation process", href: "/company-incorporation-in-india" },
+  consultants: { label: "Company registration consultants", href: "/company-registration-consultants-india" },
+  pvt: { label: "Private limited company", href: "/private-limited-company-registration" },
+  foreignReg: { label: "Foreign company registration", href: "/foreign-company-registration-in-india" },
+  llp: { label: "LLP registration", href: "/llp-registration-in-india" },
+  name: { label: "Company name check", href: "/company-name-registration-india" },
+  setup: { label: "Business setup and licences", href: "/business-setup-in-india" },
+  strategy: { label: "India entry strategy", href: "/india-entry-strategy" },
   cost: { label: "Cost of setting up a subsidiary", href: "/cost-of-setting-up-a-subsidiary-in-india" },
   time: { label: "How long setup takes", href: "/how-long-to-set-up-a-subsidiary-in-india" },
   own: { label: "100% foreign ownership", href: "/can-a-foreign-company-own-100-percent-of-an-indian-company" },
@@ -68,6 +96,46 @@ const PLAN: Record<string, { label: string; href: string }> = {
   nri: { label: "Company registration for NRIs", href: "/company-registration-in-india-for-nri" },
   europe: { label: "Europe to India", href: "/europe-to-india" },
   uae: { label: "UAE to India", href: "/uae-to-india" },
+  documents: { label: "Documents checklist", href: "/documents-required-to-register-subsidiary-in-india" },
+  running: { label: "Annual running cost", href: "/annual-cost-of-running-a-subsidiary-in-india" },
+  bank: { label: "Opening a bank account", href: "/bank-account-for-indian-subsidiary" },
+  office: { label: "Registered office service", href: "/registered-office-service-india" },
+  capital: { label: "Share capital", href: "/share-capital-for-indian-subsidiary" },
+  fcgpr: { label: "FC-GPR filing", href: "/fc-gpr-filing" },
+  compare: { label: "Subsidiary, branch, liaison or LLP", href: "/subsidiary-vs-branch-vs-liaison-office-vs-llp" },
+  close: { label: "Closing a subsidiary", href: "/how-to-close-an-indian-subsidiary" },
+  switch: { label: "Changing your compliance firm", href: "/switch-compliance-provider-india" },
+  noentity: { label: "Hiring without a company", href: "/hire-employees-in-india-without-a-company" },
+  taxes: { label: "Taxes a subsidiary pays", href: "/taxes-for-indian-subsidiary" },
+  jv: { label: "Joint venture company", href: "/joint-venture-company-in-india" },
+  nominee: { label: "Nominee shareholder", href: "/nominee-shareholder-india" },
+  ending: { label: "Ending employment", href: "/terminating-employees-in-india" },
+  uaeDocs: { label: "UAE documents", href: "/uae-to-india/documents" },
+  uaeTax: { label: "India-UAE tax treaty", href: "/uae-to-india/india-uae-dtaa" },
+  wht: { label: "Withholding tax and treaty rates", href: "/india-withholding-tax-dtaa-rates" },
+  audit: { label: "Statutory audit", href: "/statutory-audit-indian-subsidiary" },
+  outsource: { label: "Outsourced accounting", href: "/accounting-outsourcing-india" },
+  acquire: { label: "Buying an Indian company", href: "/acquire-indian-company" },
+  fla: { label: "FLA return", href: "/fla-return-filing" },
+  compounding: { label: "Late filings and compounding", href: "/fema-compounding-late-filing" },
+  loan: { label: "Loan from the parent (ECB)", href: "/parent-company-loan-ecb-india" },
+  demat: { label: "Demat of shares", href: "/demat-shares-indian-subsidiary" },
+  lut: { label: "GST on exports and refunds", href: "/gst-lut-export-refund-india" },
+  iec: { label: "Import export code", href: "/import-export-code-india" },
+  secondment: { label: "Seconded staff: GST and tax", href: "/secondment-to-india-gst-tax" },
+  poem: { label: "Place of effective management", href: "/place-of-effective-management-india" },
+  internal: { label: "Internal audit", href: "/internal-audit-india" },
+  trademark: { label: "Trademark registration", href: "/trademark-registration-india" },
+  merger: { label: "Merging group companies", href: "/merger-of-indian-group-companies" },
+  dt_hub: { label: "All countries compared", href: "/global-vat-gst-registration-ai-saas" },
+  dt_in: { label: "OIDAR GST in India", href: "/oidar-gst-registration-india" },
+  dt_eu: { label: "EU VAT and OSS", href: "/eu-vat-oss-registration-non-eu-saas" },
+  dt_uk: { label: "UK VAT", href: "/uk-vat-registration-saas-digital-services" },
+  dt_au: { label: "Australia GST", href: "/australia-gst-registration-digital-services" },
+  dt_sg: { label: "Singapore GST", href: "/singapore-gst-registration-overseas-vendor" },
+  dt_jp: { label: "Japan consumption tax", href: "/japan-consumption-tax-registration-saas" },
+  dt_ca: { label: "Canada GST/HST", href: "/canada-gst-hst-registration-digital-services" },
+  dt_ae: { label: "UAE VAT", href: "/uae-vat-registration-digital-services" },
   uniproasia: { label: "Partner for Hong Kong, Singapore and China: UniproAsia", href: "/partners/uniproasia" },
 }
 const CITIES = [
@@ -75,6 +143,10 @@ const CITIES = [
   { label: "Gurugram", href: "/company-registration-in-gurugram" },
   { label: "Mumbai", href: "/company-registration-in-mumbai" },
   { label: "Pune", href: "/company-registration-in-pune" },
+  { label: "Delhi", href: "/company-registration-in-delhi" },
+  { label: "Noida", href: "/company-registration-in-noida" },
+  { label: "Hyderabad", href: "/company-registration-in-hyderabad" },
+  { label: "Chennai", href: "/company-registration-in-chennai" },
 ]
 const HUB_EXTRA: Record<string, string[]> = {
   "/china-to-india": ["pn3", "uniproasia"],
@@ -83,19 +155,39 @@ const HUB_EXTRA: Record<string, string[]> = {
   "/germany-to-india": ["europe", "manufacturing"],
   "/spain-to-india": ["europe"],
   "/japan-to-india": ["manufacturing"],
-  "/uae-to-india": ["nri"],
+  "/uae-to-india": ["uaeDocs", "uaeTax", "nri"],
+  "/netherlands-to-india": ["europe"],
+  "/france-to-india": ["europe", "manufacturing"],
+  "/canada-to-india": ["nri"],
+  "/south-korea-to-india": ["manufacturing", "jv"],
+  "/switzerland-to-india": ["europe", "manufacturing"],
   "/europe-to-india": ["manufacturing"],
+  "/taiwan-to-india": ["pn3", "manufacturing"],
+  "/austria-to-india": ["europe", "manufacturing"],
+  "/italy-to-india": ["europe", "manufacturing", "jv"],
+  "/belgium-to-india": ["europe"],
+  "/ireland-to-india": ["europe"],
+  "/sweden-to-india": ["europe", "esop"],
+  "/denmark-to-india": ["europe", "manufacturing"],
+  "/norway-to-india": ["europe"],
+  "/finland-to-india": ["europe"],
+  "/poland-to-india": ["europe", "manufacturing"],
+  "/israel-to-india": ["jv", "esop"],
+  "/new-zealand-to-india": ["nri"],
+  "/malaysia-to-india": ["pn3", "nri"],
+  "/saudi-arabia-to-india": ["jv", "uae"],
   "/usa-to-india": ["nri"],
   "/uk-to-india": ["europe"],
 }
 const BY_SERVICE: Record<string, string[]> = {
-  subsidiary: ["cost", "time", "director"],
-  fema: ["valuation", "funding", "own"],
-  tax: ["esop", "valuation", "cost"],
-  payroll: ["hiring", "benefits", "labour"],
-  accounting: ["cost", "esop", "time"],
-  secretarial: ["director", "esop", "funding"],
+  subsidiary: ["registration", "incorporation", "consultants", "cost", "documents", "bank"],
+  fema: ["fcgpr", "fla", "loan", "compounding", "acquire", "capital", "valuation", "funding", "own"],
+  tax: ["taxes", "wht", "lut", "poem", "iec", "esop", "valuation", "running"],
+  payroll: ["hiring", "secondment", "noentity", "benefits", "labour", "ending"],
+  accounting: ["outsource", "audit", "internal", "running", "switch", "taxes", "cost"],
+  secretarial: ["demat", "trademark", "merger", "office", "nominee", "director", "switch", "close"],
   gcc: ["hiring", "benefits", "labour"],
+  digitaltax: ["dt_hub", "dt_in", "dt_eu", "dt_uk", "dt_au", "dt_sg", "dt_jp", "dt_ca", "dt_ae"],
 }
 
 const tick = (
@@ -134,7 +226,7 @@ export function GuideServiceBand() {
             <div className="mt-8 rounded-xl border border-gray-200 bg-gray-50 p-5">
               <h3 className="font-bold text-gray-900 mb-3">Plan Your Setup</h3>
               <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
-                {["cost", "time", "own", "director", "hiring", "benefits", "labour", ...(HUB_EXTRA[path] || [])].map((k) => (
+                {["registration", "strategy", "incorporation", "pvt", "foreignReg", "llp", "consultants", "name", "setup", "cost", "time", "documents", "compare", "own", "capital", "bank", "running", "director", "hiring", "benefits", "labour", "acquire", "wht", "loan", "iec", "trademark", ...(HUB_EXTRA[path] || [])].map((k) => (
                   <li key={k}><Link href={PLAN[k].href} className="font-semibold text-blue-800 hover:underline">{PLAN[k].label}</Link></li>
                 ))}
               </ul>
@@ -197,7 +289,7 @@ export function GuideServiceBand() {
             <li className="flex gap-2">{tick}Chartered Accountant-led since 2016</li>
           </ul>
           <p className="mt-3 text-sm text-gray-700">
-            Planning:{" "}
+            {service.key === "digitaltax" ? "Other places:" : "Planning:"}{" "}
             {relatedPlan.map((k, i) => (
               <span key={k}>
                 {i > 0 && " · "}

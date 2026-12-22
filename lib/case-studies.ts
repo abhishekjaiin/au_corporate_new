@@ -485,7 +485,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           q: "How long does it take to set up a captive subsidiary in India?",
-          a: "AU Corporate's standard timeline is 4 to 6 weeks from signed documents to bank account opening, with the FC-GPR report for the share capital filed after the capital arrives. It can be faster when the foreign documents are signed and apostilled quickly. AU Corporate then starts accounting, payroll and tax compliance as soon as the subsidiary is incorporated.",
+          a: "AU Corporate's standard timeline is 4 to 6 weeks from complete, apostilled documents to bank account opening, with the FC-GPR report for the share capital filed after the capital arrives. It can be faster when the foreign documents are signed and apostilled quickly. AU Corporate then starts accounting, payroll and tax compliance as soon as the subsidiary is incorporated.",
         },
         {
           q: "Which compliances must a captive subsidiary in India meet every year?",
@@ -537,7 +537,7 @@ export const caseStudies: CaseStudy[] = [
     dateModified: "2026-10-20",
     metaTitle: "Case Study: India Subsidiary Incorporated in 14 Days",
     metaDescription:
-      "How AU Corporate incorporated the Indian subsidiary of a US longevity company in 14 days: apostilled documents, DSC, resident director signatures and SPICe+ filing.",
+      "How AU Corporate incorporated a US longevity company's Indian subsidiary in 14 days: apostille, digital signatures, resident director and SPICe+.",
     breadcrumb: "US Longevity Company: India Subsidiary in 14 Days",
     tag: "Case Study · USA · Longevity",
     h1: "Case Study: Incorporating an Indian Subsidiary for a US Longevity Company in 14 Days",
@@ -846,7 +846,7 @@ export const caseStudies: CaseStudy[] = [
       items: [
         {
           q: "How fast can an Indian subsidiary be incorporated?",
-          a: "AU Corporate's standard timeline is 4 to 6 weeks from signed documents to bank account opening. A faster timeline is possible when the documents are ready, as in this case study, where the incorporation approval came on day 14. The speed depends on the name approval, the apostille and the signatures, and no timeline is guaranteed.",
+          a: "AU Corporate's standard timeline is 4 to 6 weeks from complete, apostilled documents to bank account opening. A faster timeline is possible when the documents are ready, as in this case study, where the incorporation approval came on day 14. The speed depends on the name approval, the apostille and the signatures, and no timeline is guaranteed.",
         },
         {
           q: "Can an Indian subsidiary be incorporated in 15 days?",

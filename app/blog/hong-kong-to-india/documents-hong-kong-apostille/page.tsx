@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/hong-kong-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Hong Kong companies" },
   { id: "list", label: "Documents normally required" },
+  { id: "which-rule-sets-the-notary-and-apostille-requirement", label: "Which rule sets the notary and apostille requirement?" },
   { id: "process", label: "Process" },
   { id: "pitfalls", label: "Pitfalls" },
   { id: "india-side", label: "On the Indian side" },
@@ -49,7 +50,7 @@ export default function DocumentsHongKongApostillePage() {
         headline="Hong Kong Documents for an Indian Subsidiary: Notary, Apostille or Consular Legalisation and Translation"
         description="How to prepare Hong Kong company and director documents for Indian filings: certified copies, notary public, Hong Kong apostille, when consular legalisation applies, translation and a checklist of documents."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -65,11 +66,9 @@ export default function DocumentsHongKongApostillePage() {
       <GuideHero
         eyebrow="Documents: legalisation"
         title="Hong Kong Documents for an Indian Subsidiary: Notary, Apostille or Consular Legalisation and Translation"
-        updated="26 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Indian filings by a Hong Kong parent usually need the incorporation documents, a board resolution, a
           good standing evidence, director and shareholder identity papers and a net worth certificate, in
           English and properly authenticated. Hong Kong is a party to the Apostille Convention in its own right
@@ -78,8 +77,11 @@ export default function DocumentsHongKongApostillePage() {
           the Convention has caused uncertainty for the mainland, so confirm with the Indian mission or the
           receiving authority before relying on one. If the receiving body will not accept an apostille, use
           consular legalisation through the Indian Consulate General in Hong Kong.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -144,6 +146,14 @@ export default function DocumentsHongKongApostillePage() {
           </table>
         </div>
 
+        <h2 id="which-rule-sets-the-notary-and-apostille-requirement" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Which rule sets the notary and apostille requirement?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Rule 13(5) of the Companies (Incorporation) Rules, 2014 sets how a foreign subscriber&apos;s signature and address are proved. Documents signed in a Hague Apostille Convention country are notarised and apostilled; elsewhere they are notarised and authenticated by the Indian mission. The registrar rejects a filing whose names or addresses do not match across the set.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For Hong Kong documents the apostille comes from the High Court Registry.
+        </p>
+
         <h2 id="process" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Process</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
           <li>Prepare documents in English with consistent names and addresses.</li>
@@ -177,7 +187,7 @@ export default function DocumentsHongKongApostillePage() {
         <p className="text-gray-600 leading-relaxed mb-10">Hong Kong has applied the Hague Apostille Convention for many years, so documents need an apostille from the High Court, not consularisation. Prepare the KYC set for the Indian bank at the same time, including the ownership chart up to the ultimate owners.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -187,6 +197,7 @@ export default function DocumentsHongKongApostillePage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["apostille", "foreign-investment", "fema-reporting"]} />
 
         <GuideServiceBox path="/hong-kong-to-india/documents-hong-kong-apostille" />
         <GuideCTA
@@ -195,12 +206,7 @@ export default function DocumentsHongKongApostillePage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/hong-kong-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -223,7 +229,7 @@ export default function DocumentsHongKongApostillePage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
       </article>

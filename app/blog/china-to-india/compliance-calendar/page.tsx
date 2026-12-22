@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/china-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Chinese companies" },
   { id: "approval-conditions", label: "Press Note 3 approval conditions" },
+  { id: "what-does-a-late-roc-filing-cost", label: "What does a late ROC filing cost?" },
   { id: "cycle", label: "The Indian filing cycle" },
   { id: "chinese-year", label: "Feeding the Chinese year" },
   { id: "reviews", label: "Being ready for reviews" },
@@ -40,6 +41,14 @@ const faqs = [
   { q: "Why keep records especially complete?", a: "Because Chinese-owned companies can face closer reviews." },
   { q: "When is the tax return due?", a: "By 31 October, or 30 November with transfer pricing." },
   { q: "When is the FLA return due?", a: "By 15 July each year." },
+  { q: "What is due after the AGM?", a: "AOC-4 (financial statements) within 30 days and MGT-7 (annual return) within 60 days of the AGM." },
+  { q: "When must TDS be deposited?", a: "By the 7th of the month following the deduction, with returns filed quarterly." },
+  { q: "What are the advance tax dates?", a: "15 June, 15 September, 15 December and 15 March." },
+  { q: "Do approval conditions need tracking?", a: "Yes. If the Press Note 3 approval attached conditions, such as reporting or shareholding terms, track them on the same calendar as statutory filings." },
+  { q: "What is the filing deadline for FC-GPR?", a: "Within 30 days of allotting shares to the foreign investor." },
+  { q: "What corporate tax rate does an Indian subsidiary pay?", a: "Under the concessional regime without incentives, a domestic company pays 22% plus surcharge and cess, about 25.17%. Other regimes and rates apply to specific cases." },
+  { q: "Must the Indian subsidiary register for GST?", a: "Registration is required above turnover thresholds and in some other cases, such as interstate supplies and reverse-charge liabilities. Services exported to the Chinese parent can be zero-rated where the conditions are met." },
+  { q: "Does an Indian subsidiary need an audit?", a: "Yes. Every company must have its accounts audited by a Chartered Accountant firm each year, whatever its size, and appoint the auditor within 30 days of incorporation." },
 ]
 
 const relatedCards = [
@@ -57,7 +66,7 @@ export default function ComplianceCalendarPage() {
         headline="Compliance Calendar: Indian Deadlines and the Chinese Filings They Feed"
         description="A month-by-month compliance calendar for an Indian subsidiary of a Chinese parent: TDS, GST, PF and ESI, advance tax, AGM, AOC-4, MGT-7, FLA return, approval conditions and the Chinese-side reports."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-CN"
       />
@@ -73,14 +82,15 @@ export default function ComplianceCalendarPage() {
       <GuideHero
         eyebrow="Calendar: compliance"
         title="Compliance Calendar: Indian Deadlines and the Chinese Filings They Feed"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          A Chinese-owned Indian subsidiary runs on India&apos;s 1 April to 31 March year, while most Chinese parents close on 31 December. On top of the usual Indian monthly, quarterly and annual filings, it must track the conditions attached to its Press Note 3 approval, which often include reporting and restrictions on changes in shareholding, and keep evidence ready for the closer review Chinese-owned companies face.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          A Chinese-owned Indian subsidiary runs on India&apos;s 1 April to 31 March year, while most Chinese parents close on 31 December. On top of the usual Indian monthly, quarterly and annual filings, it must track the conditions attached to its Press Note 3 approval, which often include reporting and restrictions on changes in shareholding, and keep evidence ready for the closer review Chinese-owned companies face.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -116,6 +126,14 @@ export default function ComplianceCalendarPage() {
         <p className="text-gray-600 leading-relaxed mb-10">
           Government approval for a Chinese-linked investment can carry conditions, for example on later changes in shareholding, reporting, or the activities the company may carry on. List each condition with an owner and a review date, because a breach can affect future approvals and the company&apos;s standing with regulators and banks.
         </p>
+        <h2 id="what-does-a-late-roc-filing-cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does a late ROC filing cost?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Form AOC-4 is due within 30 days of the AGM (section 137) and Form MGT-7 within 60 days (section 92). Late filing adds ₹100 per day for each form with no upper limit, and further penalties can follow. Director KYC (Form DIR-3 KYC) is now due once every three financial years, by 30 June.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          A form filed 60 days late therefore costs ₹6,000 on top of the normal fee. Chinese companies close on 31 December by law, so the Indian figures must be cut at that date for the group accounts.
+        </p>
+
         <h2 id="cycle" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The Indian filing cycle</h2>
         <div className="overflow-x-auto mb-8">
           <table className="w-full border-collapse border border-gray-300 text-sm">
@@ -206,12 +224,7 @@ export default function ComplianceCalendarPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/china-to-india/faq"
-          seeAllLabel="See all Chinese FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Chinese parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -219,6 +232,7 @@ export default function ComplianceCalendarPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["foreign-investment", "fema-reporting", "companies", "cgst"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
@@ -234,7 +248,7 @@ export default function ComplianceCalendarPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

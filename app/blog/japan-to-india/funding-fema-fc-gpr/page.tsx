@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -31,14 +31,17 @@ const toc = [
 const faqs = [
   { q: "Can a Japanese parent remit in yen?", a: "Yes. The parent can send yen or US dollars. The Indian authorised dealer bank converts the money into rupees on arrival and issues a foreign inward remittance certificate (FIRC), which supports the later RBI filing." },
   { q: "When must the Indian company allot shares to the Japanese parent?", a: "Within 60 days of the money reaching the Indian bank account. If shares are not allotted in time, the amount has to be returned to the parent within the following 15 days unless the RBI allows otherwise." },
-  { q: "What is Form FC-GPR?", a: "FC-GPR is the RBI report of shares issued to a foreign investor. The Indian company files it on the FIRMS portal within 30 days of allotment, with a valuation certificate and a Company Secretary's certificate." },
+  { q: "What is Form FC-GPR?", a: "FC-GPR is the RBI report of shares issued to a foreign investor. The Indian company files it on the FIRMS portal within 30 days of allotment, with a Company Secretary's certificate and, where the pricing rules call for one, a valuation certificate (shares subscribed at face value in the Memorandum at incorporation do not need it)." },
   { q: "Does the exchange rate affect the number of shares?", a: "Yes. Shares are priced in rupees, so the number allotted depends on the rupee amount actually credited after conversion. Fix the share count after the FIRC arrives, not from the yen amount sent." },
   { q: "Does Press Note 3 apply to a Japanese investor?", a: "No. Press Note 3 covers investors from countries that share a land border with India. A Japanese company uses the Automatic Route in most sectors, unless a beneficial owner in its chain is from a land-border country." },
-  { q: "Can the Japanese parent lend instead of investing equity?", a: "Yes, through an external commercial borrowing that meets the RBI's conditions on the lender, average maturity, cost and end use. The interest is subject to Indian Withholding Tax (10% under the India-Japan treaty) and transfer pricing." },
+  { q: "Can the Japanese parent lend instead of investing equity?", a: "Yes, through an external commercial borrowing that meets the RBI's conditions on average maturity, cost and end use. The interest is subject to Indian Withholding Tax (10% under the India-Japan treaty) and transfer pricing." },
   { q: "Is there a Japanese filing for the investment?", a: "Japan's Foreign Exchange and Foreign Trade Act can require a report on an outward direct investment. The parent's Japanese adviser confirms whether one is due and the deadline." },
   { q: "What does a late FC-GPR cost?", a: "A Late Submission Fee of ₹7,500 plus 0.025% of the amount involved for each year of delay, for delays of up to three years. Longer or more complex cases go to compounding with the RBI." },
   { q: "How much capital do Japanese subsidiaries usually start with?", a: "There is no legal minimum. Japanese groups usually fund 12 to 18 months of planned costs, so the subsidiary can hire and operate without coming back to Japan for a second approval too soon." },
   { q: "What is the FLA return?", a: "An annual return of foreign liabilities and assets that every Indian company with foreign investment files with the RBI by 15 July." },
+  { q: "How does the Japanese parent add capital later?", a: "Through a further issue of shares at no less than fair value, with a fresh valuation, allotment within 60 days and a new FC-GPR." },
+  { q: "Can the Japanese parent get its capital back without closing?", a: "Through a buyback or capital reduction within company-law limits, or through dividends once there are distributable profits." },
+  { q: "Does selling the Indian subsidiary need RBI approval?", a: "Not usually. A sale follows FEMA pricing rules and is reported in Form FC-TRS through the bank." },
 ]
 
 const relatedCards = [
@@ -56,7 +59,7 @@ export default function FundingFemaFcGprPage() {
         headline="Funding the Indian Subsidiary of a Japanese Company: FEMA Rules, Share Allotment and Form FC-GPR"
         description="How a Japanese parent capitalises an Indian subsidiary: yen remittance, rupee pricing, the 60-day allotment rule, FC-GPR on FIRMS, ECB loans and the Japanese-side report."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -72,17 +75,18 @@ export default function FundingFemaFcGprPage() {
       <GuideHero
         eyebrow="Fund: capital infusion"
         title="Funding the Indian Subsidiary of a Japanese Company: FEMA Rules, Share Allotment and Form FC-GPR"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A Japanese parent usually capitalises its Indian subsidiary with equity shares paid in yen or US
           dollars. Once the rupees land, the company has 60 days to allot the shares at no less than fair
           value and a further 30 days to report the issue to the Reserve Bank of India in Form FC-GPR. Press
           Note 3 does not apply to Japan, so most sectors need no prior approval.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -174,7 +178,7 @@ export default function FundingFemaFcGprPage() {
         </p>
         <p className="text-gray-600 leading-relaxed mb-10">
           <strong>A loan from the Japanese parent</strong> is an external commercial borrowing. It must meet
-          the RBI&apos;s rules on the lender, average maturity, cost ceiling and end use, and be reported through
+          the RBI&apos;s rules on average maturity (three years in most cases), market-level interest and end use, and be reported through
           the bank. Interest paid to Japan bears Indian Withholding Tax, capped at 10% by the India-Japan treaty,
           and India limits interest deductions on related-party debt to 30% of EBITDA.
         </p>
@@ -227,13 +231,14 @@ export default function FundingFemaFcGprPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the current rules at the{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
           <a href="https://dpiit.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">DPIIT</a>{" "}
           and the{" "}
           <a href="https://www.mof.go.jp/english/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Finance, Japan</a>.
         </p>
+        <RuleSources ids={["fema-reporting", "foreign-investment", "ecb", "late-fee", "fema"]} />
 
         <GuideServiceBox path="/japan-to-india/funding-fema-fc-gpr" />
         <GuideCTA
@@ -242,12 +247,7 @@ export default function FundingFemaFcGprPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all Japan FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Japanese parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -270,7 +270,7 @@ export default function FundingFemaFcGprPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

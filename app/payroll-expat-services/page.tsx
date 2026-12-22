@@ -1,3 +1,6 @@
+import { RuleSources } from "@/components/guide/RuleSources"
+import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
+import { SERVICE_AREA } from "@/lib/guides/guide-services"
 import Link from "@/components/SiteLink"
 import { InquiryTrigger } from "@/components/InquiryTrigger"
 import { Check } from "lucide-react"
@@ -16,7 +19,6 @@ const heroFacts = [
 ]
 
 const quickAnswer = {
-  heading: "Payroll and Expat Services for an Indian Subsidiary: The Short Answer",
   text: "An Indian subsidiary must pay salaries on time, deduct income tax at source, and register for and pay provident fund (PF), employee state insurance (ESI) and state-level taxes. Employees posted from abroad have extra rules on tax residence and social security. AU Corporate, a pan-India firm of Chartered Accountants and Company Secretaries serving foreign parents since 2016, runs payroll, social security compliance (PF and ESI), professional tax, labour law compliance, recruitment and FRRO registration for expats at reasonable monthly fees.",
 }
 
@@ -154,13 +156,14 @@ export default function PayrollExpatServicesPage() {
       {/* HERO */}
       <section className="bg-gradient-to-r from-[#081a42] to-[#0d2a5c] text-white py-14 md:py-16">
         <div className="max-w-6xl mx-auto px-4">
-          <div className="flex flex-col lg:flex-row gap-10 lg:items-center">
+          <div className="flex flex-col lg:flex-row gap-10 lg:items-start">
             <div className="flex-[1.4] min-w-0">
               <span className="text-sm font-semibold uppercase tracking-wider text-gold">Foreign Subsidiary in India</span>
               <h1 className="mb-5 mt-3 text-4xl font-bold md:text-5xl leading-tight">
                 Payroll and Expat Services for Your India Subsidiary
               </h1>
-              <p className="mb-6 text-xl leading-relaxed text-white/85 max-w-2xl">
+              <GuideAnswerBox title="Short answer">{quickAnswer.text}</GuideAnswerBox>
+              <p className="mb-6 text-lg leading-relaxed text-white/85 max-w-2xl">
                 Payroll processing, PF and ESI, employment contracts, and tax and social security compliance for expats working in India, so your team in India is paid correctly and on time.
               </p>
               <div className="flex flex-wrap gap-3 mb-6">
@@ -191,13 +194,9 @@ export default function PayrollExpatServicesPage() {
       {/* QUICK ANSWER + INTRO */}
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4">
-          <div className="mb-14 rounded-r-xl border-l-4 border-gold bg-[#fffbe6] p-6 md:p-7">
-            <h2 className="text-xl font-bold text-gray-900 mb-3">{quickAnswer.heading}</h2>
-            <p className="text-gray-700 leading-relaxed mb-3">{quickAnswer.text}</p>
-            <p className="text-sm text-gray-600">
+          <p className="mb-10 text-sm text-gray-600">
               Written and reviewed by <AuthorLink className="font-semibold text-[#081a42] hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) &middot; Last reviewed: <time dateTime="2026-10-09">9 October 2026</time>
             </p>
-          </div>
           <div className="grid md:grid-cols-2 gap-10">
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">Pay Your India Team Correctly, from the First Month</h2>
@@ -372,6 +371,18 @@ export default function PayrollExpatServicesPage() {
               ))}
             </div>
           </div>
+          <p className="mt-6 text-gray-600 leading-relaxed">
+            Useful guides: <Link href="/hire-employees-in-india-without-a-company" className="text-blue-800 font-semibold hover:underline">hiring without a company</Link>{" "}·{" "}<Link href="/terminating-employees-in-india" className="text-blue-800 font-semibold hover:underline">ending employment in India</Link>{" "}·{" "}<Link href="/secondment-to-india-gst-tax" className="text-blue-800 font-semibold hover:underline">GST and tax on seconded staff</Link>
+          </p>
+        </div>
+      </section>
+
+      <section className="bg-white pb-4 pt-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <p className="text-gray-600 leading-relaxed mb-10">
+            Related: <Link href="/liaison-office-payroll-compliance" className="text-blue-800 font-semibold hover:underline">payroll compliance for a liaison office</Link>{" "}
+            and <Link href="/project-office-payroll-compliance" className="text-blue-800 font-semibold hover:underline">payroll compliance for a project office</Link>.
+          </p>
         </div>
       </section>
 
@@ -457,6 +468,12 @@ export default function PayrollExpatServicesPage() {
         </div>
       </section>
 
+      <section className="bg-white py-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <RuleSources heading="Sources" ids={["immigration", "social-security", "wages", "branch-liaison-project"]} />
+        </div>
+      </section>
+
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -467,9 +484,9 @@ export default function PayrollExpatServicesPage() {
             name: "Payroll, PF, ESI and Expat Services",
             description:
               "Payroll processing, social security compliance (PF and ESI), professional tax, labour law compliance, recruitment, employment contracts and FRRO registration for expats working for Indian subsidiaries of foreign companies.",
-            provider: { "@type": "Organization", name: "AU Corporate", url: "https://www.theaucorp.com" },
+            provider: { "@id": "https://www.theaucorp.com/#organization" },
             url: "https://www.theaucorp.com/payroll-expat-services",
-            areaServed: "India",
+            areaServed: SERVICE_AREA,
             serviceType: "Payroll and Expat Compliance Services for Indian Subsidiaries",
           }),
         }}

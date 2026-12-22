@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/japan-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Japanese companies" },
   { id: "phases", label: "Three phases, two countries" },
+  { id: "what-must-be-filed-after-the-certificate-of-incorporation", label: "What must be filed after the certificate of incorporation?" },
   { id: "japan-docs", label: "Phase 1: the Japanese document set" },
   { id: "india-filing", label: "Phase 2: the Indian filing" },
   { id: "post", label: "Phase 3: from certificate to operating company" },
@@ -44,6 +45,25 @@ const faqs = [
   { q: "What are the MOA and AOA?", a: "The memorandum states the company's objects; the articles are its internal rules. Both are filed with SPICe+." },
   { q: "How long does incorporation from Japan take?", a: "About 4 to 6 weeks once the Japanese documents reach India, plus the time needed in Japan for notarisation, certification and the MOFA apostille." },
   { q: "Can a GK incorporate an Indian company?", a: "Yes. A godo kaisha can be the shareholder, with its own registered matters certificate and resolution." },
+  { q: "Why do Japanese companies set up subsidiaries in India?", a: "Mainly for engineering and IT talent, a large domestic market, manufacturing under India's incentive schemes, and as a second base in Asia alongside existing operations in China or Southeast Asia." },
+  { q: "Which Indian cities do Japanese companies usually choose?", a: "Delhi NCR (Gurugram and Noida), Bengaluru, Chennai, Pune and Ahmedabad are common, often near Japanese industrial townships, schools and community services." },
+  { q: "Does India have a trade agreement with Japan?", a: "Yes. The India-Japan Comprehensive Economic Partnership Agreement has been in force since 1 August 2011 and reduces tariffs on many goods traded between the two countries." },
+  { q: "Is government approval needed for a Japanese company to invest in India?", a: "Not in most sectors. Investment is under the Automatic Route, and Press Note 3 applies only to investors linked to countries sharing a land border with India." },
+  { q: "Can a Japanese company test India before forming a subsidiary?", a: "Yes, through a liaison office for representation and market study, or an employer of record for a small team, before committing to a full entity." },
+  { q: "What should a Japanese head office decide before approving India?", a: "The activity of the Indian company, who will sit in India as the resident director, the first-round capital, and how profits will return to Japan." },
+  { q: "Can a Japanese company enter India with an Indian partner?", a: "Yes. A joint venture company with an Indian partner is common in manufacturing and distribution; the shareholders' agreement sets board seats, funding and exit rights." },
+  { q: "Is English accepted for Indian filings?", a: "Yes. Indian company law filings are in English, so Japanese documents need certified English translations." },
+  { q: "Can a company seal or hanko be used in India?", a: "Indian companies are not required to use a common seal, and filings are signed with digital signatures rather than seals." },
+  { q: "Can the parent's articles of incorporation be used for the Indian company?", a: "No. The Indian company has its own memorandum and articles under the Companies Act, 2013, though reserved matters can mirror group policy." },
+  { q: "Which banks do Japanese subsidiaries use in India?", a: "Many use Japanese banks with Indian branches, such as MUFG, SMBC and Mizuho, alongside Indian banks for local payments." },
+  { q: "Which registrations follow incorporation?", a: "GST if the business requires it, provident fund and ESI as headcount grows, professional tax in some states, and shops and establishments registration." },
+  { q: "Does the subsidiary need an office before incorporation?", a: "It needs a registered office address with proof; a virtual or serviced office can be used until permanent premises are leased." },
+  { q: "What is a TAN?", a: "The tax deduction account number, issued at incorporation, used to deduct and deposit tax on salaries and payments." },
+  { q: "Do Japanese CFC rules affect an Indian subsidiary?", a: "They must be tested each year, but at Indian tax rates an operating subsidiary rarely triggers Japanese CFC income." },
+  { q: "Can losses be carried forward in India?", a: "Business losses can generally be carried forward for eight years, subject to filing the return on time." },
+  { q: "Can the Indian company be merged with another group company?", a: "Yes, through a tribunal-approved scheme, or the fast-track route for a holding company and its wholly owned subsidiary." },
+  { q: "How long does closing an Indian subsidiary take?", a: "Strike-off usually takes three to six months after filing; voluntary liquidation takes longer because assets and creditors must be settled." },
+  { q: "How long does bank account opening take?", a: "Usually one to three weeks after incorporation, depending on the bank's KYC on the Japanese parent." },
 ]
 
 const relatedCards = [
@@ -61,7 +81,7 @@ export default function IncorporationProcessPage() {
         headline="Incorporation Process for a Japanese-Owned Indian Subsidiary, Step by Step"
         description="The eight steps to incorporate a wholly owned subsidiary in India from Japan: forms, order of steps, typical 4 to 6 week timeline and first 90 days."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -77,14 +97,15 @@ export default function IncorporationProcessPage() {
       <GuideHero
         eyebrow="Enter: incorporation"
         title="Incorporation Process for a Japanese-Owned Indian Subsidiary, Step by Step"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          Incorporating an Indian subsidiary from Japan typically takes 4 to 6 weeks from the day the apostilled Japanese documents reach India. The longest part is usually in Japan: the notary, Legal Affairs Bureau certification and MOFA apostille, followed by certified translation. The Indian filing itself, through SPICe+, takes 7 to 15 working days, after which the bank account, capital remittance and FC-GPR complete the setup.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Incorporating an Indian subsidiary from Japan typically takes 4 to 6 weeks from the day the apostilled Japanese documents reach India. The longest part is usually in Japan: the notary, Legal Affairs Bureau certification and MOFA apostille, followed by certified translation. The Indian filing itself, through SPICe+, takes 7 to 15 working days, after which the bank account, capital remittance and FC-GPR complete the setup.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -145,6 +166,14 @@ export default function IncorporationProcessPage() {
             </tbody>
           </table>
         </div>
+        <h2 id="what-must-be-filed-after-the-certificate-of-incorporation" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What must be filed after the certificate of incorporation?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Three deadlines start at incorporation: appoint the first auditor within 30 days (section 139(6)), issue share certificates within two months (section 56(4)) and file Form INC-20A within 180 days, after the subscribers have paid for their shares (section 10A). Until INC-20A is filed the company cannot start business or borrow.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For a Japanese parent the money is the usual cause of delay. The KK or GK that subscribes must pay for the shares from its own bank account, and only then can Form INC-20A be filed.
+        </p>
+
         <h2 id="japan-docs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Phase 1: the Japanese document set</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
           <li>Order a fresh certificate of registered matters (tokibo tohon) from the Legal Affairs Bureau.</li>
@@ -239,12 +268,7 @@ export default function IncorporationProcessPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all Japanese FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Japanese parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -252,6 +276,7 @@ export default function IncorporationProcessPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["apostille", "foreign-investment", "fema-reporting", "companies", "social-security"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
@@ -267,7 +292,7 @@ export default function IncorporationProcessPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

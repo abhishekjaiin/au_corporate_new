@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/hong-kong-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Hong Kong companies" },
   { id: "origin", label: "Origin versus place of shipment" },
+  { id: "does-the-trade-agreement-change-how-a-company-is-set-up", label: "Does the trade agreement change how a company is set up?" },
   { id: "customs", label: "Customs value and related-party sales" },
   { id: "procurement", label: "Public procurement" },
   { id: "compliance", label: "Other compliance" },
@@ -47,10 +48,10 @@ export default function GoodsViaHongKongOriginCustomsAndProcurementPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Shipping Goods Through Hong Kong to India: Country of Origin, Customs Valuation, Anti-Dumping and Government Procurement Rules"
+        headline="Shipping Goods Through Hong Kong to India"
         description="What Hong Kong traders must know when goods go to India: origin versus port of shipment, no India-Hong Kong trade agreement, customs value on related-party sales, anti-dumping duty on Chinese-origin goods, BIS standards and public procurement limits."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -65,12 +66,10 @@ export default function GoodsViaHongKongOriginCustomsAndProcurementPage() {
 
       <GuideHero
         eyebrow="Trade: goods and procurement"
-        title="Shipping Goods Through Hong Kong to India: Country of Origin, Customs Valuation, Anti-Dumping and Government Procurement Rules"
-        updated="26 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Shipping Goods Through Hong Kong to India"
+        updated="22 December 2026"
+        answer={
+          <>
           Routing goods through Hong Kong does not change where they come from. Indian customs looks at the
           country of origin, which is where the goods were wholly obtained or last substantially transformed,
           not where they were shipped from. India has no free trade agreement with Hong Kong, so goods pay the
@@ -78,8 +77,11 @@ export default function GoodsViaHongKongOriginCustomsAndProcurementPage() {
           the origin wherever they are re-exported. A false origin declaration is a serious customs offence.
           Related-party sales are checked against customs valuation rules, and public procurement rules restrict
           bidders with land-border country links.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -141,6 +143,11 @@ export default function GoodsViaHongKongOriginCustomsAndProcurementPage() {
           </table>
         </div>
 
+        <h2 id="does-the-trade-agreement-change-how-a-company-is-set-up" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Does the trade agreement change how a company is set up?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          No. A trade agreement changes customs duty, services access and business travel. It does not change the Companies Act, FEMA reporting, sector caps for foreign investment or the tax treaty. To claim a lower duty, the goods must meet the rules of origin and travel with a valid certificate or declaration of origin.
+        </p>
+
         <h2 id="customs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Customs value and related-party sales</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
           <li>Value is normally the transaction value, adjusted for freight, insurance and certain fees.</li>
@@ -173,7 +180,7 @@ export default function GoodsViaHongKongOriginCustomsAndProcurementPage() {
         <p className="text-gray-600 leading-relaxed mb-10">Indian customs enforce origin claims under CAROTAR, the Customs (Administration of Rules of Origin under Trade Agreements) Rules 2020. Goods shipped through Hong Kong do not acquire Hong Kong origin by transit alone, and the importer must be able to prove origin on request.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -183,6 +190,7 @@ export default function GoodsViaHongKongOriginCustomsAndProcurementPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment"]} />
 
         <GuideServiceBox path="/hong-kong-to-india/goods-via-hong-kong-origin-customs-and-procurement" />
         <GuideCTA
@@ -191,12 +199,7 @@ export default function GoodsViaHongKongOriginCustomsAndProcurementPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/hong-kong-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -219,7 +222,7 @@ export default function GoodsViaHongKongOriginCustomsAndProcurementPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
       </article>

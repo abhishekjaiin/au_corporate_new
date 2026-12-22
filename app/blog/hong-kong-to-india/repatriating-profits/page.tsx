@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/hong-kong-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Hong Kong companies" },
   { id: "routes", label: "The routes compared" },
+  { id: "when-must-a-declared-dividend-be-paid", label: "When must a declared dividend be paid?" },
   { id: "dividends", label: "Paying a dividend" },
   { id: "fees", label: "Service fees, royalties and recharges" },
   { id: "forms", label: "Remittance paperwork" },
@@ -38,6 +39,7 @@ const faqs = [
   { q: "How often can profits be repatriated?", a: "A final dividend once a year after the AGM, interim dividends during the year, and regular repatriation through service fees or royalties under signed agreements. Each repatriation payment needs Forms 145 and 146." },
   { q: "Does repatriation need RBI approval?", a: "No. Dividends and current payments are freely repatriable through the AD bank once Indian tax is paid and the paperwork is filed; repatriation of capital follows the FEMA rules for buy-backs, capital reduction or sale." },
   { q: "How long does repatriation to Hong Kong take?", a: "Usually a few days once Forms 145 and 146 are filed and the bank has the Hong Kong TRC and Form 41; the repatriation date should follow the AGM." },
+  { q: "Can the Indian subsidiary send profits to Hong Kong freely?", a: "Yes, through dividends, fees, royalties and loan repayments, with the tax and RBI formalities for each route. Related-party payments get closer checks, so keep contracts and evidence. See our page on getting money out of India." },
 ]
 
 const relatedCards = [
@@ -52,10 +54,10 @@ export default function RepatriatingProfitsPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Getting Money Out of India to a Hong Kong Parent: Dividends at 5%, Service Fees, Royalties, Interest and Loan Repayments"
+        headline="Getting Money Out of India to a Hong Kong Parent"
         description="How a Hong Kong parent receives money from an Indian subsidiary: 5% treaty withholding on dividends, 10% on interest, royalties and fees, Section 393, Forms 41, 145 and 146, Hong Kong tax treatment and the documents banks ask for."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -70,12 +72,10 @@ export default function RepatriatingProfitsPage() {
 
       <GuideHero
         eyebrow="Money out: repatriation"
-        title="Getting Money Out of India to a Hong Kong Parent: Dividends at 5%, Service Fees, Royalties, Interest and Loan Repayments"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Getting Money Out of India to a Hong Kong Parent"
+        updated="22 December 2026"
+        answer={
+          <>
           A Hong Kong parent can take money out of its Indian subsidiary as dividends, service fees, royalties,
           interest, loan repayments, buybacks or sale proceeds. The treaty caps Indian withholding at 5% on
           dividends and 10% on interest, royalties and fees for technical services when the paperwork is in
@@ -83,8 +83,11 @@ export default function RepatriatingProfitsPage() {
           Payments to related parties are scrutinised, so keep contracts, evidence of service and arm&apos;s
           length support. Hong Kong generally does not tax Indian-sourced dividends, but the foreign-sourced
           income exemption rules can apply to multinational group members.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -134,9 +137,9 @@ export default function RepatriatingProfitsPage() {
                 ["Dividends", "5% under the treaty, against about 20% plus surcharge and cess domestically", "Generally not taxed as Hong Kong-sourced, subject to FSIE", "Distributable profits; Form 41 before payment; principal purpose test"],
                 ["Service fees", "10% if fees for technical services; nil if business profits without a PE", "May be taxable if services are performed in Hong Kong; confirm", "Evidence of service, arm's length price, GST reverse charge"],
                 ["Royalties", "10%", "Taxable in Hong Kong according to source and use of the IP; confirm with a Hong Kong adviser", "Licence agreement, valuation, transfer pricing"],
-                ["Interest", "10%; limits on cost and amount", "Taxable if it arises in Hong Kong; foreign-sourced interest is subject to FSIE", "ECB ceiling; interest limitation rule"],
+                ["Interest", "10%; limits on cost and amount", "Taxable if it arises in Hong Kong; foreign-sourced interest is subject to FSIE", "ECB rules on market-level interest; interest limitation rule"],
                 ["Loan principal", "None on principal", "Not income", "Maturity and registration"],
-                ["Buy-back or sale proceeds", "Capital gain tax; buy-back taxed as dividend in some cases", "Capital gains generally not taxed; FSIE for disposal gains by group members", "Tax on gains in India; see exit guide"],
+                ["Buy-back or sale proceeds", "Capital gains tax, including on buy-backs since 1 April 2026; an additional promoter tax can apply", "Capital gains generally not taxed; FSIE for disposal gains by group members", "Tax on gains in India; see exit guide"],
               ].map((row, i) => (
                 <tr key={row[0]} className={i % 2 === 1 ? "bg-gray-50" : undefined}>
                   <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">{row[0]}</th>
@@ -148,6 +151,14 @@ export default function RepatriatingProfitsPage() {
             </tbody>
           </table>
         </div>
+
+        <h2 id="when-must-a-declared-dividend-be-paid" className="text-2xl font-bold text-gray-900 mt-12 mb-4">When must a declared dividend be paid?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Dividends come only out of profits (section 123 of the Companies Act, 2013) and must be paid within 30 days of declaration (section 127). The Indian company deducts tax before remitting: the domestic rate is 20% plus surcharge and cess unless the treaty rate is lower, supported by a Tax Residency Certificate and Form 41.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          The India-Hong Kong treaty rate is 5%. At 5%, the tax on a dividend of ₹1 crore is ₹5 lakh.
+        </p>
 
         <h2 id="dividends" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Paying a dividend</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
@@ -209,7 +220,7 @@ export default function RepatriatingProfitsPage() {
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Dividend</th><td className="border border-gray-300 p-3">5%</td><td className="border border-gray-300 p-3">Hong kong&apos;s treatment of foreign-sourced dividends depends on its foreign-sourced income exemption rules</td></tr>
               <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Royalty or technical fee</th><td className="border border-gray-300 p-3">10%</td><td className="border border-gray-300 p-3">Must reflect real rights or services, priced at arm&apos;s length</td></tr>
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Interest on a parent loan</th><td className="border border-gray-300 p-3">10%</td><td className="border border-gray-300 p-3">External commercial borrowing rules apply</td></tr>
-              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share buy-back</th><td className="border border-gray-300 p-3">Taxed as a dividend in the shareholder&apos;s hands since 1 October 2024</td><td className="border border-gray-300 p-3">No longer a cheaper route than a dividend</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share buy-back</th><td className="border border-gray-300 p-3">Taxed as a capital gain for the shareholder since 1 April 2026. An additional promoter tax applies where the parent is a promoter, generally from a 10% holding. (From 1 October 2024 to 31 March 2026 the proceeds were taxed as a dividend.)</td><td className="border border-gray-300 p-3">Compare capital gains tax plus promoter tax with the dividend rate under the treaty before choosing</td></tr>
             </tbody>
           </table>
         </div>
@@ -222,7 +233,7 @@ export default function RepatriatingProfitsPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -232,6 +243,7 @@ export default function RepatriatingProfitsPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["treaty-hong-kong", "ecb", "foreign-investment", "cgst", "companies"]} />
 
         <GuideServiceBox path="/hong-kong-to-india/repatriating-profits" />
         <GuideCTA
@@ -240,12 +252,7 @@ export default function RepatriatingProfitsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/hong-kong-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -268,7 +275,7 @@ export default function RepatriatingProfitsPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
       </article>

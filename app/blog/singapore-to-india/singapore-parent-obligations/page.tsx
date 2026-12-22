@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -48,7 +48,7 @@ export default function SingaporeParentObligationsPage() {
         headline="What a Singapore Parent Company Owes at Home When It Owns an Indian Subsidiary"
         description="Singapore-side duties for a parent with an Indian subsidiary: territorial tax, foreign-sourced income exemption, no capital gains tax, GST, ACRA filings, transfer pricing, Pillar Two and anti-corruption law."
         datePublished="2026-10-21"
-        dateModified="2026-10-21"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-SG"
       />
@@ -64,19 +64,20 @@ export default function SingaporeParentObligationsPage() {
       <GuideHero
         eyebrow="Singapore parent: tax and law at home"
         title="What a Singapore Parent Company Owes at Home When It Owns an Indian Subsidiary"
-        updated="21 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A Singapore parent is taxed at 17% on income arising in or received in Singapore, with no capital
           gains tax, and foreign dividends received from an Indian subsidiary can be exempt if the conditions
           for foreign-sourced income exemption are met. It must still keep ACRA filings, registers of
           controllers and transfer pricing papers in order, apply the Prevention of Corruption Act to its Indian
           team and, for large groups, check the Pillar Two top-up tax. This page lists the Singapore-side points
           that your Singapore advisers should confirm; we advise on the Indian side.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -173,7 +174,7 @@ export default function SingaporeParentObligationsPage() {
         <p className="text-gray-600 leading-relaxed mb-10">Singapore groups above the threshold for country-by-country reporting (CbCR) must tell the Indian tax authority which entity files the report, and file the master file (Form 3CEAA under the previous rules) where India&apos;s thresholds are met. The Indian subsidiary also files the FLA return with the RBI by 15 July, and records its ultimate beneficial owner, looking through the Singapore holding company, in its company law filings.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -183,6 +184,7 @@ export default function SingaporeParentObligationsPage() {
           and the{" "}
           <a href="https://www.sal.org.sg/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Singapore Academy of Law (apostilles)</a>.
         </p>
+        <RuleSources ids={["cgst"]} />
 
         <GuideServiceBox path="/singapore-to-india/singapore-parent-obligations" />
         <GuideCTA
@@ -191,12 +193,7 @@ export default function SingaporeParentObligationsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/singapore-to-india/faq"
-          seeAllLabel="See all 143 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -220,7 +217,7 @@ export default function SingaporeParentObligationsPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 21 October 2026. General information only, not legal or tax advice. Indian and Singapore
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
       </article>

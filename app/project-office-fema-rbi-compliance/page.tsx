@@ -1,3 +1,6 @@
+import { RuleSources } from "@/components/guide/RuleSources"
+import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
+import { SERVICE_AREA } from "@/lib/guides/guide-services"
 import Link from "@/components/SiteLink"
 import { InquiryTrigger } from "@/components/InquiryTrigger"
 import { Breadcrumb } from "@/components/Breadcrumb"
@@ -25,7 +28,7 @@ const handledFilings = [
   { tag: "After Approval", title: "Bank Account and Remittances", body: "Account-opening support and records of every remittance." },
   { tag: "Every Year", title: "Annual Activity Certificate", body: "Accounts and a Chartered Accountant's certificate to the AD bank." },
   { tag: "When the Project Changes", title: "Contract Changes", body: "Updates to the AD bank on extension, value or scope." },
-  { tag: "When Fees Are Paid Abroad", title: "Payments to the Foreign Company", body: "Forms 15CA and 15CB and tax analysis." },
+  { tag: "When Fees Are Paid Abroad", title: "Payments to the Foreign Company", body: "Forms 145 and 146 (previously 15CA and 15CB) and tax analysis." },
   { tag: "When Something Went Wrong", title: "Compounding", body: "Review of past filings and compounding applications." },
   { tag: "At the End", title: "Closure and Surplus Remittance", body: "Certificates, tax clearance and remittance of surplus on completion." },
 ]
@@ -52,7 +55,7 @@ const included = [
   "Approval Records",
   "Annual Activity Certificate",
   "Surplus Remittance Paperwork",
-  "Forms 15CA and 15CB",
+  "Forms 145 and 146 (previously 15CA and 15CB)",
   "Compounding Applications",
   "A FEMA Calendar",
 ]
@@ -72,7 +75,7 @@ const faqs = [
   { q: "How is a project office funded?", a: "A project office is funded by inward remittances from the foreign company, or by project receipts under the contract, and its expenses relate only to the project. AU Corporate keeps remittance records and bank certificates each year." },
   { q: "When can a project office remit its surplus to the foreign company?", a: "A project office may remit the net profit of the project after Indian taxes, and the surplus on completion, through its AD bank, with a Chartered Accountant's certificate and an undertaking that the remittance will not affect completion. AU Corporate prepares the paperwork." },
   { q: "What documents are needed to remit project surplus on completion?", a: "The AD bank asks for a Chartered Accountant's certificate showing how the surplus is worked out, proof that taxes are paid, the project completion documents and an undertaking that any shortfall will be met by remittance from abroad. AU Corporate prepares them." },
-  { q: "Can the foreign company charge the project office for head office costs?", a: "Only within limits. Payments to the foreign company for services, royalties or cost allocations need tax analysis, bank paperwork (Forms 15CA and 15CB) and a deduction limited under the income tax law. AU Corporate reviews each payment type before it is remitted." },
+  { q: "Can the foreign company charge the project office for head office costs?", a: "Only within limits. Payments to the foreign company for services, royalties or cost allocations need tax analysis, bank paperwork (Forms 145 and 146, previously 15CA and 15CB) and a deduction limited under the income tax law. AU Corporate reviews each payment type before it is remitted." },
   { q: "What if the project contract is extended or changed?", a: "The project office should inform its AD bank of changes in the contract term, value or scope and file updated documents where needed. AU Corporate reviews the change against the approval and updates the bank, ROC and tax records." },
   { q: "Which applicants need prior RBI approval for a project office?", a: "Applicants from Pakistan, Bangladesh, Sri Lanka, Afghanistan, Iran, China, Hong Kong and Macau need prior RBI approval, and sectors such as defence, telecom and broadcasting need Government clearance. Sri Lanka applicants also register with the State Police. Russian applicants use the general AD bank route." },
   { q: "What happens if a project office misses a FEMA filing?", a: "A missed report or certificate can lead to a contravention that needs to be regularised, often through compounding with the RBI, with a fee based on the amount and delay. AU Corporate reviews past filings, prepares compounding applications and sets a calendar to avoid repeats." },
@@ -98,7 +101,10 @@ export default function ProjectOfficeFemaRbiCompliancePage() {
               <h1 className="mb-4 mt-3 text-4xl font-bold md:text-5xl leading-tight">
                 FEMA and RBI Compliance for Your India Project Office
               </h1>
-              <p className="mb-6 text-xl leading-relaxed text-white/85 max-w-2xl">
+              <GuideAnswerBox title="Short answer">
+              A project office in India operates under FEMA and the terms of its Form FNC approval. It must carry out only the project activity, receive funds through banks, file an Annual Activity Certificate from a Chartered Accountant with its AD bank each year, and remit surplus only with the right certificates and an undertaking that completion is not affected. AU Corporate, a pan-India firm of Chartered Accountants and Company Secretaries, prepares and files all of this.
+              </GuideAnswerBox>
+              <p className="mb-6 text-lg leading-relaxed text-white/85 max-w-2xl">
                 Form FNC, Annual Activity Certificate, surplus remittance on completion, compounding and closure for the project office of your foreign company.
               </p>
               <div className="flex flex-wrap gap-3 mb-6">
@@ -131,15 +137,9 @@ export default function ProjectOfficeFemaRbiCompliancePage() {
       {/* QUICK ANSWER + INTRO */}
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4">
-          <div className="rounded-r-xl border-l-4 border-gold bg-[#fffbe6] p-6 mb-12">
-            <h2 className="text-xl font-bold text-gray-900 mb-2">FEMA and RBI Compliance for a Project Office: The Short Answer</h2>
-            <p className="text-gray-700 leading-relaxed">
-              A project office in India operates under FEMA and the terms of its Form FNC approval. It must carry out only the project activity, receive funds through banks, file an Annual Activity Certificate from a Chartered Accountant with its AD bank each year, and remit surplus only with the right certificates and an undertaking that completion is not affected. AU Corporate, a pan-India firm of Chartered Accountants and Company Secretaries, prepares and files all of this.
-            </p>
-            <p className="mt-3 text-sm text-gray-500">
+          <p className="mb-10 text-sm text-gray-600">
               Written and reviewed by <AuthorLink className="font-semibold text-gray-700 hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) · Last reviewed: 9 October 2026
             </p>
-          </div>
           <div className="grid sm:grid-cols-2 gap-10">
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-4">FEMA Compliance Through to Final Remittance</h2>
@@ -311,6 +311,12 @@ export default function ProjectOfficeFemaRbiCompliancePage() {
         </div>
       </section>
 
+      <section className="bg-white py-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <RuleSources heading="Sources" ids={["branch-liaison-project", "fema", "companies"]} />
+        </div>
+      </section>
+
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -321,9 +327,9 @@ export default function ProjectOfficeFemaRbiCompliancePage() {
             name: "Project Office FEMA and RBI Compliance",
             description:
               "Form FNC, Annual Activity Certificate, contract changes, surplus remittance on completion, compounding and closure for the India project office of a foreign company.",
-            provider: { "@type": "Organization", name: "AU Corporate", url: "https://www.theaucorp.com" },
+            provider: { "@id": "https://www.theaucorp.com/#organization" },
             url: "https://www.theaucorp.com/project-office-fema-rbi-compliance",
-            areaServed: "India",
+            areaServed: SERVICE_AREA,
             serviceType: "Project Office FEMA and RBI Compliance",
           }),
         }}

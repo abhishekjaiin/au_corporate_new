@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/australia-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Australian companies" },
   { id: "two-years", label: "How the two financial years overlap" },
+  { id: "what-does-a-late-roc-filing-cost", label: "What does a late ROC filing cost?" },
   { id: "monthly", label: "Monthly and quarterly filings" },
   { id: "annual", label: "The annual Indian cycle" },
   { id: "australian-links", label: "Filings in Australia that use Indian numbers" },
@@ -39,6 +40,13 @@ const faqs = [
   { q: "How many board meetings are needed?", a: "At least four a year, with no more than 120 days between them, subject to small company relaxations." },
   { q: "When is the Indian AGM due?", a: "By 30 September after the 31 March year end." },
   { q: "When is the FLA return due?", a: "By 15 July each year." },
+  { q: "When is GST registration needed?", a: "Above the turnover threshold, and immediately for exports of services and certain other supplies." },
+  { q: "Does the Australian parent pay Indian tax?", a: "On Indian-source dividends, interest, royalties and fees through withholding, or on business profits if it has a PE in India." },
+  { q: "Are services exported to Australia subject to GST?", a: "Exports of services meeting the conditions are zero-rated in India." },
+  { q: "Is GST due on fees paid to the Australian parent?", a: "Usually yes, under reverse charge in India, with input credit where eligible." },
+  { q: "When is Indian advance tax paid?", a: "On 15 June, 15 September, 15 December and 15 March." },
+  { q: "Can Indian tax losses be carried forward?", a: "Business losses generally for eight years, if returns are filed on time." },
+  { q: "What is the Indian corporate tax rate?", a: "About 25.17% including surcharge and cess under the concessional regime for domestic companies." },
 ]
 
 const relatedCards = [
@@ -53,10 +61,10 @@ export default function ComplianceCalendarPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Compliance Calendar for a Australian-Owned Indian Subsidiary: What Is Due and When"
+        headline="Compliance Calendar for an Australian-Owned Indian Subsidiary: What Is Due and When"
         description="The recurring compliance of an Australian-owned Indian subsidiary: monthly, quarterly, annual and event-based filings under company, tax, GST, FEMA and labour law."
         datePublished="2026-10-15"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-AU"
       />
@@ -71,15 +79,16 @@ export default function ComplianceCalendarPage() {
 
       <GuideHero
         eyebrow="Operate: compliance"
-        title="Compliance Calendar for a Australian-Owned Indian Subsidiary: What Is Due and When"
-        updated="13 November 2026"
+        title="Compliance Calendar for an Australian-Owned Indian Subsidiary: What Is Due and When"
+        updated="22 December 2026"
+        answer={
+          <>
+          Every Indian deadline runs from the Indian financial year ending 31 March, not the Australian 30 June. The subsidiary files tax deducted at source monthly, GST returns on the 11th and 20th, provident fund by the 15th and advance tax quarterly, then completes its audit, AGM by 30 September, ROC returns and income tax return. The Indian year therefore spans two Australian years, and the group needs a reporting bridge between them.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Every Indian deadline runs from the Indian financial year ending 31 March, not the Australian 30 June. The subsidiary files tax deducted at source monthly, GST returns on the 11th and 20th, provident fund by the 15th and advance tax quarterly, then completes its audit, AGM by 30 September, ROC returns and income tax return. The Indian year therefore spans two Australian years, and the group needs a reporting bridge between them.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -149,6 +158,14 @@ export default function ComplianceCalendarPage() {
         <p className="text-gray-600 leading-relaxed mb-10">
           For consolidation, the group either uses the Indian management accounts to 30 June, or the audited 31 March accounts adjusted for April to June. Decide the method once and use it every year.
         </p>
+        <h2 id="what-does-a-late-roc-filing-cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does a late ROC filing cost?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Form AOC-4 is due within 30 days of the AGM (section 137) and Form MGT-7 within 60 days (section 92). Late filing adds ₹100 per day for each form with no upper limit, and further penalties can follow. Director KYC (Form DIR-3 KYC) is now due once every three financial years, by 30 June.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          A form filed 60 days late therefore costs ₹6,000 on top of the normal fee. Most Australian groups close on 30 June, three months after the Indian year end, so the audited Indian accounts can usually be ready for the group close.
+        </p>
+
         <h2 id="monthly" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Monthly and quarterly filings</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
           <li>7th: deposit tax deducted at source, including Withholding Tax on payments to Australia.</li>
@@ -230,12 +247,7 @@ export default function ComplianceCalendarPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/australia-to-india/faq"
-          seeAllLabel="See all Australian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Australian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -243,6 +255,7 @@ export default function ComplianceCalendarPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["companies", "cgst", "foreign-investment", "fema-reporting", "social-security"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
@@ -258,7 +271,7 @@ export default function ComplianceCalendarPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

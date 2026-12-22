@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -40,6 +40,8 @@ const faqs = [
   { q: "What benefits should a US company offer employees in India?", a: "The statutory benefits are provident fund, ESI health cover for employees earning up to ₹21,000 a month, gratuity after the qualifying service period, statutory bonus where applicable and paid leave under state law. A US 401(k) or US health plan does not extend to staff hired in India, so most US companies add group health insurance for the employee and family, plus term life and accident cover. Set these up before the first hire so cover starts on day one, and confirm the current position for your state and headcount under the labour codes." },
   { q: "What visa does a US executive need?", a: "A US executive needs an employment visa to work in India, because a business visa suits only short meetings. An employment visa typically has a minimum salary condition, and longer stays require registration with the Foreigners Regional Registration Office." },
   { q: "What are the employer contributions for PF and ESI in India?", a: "Employers in India contribute 12% of wages to the provident fund (8.33% to pension and 3.67% to provident fund within the wage ceiling), 0.5% to the EDLI scheme, and 3.25% of wages to ESI for employees earning up to ₹21,000 a month. Employees contribute 12% to the provident fund and 0.75% to ESI." },
+  { q: "Can we send US employees to work in India?", a: "A US company can send US employees to work in India with the right visa and registrations. Taxes, social security and permanent establishment risk all need planning. India and the US do not have a social security agreement, so foreign workers can face provident fund contributions in India alongside US contributions." },
+  { q: "Can we hire before incorporation is complete?", a: "A US company cannot hire directly in India before incorporation is complete, because until the company exists it cannot employ anyone. An Employer of Record can be used to hire in the meantime, and payroll registrations should be completed after incorporation before the first employees start." },
 ]
 
 const relatedCards = [
@@ -60,7 +62,7 @@ export default function HiringAndPayrollPage() {
         headline="Hiring and Payroll in India for US Companies: Contracts, PF, ESI and Gratuity"
         description="How US companies hire in India: employment contracts, provident fund, ESI, gratuity, professional tax, payroll steps and India's labour codes."
         datePublished="2026-10-07"
-        dateModified="2026-10-14"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
       />
 
@@ -75,18 +77,19 @@ export default function HiringAndPayrollPage() {
       <GuideHero
         eyebrow="Launch: people and payroll"
         title="Hiring and Payroll in India for US Companies: Contracts, PF, ESI and Gratuity"
-        updated="14 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           To hire in India, the Indian company (or an Employer of Record) issues employment contracts, registers
           for provident fund, ESI where applicable and professional tax, runs payroll with Withholding Tax on
           salary, and files the periodic returns. Gratuity, bonus and leave rules also apply, and India&apos;s
           labour codes are consolidating several of these rules, so confirm the current position for your state
           and headcount.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -223,7 +226,7 @@ export default function HiringAndPayrollPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources:{" "}
           <a href="https://www.mca.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Corporate Affairs</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -231,6 +234,7 @@ export default function HiringAndPayrollPage() {
           and the{" "}
           <a href="https://www.gst.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">GST portal</a>.
         </p>
+        <RuleSources ids={["social-security", "wages", "immigration"]} />
 
         <GuideServiceBox path="/usa-to-india/hiring-and-payroll" />
         <GuideCTA
@@ -239,12 +243,7 @@ export default function HiringAndPayrollPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 320 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -269,7 +268,7 @@ export default function HiringAndPayrollPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

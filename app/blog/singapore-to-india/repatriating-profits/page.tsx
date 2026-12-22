@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/singapore-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Singapore companies" },
   { id: "routes", label: "The routes compared" },
+  { id: "when-must-a-declared-dividend-be-paid", label: "When must a declared dividend be paid?" },
   { id: "dividends", label: "Dividends: the standard route" },
   { id: "fees", label: "Fees, royalties and recharges" },
   { id: "limits", label: "Limits and traps" },
@@ -32,10 +33,11 @@ const faqs = [
   { q: "Are management fees to a Singapore parent taxable in India?", a: "Only if the fees make technical knowledge available or if the parent has a PE in India. The payment must also be at arm's length and supported by evidence of service." },
   { q: "When is Withholding Tax deposited?", a: "By the 7th of the month following the payment or credit." },
   { q: "Can an Indian subsidiary repay a loan from its Singapore parent at any time?", a: "Principal repayment follows the ECB agreement and the RBI's minimum maturity. Early repayment before the minimum maturity needs care." },
-  { q: "Does India limit interest to a foreign parent?", a: "Yes. Interest paid to an associated enterprise abroad is capped under the interest limitation rule and must also meet the RBI cost ceiling and arm's length tests." },
+  { q: "Does India limit interest to a foreign parent?", a: "Yes. Interest paid to an associated enterprise abroad is capped under the interest limitation rule and must also meet the RBI's market-rate rule and arm's length tests." },
   { q: "What is the cheapest repatriation route for a Singapore parent?", a: "Usually a dividend, because the repatriation is taxed once in India at the DTAA rate and often relieved at home; fees and royalties suit groups that can use a foreign tax credit. Compare the after-tax repatriation result for each route before deciding." },
   { q: "How often can profits be repatriated?", a: "A final dividend once a year after the AGM, interim dividends during the year, and regular repatriation through service fees or royalties under signed agreements. Each repatriation payment needs Forms 145 and 146." },
   { q: "Does repatriation need RBI approval?", a: "No. Dividends and current payments are freely repatriable through the AD bank once Indian tax is paid and the paperwork is filed; repatriation of capital follows the FEMA rules for buy-backs, capital reduction or sale." },
+  { q: "Can the Indian subsidiary send profits to Singapore freely?", a: "Yes, through dividends, fees, royalties and loan repayments, with the tax and RBI formalities for each route. See our page on getting money out of India." },
 ]
 
 const relatedCards = [
@@ -53,7 +55,7 @@ export default function RepatriatingProfitsPage() {
         headline="Getting Money Out of India to Singapore: Dividends, Service Fees, Royalties, Interest and Loan Repayments"
         description="How a Singapore parent receives money from an Indian subsidiary: dividends at the treaty rate, fees and royalties at arm's length, interest and ECB repayments, Section 393 withholding, Forms 41, 145 and 146."
         datePublished="2026-10-21"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-SG"
       />
@@ -69,18 +71,19 @@ export default function RepatriatingProfitsPage() {
       <GuideHero
         eyebrow="Money out: repatriation"
         title="Getting Money Out of India to Singapore: Dividends, Service Fees, Royalties, Interest and Loan Repayments"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A Singapore parent can take money out of its Indian subsidiary as dividends, service fees, royalties,
           interest, loan repayments, buybacks or sale proceeds. Each route has its own Indian Withholding Tax
           under Section 393, its own treaty ceiling and its own paperwork, and Singapore sometimes adds its own
           tax on arrival. Dividends are usually the cleanest: 10% where the parent holds at least 25%, then
           exempt in Singapore under the foreign-sourced income exemption if its conditions are met.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -129,9 +132,9 @@ export default function RepatriatingProfitsPage() {
                 ["Dividends", "10% or 15% under the treaty, against about 20% plus surcharge and cess domestically", "Exempt under foreign-sourced income exemption if conditions are met", "Distributable profits; Form 41 before payment"],
                 ["Service fees", "Often nil if no make-available and no PE; otherwise up to 10%", "Taxable business income with credit for Indian tax", "Documented services, arm's length price, GST reverse charge"],
                 ["Royalties", "Up to 10% under the treaty as we read it", "Taxable with credit", "Licence agreement, valuation, transfer pricing"],
-                ["Interest", "10% bank / 15% other", "Taxable with credit", "ECB ceiling, thin capitalisation limits"],
+                ["Interest", "10% bank / 15% other", "Taxable with credit", "ECB rules on market-level interest, thin capitalisation limits"],
                 ["Loan principal", "No tax on principal", "Not income", "Maturity and registration"],
-                ["Buyback or capital reduction", "Taxed as deemed dividend or capital gain depending on the route", "Depends on the structure and the parent's tax position", "Procedure under the Companies Act"],
+                ["Buyback or capital reduction", "Buy-back: capital gains tax since 1 April 2026, plus promoter tax where it applies. Capital reduction: deemed dividend up to accumulated profits, then capital gain", "Depends on the structure and the parent's tax position", "Procedure under the Companies Act"],
                 ["Sale proceeds", "Capital gains per the treaty and date of acquisition", "No capital gains tax", "Valuation, indirect transfer"],
               ].map((row, i) => (
                 <tr key={row[0]} className={i % 2 === 1 ? "bg-gray-50" : undefined}>
@@ -144,6 +147,14 @@ export default function RepatriatingProfitsPage() {
             </tbody>
           </table>
         </div>
+
+        <h2 id="when-must-a-declared-dividend-be-paid" className="text-2xl font-bold text-gray-900 mt-12 mb-4">When must a declared dividend be paid?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Dividends come only out of profits (section 123 of the Companies Act, 2013) and must be paid within 30 days of declaration (section 127). The Indian company deducts tax before remitting: the domestic rate is 20% plus surcharge and cess unless the treaty rate is lower, supported by a Tax Residency Certificate and Form 41.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          The India-Singapore treaty rate is 10% where the parent holds at least 25% of the shares, and 15% otherwise. At 10%, the tax on a dividend of ₹1 crore is ₹10 lakh.
+        </p>
 
         <h2 id="dividends" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Dividends: the standard route</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
@@ -164,7 +175,7 @@ export default function RepatriatingProfitsPage() {
 
         <h2 id="limits" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Limits and traps</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
-          <li><strong>Excess interest:</strong> interest above the ECB ceiling or arm&apos;s length is not deductible and may not be remitted.</li>
+          <li><strong>Excess interest:</strong> interest above the market or arm&apos;s length rate is not deductible and may not be remitted.</li>
           <li><strong>Thin capitalisation:</strong> interest paid to foreign associated enterprises is limited to a percentage of EBITDA under the Indian interest limitation rule.</li>
           <li><strong>Dividend timing:</strong> declaring a dividend before the accounts are approved invites disputes.</li>
           <li><strong>Missed forms:</strong> a bank may refuse to remit without Form 145 or the right declaration.</li>
@@ -186,7 +197,7 @@ export default function RepatriatingProfitsPage() {
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Dividend</th><td className="border border-gray-300 p-3">10% with a holding of at least 25% (15% otherwise)</td><td className="border border-gray-300 p-3">Singapore usually exempts the dividend under its foreign-sourced income exemption if the conditions are met</td></tr>
               <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Royalty or technical fee</th><td className="border border-gray-300 p-3">10%</td><td className="border border-gray-300 p-3">Must reflect real rights or services, priced at arm&apos;s length</td></tr>
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Interest on a parent loan</th><td className="border border-gray-300 p-3">10% for banks and 15% otherwise</td><td className="border border-gray-300 p-3">External commercial borrowing rules apply</td></tr>
-              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share buy-back</th><td className="border border-gray-300 p-3">Taxed as a dividend in the shareholder&apos;s hands since 1 October 2024</td><td className="border border-gray-300 p-3">No longer a cheaper route than a dividend</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share buy-back</th><td className="border border-gray-300 p-3">Taxed as a capital gain for the shareholder since 1 April 2026. An additional promoter tax applies where the parent is a promoter, generally from a 10% holding. (From 1 October 2024 to 31 March 2026 the proceeds were taxed as a dividend.)</td><td className="border border-gray-300 p-3">Compare capital gains tax plus promoter tax with the dividend rate under the treaty before choosing</td></tr>
             </tbody>
           </table>
         </div>
@@ -202,7 +213,7 @@ export default function RepatriatingProfitsPage() {
         <p className="text-gray-700 mb-4">Review the repatriation plan when the Indian accounts are approved each year, so dividends and fees are paid on time and with the right documents.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -212,6 +223,7 @@ export default function RepatriatingProfitsPage() {
           and the{" "}
           <a href="https://www.sal.org.sg/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Singapore Academy of Law (apostilles)</a>.
         </p>
+        <RuleSources ids={["ecb", "cgst", "fema-reporting"]} />
 
         <GuideServiceBox path="/singapore-to-india/repatriating-profits" />
         <GuideCTA
@@ -220,12 +232,7 @@ export default function RepatriatingProfitsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/singapore-to-india/faq"
-          seeAllLabel="See all 143 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -249,7 +256,7 @@ export default function RepatriatingProfitsPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Singapore
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
       </article>

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/australia-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Australian companies" },
   { id: "thirteen", label: "The thirteen mistakes" },
+  { id: "what-does-the-most-common-mistake-cost", label: "What does the most common mistake cost?" },
   { id: "habits", label: "Australian habits that do not transfer" },
   { id: "prevention", label: "A short prevention plan" },
   { id: "fema-penalties", label: "What a FEMA mistake costs" },
@@ -53,7 +54,7 @@ export default function CommonMistakesPage() {
         headline="Thirteen Mistakes Australian Companies Make When Setting Up in India, and How to Avoid Them"
         description="The 13 most common and costly mistakes Australian companies make when setting up an Indian subsidiary, and how to avoid each. Includes a pre-filing checklist."
         datePublished="2026-10-15"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-AU"
       />
@@ -69,14 +70,15 @@ export default function CommonMistakesPage() {
       <GuideHero
         eyebrow="Avoid the pitfalls"
         title="Thirteen Mistakes Australian Companies Make When Setting Up in India, and How to Avoid Them"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          The thirteen mistakes below come up repeatedly with Australian parents. Most come from treating India like a second Australian state: using the 30 June year end, assuming Fair Work concepts apply, sending staff without a certificate of coverage, or expecting the trade agreement to ease investment rules. Each has a simple fix if it is planned before incorporation.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          The thirteen mistakes below come up repeatedly with Australian parents. Most come from treating India like a second Australian state: using the 30 June year end, assuming Fair Work concepts apply, sending staff without a certificate of coverage, or expecting the trade agreement to ease investment rules. Each has a simple fix if it is planned before incorporation.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -186,6 +188,14 @@ export default function CommonMistakesPage() {
             </tbody>
           </table>
         </div>
+        <h2 id="what-does-the-most-common-mistake-cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does the most common mistake cost?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The most common miss is a late FC-GPR. The Late Submission Fee is ₹7,500 plus 0.025% of the amount for each year of delay. FEMA contraventions that cannot be fixed that way go to compounding, and the penalty in law can reach three times the sum involved (section 13 of FEMA, 1999).
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          On an AUD 300,000 share issue reported two years late, the fee would be ₹7,500 plus about AUD 150. Diary the 30 days on the day the shares are allotted, not the day the money arrives.
+        </p>
+
         <h2 id="habits" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Australian habits that do not transfer</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Australian companies are used to a single federal regulator for companies and an employment system built on awards and the National Employment Standards. India divides responsibility between the Ministry of Corporate Affairs, the RBI, the income tax and GST authorities and state labour departments, each with its own calendar. Expect more filings, more often, with less tolerance for late lodgement than the ATO&apos;s usual approach.
@@ -210,6 +220,14 @@ export default function CommonMistakesPage() {
         <p className="text-gray-700 mb-4">Record what each review found and what was done about it. Over time the record shows which mistakes keep recurring and where the Indian team needs more support or clearer procedures from Australia.</p>
         <p className="text-gray-700 mb-4">A shared checklist makes each review faster than the last.</p>
 
+        <p className="text-gray-600 leading-relaxed mb-10">
+          To avoid the less obvious mistakes, read <Link href="/australia-to-india/contracts-and-arbitration" className="text-blue-800 font-semibold hover:underline">Contracts and Arbitration in India for Australian Companies</Link>,{" "}
+          <Link href="/australia-to-india/esop" className="text-blue-800 font-semibold hover:underline">ESOPs for Indian Employees of an Australian Parent</Link>,{" "}
+          <Link href="/australia-to-india/gcc-for-australian-companies" className="text-blue-800 font-semibold hover:underline">Setting Up a Global Capability Centre in India for an Australian Group</Link>,{" "}
+          <Link href="/australia-to-india/global-vat" className="text-blue-800 font-semibold hover:underline">Global VAT and GST for Australian Companies</Link>{" "}
+          and <Link href="/australia-to-india/india-australia-ecta" className="text-blue-800 font-semibold hover:underline">The India-Australia ECTA Explained for Australian Companies</Link> as well.
+        </p>
+
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           We plan the setup around these points, prepare the Australian document checklist, and run the Indian filings so the deadlines are met from day one.
@@ -225,12 +243,7 @@ export default function CommonMistakesPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/australia-to-india/faq"
-          seeAllLabel="See all Australian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Australian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -238,6 +251,7 @@ export default function CommonMistakesPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["fema", "arbitration", "apostille", "foreign-investment", "companies"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
@@ -253,7 +267,7 @@ export default function CommonMistakesPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

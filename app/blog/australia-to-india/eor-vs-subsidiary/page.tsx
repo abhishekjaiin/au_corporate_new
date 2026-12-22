@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -62,7 +62,7 @@ export default function EorVsSubsidiaryPage() {
         headline="Employer of Record vs. Subsidiary in India for Australian Companies: When to Use Each"
         description="Compare an Employer of Record with your own Indian subsidiary: speed, control, compliance, tax presence and when to convert. A guide for Australian companies."
         datePublished="2026-10-15"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-AU"
       />
@@ -78,14 +78,15 @@ export default function EorVsSubsidiaryPage() {
       <GuideHero
         eyebrow="Launch: EOR or entity"
         title="Employer of Record vs. Subsidiary in India for Australian Companies: When to Use Each"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          Australian companies often start in India with an employer of record because it lets them hire within days, and India&apos;s working day overlaps well with Australian afternoons. The EOR employs the staff under Indian law for a monthly fee. A subsidiary becomes the better choice once the team passes about a dozen people, the work is core, or the team must contract or invoice in India, and it removes the permanent establishment risk an EOR team can create.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Australian companies often start in India with an employer of record because it lets them hire within days, and India&apos;s working day overlaps well with Australian afternoons. The EOR employs the staff under Indian law for a monthly fee. A subsidiary becomes the better choice once the team passes about a dozen people, the work is core, or the team must contract or invoice in India, and it removes the permanent establishment risk an EOR team can create.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -257,12 +258,7 @@ export default function EorVsSubsidiaryPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/australia-to-india/faq"
-          seeAllLabel="See all Australian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Australian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -270,6 +266,7 @@ export default function EorVsSubsidiaryPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["social-security", "wages"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Labour and Employment", href: "https://labour.gov.in" },
@@ -285,7 +282,7 @@ export default function EorVsSubsidiaryPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

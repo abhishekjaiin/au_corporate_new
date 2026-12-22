@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -40,6 +40,11 @@ const faqs = [
   { q: "What is a Global Capability Center (GCC)?", a: "A GCC is a captive center that a foreign parent owns in India to deliver engineering, analytics, finance, HR or support work for the group. It is usually a wholly owned subsidiary that charges the parent for its services at arm's-length prices." },
   { q: "Which intercompany transactions must be at arm's length?", a: "Service fees, royalties, cost sharing, loans and interest, guarantees, reimbursements, and the purchase or sale of goods or assets between the subsidiary and any group company abroad. Each needs a written agreement and a pricing method you can defend." },
   { q: "What are the transfer pricing documentation thresholds in India?", a: "Transfer pricing documentation must be maintained in India where international transactions together exceed ₹1 crore, and the accountant's report in Form 48 (previously Form 3CEB) is filed for any international transaction. A master file is needed where group revenue exceeds ₹500 crore and international transactions exceed ₹50 crore, and country-by-country reporting applies at consolidated group revenue of ₹6,400 crore or more." },
+  { q: "What is Form 48 (previously Form 3CEB)?", a: "Form 48 (previously Form 3CEB) is the Chartered Accountant's report on a company's international transactions with associated enterprises (Section 172 of the Income-tax Act, 2025, previously Section 92E of the Income-tax Act, 1961). Form 48 applies from tax year 2026-27, and earlier years continue to use Form 3CEB under the Income-tax Act, 1961." },
+  { q: "How is a captive services subsidiary usually priced?", a: "Commonly on a cost-plus basis, where the parent pays the subsidiary its costs plus a margin set by benchmarking against comparable companies. The margin is tested each year. Safe harbour rules, which prescribe accepted margins for some activities, may offer an alternative." },
+  { q: "How are service fees and management charges paid to the US parent?", a: "Service fees and management charges are paid to the US parent under a written agreement, backed by evidence that the services were received and benefit the Indian company. They must be at arm's length and bear Withholding Tax (Section 393 of the Income-tax Act, 2025, previously Section 195 of the Income-tax Act, 1961) and GST under reverse charge, with Forms 145 and 146 filed." },
+  { q: "What is a transfer pricing audit and how do we prepare?", a: "A transfer pricing audit is a review by a Transfer Pricing Officer of whether intercompany transactions were at arm's length. Preparation means a current transfer pricing study, signed agreements, evidence of services and consistent filings in Form 48 (previously Form 3CEB). Good documentation is the best defense." },
+  { q: "Can an intercompany loan be repaid to the US parent?", a: "An intercompany loan can be repaid to the US parent under the ECB terms. Principal and interest are paid through the bank, interest attracts Withholding Tax subject to treaty relief, and the repayment is reported to the RBI. Repaying outside the approved terms can be a FEMA violation, so the schedule should be followed." },
 ]
 
 const relatedCards = [
@@ -60,7 +65,7 @@ export default function TransferPricingPage() {
         headline="Transfer Pricing in India for US Parents and Their Indian Subsidiaries"
         description="How transfer pricing works for an Indian subsidiary of a US company: arm's length pricing, documentation, Form 48, methods, safe harbour and audits."
         datePublished="2026-10-07"
-        dateModified="2026-10-14"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
       />
 
@@ -75,18 +80,19 @@ export default function TransferPricingPage() {
       <GuideHero
         eyebrow="Tax: transfer pricing"
         title="Transfer Pricing in India for US Parents and Their Indian Subsidiaries"
-        updated="14 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Transfer pricing rules require transactions between your US company and its Indian subsidiary, such as
           service fees, royalties, loans and cost sharing, to be priced as if the two were unrelated (the
           arm&apos;s length principle). The Indian company must keep documentation, report the transactions in
           an accountant&apos;s report in Form 48 (previously Form 3CEB) and be ready for a transfer pricing
           audit.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -233,7 +239,7 @@ export default function TransferPricingPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources:{" "}
           <a href="https://www.mca.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Corporate Affairs</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -241,6 +247,7 @@ export default function TransferPricingPage() {
           and the{" "}
           <a href="https://www.gst.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">GST portal</a>.
         </p>
+        <RuleSources ids={["arbitration", "cgst"]} />
 
         <GuideServiceBox path="/usa-to-india/transfer-pricing" />
         <GuideCTA
@@ -249,12 +256,7 @@ export default function TransferPricingPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 320 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -278,7 +280,7 @@ export default function TransferPricingPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

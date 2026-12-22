@@ -1,3 +1,6 @@
+import { RuleSources } from "@/components/guide/RuleSources"
+import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
+import { SERVICE_AREA } from "@/lib/guides/guide-services"
 import Link from "@/components/SiteLink"
 import { InquiryTrigger } from "@/components/InquiryTrigger"
 import { Breadcrumb } from "@/components/Breadcrumb"
@@ -25,7 +28,7 @@ const handledFilings = [
   { tag: "After Approval", title: "Bank Account and Remittances", body: "Account-opening support and records of every inward remittance from the head office." },
   { tag: "Every Year", title: "Annual Activity Certificate", body: "Audited accounts and a Chartered Accountant's certificate to the AD bank." },
   { tag: "When Profit Is Remitted", title: "Profit Remittance", body: "Tax certificates, CA certificate and bank declarations before each remittance." },
-  { tag: "When Fees Are Paid Abroad", title: "Payments to the Head Office", body: "Forms 15CA and 15CB and tax analysis for fees, royalties and cost allocations." },
+  { tag: "When Fees Are Paid Abroad", title: "Payments to the Head Office", body: "Forms 145 and 146 (previously 15CA and 15CB) and tax analysis for fees, royalties and cost allocations." },
   { tag: "When You Expand", title: "Additional Offices", body: "Fresh Form FNC with the justification for each additional office." },
   { tag: "When Something Went Wrong", title: "Compounding", body: "Review of past filings and compounding applications to the RBI." },
   { tag: "At the End", title: "Closure", body: "Winding-up approvals, certificates and remittance of closing proceeds." },
@@ -53,7 +56,7 @@ const included = [
   "UIN and Approval Records",
   "Annual Activity Certificate",
   "Profit Remittance Paperwork",
-  "Forms 15CA and 15CB",
+  "Forms 145 and 146 (previously 15CA and 15CB)",
   "Compounding Applications",
   "A FEMA Calendar with Reminders",
 ]
@@ -73,7 +76,7 @@ const faqs = [
   { q: "What is the Annual Activity Certificate and when is it due?", a: "A branch submits an Annual Activity Certificate from a Chartered Accountant, with audited accounts, to its AD bank, normally by 30 September, confirming that it carried out only permitted activities. AU Corporate prepares the certificate and the accounts, and confirms the date applicable each year." },
   { q: "How is a branch office funded from the head office?", a: "A branch is funded by inward remittances from the head office through banking channels, and its expenses are met from those remittances or its own earnings from permitted activities. AU Corporate keeps the remittance records and bank certificates each year." },
   { q: "Can a branch office send its profit to the head office?", a: "Yes. A branch can remit its net profit to the head office through its AD bank after paying tax, on audited accounts and a Chartered Accountant's certificate. AU Corporate prepares the certificate and the bank paperwork before each remittance." },
-  { q: "Can the head office charge the branch office for services or expenses?", a: "Yes, but payments to the head office, such as service fees, royalties or cost allocations, need tax analysis, bank paperwork (Forms 15CA and 15CB) and a claim limited under the income tax law. AU Corporate reviews each payment type before it is remitted." },
+  { q: "Can the head office charge the branch office for services or expenses?", a: "Yes, but payments to the head office, such as service fees, royalties or cost allocations, need tax analysis, bank paperwork (Forms 145 and 146, previously 15CA and 15CB) and a claim limited under the income tax law. AU Corporate reviews each payment type before it is remitted." },
   { q: "Can a foreign company open more than one branch office in India?", a: "Yes. An existing branch's parent files a fresh Form FNC with its AD bank explaining why an additional office is needed. AU Corporate prepares the justification and the application, and tracks each office's UIN and Annual Activity Certificate separately." },
   { q: "Which applicants need prior RBI approval for a branch office?", a: "Applicants from Pakistan, Bangladesh, Sri Lanka, Afghanistan, Iran, China, Hong Kong and Macau need prior RBI approval, and sectors such as defence, telecom and broadcasting need Government clearance. Sri Lanka applicants also register with the State Police. Russian applicants use the general AD bank route." },
   { q: "What happens if a branch office misses a FEMA filing?", a: "A missed report or certificate can lead to a contravention that needs to be regularised, often through compounding with the RBI, with a fee based on the amount and delay. AU Corporate reviews past filings, prepares compounding applications and sets a calendar to avoid repeats." },
@@ -100,7 +103,10 @@ export default function BranchOfficeFemaRbiCompliancePage() {
               <h1 className="mb-4 mt-3 text-4xl font-bold md:text-5xl leading-tight">
                 FEMA and RBI Compliance for Your India Branch Office
               </h1>
-              <p className="mb-6 text-xl leading-relaxed text-white/85 max-w-2xl">
+              <GuideAnswerBox title="Short answer">
+              A branch office in India operates under FEMA and the RBI-approved terms of its Form FNC. It must receive funds through banking channels, stay within permitted activities, file an Annual Activity Certificate from a Chartered Accountant with its AD bank each year, and remit profit only after tax with the proper certificates. AU Corporate, a pan-India firm of Chartered Accountants and Company Secretaries, prepares and files all of this at reasonable fees.
+              </GuideAnswerBox>
+              <p className="mb-6 text-lg leading-relaxed text-white/85 max-w-2xl">
                 Form FNC, UIN, Annual Activity Certificate, profit remittance, compounding and closure for the branch office of your foreign company.
               </p>
               <div className="flex flex-wrap gap-3 mb-6">
@@ -133,15 +139,9 @@ export default function BranchOfficeFemaRbiCompliancePage() {
       {/* QUICK ANSWER + INTRO */}
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4">
-          <div className="rounded-r-xl border-l-4 border-gold bg-[#fffbe6] p-6 mb-12">
-            <h2 className="text-xl font-bold text-gray-900 mb-2">FEMA and RBI Compliance for a Branch Office: The Short Answer</h2>
-            <p className="text-gray-700 leading-relaxed">
-              A branch office in India operates under FEMA and the RBI-approved terms of its Form FNC. It must receive funds through banking channels, stay within permitted activities, file an Annual Activity Certificate from a Chartered Accountant with its AD bank each year, and remit profit only after tax with the proper certificates. AU Corporate, a pan-India firm of Chartered Accountants and Company Secretaries, prepares and files all of this at reasonable fees.
-            </p>
-            <p className="mt-3 text-sm text-gray-500">
+          <p className="mb-10 text-sm text-gray-600">
               Written and reviewed by <AuthorLink className="font-semibold text-gray-700 hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) · Last reviewed: 13 November 2026
             </p>
-          </div>
           <div className="grid sm:grid-cols-2 gap-10">
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-4">FEMA Compliance Without the Penalties</h2>
@@ -313,6 +313,12 @@ export default function BranchOfficeFemaRbiCompliancePage() {
         </div>
       </section>
 
+      <section className="bg-white py-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <RuleSources heading="Sources" ids={["branch-liaison-project", "fema", "companies"]} />
+        </div>
+      </section>
+
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -323,9 +329,9 @@ export default function BranchOfficeFemaRbiCompliancePage() {
             name: "Branch Office FEMA and RBI Compliance",
             description:
               "Form FNC, UIN, Annual Activity Certificate, profit remittance, additional offices, compounding and closure for the India branch office of a foreign company.",
-            provider: { "@type": "Organization", name: "AU Corporate", url: "https://www.theaucorp.com" },
+            provider: { "@id": "https://www.theaucorp.com/#organization" },
             url: "https://www.theaucorp.com/branch-office-fema-rbi-compliance",
-            areaServed: "India",
+            areaServed: SERVICE_AREA,
             serviceType: "Branch Office FEMA and RBI Compliance",
           }),
         }}

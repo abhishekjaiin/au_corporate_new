@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -52,10 +52,10 @@ export default function TransferPricingPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Transfer Pricing Between a Chinese Parent and an Indian Subsidiary: Pricing Components, Equipment and Technology"
+        headline="Transfer Pricing Between a Chinese Parent and an Indian Subsidiary"
         description="How transfer pricing works between China and India: Indian arm's length rules and Form 48, pricing of components, equipment and technology, customs value, Chinese documentation, advance pricing agreements and disputes."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-CN"
       />
@@ -70,12 +70,10 @@ export default function TransferPricingPage() {
 
       <GuideHero
         eyebrow="Tax: transfer pricing"
-        title="Transfer Pricing Between a Chinese Parent and an Indian Subsidiary: Pricing Components, Equipment and Technology"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Transfer Pricing Between a Chinese Parent and an Indian Subsidiary"
+        updated="22 December 2026"
+        answer={
+          <>
           Every transaction between a Chinese parent and its Indian subsidiary must be priced at arm&apos;s
           length for Indian tax. India has no small-company exemption: any international transaction with an
           associated enterprise needs an accountant&apos;s report in Form 48 (previously Form 3CEB), and
@@ -83,8 +81,11 @@ export default function TransferPricingPage() {
           commonest flows are components and equipment bought from the parent, technology licences, and finished
           goods sold back, so customs value, royalties and margins have to be consistent. China has its own
           related-party documentation rules, and the two files must agree.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -143,7 +144,7 @@ export default function TransferPricingPage() {
                 ["Technology licence or know-how from the parent", "Royalty as a percentage of sales or lump sum", "Whether the technology adds value; benchmarks; treaty rate; Press Note 3 conditions"],
                 ["Contract manufacturing for the group", "Cost plus a mark-up from benchmarking", "Margin in line with comparables; capacity and risk allocation"],
                 ["Chinese parent provides management or IT services", "Cost allocation or cost plus", "Actual benefit; duplication; shareholder activity exclusion"],
-                ["Intercompany loan", "Interest rate in line with credit rating and currency", "Arm's length rate; ECB ceiling; interest limitation"],
+                ["Intercompany loan", "Interest rate in line with credit rating and currency", "Arm's length rate; ECB rules; interest limitation"],
                 ["Secondment of Chinese staff", "Reimbursement with or without mark-up", "PE risk and Withholding Tax on reimbursements"],
               ].map((row, i) => (
                 <tr key={row[0]} className={i % 2 === 1 ? "bg-gray-50" : undefined}>
@@ -211,7 +212,7 @@ export default function TransferPricingPage() {
         <p className="text-gray-700 mb-4">When the Indian subsidiary imports components from its Chinese parent, Indian customs can review whether the related-party price is acceptable for duty purposes through the Special Valuation Branch. Keep the customs and transfer pricing analyses consistent, because a low price for transfer pricing and a high price for customs, or the reverse, invites questions from both authorities.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -221,6 +222,7 @@ export default function TransferPricingPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment"]} />
 
         <GuideServiceBox path="/china-to-india/transfer-pricing" />
         <GuideCTA
@@ -229,12 +231,7 @@ export default function TransferPricingPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/china-to-india/faq"
-          seeAllLabel="See all 147 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -258,7 +255,7 @@ export default function TransferPricingPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Chinese
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Chinese
           rules change often; confirm current requirements before acting.
         </p>
       </article>

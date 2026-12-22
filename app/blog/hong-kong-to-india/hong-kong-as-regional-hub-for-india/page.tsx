@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -49,10 +49,10 @@ export default function HongKongAsRegionalHubForIndiaPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Hong Kong as a Regional Headquarters for India: Holding Company, Trading Hub, Treasury and the Principal Purpose Test"
+        headline="Hong Kong as a Regional Headquarters for India"
         description="How groups use a Hong Kong company as a regional holding, trading or treasury hub for India, the substance Indian and Hong Kong tax authorities expect, the treaty principal purpose test, Press Note 3 limits and alternatives."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -67,12 +67,10 @@ export default function HongKongAsRegionalHubForIndiaPage() {
 
       <GuideHero
         eyebrow="Strategy: regional hub"
-        title="Hong Kong as a Regional Headquarters for India: Holding Company, Trading Hub, Treasury and the Principal Purpose Test"
-        updated="26 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Hong Kong as a Regional Headquarters for India"
+        updated="22 December 2026"
+        answer={
+          <>
           Many groups run Asia from Hong Kong: simple company law, a territorial tax system, no exchange
           controls, deep banking and shipping links, and a treaty with India that caps dividends at 5%. A Hong
           Kong hub can hold the Indian subsidiary, sell goods or services to it, or manage treasury. Three
@@ -80,8 +78,11 @@ export default function HongKongAsRegionalHubForIndiaPage() {
           treaty&apos;s principal purpose test and India&apos;s anti-avoidance rules deny benefits to shell
           companies, and Hong Kong&apos;s foreign-sourced income rules tax passive income received without
           substance. Build real people, decisions and premises in Hong Kong, or choose another holding route.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -183,7 +184,7 @@ export default function HongKongAsRegionalHubForIndiaPage() {
         <p className="text-gray-600 leading-relaxed mb-10">Indian banks and regulators look through a Hong Kong holding company to its beneficial owner. If the ultimate owners are in mainland China, Press Note 3 can apply even though the investor is incorporated in Hong Kong.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -193,6 +194,7 @@ export default function HongKongAsRegionalHubForIndiaPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "ecb"]} />
 
         <GuideServiceBox path="/hong-kong-to-india/hong-kong-as-regional-hub-for-india" />
         <GuideCTA
@@ -201,12 +203,7 @@ export default function HongKongAsRegionalHubForIndiaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/hong-kong-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -217,7 +214,8 @@ export default function HongKongAsRegionalHubForIndiaPage() {
         <GuideSources
           sources={[
             { label: "Inland Revenue Department: profits tax (Hong Kong)", href: "https://www.ird.gov.hk/eng/tax/bus_pft.htm" },
-            { label: "Beacon Filing: India-Hong Kong DTAA", href: "https://beaconfiling.com/dtaa/india-hong-kong-dtaa" },
+            { label: "Income Tax Department (India): tax treaty texts", href: "https://incometaxindia.gov.in/Pages/international-taxation/dtaa.aspx" },
+            { label: "Hong Kong IRD: synthesised text of the India treaty (PDF)", href: "https://www.ird.gov.hk/eng/pdf/Synthesised_Text_HKSAR_India.pdf" },
             { label: "Income Tax Department of India", href: "https://www.incometax.gov.in/" },
           ]}
         />
@@ -229,7 +227,7 @@ export default function HongKongAsRegionalHubForIndiaPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
       </article>

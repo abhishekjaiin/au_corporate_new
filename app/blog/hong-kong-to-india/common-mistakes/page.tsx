@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/hong-kong-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Hong Kong companies" },
   { id: "list", label: "Twelve mistakes and fixes" },
+  { id: "what-does-the-most-common-mistake-cost", label: "What does the most common mistake cost?" },
   { id: "how", label: "How to avoid them" },
   { id: "fema-mistakes", label: "What a FEMA mistake costs" },
   { id: "faqs", label: "Frequently asked questions" },
@@ -48,7 +49,7 @@ export default function CommonMistakesPage() {
         headline="Twelve Common Mistakes Hong Kong Companies Make in India and How to Avoid Them"
         description="The most common mistakes of Hong Kong companies entering India: skipping Press Note 3, thin hub structures, late FEMA filings, weak treaty paperwork, secondment tax errors, stale apostilles, unstamped contracts and ignoring the Indian calendar."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -64,18 +65,19 @@ export default function CommonMistakesPage() {
       <GuideHero
         eyebrow="Risk: common mistakes"
         title="Twelve Common Mistakes Hong Kong Companies Make in India and How to Avoid Them"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Most problems for Hong Kong companies entering India come from the same places: assuming a Hong Kong
           parent can use the Automatic Route, building a Hong Kong layer with no substance, missing FEMA
           deadlines, claiming the 5% dividend rate without paperwork, paying the wrong provident fund or tax on
           secondees, and relying on a contract that was never stamped. Each is avoidable with an early checklist
           and one person who owns the Indian calendar.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -184,6 +186,14 @@ export default function CommonMistakesPage() {
           </table>
         </div>
 
+        <h2 id="what-does-the-most-common-mistake-cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does the most common mistake cost?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The most common miss is a late FC-GPR. The Late Submission Fee is ₹7,500 plus 0.025% of the amount for each year of delay. FEMA contraventions that cannot be fixed that way go to compounding, and the penalty in law can reach three times the sum involved (section 13 of FEMA, 1999).
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          On a HKD 2,000,000 share issue reported two years late, the fee would be ₹7,500 plus about HKD 1,000. Diary the 30 days on the day the shares are allotted, not the day the money arrives.
+        </p>
+
         <h2 id="how" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How to avoid them</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
           <li>Run a one-page pre-entry checklist covering approval, structure, funding, documents, people and calendar.</li>
@@ -197,8 +207,15 @@ export default function CommonMistakesPage() {
         </p>
 
 
-        <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
+          To avoid the less obvious mistakes, read <Link href="/hong-kong-to-india/data-protection-pdpo-dpdp" className="text-blue-800 font-semibold hover:underline">Data Protection for Hong Kong Groups in India</Link>,{" "}
+          <Link href="/hong-kong-to-india/goods-via-hong-kong-origin-customs-and-procurement" className="text-blue-800 font-semibold hover:underline">Shipping Goods Through Hong Kong to India</Link>,{" "}
+          <Link href="/hong-kong-to-india/hong-kong-parent-obligations" className="text-blue-800 font-semibold hover:underline">What a Hong Kong Parent Must Do at Home</Link>{" "}
+          and <Link href="/hong-kong-to-india/structure-options" className="text-blue-800 font-semibold hover:underline">Choosing an Indian Structure for a Hong Kong Parent</Link> as well.
+        </p>
+
+        <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -208,6 +225,7 @@ export default function CommonMistakesPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["fema-reporting", "foreign-investment", "fema", "social-security", "arbitration"]} />
 
         <GuideServiceBox path="/hong-kong-to-india/common-mistakes" />
         <GuideCTA
@@ -216,12 +234,7 @@ export default function CommonMistakesPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/hong-kong-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -244,7 +257,7 @@ export default function CommonMistakesPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
       </article>

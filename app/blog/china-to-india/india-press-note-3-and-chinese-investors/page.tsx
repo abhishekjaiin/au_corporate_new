@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -51,7 +51,7 @@ export default function IndiaPressNote3AndChineseInvestorsPage() {
         headline="Press Note 3 for Chinese Companies: When Government Approval Is Needed and What the 2026 Easing Changes"
         description="How India's Press Note 3 (2020) applies to a Chinese parent: prior government approval for investors incorporated in China, the 2026 easing for passive minority land-border ownership, the control test, the 60-day sectors, director clearance and planning."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-CN"
       />
@@ -67,11 +67,9 @@ export default function IndiaPressNote3AndChineseInvestorsPage() {
       <GuideHero
         eyebrow="Approval: Press Note 3"
         title="Press Note 3 for Chinese Companies: When Government Approval Is Needed and What the 2026 Easing Changes"
-        updated="26 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A company incorporated in China, or owned or controlled by Chinese citizens or entities above the
           thresholds, needs the Government of India&apos;s prior approval before it invests in an Indian
           company, in every sector, even those that are otherwise on the Automatic Route. The 2026 amendments to
@@ -79,8 +77,11 @@ export default function IndiaPressNote3AndChineseInvestorsPage() {
           10% invest under the Automatic Route with a report to the RBI. It does not help an investor that is
           itself incorporated in China. Plan for a government approval step before you incorporate or fund an
           Indian subsidiary.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -218,7 +219,7 @@ export default function IndiaPressNote3AndChineseInvestorsPage() {
         <p className="text-gray-600 leading-relaxed mb-10">Applications under Press Note 3 usually go through security review, including MHA clearance from the Ministry of Home Affairs, before the sector ministry decides, so the timeline is longer than for other foreign investors.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -228,6 +229,7 @@ export default function IndiaPressNote3AndChineseInvestorsPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "fema"]} />
 
         <GuideServiceBox path="/china-to-india/india-press-note-3-and-chinese-investors" />
         <GuideCTA
@@ -236,12 +238,7 @@ export default function IndiaPressNote3AndChineseInvestorsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/china-to-india/faq"
-          seeAllLabel="See all 147 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -265,7 +262,7 @@ export default function IndiaPressNote3AndChineseInvestorsPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Chinese
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Chinese
           rules change often; confirm current requirements before acting.
         </p>
       </article>

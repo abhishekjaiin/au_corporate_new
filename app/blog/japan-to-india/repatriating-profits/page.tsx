@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/japan-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Japanese companies" },
   { id: "routes", label: "Ways to send money to Japan" },
+  { id: "when-must-a-declared-dividend-be-paid", label: "When must a declared dividend be paid?" },
   { id: "dividends", label: "Paying a dividend" },
   { id: "fees", label: "Service fees and royalties" },
   { id: "paperwork", label: "The paperwork for each remittance" },
@@ -42,6 +43,7 @@ const faqs = [
   { q: "Is GST due on fees and royalties paid to Japan?", a: "Yes, usually under reverse charge by the Indian subsidiary, with input credit where eligible." },
   { q: "What are Forms 145 and 146?", a: "The online declaration of a payment abroad and the Chartered Accountant's certificate behind it, previously Forms 15CA and 15CB." },
   { q: "Can repatriation start before the first audit?", a: "An interim dividend from current profits can be declared by the board; otherwise service fees and royalties under agreements move money during the year. Each repatriation payment needs Forms 145 and 146." },
+  { q: "Is there tax on dividends paid by the Indian company itself?", a: "No. Since 2020 dividends are taxed in the shareholder's hands, so the company only withholds tax on dividends to the Japanese parent." },
 ]
 
 const relatedCards = [
@@ -60,7 +62,7 @@ export default function RepatriatingProfitsPage() {
         headline="Repatriating Profits to Japan: Dividends, Fees, Royalties, Loans and the Paperwork"
         description="How a Japanese parent receives money from its Indian subsidiary: dividends, service fees, royalties, loans. Forms 145 and 146, Withholding Tax and DTAA relief."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -76,14 +78,15 @@ export default function RepatriatingProfitsPage() {
       <GuideHero
         eyebrow="Repatriate: moving money back"
         title="Repatriating Profits to Japan: Dividends, Fees, Royalties, Loans and the Paperwork"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          Money returns to Japan as dividends, fees for services, royalties, interest or loan repayments. The India-Japan treaty caps Indian tax at 10% on dividends, interest, royalties and fees for technical services, against higher domestic rates, if the parent provides a Japanese Certificate of Residence and Form 41. Dividends that qualify for Japan&apos;s foreign dividend exemption are 95% exempt in Japan, so the Indian 10% is largely the final cost.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Money returns to Japan as dividends, fees for services, royalties, interest or loan repayments. The India-Japan treaty caps Indian tax at 10% on dividends, interest, royalties and fees for technical services, against higher domestic rates, if the parent provides a Japanese Certificate of Residence and Form 41. Dividends that qualify for Japan&apos;s foreign dividend exemption are 95% exempt in Japan, so the Indian 10% is largely the final cost.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -160,6 +163,14 @@ export default function RepatriatingProfitsPage() {
             </tbody>
           </table>
         </div>
+        <h2 id="when-must-a-declared-dividend-be-paid" className="text-2xl font-bold text-gray-900 mt-12 mb-4">When must a declared dividend be paid?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Dividends come only out of profits (section 123 of the Companies Act, 2013) and must be paid within 30 days of declaration (section 127). The Indian company deducts tax before remitting: the domestic rate is 20% plus surcharge and cess unless the treaty rate is lower, supported by a Tax Residency Certificate and Form 41.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          The India-Japan treaty rate is 10%. At 10%, the tax on a dividend of ₹1 crore is ₹10 lakh.
+        </p>
+
         <h2 id="dividends" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Paying a dividend</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           A dividend can only be paid out of profits after the accounts are audited and approved, so a subsidiary in its early loss-making years cannot pay one. The board recommends it, shareholders approve a final dividend, and the company deducts 10% under the treaty when the Certificate of Residence and Form 41 are on file. Because the parent receives the dividend largely tax-free in Japan, groups often prefer dividends once the subsidiary is profitable.
@@ -188,7 +199,7 @@ export default function RepatriatingProfitsPage() {
             <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Repatriation route</th><th scope="col" className="border border-gray-300 p-3 text-left">Indian tax</th><th scope="col" className="border border-gray-300 p-3 text-left">Japanese tax</th></tr></thead>
             <tbody>
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Dividend</th><td className="border border-gray-300 p-3">10% under the treaty</td><td className="border border-gray-300 p-3">95% exempt under the foreign dividend exclusion for a qualifying holding of 25% held six months</td></tr>
-              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share buy-back</th><td className="border border-gray-300 p-3">Taxed as a dividend for the shareholder since 1 October 2024</td><td className="border border-gray-300 p-3">Depends on the Japanese characterisation; take advice</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share buy-back</th><td className="border border-gray-300 p-3">Taxed as a capital gain for the shareholder since 1 April 2026. An additional promoter tax applies where the parent is a promoter, generally from a 10% holding. (From 1 October 2024 to 31 March 2026 the proceeds were taxed as a dividend.)</td><td className="border border-gray-300 p-3">Depends on the Japanese characterisation; take advice</td></tr>
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Royalty or technical fee</th><td className="border border-gray-300 p-3">10% under the treaty; deductible in India at arm&apos;s length</td><td className="border border-gray-300 p-3">Taxable, with a foreign tax credit</td></tr>
               <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Interest on a parent loan</th><td className="border border-gray-300 p-3">10% under the treaty</td><td className="border border-gray-300 p-3">Taxable, with a foreign tax credit</td></tr>
             </tbody>
@@ -237,12 +248,7 @@ export default function RepatriatingProfitsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all Japanese FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Japanese parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -250,6 +256,7 @@ export default function RepatriatingProfitsPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["cgst", "ecb"]} />
         <GuideSources
           sources={[
             { label: "Income Tax Department", href: "https://www.incometax.gov.in" },
@@ -265,7 +272,7 @@ export default function RepatriatingProfitsPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

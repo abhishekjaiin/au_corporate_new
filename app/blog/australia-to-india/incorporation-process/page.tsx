@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/australia-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Australian companies" },
   { id: "documents", label: "Documents from Australia" },
+  { id: "what-must-be-filed-after-the-certificate-of-incorporation", label: "What must be filed after the certificate of incorporation?" },
   { id: "filing", label: "The Indian filing" },
   { id: "after", label: "After the certificate" },
   { id: "time-zones", label: "Working across the time difference" },
@@ -43,8 +44,29 @@ const faqs = [
   { q: "What follows incorporation?", a: "Bank account, capital remittance, allotment, FC-GPR, first auditor, INC-20A and registrations." },
   { q: "What are the MOA and AOA?", a: "The memorandum of association states the company's objects; the articles of association are its internal rules. Both are filed with SPICe+." },
   { q: "Do Australian directors need a DIN?", a: "Yes. Up to three DINs are allotted through SPICe+; each director also needs a digital signature certificate." },
-  { q: "How long does incorporation from Australia take?", a: "About 4 to 6 weeks from the decision to a bank account, if the documents are ready and the name is approved first time." },
+  { q: "How long does incorporation from Australia take?", a: "About 4 to 6 weeks from complete, apostilled documents to a bank account, if the bank is quick and the name is approved first time." },
   { q: "Can we incorporate before we have an office in India?", a: "Yes, using a registered office service, and move to leased premises later." },
+  { q: "Which Indian cities do Australian companies choose?", a: "Bengaluru, Hyderabad, Pune, Chennai, Mumbai and Delhi NCR are common, depending on talent and customers." },
+  { q: "What does the India-Australia ECTA change for investors?", a: "It has cut tariffs on many goods since 29 December 2022, but it does not change India's FDI rules or company law." },
+  { q: "Does an Australian company need government approval to invest in India?", a: "Not in most sectors; investment is on the Automatic Route and Press Note 3 does not apply to Australia." },
+  { q: "Can an Australian company test India before setting up?", a: "Yes, through an employer of record for a small team or a liaison office for representation." },
+  { q: "Is there a CECA between India and Australia?", a: "A broader Comprehensive Economic Cooperation Agreement has been under negotiation to build on the ECTA." },
+  { q: "Do Indian filings need to be in English?", a: "Yes. Indian company filings are in English, which suits Australian documents." },
+  { q: "Can an Australian start-up set up in India?", a: "Yes. There is no minimum capital, and an all-inclusive incorporation fee of USD 750 to USD 1,000 (covering Indian government fees) applies for capital up to ₹10 lakh." },
+  { q: "Can the parent require approval for large spending?", a: "Yes, through reserved matters, an authority matrix and bank mandate limits." },
+  { q: "Is a common seal needed?", a: "No. Indian companies are not required to use a common seal." },
+  { q: "Can the Australian constitution be reused?", a: "No. The Indian company has its own memorandum and articles, though reserved matters can follow group policy." },
+  { q: "Which banks do Australian subsidiaries use in India?", a: "Indian banks for local payments, often alongside banks with Australian relationships for treasury." },
+  { q: "Which registrations follow incorporation?", a: "GST where required, provident fund and ESI as the team grows, professional tax in some states and shops and establishments registration." },
+  { q: "What is a TAN?", a: "The number used to deduct and deposit tax, issued at incorporation." },
+  { q: "Do Australian CFC rules affect the Indian subsidiary?", a: "They must be considered, but active income of an operating Indian company is generally outside attributable income." },
+  { q: "Can the Indian company invest in another Indian company?", a: "Yes, as downstream investment under FEMA pricing and reporting rules." },
+  { q: "Can the subsidiary open offices in other states?", a: "Yes, with GST and labour registrations in each state." },
+  { q: "Can the Indian company export services to Australian customers directly?", a: "Yes, at arm's length if the customers are related, with zero-rated GST where conditions are met." },
+  { q: "Can two Indian group companies merge?", a: "Yes, through a tribunal scheme or the fast-track route for a wholly owned subsidiary." },
+  { q: "Is a registered office needed before incorporation?", a: "Yes, an address with proof; a serviced office can be used initially." },
+  { q: "Why do Australian companies set up in India?", a: "For engineering, technology and finance talent, time-zone overlap with Australian afternoons, a growing Indian market, and sourcing under the India-Australia trade agreement." },
+  { q: "How long does bank account opening take?", a: "Usually one to three weeks after incorporation." },
 ]
 
 const relatedCards = [
@@ -62,7 +84,7 @@ export default function IncorporationProcessPage() {
         headline="Incorporation Process for an Australian-Owned Indian Subsidiary, Step by Step"
         description="The eight steps to incorporate a wholly owned subsidiary in India from Australia: forms, order of steps, typical 4 to 6 week timeline and first 90 days."
         datePublished="2026-10-15"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-AU"
       />
@@ -78,14 +100,15 @@ export default function IncorporationProcessPage() {
       <GuideHero
         eyebrow="Enter: incorporation"
         title="Incorporation Process for an Australian-Owned Indian Subsidiary, Step by Step"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          An Australian Pty Ltd can usually incorporate its Indian subsidiary in 4 to 6 weeks from the day its apostilled documents reach India. Australia has one federal apostille process through DFAT, so the document stage is often quicker than for countries with state-by-state rules. The ASIC company extract, constitution and board resolution are the core documents, and the exact legal name and ACN must match on every Indian form.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          An Australian Pty Ltd can usually incorporate its Indian subsidiary in 4 to 6 weeks from the day its apostilled documents reach India. Australia has one federal apostille process through DFAT, so the document stage is often quicker than for countries with state-by-state rules. The ASIC company extract, constitution and board resolution are the core documents, and the exact legal name and ACN must match on every Indian form.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -159,6 +182,14 @@ export default function IncorporationProcessPage() {
         <p className="text-gray-600 leading-relaxed mb-10">
           Use the exact legal name and ACN from the ASIC extract on every Indian form; small differences such as &apos;Pty Ltd&apos; against &apos;Proprietary Limited&apos; cause queries.
         </p>
+        <h2 id="what-must-be-filed-after-the-certificate-of-incorporation" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What must be filed after the certificate of incorporation?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Three deadlines start at incorporation: appoint the first auditor within 30 days (section 139(6)), issue share certificates within two months (section 56(4)) and file Form INC-20A within 180 days, after the subscribers have paid for their shares (section 10A). Until INC-20A is filed the company cannot start business or borrow.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For an Australian parent the money is the usual cause of delay. The Pty Ltd that subscribes must pay for the shares from its own bank account, and only then can Form INC-20A be filed.
+        </p>
+
         <h2 id="filing" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The Indian filing</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
           <li>Digital Signature Certificates for directors and the subscriber&apos;s signatory.</li>
@@ -272,12 +303,7 @@ export default function IncorporationProcessPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/australia-to-india/faq"
-          seeAllLabel="See all Australian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Australian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -285,6 +311,7 @@ export default function IncorporationProcessPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["apostille", "foreign-investment", "fema-reporting", "companies", "cgst"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
@@ -300,7 +327,7 @@ export default function IncorporationProcessPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

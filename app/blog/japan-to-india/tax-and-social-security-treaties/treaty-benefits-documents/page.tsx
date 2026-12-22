@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -36,6 +36,12 @@ const faqs = [
   { q: "Can the Japanese parent file Form 41 without an Indian PAN?", a: "The portal requires a PAN or a non-resident registration, so the parent usually obtains one." },
   { q: "Which payments benefit from the 10% rate?", a: "Dividends, interest, royalties and fees for technical services paid to a Japanese resident beneficial owner." },
   { q: "Is Form 10F still needed?", a: "Its replacement, Form 41, is. The content and purpose are the same as the former Form 10F." },
+  { q: "Which Indian section covers Withholding Tax on payments to non-residents?", a: "Section 393 of the Income-tax Act, 2025 (previously Section 195)." },
+  { q: "What is beneficial ownership?", a: "It means the recipient is the real owner of the income and not a conduit." },
+  { q: "Is a Japanese-language certificate accepted?", a: "Keep an English translation with the original, because Indian payers and officers usually need it." },
+  { q: "What document proves Japanese residence?", a: "A certificate of residence issued by the Japanese tax office." },
+  { q: "Which forms go with the remittance?", a: "Form 145 (previously Form 15CA) and, where required, a Chartered Accountant's Form 146 (previously Form 15CB)." },
+  { q: "What if the payer deducts tax at the higher rate?", a: "You may claim a refund in India, but it takes time. Provide documents before payment to avoid this." },
 ]
 
 const relatedCards = [
@@ -53,7 +59,7 @@ export default function TreatyBenefitsDocumentsPage() {
         headline="How to Claim India-Japan Treaty Benefits: Certificate of Residence, Form 41 and Beneficial Ownership"
         description="Documents a Japanese company needs to claim India-Japan treaty rates: certificate of residence, Form 41 (previously Form 10F) and no-PE declaration."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -70,14 +76,15 @@ export default function TreatyBenefitsDocumentsPage() {
       <GuideHero
         eyebrow="Treaties: claiming relief"
         title="How to Claim India-Japan Treaty Benefits: Certificate of Residence, Form 41 and Beneficial Ownership"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          To pay a Japanese company at the 10% India-Japan treaty rate, the Indian payer needs proof that the recipient is resident in Japan and entitled to the treaty: a Certificate of Residence from the Japanese tax office covering the payment date, Form 41 (previously Form 10F) filed on the Indian portal, and usually declarations of beneficial ownership and no permanent establishment. Without them, the payer must deduct tax at the higher domestic rate.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          To pay a Japanese company at the 10% India-Japan treaty rate, the Indian payer needs proof that the recipient is resident in Japan and entitled to the treaty: a Certificate of Residence from the Japanese tax office covering the payment date, Form 41 (previously Form 10F) filed on the Indian portal, and usually declarations of beneficial ownership and no permanent establishment. Without them, the payer must deduct tax at the higher domestic rate.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -193,12 +200,7 @@ export default function TreatyBenefitsDocumentsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all Japanese FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Japanese parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -206,6 +208,7 @@ export default function TreatyBenefitsDocumentsPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["foreign-investment", "companies"]} />
         <GuideSources
           sources={[
             { label: "Income Tax Department: Form 41", href: "https://www.incometax.gov.in" },
@@ -221,7 +224,7 @@ export default function TreatyBenefitsDocumentsPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

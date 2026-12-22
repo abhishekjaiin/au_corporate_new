@@ -23,7 +23,9 @@ export function GuideHeroFacts() {
       : { title: service.name, body: "Handled end to end by our Chartered Accountants" },
     { title: "Free First Consultation", body: "A Chartered Accountant reviews your plan" },
     { title: "Fixed Written Quote", body: "Agreed before any work starts" },
-    named
+    service.key === "digitaltax"
+      ? { title: "Current Client: Meshy AI", body: "An AI 3D model generator" }
+      : named
       ? { title: `For Companies from ${named}`, body: "Parent documents, treaty position and head-office reporting covered" }
       : { title: "Clients from 10+ Countries", body: "Parent companies across the Americas, Europe, the Middle East and Asia" },
   ]

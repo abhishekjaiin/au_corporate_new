@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -37,6 +37,7 @@ const faqs = [
   { q: "Is there a mutual agreement procedure between India and Singapore?", a: "Yes. A taxpayer can present a case to the competent authority within three years of first notification of the action. India has not accepted MLI mandatory arbitration, so the process has no binding backstop." },
   { q: "Has the India-Singapore treaty been changed by the MLI?", a: "Yes. Both countries ratified the MLI. India's withholding-tax changes took effect from 1 January 2020 and other taxes from 1 April 2020. The principal purpose test now applies alongside Article 24A." },
   { q: "Does Singapore tax dividends received from an Indian subsidiary?", a: "Foreign-sourced dividends received in Singapore can qualify for exemption if conditions on the headline tax rate and subjection to tax in the source country are met. Check with your Singapore tax adviser." },
+  { q: "Is there a tax treaty between India and Singapore?", a: "Yes, the 1994 India-Singapore double taxation agreement, amended by protocols in 2005, 2011 and 2016 and by the Multilateral Instrument. It caps Indian withholding on dividends at 10% (25% holding) or 15%, and on interest at 10% for banks or 15%." },
 ]
 
 const relatedCards = [
@@ -54,7 +55,7 @@ export default function IndiaSingaporeDtaaPage() {
         headline="The India-Singapore Tax Treaty (DTAA), Article by Article: India as Source State, Singapore as Residence State"
         description="The India-Singapore double taxation agreement explained article by article from the Singapore parent's point of view: rates table, permanent establishment, share gains, limitation of benefits and how to claim."
         datePublished="2026-10-21"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-SG"
       />
@@ -70,11 +71,9 @@ export default function IndiaSingaporeDtaaPage() {
       <GuideHero
         eyebrow="Tax: the India-Singapore DTAA"
         title="The India-Singapore Tax Treaty (DTAA), Article by Article: India as Source State, Singapore as Residence State"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Under the India-Singapore double taxation agreement (signed 24 January 1994), India, as the source
           state, may tax a dividend paid to a Singapore parent at up to 10% where the parent holds at least 25%
           of the shares (15% otherwise), interest at up to 10% for banks and 15% for others, and royalties and
@@ -82,8 +81,11 @@ export default function IndiaSingaporeDtaaPage() {
           establishment, and since 2017 it may tax gains on Indian shares acquired on or after 1 April 2017.
           Singapore, as the residence state, taxes the parent on a territorial basis and has no capital gains
           tax, so treaty relief matters most for withholding and for gains.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -269,7 +271,7 @@ export default function IndiaSingaporeDtaaPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -279,6 +281,7 @@ export default function IndiaSingaporeDtaaPage() {
           and the{" "}
           <a href="https://www.sal.org.sg/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Singapore Academy of Law (apostilles)</a>.
         </p>
+        <RuleSources ids={["arbitration"]} />
 
         <GuideServiceBox path="/singapore-to-india/india-singapore-dtaa" />
         <GuideCTA
@@ -287,12 +290,7 @@ export default function IndiaSingaporeDtaaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/singapore-to-india/faq"
-          seeAllLabel="See all 143 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -305,7 +303,8 @@ export default function IndiaSingaporeDtaaPage() {
             { label: "IRAS: protocols amending the Singapore-India DTA", href: "https://www.iras.gov.sg/media/docs/default-source/dtas/protocol-amending-singapore-india-dta-(ratified)(mli)(1-oct-2019).pdf?sfvrsn=dd28a790_0" },
             { label: "IRAS: Avoidance of double taxation agreements", href: "https://www.iras.gov.sg/" },
             { label: "VJM Global: Singapore-India tax treaty guide (secondary source)", href: "https://www.vjmglobal.com/feeds/blog/singapore-india-tax-treaty" },
-            { label: "Beacon Filing: India-Singapore DTAA (secondary source)", href: "https://beaconfiling.com/dtaa/india-singapore-dtaa" },
+            { label: "Income Tax Department (India): tax treaty texts", href: "https://incometaxindia.gov.in/Pages/international-taxation/dtaa.aspx" },
+            { label: "IRAS: list of Singapore tax treaties", href: "https://www.iras.gov.sg/taxes/international-tax/international-tax-agreements-concluded-by-singapore/list-of-dtas-limited-dtas-and-eoi-arrangements" },
             { label: "Income Tax Department of India", href: "https://www.incometax.gov.in/" },
           ]}
         />
@@ -318,7 +317,7 @@ export default function IndiaSingaporeDtaaPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Singapore
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
       </article>

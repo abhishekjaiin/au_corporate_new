@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -44,6 +44,11 @@ const faqs = [
   { q: "What documents does a new Indian employee provide?", a: "PAN, Aadhaar, bank details, any existing provident fund account number and details of income from a previous employer in the year." },
   { q: "When must salaries be paid in India?", a: "Under the labour codes, wages are generally paid by the 7th of the following month, or earlier where the contract or state rules say so." },
   { q: "Is a probation period allowed?", a: "Yes. Indian contracts commonly set three to six months of probation, with a shorter notice period during it." },
+  { q: "When can the first employee be hired?", a: "Once the company is incorporated and payroll and bank accounts are set up." },
+  { q: "Do Indian employees need written contracts?", a: "Yes, setting out pay, hours, leave and notice under the labour codes." },
+  { q: "Can payroll be run from Australia?", a: "Indian payroll applies Indian tax and social security rules, so it is run in India with reporting to Australia." },
+  { q: "Can Indian employees join the Australian share plan?", a: "Yes, subject to Indian tax, FEMA and Australian securities law." },
+  { q: "What happens to employees on closure?", a: "Their dues, including gratuity, must be paid before the company can close." },
 ]
 
 const relatedCards = [
@@ -62,7 +67,7 @@ export default function HiringAndPayrollPage() {
         headline="Hiring and Payroll in India for Australian Companies: Contracts, PF, ESI and Gratuity"
         description="How Australian companies hire in India: employment contracts, provident fund, ESI, gratuity, professional tax, payroll steps and India's labour codes."
         datePublished="2026-10-15"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-AU"
       />
@@ -78,14 +83,15 @@ export default function HiringAndPayrollPage() {
       <GuideHero
         eyebrow="Launch: people and payroll"
         title="Hiring and Payroll in India for Australian Companies: Contracts, PF, ESI and Gratuity"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          Indian staff of an Australian-owned subsidiary are employed under Indian law, not Fair Work or modern awards. Payroll deducts income tax monthly, pays provident fund in place of superannuation, adds ESI for lower-paid staff, and accrues gratuity, payable after five years of service. The four labour codes set wage, hours and termination rules, and state shops and establishments laws add local requirements.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Indian staff of an Australian-owned subsidiary are employed under Indian law, not Fair Work or modern awards. Payroll deducts income tax monthly, pays provident fund in place of superannuation, adds ESI for lower-paid staff, and accrues gratuity, payable after five years of service. The four labour codes set wage, hours and termination rules, and state shops and establishments laws add local requirements.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -105,7 +111,7 @@ export default function HiringAndPayrollPage() {
                 ["Instead of workers' compensation", "ESI for employees earning up to ₹21,000 a month; employer liability rules otherwise"],
                 ["Long service", "Gratuity after five years of continuous service"],
                 ["Leave", "Under state shops and establishments rules and the labour codes"],
-                ["Labour codes", "Four codes reported in force from 21 November 2025; wages at least 50% of total pay"],
+                ["Labour codes", "Four codes in force since 21 November 2025; wages at least 50% of total pay"],
                 ["Tax deposit", "By the 7th of the following month"],
               ].map(([k, v]) => (
                 <tr key={k} className="odd:bg-secondary/30">
@@ -251,12 +257,7 @@ export default function HiringAndPayrollPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/australia-to-india/faq"
-          seeAllLabel="See all Australian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Australian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -264,6 +265,7 @@ export default function HiringAndPayrollPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["social-security", "wages"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Labour and Employment", href: "https://labour.gov.in" },
@@ -279,7 +281,7 @@ export default function HiringAndPayrollPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

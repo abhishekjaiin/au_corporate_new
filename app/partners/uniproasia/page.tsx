@@ -150,7 +150,7 @@ export default function UniproAsiaPartnerPage() {
             AU Corporate &times; UniproAsia
           </p>
           <h1 className="text-4xl sm:text-5xl font-bold leading-tight">
-            Your Partner Beyond India: Hong Kong, Singapore &amp; China
+            UniproAsia: Our Partner for Hong Kong, Singapore and China
           </h1>
           <p className="mt-5 text-lg text-white/85">
             AU Corporate partners with UniproAsia to support clients expanding

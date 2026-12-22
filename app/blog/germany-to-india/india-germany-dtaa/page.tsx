@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -36,6 +36,7 @@ const faqs = [
   { q: "Are royalties and technical fees taxed at the same rate?", a: "Yes, at 10% each under the DTAA. Whether a payment is a technical fee depends on the DTAA definition." },
   { q: "How is Indian tax relieved in Germany?", a: "Under Article 23 by credit or exemption depending on the income, and domestic law exempts 95% of qualifying dividends and share gains of corporations. Your German adviser should confirm the result for your structure." },
   { q: "Is there a mutual agreement procedure?", a: "Yes. A case can be presented within three years of the first notification of the action. The EU Arbitration Convention does not apply to India." },
+  { q: "Is there a tax treaty between India and Germany?", a: "Yes, the India-Germany double taxation agreement signed on 19 June 1995 and in force since 26 October 1996. It sets a flat 10% rate on dividends, interest, royalties and fees for technical services. Confirm the current text and any protocol with your adviser." },
 ]
 
 const relatedCards = [
@@ -53,7 +54,7 @@ export default function IndiaGermanyDtaaPage() {
         headline="The India-Germany Tax Treaty (DTAA), Article by Article: India as Source State, Germany as Residence State"
         description="The India-Germany double taxation agreement explained article by article from the German parent's point of view: the flat 10% rates table, permanent establishment, share gains, relief and how to claim."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -69,11 +70,9 @@ export default function IndiaGermanyDtaaPage() {
       <GuideHero
         eyebrow="Tax: the India-Germany DTAA"
         title="The India-Germany Tax Treaty (DTAA), Article by Article: India as Source State, Germany as Residence State"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Under the India-Germany double taxation agreement (signed 19 June 1995, in force 26 October 1996),
           India, as the source state, may tax dividends, interest, royalties and fees for technical services
           paid to a German parent at no more than 10%, a flat rate with no shareholding tiers. It taxes the
@@ -81,8 +80,11 @@ export default function IndiaGermanyDtaaPage() {
           after six months, and the secondary sources we checked describe no separate services PE clause.
           Germany, as the residence state, relieves Indian tax and, for a qualifying GmbH, exempts 95% of
           dividends from an Indian subsidiary under domestic law.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -259,7 +261,7 @@ export default function IndiaGermanyDtaaPage() {
         <p className="text-gray-700 mb-4">The German certificate of residence from the Finanzamt serves as the tax residency certificate (TRC) the Indian payer needs before applying the treaty rate.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -269,6 +271,7 @@ export default function IndiaGermanyDtaaPage() {
           and the{" "}
           <a href="https://www.bundesbank.de/en" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Deutsche Bundesbank</a>.
         </p>
+        <RuleSources ids={["arbitration"]} />
 
         <GuideServiceBox path="/germany-to-india/india-germany-dtaa" />
         <GuideCTA
@@ -277,12 +280,7 @@ export default function IndiaGermanyDtaaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/germany-to-india/faq"
-          seeAllLabel="See all 146 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -292,9 +290,8 @@ export default function IndiaGermanyDtaaPage() {
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
         <GuideSources
           sources={[
-            { label: "Beacon Filing: India-Germany DTAA guide (secondary source)", href: "https://beaconfiling.com/dtaa/india-germany-dtaa" },
+            { label: "Income Tax Department (India): tax treaty texts", href: "https://incometaxindia.gov.in/Pages/international-taxation/dtaa.aspx" },
             { label: "India Law Offices: India-Germany DTAA (secondary source)", href: "https://www.indialawoffices.com/legal-articles/india-germany-dtaa" },
-            { label: "Beacon Filing: Germany-India DTAA practical tax planning (secondary source)", href: "https://beaconfiling.com/blog/germany-india-dtaa-practical-tax-planning" },
             { label: "German Federal Central Tax Office (BZSt)", href: "https://www.bzst.de/EN/" },
             { label: "Income Tax Department of India", href: "https://www.incometax.gov.in/" },
           ]}
@@ -308,7 +305,7 @@ export default function IndiaGermanyDtaaPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and German
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and German
           rules change often; confirm current requirements before acting.
         </p>
       </article>

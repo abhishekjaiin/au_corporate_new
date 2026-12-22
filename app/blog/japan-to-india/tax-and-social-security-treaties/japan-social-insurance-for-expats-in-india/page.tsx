@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -50,7 +50,7 @@ export default function JapanSocialInsuranceForExpatsInIndiaPage() {
         headline="Japanese Social Insurance for Employees Sent to India: Pension, Health and Employment Insurance"
         description="What happens to Japanese pension, health and employment insurance when an employee is sent to India: the Certificate of Coverage and who pays what."
         datePublished="2026-10-20"
-        dateModified="2026-10-20"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -67,18 +67,19 @@ export default function JapanSocialInsuranceForExpatsInIndiaPage() {
       <GuideHero
         eyebrow="Treaties: Japanese side"
         title="Japanese Social Insurance for Employees Sent to India: Pension, Health and Employment Insurance"
-        updated="20 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           When a Japanese company sends an employee to India, Japanese pension coverage generally continues for
           the initial five years under the Japan-India agreement, proved by a Certificate of Coverage. The
           agreement covers pensions only, so health insurance and employment insurance depend on Japanese rules
           and on whether the employee stays on the Japanese payroll. Confirm each system with a Japanese social
           insurance adviser before the assignment.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -208,7 +209,7 @@ export default function JapanSocialInsuranceForExpatsInIndiaPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources: the{" "}
           <a href="https://www.nenkin.go.jp/international/agreement/noteseach/notesindia.html" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Japan Pension Service</a>,
           the{" "}
@@ -216,6 +217,7 @@ export default function JapanSocialInsuranceForExpatsInIndiaPage() {
           and the{" "}
           <a href="https://www.epfindia.gov.in" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Employees&apos; Provident Fund Organisation</a>.
         </p>
+        <RuleSources ids={["social-security", "immigration"]} />
 
         <GuideServiceBox path="/japan-to-india/tax-and-social-security-treaties/japan-social-insurance-for-expats-in-india" />
         <GuideCTA
@@ -224,12 +226,7 @@ export default function JapanSocialInsuranceForExpatsInIndiaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/tax-and-social-security-treaties/faq"
-          seeAllLabel="Treaty and social security FAQs"
-          seeAllDescription="50 plain answers on the India-Japan tax treaty, withholding rates, expat tax and the social security agreement."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -253,7 +250,7 @@ export default function JapanSocialInsuranceForExpatsInIndiaPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 20 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

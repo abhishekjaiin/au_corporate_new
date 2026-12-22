@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/germany-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for German companies" },
   { id: "roles", label: "Who does what" },
+  { id: "what-must-be-filed-after-the-certificate-of-incorporation", label: "What must be filed after the certificate of incorporation?" },
   { id: "german-papers", label: "The German paper trail" },
   { id: "indian-steps", label: "The Indian steps" },
   { id: "calendar", label: "Fitting it around German holidays and approvals" },
@@ -46,6 +47,21 @@ const faqs = [
   { q: "When are PAN and TAN issued?", a: "With the certificate of incorporation." },
   { q: "Can a GmbH & Co. KG be the shareholder?", a: "Yes, but its tax treatment as a partnership needs a German review before it holds Indian shares." },
   { q: "Do German directors need to travel to India?", a: "No. They sign digitally; some banks ask to meet a signatory by video when opening the account." },
+  { q: "Can a German resident be a director of an Indian company?", a: "Yes, once they hold a Director Identification Number and a Digital Signature Certificate. The company still needs at least one Resident Director." },
+  { q: "What accounting standards does an Indian subsidiary follow?", a: "The Companies Act, 2013 and, above the thresholds, Indian Accounting Standards (Ind AS), which are converged with IFRS. A German parent preparing HGB or IFRS group accounts will need a bridge for consolidation." },
+  { q: "Is there a social security agreement between India and Germany?", a: "Yes. It was signed on 8 October 2008 and in force from 1 October 2009. A detached employee can stay in the home system for up to 48 months, with a 12-month extension, on a certificate of coverage." },
+  { q: "Does the India-EU free trade agreement change how I set up?", a: "Not yet. It was signed on 16 December 2026 but is not in force, and it has no investment protection chapter. Company law, FEMA and tax rules for the subsidiary are unchanged." },
+  { q: "Can the Indian subsidiary employ German nationals?", a: "Yes, with an employment visa and registration, and with attention to tax and the Social Security Agreement. See the guides on relocating staff and the employees guide." },
+  { q: "Can a GmbH & Co. KG or an individual set up an Indian subsidiary?", a: "Yes. A partnership or an individual can be a shareholder, with additional documents and review. The tax and treaty position depends on the structure, so confirm it before investing." },
+  { q: "What happens if the Indian subsidiary is sued?", a: "The claim is against the subsidiary, not the German parent, subject to the usual exceptions. The contract terms, insurance and arbitration clause shape how the dispute is handled." },
+  { q: "When must the Indian subsidiary file INC-20A?", a: "Within 180 days of incorporation, confirming that the subscribers have paid for their shares." },
+  { q: "Can the German parent be the only shareholder of the Indian company?", a: "A private limited company needs at least two shareholders, so a wholly owned subsidiary uses a nominee or a group company as the second, holding one share." },
+  { q: "What is the fee for setting up an Indian subsidiary?", a: "AU Corporate's fee is USD 750 to USD 1,000, all-inclusive, for share capital up to ₹10 lakh (₹10 lakh is about €9,400 at an indicative ₹106.3 per euro on 23 October 2026). The costing depends on your plan." },
+  { q: "Does a German company need to send anyone to India to set up a subsidiary?", a: "No. The filing is online. Directors need Digital Signature Certificates and identity documents that are notarised and apostilled. India is three and a half to four and a half hours ahead of Germany, depending on daylight saving, so calls need planning but are easy." },
+  { q: "Do German directors need to visit India to incorporate the subsidiary?", a: "No. The filing is online. Directors need digital signatures and notarised identity documents, and the time difference is only three and a half to four and a half hours." },
+  { q: "What is SPICe+?", a: "The integrated online incorporation form of the Ministry of Corporate Affairs, which can also apply for PAN, TAN and other registrations together." },
+  { q: "Does the capital have to come from the parent's own bank account?", a: "Yes. Remit from the account of the foreign investor through the banking channel. A payment from a third party can cause the bank to reject the receipt for FEMA purposes." },
+  { q: "What are the two RBI deadlines after the capital arrives?", a: "Allot the shares within 60 days of receiving the funds, then file Form FC-GPR within 30 days of allotment." },
 ]
 
 const relatedCards = [
@@ -63,7 +79,7 @@ export default function IncorporationStepsPage() {
         headline="Incorporating a Subsidiary in India from Germany: Who Does What, in What Order"
         description="A split plan for a German parent forming an Indian private limited company: what the German team does, what the Indian team does, SPICe+, bank account, FC-GPR and the first 180 days."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -79,14 +95,15 @@ export default function IncorporationStepsPage() {
       <GuideHero
         eyebrow="Setup: the step-by-step plan"
         title="Incorporating a Subsidiary in India from Germany: Who Does What, in What Order"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          A German GmbH or AG can incorporate its Indian subsidiary in about 4 to 6 weeks from the day its documents are ready. Germany has no single apostille office, so each document goes to the right Landgericht after notarisation, and every document needs a sworn English translation. The Indian side, digital signatures and the SPICe+ filing, can be prepared in parallel and usually takes 7 to 15 working days once the papers arrive.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          A German GmbH or AG can incorporate its Indian subsidiary in about 4 to 6 weeks from the day its documents are ready. Germany has no single apostille office, so each document goes to the right Landgericht after notarisation, and every document needs a sworn English translation. The Indian side, digital signatures and the SPICe+ filing, can be prepared in parallel and usually takes 7 to 15 working days once the papers arrive.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -162,6 +179,14 @@ export default function IncorporationStepsPage() {
             </tbody>
           </table>
         </div>
+        <h2 id="what-must-be-filed-after-the-certificate-of-incorporation" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What must be filed after the certificate of incorporation?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Three deadlines start at incorporation: appoint the first auditor within 30 days (section 139(6)), issue share certificates within two months (section 56(4)) and file Form INC-20A within 180 days, after the subscribers have paid for their shares (section 10A). Until INC-20A is filed the company cannot start business or borrow.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For a German parent the money is the usual cause of delay. The GmbH or AG that subscribes must pay for the shares from its own bank account, and only then can Form INC-20A be filed.
+        </p>
+
         <h2 id="german-papers" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The German paper trail</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
           <li>Order a fresh Handelsregister extract; Indian authorities expect recent documents.</li>
@@ -263,12 +288,7 @@ export default function IncorporationStepsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/germany-to-india/faq"
-          seeAllLabel="See all German FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for German parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -276,6 +296,7 @@ export default function IncorporationStepsPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["apostille", "fema-reporting", "companies", "foreign-investment"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
@@ -291,7 +312,7 @@ export default function IncorporationStepsPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

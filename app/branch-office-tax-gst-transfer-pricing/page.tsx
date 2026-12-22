@@ -1,3 +1,6 @@
+import { RuleSources } from "@/components/guide/RuleSources"
+import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
+import { SERVICE_AREA } from "@/lib/guides/guide-services"
 import Link from "@/components/SiteLink"
 import { InquiryTrigger } from "@/components/InquiryTrigger"
 import { Breadcrumb } from "@/components/Breadcrumb"
@@ -8,7 +11,7 @@ import { AuthorLink } from "@/components/AuthorLink"
 const heroChecklist = [
   { title: "Foreign Company Rate", body: "About 36.4% to 38.22% effective" },
   { title: "GST Head Office Review", body: "Distinct person rules checked" },
-  { title: "Remittance Paperwork", body: "Forms 15CA and 15CB" },
+  { title: "Remittance Paperwork", body: "Forms 145 and 146 (previously 15CA and 15CB)" },
   { title: "Treaty Support Included", body: "Across multiple countries" },
 ]
 
@@ -26,7 +29,7 @@ const taxAreas = [
   { tag: "Every Month and Quarter", title: "TDS Compliance", body: "Deduction, deposit and quarterly returns." },
   { tag: "Every Month", title: "GST Registration and Returns", body: "Registration, returns and input credit, with analysis of head office supplies." },
   { tag: "Every Year", title: "Transfer Pricing and Profit Attribution", body: "Form 3CEB and documentation for group dealings." },
-  { tag: "When Profit Goes Abroad", title: "Remittance Tax Compliance", body: "Forms 15CA and 15CB and treaty rates for each remittance." },
+  { tag: "When Profit Goes Abroad", title: "Remittance Tax Compliance", body: "Forms 145 and 146 (previously 15CA and 15CB) and treaty rates for each remittance." },
   { tag: "When an Expat Joins", title: "Expat Taxation", body: "Residence, salary tax, treaty relief and returns." },
   { tag: "When a Notice Arrives", title: "Assessments, Appeals and GST Litigation", body: "Representation before tax and GST authorities and tribunals." },
   { tag: "Before a Doubtful Transaction", title: "DTAA and Advance Ruling Opinions", body: "Treaty opinions and advance rulings for certainty before you act." },
@@ -77,7 +80,7 @@ const faqs = [
   { q: "Can a branch office claim GST export benefits on services to its head office?", a: "Usually not. Under GST, a branch and its head office abroad are treated as distinct persons, so services between them are generally not zero-rated exports. AU Corporate reviews each arrangement before invoicing." },
   { q: "Does GST apply on services received from the head office?", a: "Often yes. Under GST, services a branch receives from its head office abroad can be an import of services, taxed on reverse charge, with input credit where allowed. AU Corporate analyses the position for each type of charge." },
   { q: "What is TDS and which payments does a branch office deduct it on?", a: "TDS is tax deducted at source. A branch deducts it on salaries, rent, fees to professionals and vendors and payments abroad, deposits it with the government and files quarterly returns. AU Corporate calculates, deposits and files." },
-  { q: "What tax paperwork is needed to remit money to the head office?", a: "Payments to the head office such as fees, royalties or interest need tax analysis, a withholding rate under the treaty where it applies, and Forms 15CA and 15CB. Profit remittance needs a Chartered Accountant's certificate. AU Corporate prepares them." },
+  { q: "What tax paperwork is needed to remit money to the head office?", a: "Payments to the head office such as fees, royalties or interest need tax analysis, a withholding rate under the treaty where it applies, and Forms 145 and 146 (previously 15CA and 15CB). Profit remittance needs a Chartered Accountant's certificate. AU Corporate prepares them." },
   { q: "How does a tax treaty help a foreign company with a branch office?", a: "India has tax treaties with most countries, including Russia and Sri Lanka, which can reduce tax on certain payments and decide how a permanent establishment is taxed. A tax residency certificate and Form 10F are usually needed. AU Corporate prepares the documents and opinions." },
   { q: "How are expats working in a branch office taxed in India?", a: "An expat's salary for work done here is taxable here, whoever pays it, and the residence status, treaty and social security position matter. AU Corporate reviews each expat, deducts tax where needed and prepares their returns." },
   { q: "Can AU Corporate represent a branch office in tax and GST disputes?", a: "Yes. AU Corporate replies to notices and represents the branch before the Assessing Officer, Transfer Pricing Officer, Dispute Resolution Panel, CIT(A) and ITAT, and handles GST notices, appeals and refunds. AU Corporate handles this for foreign companies from more than 10 countries, including the USA, UK, Singapore, Australia, Germany, Japan and China. Fees are agreed in writing." },
@@ -100,7 +103,10 @@ export default function BranchOfficeTaxGstTransferPricingPage() {
               <h1 className="mb-4 mt-3 text-4xl font-bold md:text-5xl leading-tight">
                 Tax, GST and Transfer Pricing for Your India Branch Office
               </h1>
-              <p className="mb-6 text-xl leading-relaxed text-white/85 max-w-2xl">
+              <GuideAnswerBox title="Short answer">
+              A branch office in India is taxed as a foreign company, at 35 percent plus surcharge and cess, on profits attributable to its Indian business. It must deduct TDS, pay advance tax, file a return, register for GST, and treat its head office as a distinct person under GST. AU Corporate, a pan-India firm of Chartered Accountants, prepares and files each of these and represents the branch office in disputes.
+              </GuideAnswerBox>
+              <p className="mb-6 text-lg leading-relaxed text-white/85 max-w-2xl">
                 Income tax, GST, TDS, transfer pricing, treaty opinions, remittance tax compliance and expat tax for the branch office of a foreign company.
               </p>
               <div className="flex flex-wrap gap-3 mb-6">
@@ -133,15 +139,12 @@ export default function BranchOfficeTaxGstTransferPricingPage() {
       {/* QUICK ANSWER + INTRO */}
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4">
-          <div className="rounded-r-xl border-l-4 border-gold bg-[#fffbe6] p-6 mb-12">
-            <h2 className="text-xl font-bold text-gray-900 mb-2">Tax, GST and Transfer Pricing for a Branch Office: The Short Answer</h2>
-            <p className="text-gray-700 leading-relaxed">
-              A branch office in India is taxed as a foreign company, at 35 percent plus surcharge and cess, on profits attributable to its Indian business. It must deduct TDS, pay advance tax, file a return, register for GST, and treat its head office as a distinct person under GST. AU Corporate, a pan-India firm of Chartered Accountants, prepares and files each of these and represents the branch office in disputes.
-            </p>
-            <p className="mt-3 text-sm text-gray-500">
+          <p className="mb-4 rounded-lg border border-gray-200 bg-gray-50 p-4 text-sm leading-relaxed text-gray-700">
+            Policy note, checked December 2026: branch, liaison and project offices are governed by the FEMA Regulations of 2016. In October 2025 the RBI published a draft that would remove the profit and net-worth tests. We found no final version, so the current tests still apply.
+          </p>
+          <p className="mb-10 text-sm text-gray-600">
               Written and reviewed by <AuthorLink className="font-semibold text-gray-700 hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) · Last reviewed: 13 November 2026
             </p>
-          </div>
           <div className="grid sm:grid-cols-2 gap-10">
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-4">Tax Compliance That Matches Your Head Office Expectations</h2>
@@ -317,6 +320,12 @@ export default function BranchOfficeTaxGstTransferPricingPage() {
         </div>
       </section>
 
+      <section className="bg-white py-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <RuleSources heading="Sources" ids={["branch-liaison-project", "cgst", "companies", "fema"]} />
+        </div>
+      </section>
+
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -327,9 +336,9 @@ export default function BranchOfficeTaxGstTransferPricingPage() {
             name: "Branch Office Tax, GST and Transfer Pricing",
             description:
               "Tax rate, advance tax, TDS, GST, transfer pricing, permanent establishment, treaty relief and litigation for the India branch office of a foreign company.",
-            provider: { "@type": "Organization", name: "AU Corporate", url: "https://www.theaucorp.com" },
+            provider: { "@id": "https://www.theaucorp.com/#organization" },
             url: "https://www.theaucorp.com/branch-office-tax-gst-transfer-pricing",
-            areaServed: "India",
+            areaServed: SERVICE_AREA,
             serviceType: "Branch Office Tax, GST and Transfer Pricing",
           }),
         }}

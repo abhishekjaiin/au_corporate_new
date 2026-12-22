@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/russia-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Russian companies" },
   { id: "route", label: "Which route applies" },
+  { id: "what-changed-in-2026", label: "What changed in 2026?" },
   { id: "sectors", label: "Sectors that matter to Russian investors" },
   { id: "beneficial", label: "Beneficial ownership and the land-border test" },
   { id: "practical", label: "The practical obstacles" },
@@ -51,7 +52,7 @@ export default function IndiaFdiRulesForRussianCompaniesPage() {
         headline="Can a Russian Company Invest in India? Automatic Route, Sector Caps, Defence and Sensitive Sectors, and the Real Obstacles"
         description="How India's FDI rules apply to a Russian parent: Press Note 3 covers land-border countries and Russia is not one, the Automatic Route and sector caps, defence and nuclear limits, beneficial ownership checks and why sanctions and payments are the practical hurdles."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -67,11 +68,9 @@ export default function IndiaFdiRulesForRussianCompaniesPage() {
       <GuideHero
         eyebrow="Approval: FDI route"
         title="Can a Russian Company Invest in India? Automatic Route, Sector Caps, Defence and Sensitive Sectors, and the Real Obstacles"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Russia does not share a land border with India, so Press Note 3 (2020) does not apply to a Russian
           company merely because it is Russian. A Russian parent can invest under the Automatic Route in sectors
           that allow it, subject to the usual sector caps and RBI reporting, and needs government approval only
@@ -80,8 +79,11 @@ export default function IndiaFdiRulesForRussianCompaniesPage() {
           channels, Indian bank due diligence and Russian outbound investment controls. Confirm the beneficial
           ownership chain first, because a Russian company with a land-border country shareholder can be caught
           by Press Note 3 through the beneficial-owner test.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -143,6 +145,11 @@ export default function IndiaFdiRulesForRussianCompaniesPage() {
           </table>
         </div>
 
+        <h2 id="what-changed-in-2026" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What changed in 2026?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          Since 1 May 2026 an investor from outside the land-border countries can use the Automatic Route, with reporting, when land-border beneficial ownership is 10% or less and carries no control (Press Note 2 (2026); NDI Amendment Rules, S.O. 2174(E)). Everyone else covered by the land-border rule still needs approval first.
+        </p>
+
         <h2 id="sectors" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sectors that matter to Russian investors</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
           <li><strong>Defence and aerospace:</strong> automatic up to 74%, with approval above that for modern technology. Licensing and security clearance apply on top.</li>
@@ -196,7 +203,7 @@ export default function IndiaFdiRulesForRussianCompaniesPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -206,6 +213,7 @@ export default function IndiaFdiRulesForRussianCompaniesPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment"]} />
 
         <GuideServiceBox path="/russia-to-india/india-fdi-rules-for-russian-companies" />
         <GuideCTA
@@ -214,12 +222,7 @@ export default function IndiaFdiRulesForRussianCompaniesPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/russia-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -242,7 +245,7 @@ export default function IndiaFdiRulesForRussianCompaniesPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Russian
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Russian
           rules change often; confirm current requirements before acting.
         </p>
       </article>

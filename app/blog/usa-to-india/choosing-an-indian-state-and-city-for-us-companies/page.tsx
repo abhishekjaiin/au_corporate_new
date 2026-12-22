@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -54,7 +54,7 @@ export default function ChoosingAnIndianStateAndCityForUsCompaniesPage() {
         headline="Where Should a US Company Set Up in India? Comparing Bengaluru, Hyderabad, Pune, Chennai, Delhi NCR, Mumbai and GIFT City on Talent, Stamp Duty, Labour Rules and Incentives"
         description="How to choose the state and city for the registered office and the team: a decision framework, a comparison table of major hubs by function, how state law changes stamp duty, professional tax and shops rules, what GIFT City offers, and the order of questions that matter most."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-US"
       />
@@ -70,11 +70,9 @@ export default function ChoosingAnIndianStateAndCityForUsCompaniesPage() {
       <GuideHero
         eyebrow="Location: where to set up"
         title="Where Should a US Company Set Up in India? Comparing Bengaluru, Hyderabad, Pune, Chennai, Delhi NCR, Mumbai and GIFT City on Talent, Stamp Duty, Labour Rules and Incentives"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A US company choosing where to set up in India is choosing two things at once: a state, which decides
           stamp duty, shops and establishments rules, professional tax, incentives and the registrar&apos;s
           jurisdiction, and a city, which decides talent, attrition, cost and quality of life. The state of the
@@ -84,8 +82,11 @@ export default function ChoosingAnIndianStateAndCityForUsCompaniesPage() {
           and Delhi NCR; sales and market-facing teams look at Mumbai and Delhi NCR; and financial services and
           international finance units look at GIFT City. This page offers a framework and a first comparison
           that your own search for people should test.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -212,7 +213,7 @@ export default function ChoosingAnIndianStateAndCityForUsCompaniesPage() {
         </ol>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -222,6 +223,7 @@ export default function ChoosingAnIndianStateAndCityForUsCompaniesPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "companies"]} />
 
         <GuideServiceBox path="/usa-to-india/choosing-an-indian-state-and-city-for-us-companies" />
         <GuideCTA
@@ -230,12 +232,7 @@ export default function ChoosingAnIndianStateAndCityForUsCompaniesPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all the FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -258,7 +255,7 @@ export default function ChoosingAnIndianStateAndCityForUsCompaniesPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and US rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and US rules
           change often; confirm current requirements before acting.
         </p>
       </article>

@@ -1,3 +1,6 @@
+import { RuleSources } from "@/components/guide/RuleSources"
+import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
+import { SERVICE_AREA } from "@/lib/guides/guide-services"
 import { BranchOfficeDepth } from "@/components/service/depth/BranchOfficeDepth"
 import Link from "@/components/SiteLink"
 import { InquiryTrigger } from "@/components/InquiryTrigger"
@@ -69,6 +72,25 @@ const countryGuides = [
   { label: "Hong Kong", href: "/hong-kong-to-india" },
   { label: "Russia", href: "/russia-to-india" },
   { label: "UAE", href: "/uae-to-india" },
+  { label: "Netherlands", href: "/netherlands-to-india" },
+  { label: "France", href: "/france-to-india" },
+  { label: "Switzerland", href: "/switzerland-to-india" },
+  { label: "Canada", href: "/canada-to-india" },
+  { label: "South Korea", href: "/south-korea-to-india" },
+  { label: "Taiwan", href: "/taiwan-to-india" },
+  { label: "Austria", href: "/austria-to-india" },
+  { label: "Italy", href: "/italy-to-india" },
+  { label: "Belgium", href: "/belgium-to-india" },
+  { label: "Ireland", href: "/ireland-to-india" },
+  { label: "Sweden", href: "/sweden-to-india" },
+  { label: "Denmark", href: "/denmark-to-india" },
+  { label: "Norway", href: "/norway-to-india" },
+  { label: "Finland", href: "/finland-to-india" },
+  { label: "Poland", href: "/poland-to-india" },
+  { label: "Israel", href: "/israel-to-india" },
+  { label: "New Zealand", href: "/new-zealand-to-india" },
+  { label: "Malaysia", href: "/malaysia-to-india" },
+  { label: "Saudi Arabia", href: "/saudi-arabia-to-india" },
   { label: "Europe", href: "/europe-to-india" },
 ]
 
@@ -116,7 +138,10 @@ export default function BranchOfficeRegistrationPage() {
               <h1 className="mb-4 mt-3 text-4xl font-bold md:text-5xl leading-tight">
                 Branch Office Registration in India for Foreign Companies
               </h1>
-              <p className="mb-6 text-xl leading-relaxed text-white/85 max-w-2xl">
+              <GuideAnswerBox title="Short answer">
+              A foreign company can open a branch office in India only with approval under FEMA. It applies on Form FNC through an authorised dealer (AD) Category-I bank, normally needing five years of profitable track record and a net worth of USD 100,000, receives a Unique Identification Number, files Form FC-1 with the Registrar of Companies within 30 days, and then obtains PAN and TAN. AU Corporate, a pan-India firm of Chartered Accountants and Company Secretaries serving foreign companies since 2016, handles the full process.
+              </GuideAnswerBox>
+              <p className="mb-6 text-lg leading-relaxed text-white/85 max-w-2xl">
                 Approval under FEMA, UIN, ROC registration, PAN, TAN and a bank account for the branch office of your foreign company — handled end to end by Chartered Accountants and Company Secretaries.
               </p>
               <div className="flex flex-wrap gap-3 mb-6">
@@ -149,15 +174,9 @@ export default function BranchOfficeRegistrationPage() {
       {/* QUICK ANSWER + INTRO */}
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4">
-          <div className="rounded-r-xl border-l-4 border-gold bg-[#fffbe6] p-6 mb-12">
-            <h2 className="text-xl font-bold text-gray-900 mb-2">Branch Office Registration in India: The Short Answer</h2>
-            <p className="text-gray-700 leading-relaxed">
-              A foreign company can open a branch office in India only with approval under FEMA. It applies on Form FNC through an authorised dealer (AD) Category-I bank, normally needing five years of profitable track record and a net worth of USD 100,000, receives a Unique Identification Number, files Form FC-1 with the Registrar of Companies within 30 days, and then obtains PAN and TAN. AU Corporate, a pan-India firm of Chartered Accountants and Company Secretaries serving foreign companies since 2016, handles the full process.
-            </p>
-            <p className="mt-3 text-sm text-gray-500">
+          <p className="mb-10 text-sm text-gray-600">
               Written and reviewed by <AuthorLink className="font-semibold text-gray-700 hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) · Last reviewed: 13 November 2026
             </p>
-          </div>
           <div className="grid sm:grid-cols-2 gap-10">
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-4">We Set Up Your Branch Office, End to End</h2>
@@ -346,6 +365,9 @@ export default function BranchOfficeRegistrationPage() {
               ))}
             </div>
           </div>
+          <p className="mt-6 text-gray-600 leading-relaxed">
+            Useful guides: <Link href="/subsidiary-vs-branch-vs-liaison-office-vs-llp" className="text-blue-800 font-semibold hover:underline">compare branch, subsidiary, liaison office and LLP</Link>{" "}·{" "}<Link href="/taxes-for-indian-subsidiary" className="text-blue-800 font-semibold hover:underline">taxes a subsidiary pays instead</Link>
+          </p>
         </div>
       </section>
 
@@ -390,6 +412,12 @@ export default function BranchOfficeRegistrationPage() {
         </div>
       </section>
 
+      <section className="bg-white py-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <RuleSources heading="Sources" ids={["branch-liaison-project", "apostille", "fema-reporting", "cgst", "companies", "fema"]} />
+        </div>
+      </section>
+
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -400,9 +428,9 @@ export default function BranchOfficeRegistrationPage() {
             name: "Branch Office Registration",
             description:
               "Register a branch office of your foreign company in India: Form FNC, RBI and AD bank approval, UIN, ROC Form FC-1, PAN and TAN.",
-            provider: { "@type": "Organization", name: "AU Corporate", url: "https://www.theaucorp.com" },
+            provider: { "@id": "https://www.theaucorp.com/#organization" },
             url: "https://www.theaucorp.com/branch-office-registration",
-            areaServed: "India",
+            areaServed: SERVICE_AREA,
             serviceType: "Branch Office Registration",
           }),
         }}

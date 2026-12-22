@@ -23,7 +23,7 @@ const facts: [string, React.ReactNode][] = [
   ],
   [
     "Clients",
-    "Foreign companies setting up and running subsidiaries, branch, liaison and project offices in India, and Indian businesses needing the same regulatory support",
+    "Foreign companies setting up and running subsidiaries, branch, liaison and project offices in India",
   ],
   [
     "Parent companies served",
@@ -89,7 +89,7 @@ const countries: { label: string; href?: string }[] = [
   { label: "Hong Kong", href: "/hong-kong-to-india" },
   { label: "Spain", href: "/spain-to-india" },
   { label: "France" },
-  { label: "UAE" },
+  { label: "UAE", href: "/uae-to-india" },
 ]
 
 const principles = [
@@ -114,7 +114,7 @@ const principles = [
 const faqs = [
   {
     q: "What is AU Corporate?",
-    a: "AU Corporate is a CA-led professional services firm serving clients across India, founded in 2016. It helps foreign companies set up and run businesses in India: subsidiary registration, accounting, FEMA and RBI compliance, tax and transfer pricing, company secretarial work and payroll.",
+    a: "AU Corporate is a Chartered Accountant-led firm in New Delhi, founded in 2016. It helps foreign companies set up and run businesses in India: subsidiary registration, accounting, FEMA and RBI compliance, tax and transfer pricing, company secretarial work and payroll.",
   },
   {
     q: "Who leads AU Corporate?",
@@ -126,11 +126,11 @@ const faqs = [
   },
   {
     q: "Does AU Corporate work across India?",
-    a: "Yes. AU Corporate serves clients pan India. Company incorporation and compliance in India are filed online with the Ministry of Corporate Affairs, the RBI and the tax authorities, so the firm registers and supports companies in every Indian state and union territory, for clients in India and abroad.",
+    a: "Yes. Company incorporation and compliance in India are filed online with the Ministry of Corporate Affairs, the RBI and the tax authorities, so the firm registers and supports companies in every Indian state and union territory, wherever the parent company is based.",
   },
   {
     q: "Which countries does AU Corporate work with?",
-    a: "AU Corporate has served parent companies from more than 10 countries, including the USA, UK, Singapore, Australia, Germany, Japan, China, Hong Kong, Spain, France and the UAE. It publishes detailed India entry guides for US, UK, Australian, Japanese, Singapore, German, Chinese, Hong Kong, Russian and Spanish companies.",
+    a: "AU Corporate has served parent companies from more than 10 countries, including the USA, UK, Singapore, Australia, Germany, Japan, China, Hong Kong, Spain, France and the UAE. It publishes detailed India entry guides for US, UK, Australian, Japanese, Singapore, German, Chinese, Hong Kong, Russian, Spanish and UAE companies.",
   },
   {
     q: "How much does AU Corporate charge to set up an Indian subsidiary?",
@@ -178,8 +178,9 @@ export default function AboutPage() {
             A CA-Led Firm That Sets Up and Runs Indian Subsidiaries for Foreign Companies
           </h1>
           <p className="mb-8 max-w-3xl text-lg leading-relaxed text-white/85">
-            AU Corporate is a professional services firm serving clients across India, founded in 2016 and led by Chartered
-            Accountant Abhishek Jaiin. We help foreign parent companies incorporate in India and then handle the
+            AU Corporate sets up and runs Indian companies for foreign parents. The firm was founded in New Delhi in 2016
+            and is led by Chartered Accountant Abhishek Jaiin (ICAI membership no. 544646). We incorporate the company and
+            then handle the
             subsidiary&apos;s accounting, FEMA and RBI filings, tax, transfer pricing, company secretarial work and payroll,
             with one team accountable for all of it.
           </p>
@@ -361,6 +362,17 @@ export default function AboutPage() {
             <a href="mailto:partner@theaucorp.com" className="font-semibold text-[#081a42] hover:underline">
               partner@theaucorp.com
             </a>
+          </p>
+        </div>
+      </section>
+
+      <section className="bg-white pb-4 pt-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <p className="text-gray-600 leading-relaxed mb-10">
+            We also handle <Link href="/company-registration-in-india-for-nri" className="text-blue-800 font-semibold hover:underline">company registration for NRIs and foreign nationals</Link>,{" "}
+            <Link href="/liaison-office-registration" className="text-blue-800 font-semibold hover:underline">liaison offices</Link>,{" "}
+            <Link href="/project-office-registration" className="text-blue-800 font-semibold hover:underline">project offices</Link>{" "}
+            and <Link href="/oidar-gst-registration-india" className="text-blue-800 font-semibold hover:underline">OIDAR GST registration for AI and SaaS sellers</Link>.
           </p>
         </div>
       </section>

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/spain-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Spanish companies" },
   { id: "compare", label: "The options side by side" },
+  { id: "which-registration-does-each-structure-need", label: "Which registration does each structure need?" },
   { id: "sub", label: "The wholly owned subsidiary" },
   { id: "jv", label: "Joint ventures" },
   { id: "branch", label: "Branch, liaison and project offices" },
@@ -36,13 +37,14 @@ const faqs = [
   { q: "Is a subsidiary a permanent establishment of the parent?", a: "Not by itself. The risk arises if the parent runs it as a department or if its people conclude contracts in India for the parent." },
   { q: "What tax does a branch pay?", a: "Indian tax at the higher foreign company rate on its profits, plus remittance of the profits without dividend withholding tax." },
   { q: "Can I change structure later?", a: "Yes, by converting, transferring the business or merging, but each route has tax and FEMA consequences. Plan the end state at the start." },
+  { q: "What is the Automatic Route?", a: "The route under the FDI Policy that lets a foreign investor invest in a permitted sector without government approval, subject to reporting to the Reserve Bank." },
 ]
 
 const relatedCards = [
   { title: "Step-by-Step Incorporation of an Indian Private Limited Company by a Spanish Parent: From Name Approval to the Foreign Investment Filing", desc: "The exact steps to incorporate an Indian private limited company when the shareholder is Spanish: name, DIN and DSC, the SPICe+ form with AGILE-PRO-S, charter documents, PAN and TAN, bank account, share allotment, FC-GPR, first auditor and commencement of business.", href: "/spain-to-india/incorporation-steps" },
   { title: "Funding an Indian Subsidiary from Spain: Share Capital, Shareholder Loans, Fair Value Pricing Rules, FC-GPR, FC-TRS and the Annual FLA Return", desc: "How a Spanish parent can put money into an Indian company: equity under the Automatic Route, convertible instruments, external commercial borrowing, intra-group financing, the FEMA pricing rule, the 60-day and 30-day deadlines, the FLA return and the Spanish declarations that match.", href: "/spain-to-india/funding-and-fema" },
   { title: "India-Spain Double Taxation Agreement Explained: 15% Dividends, 10% Royalties and Technical Fees, the 6-Month Site PE, the 10% Share-Gain Rule and the MLI", desc: "The India-Spain tax treaty explained for a Spanish parent with India as source state and Spain as residence state: dividend, interest, royalty and technical fee rates, permanent establishment, capital gains on Indian shares, credit and participation exemption, limitation of benefits, the MLI principal purpose test and how to claim relief.", href: "/spain-to-india/india-spain-dtaa" },
-  { title: "EU-India Free Trade Agreement for Spanish Companies: Status After the January 2026 Conclusion, Services and Investment, Rules of Origin and How to Plan Before It Is in Force", desc: "The EU-India trade agreement as it affects a Spanish company exporting to or investing in India: the 27 January 2026 conclusion, the signature and ratification steps reported for December 2026 and early 2027, what it is expected to cover, the separate investment protection agreement, and a planning checklist.", href: "/spain-to-india/eu-india-fta-and-spanish-exporters" },
+  { title: "EU-India Free Trade Agreement for Spanish Companies: Status After the January 2026 Conclusion, Services and Investment, Rules of Origin and How to Plan Before It Is in Force", desc: "The EU-India trade agreement as it affects a Spanish company exporting to or investing in India: the 27 January 2026 conclusion, the signature on 16 December 2026, the ratification steps still to come, what it is expected to cover, the separate investment protection agreement, and a planning checklist.", href: "/spain-to-india/eu-india-fta-and-spanish-exporters" },
 ]
 
 export default function StructureOptionsPage() {
@@ -53,7 +55,7 @@ export default function StructureOptionsPage() {
         headline="Which Structure Should a Spanish Company Use in India? Private Limited, LLP, Branch, Liaison Office, Project Office or Joint Venture, with Sector Notes"
         description="Compare the ways a Spanish group can enter India: a wholly owned private limited company, a joint venture, a limited liability partnership, a branch, a liaison office or a project office. Includes the RBI net worth tests, tax differences and notes for renewables, auto components, ceramics, retail and infrastructure."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-ES"
       />
@@ -69,11 +71,9 @@ export default function StructureOptionsPage() {
       <GuideHero
         eyebrow="Structure: choose"
         title="Which Structure Should a Spanish Company Use in India? Private Limited, LLP, Branch, Liaison Office, Project Office or Joint Venture, with Sector Notes"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Most Spanish groups enter India through a private limited company owned wholly by the parent or in a
           joint venture, because it limits liability, gives a clear tax position and allows the full range of
           commercial activity. A branch office is possible for a company with a net worth of USD 100,000 and a
@@ -82,8 +82,11 @@ export default function StructureOptionsPage() {
           limited liability partnership suits services in sectors with no FDI conditions. A project office
           serves a contract. For a Spanish company, the sector often decides the answer, because caps and
           conditions apply to retail, insurance, defence and some media regardless of nationality.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -147,6 +150,14 @@ export default function StructureOptionsPage() {
             </tbody>
           </table>
         </div>
+
+        <h2 id="which-registration-does-each-structure-need" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Which registration does each structure need?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A subsidiary is a new Indian company incorporated under the Companies Act, 2013. A branch, liaison or project office is the Spanish company itself: it applies in Form FNC under the FEMA (Establishment in India of a Branch Office, Liaison Office, Project Office or any other Place of Business) Regulations, 2016, then files Form FC-1 with the Registrar within 30 days under section 380. An LLP needs a sector with 100% automatic-route investment.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For example, an S.L. or S.A. that only wants to meet customers can use a liaison office. One that will hire engineers or invoice Indian customers normally needs the subsidiary.
+        </p>
 
         <h2 id="sub" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The wholly owned subsidiary</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -227,7 +238,7 @@ export default function StructureOptionsPage() {
         </ol>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -237,6 +248,7 @@ export default function StructureOptionsPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["branch-liaison-project", "foreign-investment", "fema-reporting", "arbitration"]} />
 
         <GuideServiceBox path="/spain-to-india/structure-options" />
         <GuideCTA
@@ -245,12 +257,7 @@ export default function StructureOptionsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/spain-to-india/faq"
-          seeAllLabel="See all 179 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -273,7 +280,7 @@ export default function StructureOptionsPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and Spanish
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Spanish
           rules change often; confirm current requirements before acting.
         </p>
       </article>

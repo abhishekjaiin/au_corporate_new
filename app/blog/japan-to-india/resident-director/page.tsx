@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -36,12 +36,20 @@ const faqs = [
   { q: "What if the chuzaiin arrives after incorporation?", a: "The company can appoint a professional resident director at incorporation and replace that director once the chuzaiin meets the test." },
   { q: "Does a professional resident director control the company?", a: "No. A professional resident director signs statutory documents only and has no authority over the bank account or commercial contracts." },
   { q: "Do directors living in Japan need to travel to India?", a: "No. They need a DIN and digital signature, obtained with an apostilled passport and translated address proof, and can attend board meetings by video." },
-  { q: "What is DIR-3 KYC?", a: "An annual identity update every director files with the Ministry of Corporate Affairs by 30 September; a missed filing deactivates the DIN until a late fee is paid." },
+  { q: "What is DIR-3 KYC?", a: "An identity update every director files with the Ministry of Corporate Affairs once every three financial years, by 30 June; a missed filing deactivates the DIN until a late fee is paid." },
   { q: "Can a resident director create tax risk for the parent?", a: "A director who acts for the parent, rather than the Indian company, in concluding contracts can raise permanent establishment questions, so roles should be documented." },
   { q: "How many directors does an Indian private company need?", a: "At least two, of whom at least one must meet the 182-day residence test." },
   { q: "Is the resident director personally liable?", a: "Potentially, under company, tax, labour and FEMA law, which is why an indemnity and D&O insurance are usual." },
   { q: "Can the resident director be removed later?", a: "Yes, by board or shareholder resolution with a filing to the Registrar, provided another director meets the 182-day test." },
   { q: "Must the resident director be a Japanese employee?", a: "No. Many groups use an Indian general manager or a professional director." },
+  { q: "Can a GK be the shareholder of an Indian company?", a: "Yes. A godo kaisha can invest like a kabushiki kaisha, using its certificate of registered matters and a member resolution." },
+  { q: "How many shareholders does the Indian company need?", a: "At least two. In a wholly owned subsidiary the Japanese parent holds almost all the shares and a group company or nominee holds one share." },
+  { q: "Can all directors except one live in Japan?", a: "Yes. Only one director needs to meet the residence test; the others can live in Japan and sign electronically." },
+  { q: "How does the Japanese parent control the Indian company?", a: "As shareholder, it appoints and removes directors; reserved matters and approval limits can be set in the articles or an authority matrix." },
+  { q: "What duties do Indian directors have?", a: "To act in good faith for the company, avoid conflicts, exercise care and ensure statutory compliance; some defaults carry personal liability." },
+  { q: "Should directors and officers insurance be bought in India?", a: "It is advisable, especially for the resident director and local managers, and can be arranged locally or under the group policy." },
+  { q: "Can the board meet by video from Japan?", a: "Yes. Board meetings can be held by video conference, with the required quorum and minutes." },
+  { q: "How many directors are required?", a: "At least two, and at least one must have stayed in India for 182 days or more in the financial year." },
 ]
 
 const relatedCards = [
@@ -59,7 +67,7 @@ export default function ResidentDirectorPage() {
         headline="Resident Director Rules for a Japanese-Owned Indian Subsidiary: Who Can Be One and How to Plan"
         description="Every Indian company needs a Resident Director who has stayed in India 182 days in the financial year. Who qualifies, options for Japanese parents, and duties."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -75,14 +83,15 @@ export default function ResidentDirectorPage() {
       <GuideHero
         eyebrow="Enter: directors"
         title="Resident Director Rules for a Japanese-Owned Indian Subsidiary: Who Can Be One and How to Plan"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          Every Indian company needs at least one director who has stayed in India for 182 days or more in the financial year. Japanese groups usually meet this with a chuzaiin posted to India for a full year, or with an Indian general manager appointed to the board. A professional resident director is the fallback when neither is available at incorporation. The other directors, including those in Japan, can stay abroad.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Every Indian company needs at least one director who has stayed in India for 182 days or more in the financial year. Japanese groups usually meet this with a chuzaiin posted to India for a full year, or with an Indian general manager appointed to the board. A professional resident director is the fallback when neither is available at incorporation. The other directors, including those in Japan, can stay abroad.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -102,7 +111,7 @@ export default function ResidentDirectorPage() {
                 ["Test", "Stayed in India for 182 days or more during the financial year (1 April to 31 March)"],
                 ["Minimum board", "Two directors for a private limited company, one of them resident"],
                 ["Credentials", "Director Identification Number (DIN) and Digital Signature Certificate for every director"],
-                ["Annual KYC", "DIR-3 KYC for each director by 30 September"],
+                ["Director KYC", "DIR-3 KYC for each director once every three financial years, by 30 June"],
                 ["Japanese directors", "Apostilled passport and translated address proof for the DIN and digital signature"],
               ].map(([k, v]) => (
                 <tr key={k} className="odd:bg-secondary/30">
@@ -165,7 +174,7 @@ export default function ResidentDirectorPage() {
         </ul>
         <h2 id="duties" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Annual duties of every director</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
-          <li>Complete DIR-3 KYC by 30 September each year.</li>
+          <li>Complete DIR-3 KYC once every three financial years, by 30 June, and report any change of mobile, email or address within 30 days.</li>
           <li>Disclose interests in other companies at the first board meeting of each year.</li>
           <li>Attend the minimum board meetings: four a year with no more than 120 days between meetings, with relaxations for small companies.</li>
           <li>Keep the digital signature valid for filings.</li>
@@ -212,12 +221,7 @@ export default function ResidentDirectorPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all Japanese FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Japanese parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -225,6 +229,7 @@ export default function ResidentDirectorPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["companies", "immigration", "apostille"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
@@ -239,7 +244,7 @@ export default function ResidentDirectorPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

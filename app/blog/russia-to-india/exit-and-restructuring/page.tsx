@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -42,6 +42,14 @@ const faqs = [
   { q: "How does the surplus reach Russia on closure?", a: "Through an accepted bank route with Forms 145 and 146." },
   { q: "What is a strike-off under Section 248?", a: "Removal of a dormant company from the register, on application in Form STK-2, once its liabilities are cleared." },
   { q: "Who files FC-TRS on a share transfer?", a: "The Indian resident party, within 60 days of receiving or paying the price." },
+  { q: "How is a share sale by a Russian parent taxed in India?", a: "The gain is taxed in India. For unlisted shares held more than 24 months the long-term rate is 12.5%; a shorter holding is taxed at the normal rate." },
+  { q: "What is the FEMA pricing rule on exit?", a: "A purchase from a non-resident cannot be above fair value, and a sale to another non-resident cannot be below it." },
+  { q: "Which form reports the transfer?", a: "Form FC-TRS within 60 days of the transfer." },
+  { q: "Can I do a buy-back?", a: "Yes, within Companies Act limits. The tax treatment has changed in recent budgets, so confirm the current rule." },
+  { q: "How long does voluntary liquidation take?", a: "Usually several months, depending on tax clearances and the creditor process." },
+  { q: "Can I strike off an operating company?", a: "Strike-off is for dormant companies without liabilities and is not a substitute for a proper liquidation." },
+  { q: "Can the sale proceeds be sent to Russia?", a: "Through the authorised dealer bank with the tax forms, if the receiving bank route is acceptable. Plan the route before signing." },
+  { q: "Can I close the Indian subsidiary later?", a: "Yes, by strike-off for a dormant company or voluntary liquidation for one with assets, after clearing tax, employee and RBI matters." },
 ]
 
 const relatedCards = [
@@ -56,10 +64,10 @@ export default function ExitAndRestructuringPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Exiting an Indian Subsidiary from Russia: Share Sale, Buy-Back, Merger, Voluntary Liquidation and Tax on the Exit"
+        headline="Exiting an Indian Subsidiary from Russia"
         description="How a Russian parent exits or restructures an Indian business: sale of shares, buyer sanctions checks, FEMA pricing, FC-TRS, capital gains tax, buy-back, merger, voluntary liquidation, strike-off, the treaty position and bringing proceeds home."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -74,15 +82,16 @@ export default function ExitAndRestructuringPage() {
 
       <GuideHero
         eyebrow="Exit: sale and closure"
-        title="Exiting an Indian Subsidiary from Russia: Share Sale, Buy-Back, Merger, Voluntary Liquidation and Tax on the Exit"
-        updated="13 November 2026"
+        title="Exiting an Indian Subsidiary from Russia"
+        updated="22 December 2026"
+        answer={
+          <>
+          A Russian parent can exit through a share sale, buy-back, merger, voluntary liquidation or strike-off, using the same Indian legal routes as any foreign owner. The hard part is usually the money: sale proceeds or surplus must reach Russia through a channel both banks accept, the buyer will screen the Russian seller, and gains on Indian shares are taxable in India under the treaty. Plan the payment route before signing.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          A Russian parent can exit through a share sale, buy-back, merger, voluntary liquidation or strike-off, using the same Indian legal routes as any foreign owner. The hard part is usually the money: sale proceeds or surplus must reach Russia through a channel both banks accept, the buyer will screen the Russian seller, and gains on Indian shares are taxable in India under the treaty. Plan the payment route before signing.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -246,12 +255,7 @@ export default function ExitAndRestructuringPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/russia-to-india/faq"
-          seeAllLabel="See all Russian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Russian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -259,6 +263,7 @@ export default function ExitAndRestructuringPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["foreign-investment", "fema-reporting", "social-security"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
@@ -274,7 +279,7 @@ export default function ExitAndRestructuringPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

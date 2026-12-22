@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -14,15 +14,11 @@ const PAGE_URL = "https://www.theaucorp.com/europe-to-india"
 
 const toc = [
   { id: "countries", label: "Country guides and key differences" },
-  { id: "netherlands", label: "Setting up a subsidiary in India from the Netherlands" },
-  { id: "france", label: "Notes for French companies" },
+  { id: "netherlands", label: "Netherlands, France and Switzerland in short" },
   { id: "fta", label: "The India-EU free trade agreement" },
   { id: "gdpr", label: "GDPR and India's DPDP Act" },
   { id: "steps", label: "Setup steps for any European parent" },
   { id: "years", label: "Two financial years" },
-  { id: "dutch-steps", label: "A Dutch BV setting up in India, step by step" },
-  { id: "dutch-holding", label: "Using a Dutch holding company for India" },
-  { id: "dutch-staff", label: "Posting Dutch employees to India" },
   { id: "other-eu", label: "Notes for other European countries" },
   { id: "home-tax", label: "How Indian dividends are taxed at home" },
   { id: "why-europe", label: "Why European groups set up in India" },
@@ -49,6 +45,18 @@ const relatedCards = [
   { title: "Spain to India", desc: "Our services and resources for Spanish companies.", href: "/spain-to-india" },
   { title: "India subsidiary registration", desc: "Our incorporation service.", href: "/india-subsidiary-registration" },
   { title: "Cost of setting up a subsidiary", desc: "One-time and annual costs.", href: "/cost-of-setting-up-a-subsidiary-in-india" },
+  { title: "Netherlands to India", desc: "For a Dutch BV.", href: "/netherlands-to-india" },
+  { title: "France to India", desc: "For an SAS or SARL.", href: "/france-to-india" },
+  { title: "Switzerland to India", desc: "For an AG or GmbH.", href: "/switzerland-to-india" },
+  { title: "Austria to India", desc: "For a GmbH, FlexCo or AG.", href: "/austria-to-india" },
+  { title: "Italy to India", desc: "For an SpA or Srl.", href: "/italy-to-india" },
+  { title: "Belgium to India", desc: "For a BV/SRL or NV/SA.", href: "/belgium-to-india" },
+  { title: "Ireland to India", desc: "For an Irish Ltd or DAC.", href: "/ireland-to-india" },
+  { title: "Sweden to India", desc: "For a Swedish AB.", href: "/sweden-to-india" },
+  { title: "Denmark to India", desc: "For an ApS or A/S.", href: "/denmark-to-india" },
+  { title: "Norway to India", desc: "For a Norwegian AS.", href: "/norway-to-india" },
+  { title: "Finland to India", desc: "For a Finnish Oy.", href: "/finland-to-india" },
+  { title: "Poland to India", desc: "For a sp. z o.o. or S.A.", href: "/poland-to-india" },
 ]
 
 export default function EuropeToIndiaPage() {
@@ -56,10 +64,10 @@ export default function EuropeToIndiaPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline={"Setting Up a Subsidiary in India from the Netherlands and Europe: An EU Guide"}
-        description={"How Dutch, German, French, Spanish and other European companies set up a subsidiary in India: the Dutch BV route, tax treaties, social security agreements, the India-EU FTA, GDPR transfers and setup steps."}
+        headline={"Set Up a Subsidiary in India from Europe: Guide for EU Companies"}
+        description={"How European companies set up a subsidiary in India: country differences, tax treaties, social security agreements, the India-EU trade agreement, GDPR transfers and setup steps."}
         datePublished="2026-11-07"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en"
       />
 
@@ -67,16 +75,17 @@ export default function EuropeToIndiaPage() {
 
       <GuideHero
         eyebrow="India Entry Services for European Companies"
-        title="Set Up a Subsidiary in India from the Netherlands and Europe"
-        dek="We incorporate Indian subsidiaries for Dutch and other European companies and run their FEMA/RBI filings, tax and compliance, with country guides for Germany and Spain."
-        updated="13 November 2026"
+        title="Set Up a Subsidiary in India from Europe"
+        dek="We incorporate Indian subsidiaries for European companies and run their FEMA/RBI filings, tax and compliance, with 14 country guides, from Germany and France to Austria, Italy and the Nordic countries."
+        updated="22 December 2026"
+        answer={
+          <>
+          A European company usually sets up in India through a private limited subsidiary, wholly owned on the Automatic Route with no prior approval in most sectors. The Netherlands is also a common holding location for groups investing in India. Documents are apostilled in the home country, the company is incorporated in about 4 to 6 weeks, and FC-GPR is filed within 30 days of allotting shares. Each country has its own tax treaty with India, several have social security agreements that keep posted staff in home schemes, GDPR applies to personal data sent to the Indian company, and the India-EU free trade agreement, concluded in January 2026, is expected to lower tariffs once in force. It will not change how an Indian subsidiary is formed, funded or taxed.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          A European company usually sets up in India through a private limited subsidiary, wholly owned on the Automatic Route with no prior approval in most sectors. The Netherlands is also a common holding location for groups investing in India. Documents are apostilled in the home country, the company is incorporated in about 4 to 6 weeks, and FC-GPR is filed within 30 days of allotting shares. Each country has its own tax treaty with India, several have social security agreements that keep posted staff in home schemes, GDPR applies to personal data sent to the Indian company, and the India-EU free trade agreement, concluded in January 2026, is expected to lower tariffs once in force. It will not change how an Indian subsidiary is formed, funded or taxed.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <h2 id="countries" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Country guides and key differences</h2>
@@ -86,40 +95,37 @@ export default function EuropeToIndiaPage() {
             <tbody>
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Germany</th><td className="border border-gray-300 p-3"><Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">Germany to India</Link></td><td className="border border-gray-300 p-3">Landgericht apostille and sworn translations; 10% treaty rate on dividends; Section 8b exemption at home</td></tr>
               <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Spain</th><td className="border border-gray-300 p-3"><Link href="/spain-to-india" className="text-blue-800 font-semibold hover:underline">Spain to India</Link></td><td className="border border-gray-300 p-3">Apostille and sworn translation; Spanish participation exemption</td></tr>
-              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Netherlands</th><td className="border border-gray-300 p-3">This page, below</td><td className="border border-gray-300 p-3">Dutch BV as parent or holding company; treaty and social security agreement</td></tr>
-              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">France</th><td className="border border-gray-300 p-3">This page, below</td><td className="border border-gray-300 p-3">Treaty with India; social security agreement for posted workers</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Netherlands</th><td className="border border-gray-300 p-3"><Link href="/netherlands-to-india" className="text-blue-800 font-semibold hover:underline">Netherlands to India</Link></td><td className="border border-gray-300 p-3">Dutch BV as parent or holding company; treaty and social security agreement</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">France</th><td className="border border-gray-300 p-3"><Link href="/france-to-india" className="text-blue-800 font-semibold hover:underline">France to India</Link></td><td className="border border-gray-300 p-3">Treaty with India; social security agreement for posted workers</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Switzerland (not EU)</th><td className="border border-gray-300 p-3"><Link href="/switzerland-to-india" className="text-blue-800 font-semibold hover:underline">Switzerland to India</Link></td><td className="border border-gray-300 p-3">Cantonal apostille; EFTA trade agreement in force; 72 months of social security cover</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Austria</th><td className="border border-gray-300 p-3"><Link href="/austria-to-india" className="text-blue-800 font-semibold hover:underline">Austria to India</Link></td><td className="border border-gray-300 p-3">Firmenbuch extract; 10% treaty rate on all four payments; staff cover</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Italy</th><td className="border border-gray-300 p-3"><Link href="/italy-to-india" className="text-blue-800 font-semibold hover:underline">Italy to India</Link></td><td className="border border-gray-300 p-3">Sworn translation; treaty leaves up to 20% on royalties and technical fees</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Belgium</th><td className="border border-gray-300 p-3"><Link href="/belgium-to-india" className="text-blue-800 font-semibold hover:underline">Belgium to India</Link></td><td className="border border-gray-300 p-3">Electronic apostille; 15% on dividends; staff cover</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Ireland</th><td className="border border-gray-300 p-3"><Link href="/ireland-to-india" className="text-blue-800 font-semibold hover:underline">Ireland to India</Link></td><td className="border border-gray-300 p-3">No translation; 10% treaty rate; dividend exemption since 2025</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Sweden</th><td className="border border-gray-300 p-3"><Link href="/sweden-to-india" className="text-blue-800 font-semibold hover:underline">Sweden to India</Link></td><td className="border border-gray-300 p-3">English papers; 10% treaty rate; staff cover up to 24 months</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Denmark</th><td className="border border-gray-300 p-3"><Link href="/denmark-to-india" className="text-blue-800 font-semibold hover:underline">Denmark to India</Link></td><td className="border border-gray-300 p-3">15% on dividends and up to 20% on royalties; staff cover</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Norway</th><td className="border border-gray-300 p-3"><Link href="/norway-to-india" className="text-blue-800 font-semibold hover:underline">Norway to India</Link></td><td className="border border-gray-300 p-3">Not EU; EFTA trade agreement in force; 10% treaty rate</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Finland</th><td className="border border-gray-300 p-3"><Link href="/finland-to-india" className="text-blue-800 font-semibold hover:underline">Finland to India</Link></td><td className="border border-gray-300 p-3">Notary and apostille in one visit; 10% treaty rate</td></tr>
+              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Poland</th><td className="border border-gray-300 p-3"><Link href="/poland-to-india" className="text-blue-800 font-semibold hover:underline">Poland to India</Link></td><td className="border border-gray-300 p-3">10% on dividends, 15% on royalties; no staff cover</td></tr>
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Other EU countries</th><td className="border border-gray-300 p-3">Contact us</td><td className="border border-gray-300 p-3">Each has its own treaty; most are parties to the Apostille Convention</td></tr>
             </tbody>
           </table>
         </div>
 
-        <h2 id="netherlands" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Setting up a subsidiary in India from the Netherlands</h2>
+        <h2 id="netherlands" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Netherlands, France and Switzerland in short</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          Dutch companies set up in India for engineering, agri-food, logistics, water, health technology and services, and many international groups hold their Indian subsidiaries through a Dutch BV. The steps are the same as for any foreign parent: a board resolution, a recent extract from the Dutch Chamber of Commerce (KVK) register and the articles of association are notarised and apostilled, the Indian company is incorporated through SPICe+, and the BV remits the capital and files FC-GPR through the Indian company.
+          <strong>Netherlands.</strong> A Dutch BV uses a KVK extract with a district court apostille. Indian dividends are taxed at 10% and are usually exempt at home. See <Link href="/netherlands-to-india" className="text-blue-800 font-semibold hover:underline">the guide for a Dutch BV</Link>.
         </p>
-        <div className="overflow-x-auto mb-6">
-          <table className="w-full border-collapse border border-gray-300 text-sm">
-            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Topic</th><th scope="col" className="border border-gray-300 p-3 text-left">Position for a Dutch parent</th></tr></thead>
-            <tbody>
-              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Vehicle</th><td className="border border-gray-300 p-3">Private limited subsidiary, wholly owned or a joint venture</td></tr>
-              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Documents</th><td className="border border-gray-300 p-3">KVK extract, articles, board resolution, director identity documents; apostille; Dutch documents translated into English</td></tr>
-              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Dividends to the Netherlands</th><td className="border border-gray-300 p-3">10% in the India-Netherlands treaty text; India&apos;s Supreme Court held in 2023 that a most-favoured-nation clause does not reduce the rate without a notification</td></tr>
-              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Interest, royalties and technical fees</th><td className="border border-gray-300 p-3">10% under the treaty</td></tr>
-              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Dutch tax on dividends received</th><td className="border border-gray-300 p-3">Usually exempt under the Dutch participation exemption where its conditions are met</td></tr>
-              <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Posted staff</th><td className="border border-gray-300 p-3">India-Netherlands social security agreement: a certificate of coverage keeps posted workers in the Dutch scheme</td></tr>
-              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Holding structures</th><td className="border border-gray-300 p-3">Treaty benefits subject to the principal purpose test and to substance in the Netherlands</td></tr>
-            </tbody>
-          </table>
-        </div>
-
-        <h2 id="france" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Notes for French companies</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          French groups use the same subsidiary route. Documents such as the Kbis extract, statuts and board decisions are apostilled and translated into English. The India-France tax treaty limits Indian tax on dividends, interest, royalties and technical fees paid to France, and an India-France social security agreement lets posted workers with a certificate of coverage stay in the French system for the covered period. Confirm the current treaty rates in the consolidated text before paying.
+          <strong>France.</strong> Notaries, not the cour d&apos;appel, have issued the apostille since 1 May 2025. A 2026 protocol will change the dividend rate once it is in force. See <Link href="/france-to-india" className="text-blue-800 font-semibold hover:underline">the guide for a French SAS or SARL</Link>.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          <strong>Switzerland.</strong> The canton issues the apostille, and a trade agreement with India has been in force since 1 October 2025. See <Link href="/switzerland-to-india" className="text-blue-800 font-semibold hover:underline">the guide for a Swiss AG or GmbH</Link>.
         </p>
 
         <h2 id="fta" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The India-EU free trade agreement</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          Negotiators concluded the India-EU free trade agreement on 27 January 2026. It is not yet in force: signature and ratification steps are expected to run into 2027. Once in force, it is expected to lower tariffs on industrial goods such as machinery and components, improve services access and clarify rules for business visitors and intra-company transfers. It will not change the Companies Act, FEMA, the FDI Policy or the tax treaties, so setting up and running the Indian company works the same way. Separately, India&apos;s agreement with the EFTA states (Switzerland, Norway, Iceland and Liechtenstein) is relevant for groups based there.
+          Negotiators concluded the India-EU free trade agreement on 27 January 2026. It was signed in Brussels on 16 December 2026. It is not yet in force: European Parliament consent and Indian ratification are expected to run into 2027. Once in force, it is expected to lower tariffs on industrial goods such as machinery and components, improve services access and clarify rules for business visitors and intra-company transfers. It will not change the Companies Act, FEMA, the FDI Policy or the tax treaties, so setting up and running the Indian company works the same way. Separately, India&apos;s agreement with the EFTA states (Switzerland, Norway, Iceland and Liechtenstein) is relevant for groups based there.
         </p>
 
         <h2 id="gdpr" className="text-2xl font-bold text-gray-900 mt-12 mb-4">GDPR and India&apos;s DPDP Act</h2>
@@ -144,28 +150,6 @@ export default function EuropeToIndiaPage() {
         <p className="text-gray-600 leading-relaxed mb-4">
           Most European groups close on 31 December, while the Indian company&apos;s year runs from 1 April to 31 March. Group consolidation uses Indian management accounts to 31 December; the Indian audit runs between April and September, and the FLA return to the RBI is due by 15 July. See the <Link href="/compliance-calendar" className="text-blue-800 font-semibold hover:underline">compliance calendar</Link>.
         </p>
-        <h2 id="dutch-steps" className="text-2xl font-bold text-gray-900 mt-12 mb-4">A Dutch BV setting up in India, step by step</h2>
-        <ol className="list-decimal pl-6 space-y-2 text-gray-700 mb-4">
-          <li>The BV&apos;s management board resolves to set up the Indian company and appoints its directors and an authorised signatory.</li>
-          <li>Obtain a recent KVK extract and the articles, notarise the resolution and directors&apos; identity documents, and obtain apostilles from the competent Dutch court.</li>
-          <li>Translate any Dutch-language documents into English, with the translation covered as required.</li>
-          <li>We obtain digital signatures, reserve the name and file SPICe+; PAN and TAN arrive with the certificate of incorporation.</li>
-          <li>The Indian company opens its bank account, the BV remits euros, shares are allotted within 60 days and FC-GPR follows within 30 days.</li>
-        </ol>
-        <p className="text-gray-600 leading-relaxed mb-4">
-          With documents prepared in one batch, the process usually takes 4 to 6 weeks.
-        </p>
-
-        <h2 id="dutch-holding" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Using a Dutch holding company for India</h2>
-        <p className="text-gray-600 leading-relaxed mb-4">
-          International groups have long used Dutch holding companies for investments in India, because of the Netherlands&apos; treaty network and participation exemption. Since the Multilateral Instrument added a principal purpose test to the India-Netherlands treaty, and India&apos;s courts have scrutinised holding structures more closely, a Dutch holding company needs real substance: directors who take decisions in the Netherlands, staff or outsourced functions, an office and its own records. A letterbox BV used only to hold Indian shares may lose treaty benefits on dividends and capital gains. The India-Netherlands investment treaty was terminated by India, with protection continuing only for existing investments under its sunset clause, so new investments rely on Indian law and, once negotiated, any EU-level agreement.
-        </p>
-
-        <h2 id="dutch-staff" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Posting Dutch employees to India</h2>
-        <p className="text-gray-600 leading-relaxed mb-4">
-          Under the India-Netherlands social security agreement, a Dutch employee posted to the Indian company can remain in Dutch social security for the covered period with a certificate of coverage from the Dutch authority, and is then exempt from Indian provident fund. Indian income tax applies to pay for work done in India, unless the treaty&apos;s short-stay conditions are met. Employees moving for longer periods need an employment visa, with the salary threshold of USD 25,000 a year, and FRRO registration.
-        </p>
-
         <h2 id="other-eu" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Notes for other European countries</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           Italian, Belgian, Swedish, Danish, Finnish, Irish, Austrian and Polish companies follow the same steps. Each country has its own tax treaty with India, most belong to the Apostille Convention, and several, including Belgium, Denmark, Finland, Sweden and Austria, have social security agreements with India. Swiss and Norwegian companies are outside the EU but covered by India&apos;s trade agreement with the EFTA states. Tell us where the parent is based and we will set out the treaty rates and the documents for that country.
@@ -181,7 +165,7 @@ export default function EuropeToIndiaPage() {
         </p>
 
         <h2 id="costs-eu" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Fees and timeline for European parents</h2>
-        <p className="text-gray-600 leading-relaxed mb-4">AU Corporate offers the best pricing with better work support, and the first consultation is free. Incorporation usually takes 4 to 6 weeks from complete documents. Ongoing accounting, tax, payroll and FEMA work is available as a package tailored to your company. See <Link href="/cost-of-setting-up-a-subsidiary-in-india" className="text-blue-800 font-semibold hover:underline">the cost of setting up a subsidiary in India</Link>.
+        <p className="text-gray-600 leading-relaxed mb-4">AU Corporate gives you a fixed fee in writing before work starts, and the first consultation is free. Incorporation usually takes 4 to 6 weeks from complete documents. Ongoing accounting, tax, payroll and FEMA work is available as a package tailored to your company. See <Link href="/cost-of-setting-up-a-subsidiary-in-india" className="text-blue-800 font-semibold hover:underline">the cost of setting up a subsidiary in India</Link>.
         </p>
         <h2 id="eu-mistakes" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Common mistakes European parents make</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
@@ -214,7 +198,7 @@ export default function EuropeToIndiaPage() {
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate helps</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          AU Corporate is a pan-India firm of Chartered Accountants and Company Secretaries, serving foreign companies since 2016. We handle the Indian side end to end, with the best pricing, better work support and a free first consultation.
+          AU Corporate is a pan-India firm of Chartered Accountants and Company Secretaries, serving foreign companies since 2016. We handle the Indian side end to end, with a fixed written fee and a free first consultation.
         </p>
         <GuideCTA title={"Setting Up in India from Europe?"} description={"Tell us where the parent is based and what the Indian company will do, and we will confirm the route, documents in a free consultation."} />
 
@@ -227,6 +211,7 @@ export default function EuropeToIndiaPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["apostille", "fema-reporting", "companies", "foreign-investment", "dpdp"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs (India)", href: "https://www.mca.gov.in/" },
@@ -236,7 +221,7 @@ export default function EuropeToIndiaPage() {
         />
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
         </p>
       </article>
 

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/uk-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for UK companies" },
   { id: "instruments", label: "Choosing the instrument" },
+  { id: "what-does-a-late-fc-gpr-cost", label: "What does a late FC-GPR cost?" },
   { id: "pricing", label: "The pricing floor and the valuation certificate" },
   { id: "process", label: "Step by step: from the UK bank to the RBI filing" },
   { id: "late", label: "What happens if you miss a deadline" },
@@ -36,6 +37,8 @@ const faqs = [
   { q: "How much capital should a UK parent put into an Indian subsidiary?", a: "There is no minimum, but enough to cover 12 to 18 months of costs is a usual starting point, adjusted for the activity, headcount and compliance costs." },
   { q: "Which FEMA filings follow a capital remittance from the UK parent?", a: "Reporting the receipt on FIRMS, allotment within 60 days, FC-GPR within 30 days of allotment and the yearly FLA return. Each is a FEMA requirement, and a missed FEMA deadline usually needs a late fee or compounding." },
   { q: "Who signs the FEMA valuation?", a: "A Chartered Accountant, a SEBI-registered merchant banker or a practising cost accountant, under the FEMA pricing guidelines." },
+  { q: "Who files the RBI forms for the investment?", a: "The Indian subsidiary files Form FC-GPR with the help of its Authorised Dealer bank and advisers, using the documents the UK parent provides. The annual FLA return is filed by 15 July." },
+  { q: "Is there a minimum share capital for an Indian private limited company?", a: "No statutory minimum. The practical amount depends on your costs for the first 12 to 18 months and the sector's rules." },
 ]
 
 const relatedCards = [
@@ -53,7 +56,7 @@ export default function FundingAndFemaPage() {
         headline="Funding an Indian Subsidiary from the UK: Instruments, Pricing Floor, Valuation and RBI Reporting"
         description="How a UK parent puts money into an Indian subsidiary legally: equity, convertible preference shares and loans, the fair-value pricing floor, the 60-day allotment rule and Form FC-GPR."
         datePublished="2026-10-19"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-GB"
       />
@@ -69,18 +72,19 @@ export default function FundingAndFemaPage() {
       <GuideHero
         eyebrow="Funding: UK parent"
         title="Funding an Indian Subsidiary from the UK: Instruments, Pricing Floor, Valuation and RBI Reporting"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A UK parent can fund its Indian subsidiary with equity shares, mandatorily convertible instruments or
           an external commercial borrowing. Shares must be issued at or above fair value supported by a
           valuation, allotted within 60 days of the money arriving, and reported to the RBI in Form FC-GPR
           within 30 days of allotment. Funds should come from the parent&apos;s own UK bank account with the
           right purpose code, so the bank can issue the remittance certificate the filing needs.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -129,7 +133,7 @@ export default function FundingAndFemaPage() {
                 ["Equity shares", "Ordinary shares issued to the UK parent", "Almost always at setup", "Pricing floor and valuation at each issue"],
                 ["Compulsorily convertible preference shares (CCPS)", "Preference shares that must convert into equity", "Group wants a fixed return profile, or a tranche funded now and converted later", "Conversion price must be fixed or formula-based when issued"],
                 ["Optionally convertible instruments", "Convertible at the holder's option", "Rarely", "Treated as debt under FEMA, so the ECB rules apply"],
-                ["External Commercial Borrowing", "A loan from a foreign equity holder", "Bridging or when interest deductions are wanted", "Rate and maturity limits; monthly reporting; withholding on interest"],
+                ["External Commercial Borrowing", "A loan from a foreign equity holder", "Bridging or when interest deductions are wanted", "Three-year minimum average maturity in most cases; market interest; Form ECB 2 for months with a transaction; withholding on interest"],
                 ["Inter-company trade credit and service fees", "Operating balances", "Day-to-day settlement", "Transfer pricing and the timing rules for payments to related parties"],
               ].map((row, i) => (
                 <tr key={row[0]} className={i % 2 === 1 ? "bg-gray-50" : undefined}>
@@ -142,6 +146,14 @@ export default function FundingAndFemaPage() {
             </tbody>
           </table>
         </div>
+
+        <h2 id="what-does-a-late-fc-gpr-cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does a late FC-GPR cost?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A late FC-GPR costs a Late Submission Fee of ₹7,500 plus 0.025% of the amount reported for each year of delay, and the option is open for up to three years from the due date (RBI A.P. (DIR Series) Circular No. 16 of 30 September 2022). Shares must be issued within 60 days of receiving the money, or it is refunded within the next 15 days.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For example, if a UK parent invests GBP 400,000 and the form is one year late, the fee is ₹7,500 plus about GBP 100. The fee is small; the time lost explaining the delay to the bank before the next remittance is not.
+        </p>
 
         <h2 id="pricing" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The pricing floor and the valuation certificate</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -202,7 +214,7 @@ export default function FundingAndFemaPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -212,6 +224,7 @@ export default function FundingAndFemaPage() {
           and the{" "}
           <a href="https://www.gov.uk/get-document-legalised" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">UK legalisation service for apostilles</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "fema-reporting", "ecb", "fema", "late-fee"]} />
 
         <GuideServiceBox path="/uk-to-india/funding-and-fema" />
         <GuideCTA
@@ -220,12 +233,7 @@ export default function FundingAndFemaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/uk-to-india/faq"
-          seeAllLabel="See all 122 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -249,7 +257,7 @@ export default function FundingAndFemaPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and UK rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and UK rules
           change often; confirm current requirements before acting.
         </p>
       </article>

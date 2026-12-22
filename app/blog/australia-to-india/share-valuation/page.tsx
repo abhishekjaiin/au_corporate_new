@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -59,7 +59,7 @@ export default function ShareValuationPage() {
         headline="Share Valuation for Investment from Australia: Pricing Rules and Certificates"
         description="Why shares issued to an Australian parent need a valuation, who can certify it, the pricing floor under FEMA, and when you need a fresh valuation."
         datePublished="2026-10-15"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-AU"
       />
@@ -75,14 +75,15 @@ export default function ShareValuationPage() {
       <GuideHero
         eyebrow="Fund: valuation"
         title="Share Valuation for Investment from Australia: Pricing Rules and Certificates"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          Shares issued by an Indian company to its Australian parent must be priced at no less than their rupee fair value, certified by a Chartered Accountant or a SEBI-registered merchant banker. That certificate is separate from any fair value measurement the parent needs under Australian Accounting Standards, and each later share issue or transfer needs its own valuation.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Shares issued by an Indian company to its Australian parent must be priced at no less than their rupee fair value, certified by a Chartered Accountant or a SEBI-registered merchant banker. That certificate is separate from any fair value measurement the parent needs under Australian Accounting Standards, and each later share issue or transfer needs its own valuation.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -208,12 +209,7 @@ export default function ShareValuationPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/australia-to-india/faq"
-          seeAllLabel="See all Australian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Australian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -221,6 +217,7 @@ export default function ShareValuationPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["foreign-investment", "fema-reporting"]} />
         <GuideSources
           sources={[
             { label: "Reserve Bank of India", href: "https://www.rbi.org.in" },
@@ -236,7 +233,7 @@ export default function ShareValuationPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

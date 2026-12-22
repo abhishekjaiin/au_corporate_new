@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -50,7 +50,7 @@ export default function RelocateHongKongStaffPage() {
         headline="Moving Hong Kong Employees to India: Employment Visa, Registration with FRRO, Dependants and Clearance"
         description="How to relocate Hong Kong staff to an Indian subsidiary: employment and business visa categories, the salary floor, FRRO registration within 14 days for stays over 180 days, dependants, security clearance for land-border nationals, tax and exit."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -66,11 +66,9 @@ export default function RelocateHongKongStaffPage() {
       <GuideHero
         eyebrow="People: relocation"
         title="Moving Hong Kong Employees to India: Employment Visa, Registration with FRRO, Dependants and Clearance"
-        updated="26 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Hong Kong staff going to India need the right visa for the work. Business visas suit meetings and
           short visits, not employment. An employment visa is for skilled work for an Indian entity, with a
           salary floor of USD 25,000 a year, and a foreign national staying over 180 days must register with the
@@ -78,8 +76,11 @@ export default function RelocateHongKongStaffPage() {
           staff holding a Hong Kong SAR passport and staff holding other passports are treated differently, and
           citizens of land-border countries face extra security scrutiny. Confirm the category with the Indian
           Consulate General in Hong Kong before purchase of tickets.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -179,7 +180,7 @@ export default function RelocateHongKongStaffPage() {
         <p className="text-gray-600 leading-relaxed mb-10">A Hong Kong employee becomes resident in India for tax if present for 182 days or more in the tax year. Planning travel days in advance helps keep tax residency where the group expects it.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -189,6 +190,7 @@ export default function RelocateHongKongStaffPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["immigration", "social-security", "foreign-investment", "wages"]} />
 
         <GuideServiceBox path="/hong-kong-to-india/relocate-hong-kong-staff" />
         <GuideCTA
@@ -197,12 +199,7 @@ export default function RelocateHongKongStaffPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/hong-kong-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -225,7 +222,7 @@ export default function RelocateHongKongStaffPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
       </article>

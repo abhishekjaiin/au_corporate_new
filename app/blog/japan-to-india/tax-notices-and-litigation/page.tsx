@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -53,7 +53,7 @@ export default function TaxNoticesAndLitigationPage() {
         headline="Tax Notices and Disputes in India: What Japanese Companies Should Do"
         description="How a Japanese-owned Indian subsidiary should handle Indian income tax, GST and transfer pricing notices: deadlines, replies, appeals and the India-Japan MAP."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -69,14 +69,15 @@ export default function TaxNoticesAndLitigationPage() {
       <GuideHero
         eyebrow="Defend: notices and litigation"
         title="Tax Notices and Disputes in India: What Japanese Companies Should Do"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          An Indian tax notice to a Japanese-owned subsidiary is usually routine: a mismatch between the return and tax data, a Withholding Tax query, a scrutiny selection or a transfer pricing reference. The key is to read it the day it arrives, note the response date and reply with documents, because deadlines are short. For transfer pricing disputes that lead to double tax, the India-Japan treaty&apos;s Mutual Agreement Procedure lets both tax authorities resolve the case.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          An Indian tax notice to a Japanese-owned subsidiary is usually routine: a mismatch between the return and tax data, a Withholding Tax query, a scrutiny selection or a transfer pricing reference. The key is to read it the day it arrives, note the response date and reply with documents, because deadlines are short. For transfer pricing disputes that lead to double tax, the India-Japan treaty&apos;s Mutual Agreement Procedure lets both tax authorities resolve the case.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -191,12 +192,7 @@ export default function TaxNoticesAndLitigationPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all Japanese FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Japanese parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -204,6 +200,7 @@ export default function TaxNoticesAndLitigationPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["cgst"]} />
         <GuideSources
           sources={[
             { label: "Income Tax Department", href: "https://www.incometax.gov.in" },
@@ -219,7 +216,7 @@ export default function TaxNoticesAndLitigationPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

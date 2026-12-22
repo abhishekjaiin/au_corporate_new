@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -44,6 +44,10 @@ const faqs = [
   { q: "Does the DTAA remove sanctions risk?", a: "No. It deals only with tax. Sanctions and banking questions are separate." },
   { q: "What is Form 41?", a: "The Indian form in which a foreign recipient gives the details needed for a DTAA claim, previously Form 10F." },
   { q: "What rate applies without a Russian TRC?", a: "The Indian domestic rate, which for dividends is about 20% plus surcharge and cess." },
+  { q: "Is there an India-Russia free trade agreement or investment treaty?", a: "No free trade agreement is in force, though India and the Eurasian Economic Union are negotiating one. A 1994 investment treaty is listed, but its current status must be checked." },
+  { q: "Does the MLI affect the treaty?", a: "Yes. Both countries are covered parties, and the principal purpose test applies to Indian withholding from 1 April 2021." },
+  { q: "What documents prove treaty eligibility?", a: "A tax residency certificate from the Russian Federal Tax Service, Form 41 and a declaration of beneficial ownership and no PE." },
+  { q: "Does the treaty remove sanctions risk?", a: "No. It deals only with tax. Sanctions and banking questions are separate." },
 ]
 
 const relatedCards = [
@@ -58,10 +62,10 @@ export default function IndiaRussiaDtaaPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="India-Russia Double Taxation Agreement Explained: 10% Dividends, Interest, Royalties and Technical Fees, PE Rules and the MLI"
+        headline="India-Russia Double Taxation Agreement Explained"
         description="The India-Russia tax treaty explained for a Russian parent: 10% dividends, interest, royalties and fees for technical services, permanent establishment, share gains, credit method, the MLI principal purpose test and how to claim treaty rates."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -76,12 +80,10 @@ export default function IndiaRussiaDtaaPage() {
 
       <GuideHero
         eyebrow="Tax: DTAA"
-        title="India-Russia Double Taxation Agreement Explained: 10% Dividends, Interest, Royalties and Technical Fees, PE Rules and the MLI"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="India-Russia Double Taxation Agreement Explained"
+        updated="22 December 2026"
+        answer={
+          <>
           The India-Russia tax treaty was signed in Moscow on 25 March 1997 and entered into force on 11 April
           1998, replacing the 1988 India-USSR agreement. Read with India as the source state and Russia as the
           residence state, it caps Indian tax at 10% on dividends, interest, royalties and fees for technical
@@ -89,8 +91,11 @@ export default function IndiaRussiaDtaaPage() {
           shares of an Indian company in India, and gives relief by the credit method. Both countries are
           parties to the Multilateral Instrument, so the principal purpose test applies to Indian withholding
           from 1 April 2021. Confirm the current consolidated text before relying on any clause.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -320,7 +325,7 @@ export default function IndiaRussiaDtaaPage() {
         <p className="text-gray-700 mb-4">Keep the notes with the payment folder for at least eight years.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -330,6 +335,7 @@ export default function IndiaRussiaDtaaPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["copyright", "social-security"]} />
 
         <GuideServiceBox path="/russia-to-india/india-russia-dtaa" />
         <GuideCTA
@@ -338,12 +344,7 @@ export default function IndiaRussiaDtaaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/russia-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -353,7 +354,7 @@ export default function IndiaRussiaDtaaPage() {
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
         <GuideSources
           sources={[
-            { label: "Beacon Filing: India-Russia DTAA", href: "https://beaconfiling.com/dtaa/india-russia-dtaa" },
+            { label: "Income Tax Department (India): tax treaty texts", href: "https://incometaxindia.gov.in/Pages/international-taxation/dtaa.aspx" },
             { label: "Income Tax Department of India", href: "https://www.incometax.gov.in/" },
             { label: "Federal Tax Service (Russia)", href: "https://www.nalog.gov.ru/eng/" },
           ]}
@@ -366,7 +367,7 @@ export default function IndiaRussiaDtaaPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Russian
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Russian
           rules change often; confirm current requirements before acting.
         </p>
       </article>

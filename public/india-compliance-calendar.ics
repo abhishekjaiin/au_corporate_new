@@ -1,0 +1,347 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AU Corporate//India Compliance Calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:India subsidiary compliance calendar
+BEGIN:VEVENT
+UID:tds@theaucorp.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+RRULE:FREQ=MONTHLY
+SUMMARY:TDS: deposit tax deducted last month
+DESCRIPTION:March deductions are due on 30 April instead. Regulators some
+ times extend dates. Confirm at https://www.theaucorp.com/compliance-cale
+ ndar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TDS: deposit tax deducted last month
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gstr1@theaucorp.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+RRULE:FREQ=MONTHLY
+SUMMARY:GSTR-1: sales invoices
+DESCRIPTION:Regulators sometimes extend dates. Confirm at https://www.the
+ aucorp.com/compliance-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GSTR-1: sales invoices
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pf@theaucorp.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+RRULE:FREQ=MONTHLY
+SUMMARY:Provident Fund and ESI contributions
+DESCRIPTION:Regulators sometimes extend dates. Confirm at https://www.the
+ aucorp.com/compliance-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Provident Fund and ESI contributions
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gstr3b@theaucorp.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+RRULE:FREQ=MONTHLY
+SUMMARY:GSTR-3B: return and GST payment
+DESCRIPTION:Regulators sometimes extend dates. Confirm at https://www.the
+ aucorp.com/compliance-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GSTR-3B: return and GST payment
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adv0@theaucorp.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+RRULE:FREQ=YEARLY
+SUMMARY:Advance tax: 1st instalment\, 15%
+DESCRIPTION:Regulators sometimes extend dates. Confirm at https://www.the
+ aucorp.com/compliance-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Advance tax: 1st instalment\, 15%
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adv1@theaucorp.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+RRULE:FREQ=YEARLY
+SUMMARY:Advance tax: 2nd instalment\, 45% in total
+DESCRIPTION:Regulators sometimes extend dates. Confirm at https://www.the
+ aucorp.com/compliance-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Advance tax: 2nd instalment\, 45% in total
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adv2@theaucorp.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+RRULE:FREQ=YEARLY
+SUMMARY:Advance tax: 3rd instalment\, 75% in total
+DESCRIPTION:Regulators sometimes extend dates. Confirm at https://www.the
+ aucorp.com/compliance-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Advance tax: 3rd instalment\, 75% in total
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adv3@theaucorp.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+RRULE:FREQ=YEARLY
+SUMMARY:Advance tax: 4th instalment\, 100%
+DESCRIPTION:Regulators sometimes extend dates. Confirm at https://www.the
+ aucorp.com/compliance-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Advance tax: 4th instalment\, 100%
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tdsr0@theaucorp.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+RRULE:FREQ=YEARLY
+SUMMARY:TDS returns for April to June
+DESCRIPTION:Regulators sometimes extend dates. Confirm at https://www.the
+ aucorp.com/compliance-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TDS returns for April to June
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tdsr1@theaucorp.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+RRULE:FREQ=YEARLY
+SUMMARY:TDS returns for July to September
+DESCRIPTION:Regulators sometimes extend dates. Confirm at https://www.the
+ aucorp.com/compliance-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TDS returns for July to September
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tdsr2@theaucorp.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+RRULE:FREQ=YEARLY
+SUMMARY:TDS returns for October to December
+DESCRIPTION:Regulators sometimes extend dates. Confirm at https://www.the
+ aucorp.com/compliance-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TDS returns for October to December
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tdsr3@theaucorp.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+RRULE:FREQ=YEARLY
+SUMMARY:TDS returns for January to March
+DESCRIPTION:Regulators sometimes extend dates. Confirm at https://www.the
+ aucorp.com/compliance-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TDS returns for January to March
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:msme1@theaucorp.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+RRULE:FREQ=YEARLY
+SUMMARY:MSME-1 for October to March
+DESCRIPTION:Only if dues to micro and small suppliers are outstanding bey
+ ond 45 days. Regulators sometimes extend dates. Confirm at https://www.t
+ heaucorp.com/compliance-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MSME-1 for October to March
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:msme2@theaucorp.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+RRULE:FREQ=YEARLY
+SUMMARY:MSME-1 for April to September
+DESCRIPTION:Only if dues to micro and small suppliers are outstanding bey
+ ond 45 days. Regulators sometimes extend dates. Confirm at https://www.t
+ heaucorp.com/compliance-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MSME-1 for April to September
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dpt3@theaucorp.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+RRULE:FREQ=YEARLY
+SUMMARY:DPT-3: return of deposits and loans
+DESCRIPTION:Regulators sometimes extend dates. Confirm at https://www.the
+ aucorp.com/compliance-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DPT-3: return of deposits and loans
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kyc@theaucorp.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+RRULE:FREQ=YEARLY
+SUMMARY:Director KYC (DIR-3 KYC): check whether due this year
+DESCRIPTION:Due once every three financial years for each director. Regul
+ ators sometimes extend dates. Confirm at https://www.theaucorp.com/compl
+ iance-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Director KYC (DIR-3 KYC): check whether due this year
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fla@theaucorp.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+RRULE:FREQ=YEARLY
+SUMMARY:FLA return to the RBI
+DESCRIPTION:Regulators sometimes extend dates. Confirm at https://www.the
+ aucorp.com/compliance-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FLA return to the RBI
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:agm@theaucorp.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+RRULE:FREQ=YEARLY
+SUMMARY:AGM and tax audit report (Form 26)
+DESCRIPTION:Form AOC-4 is due within 30 days of the AGM and Form MGT-7 wi
+ thin 60 days. Regulators sometimes extend dates. Confirm at https://www.
+ theaucorp.com/compliance-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AGM and tax audit report (Form 26)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tp@theaucorp.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+RRULE:FREQ=YEARLY
+SUMMARY:Transfer pricing report (Form 48)
+DESCRIPTION:Regulators sometimes extend dates. Confirm at https://www.the
+ aucorp.com/compliance-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Transfer pricing report (Form 48)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:itr@theaucorp.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+RRULE:FREQ=YEARLY
+SUMMARY:Income tax return (companies with a transfer pricing report)
+DESCRIPTION:Regulators sometimes extend dates. Confirm at https://www.the
+ aucorp.com/compliance-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Income tax return (companies with a transfer pricing report)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gstr9@theaucorp.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+RRULE:FREQ=YEARLY
+SUMMARY:GSTR-9 annual GST return
+DESCRIPTION:Regulators sometimes extend dates. Confirm at https://www.the
+ aucorp.com/compliance-calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GSTR-9 annual GST return
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

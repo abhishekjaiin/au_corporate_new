@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -40,6 +40,7 @@ const faqs = [
   { q: "What is the salary threshold for an Indian employment visa?", a: "USD 25,000 a year, with limited exceptions." },
   { q: "Must Australian staff register with the FRRO?", a: "Yes, within 14 days of arrival if the stay is longer than 180 days." },
   { q: "Can family members join an Australian employee in India?", a: "Yes, on dependant status linked to the employee's own permission, with separate FRRO registration for each family member staying longer than 180 days." },
+  { q: "Can an Australian secondee start before the visa?", a: "No. An Employment Visa is needed before productive work starts." },
 ]
 
 const relatedCards = [
@@ -57,7 +58,7 @@ export default function ExpatVisaPage() {
         headline="Sending an Australian Executive to India: Visa, Housing, Banking and Tax"
         description="How to relocate an Australian executive to India: employment visa, FRRO registration, housing, banking, tax residency and permanent establishment risk for the parent."
         datePublished="2026-10-15"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-AU"
       />
@@ -73,14 +74,15 @@ export default function ExpatVisaPage() {
       <GuideHero
         eyebrow="Mobilize: expats"
         title="Sending an Australian Executive to India: Visa, Housing, Banking and Tax"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          An Australian executive moving to India needs an Employment Visa sponsored by the Indian company and FRRO registration within 14 days of arrival if staying over 180 days. An ATO certificate of coverage under the India-Australia Social Security Agreement keeps the executive in superannuation and out of Indian provident fund for up to five years. Indian salary is taxed in India, and an executive who stays Australian resident under the domicile test claims the Indian tax back as a foreign income tax offset.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          An Australian executive moving to India needs an Employment Visa sponsored by the Indian company and FRRO registration within 14 days of arrival if staying over 180 days. An ATO certificate of coverage under the India-Australia Social Security Agreement keeps the executive in superannuation and out of Indian provident fund for up to five years. Indian salary is taxed in India, and an executive who stays Australian resident under the domicile test claims the Indian tax back as a foreign income tax offset.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -204,12 +206,7 @@ export default function ExpatVisaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/australia-to-india/faq"
-          seeAllLabel="See all Australian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Australian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -217,6 +214,7 @@ export default function ExpatVisaPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["immigration", "social-security"]} />
         <GuideSources
           sources={[
             { label: "Bureau of Immigration, India", href: "https://boi.gov.in" },
@@ -232,7 +230,7 @@ export default function ExpatVisaPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

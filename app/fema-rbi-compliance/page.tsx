@@ -1,3 +1,5 @@
+import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
+import { SERVICE_AREA } from "@/lib/guides/guide-services"
 import Link from "@/components/SiteLink"
 import { InquiryTrigger } from "@/components/InquiryTrigger"
 import { Check } from "lucide-react"
@@ -16,7 +18,6 @@ const heroFacts = [
 ]
 
 const quickAnswer = {
-  heading: "FEMA and RBI Compliance for an Indian Subsidiary: The Short Answer",
   text: "An Indian company with foreign shareholders or foreign loans must report each share issue, share transfer, loan and its year-end foreign assets and liabilities to the Reserve Bank of India under the Foreign Exchange Management Act, 1999 (FEMA). AU Corporate, a pan-India firm of Chartered Accountants, Company Secretaries and lawyers serving foreign parents since 2016, prepares and files these reports at reasonable fees and tracks every deadline.",
 }
 
@@ -31,7 +32,7 @@ const youGet = [
 const filings = [
   { tag: "When Shares Are Issued", title: "FC-GPR Filing", body: "Reporting of every share issue to the foreign parent within 30 days of allotment, with the valuation and company secretary certificates the RBI asks for." },
   { tag: "When Shares Are Transferred", title: "FC-TRS Filing", body: "Reporting of share transfers between a resident and a non-resident within 60 days, with pricing checked against the RBI guidelines." },
-  { tag: "When the Parent Lends", title: "ECB Reporting", body: "Loan registration for external commercial borrowings from the parent, and the monthly return that follows, so repayments and interest stay compliant." },
+  { tag: "When the Parent Lends", title: "ECB Reporting", body: "Loan registration for external commercial borrowings from the parent, and Form ECB 2 for each month with a transaction, so repayments and interest stay compliant." },
   { tag: "When the Subsidiary Invests", title: "Downstream Investment", body: "Reporting for an Indian subsidiary that invests in another Indian company, and a check that the foreign investment rules are met." },
   { tag: "When Money Goes Abroad", title: "Repatriation of Funds", body: "Dividends, service fees, royalties and loan repayments to the parent, with the tax certificates and bank declarations needed before each remittance." },
   { tag: "Before You Invest", title: "FDI Government Route Approval", body: "Checking whether your business and investor qualify for the automatic route and, where they do not, preparing and following up the government approval application before shares are issued." },
@@ -61,7 +62,7 @@ const included = [
   "Late Submission Fee and Compounding Applications",
   "Approvals on Complex Transactions Through the AD Bank",
   "FC-GPR and FC-TRS Preparation and Filing",
-  "ECB Registration and Monthly Returns",
+  "ECB Registration and Returns",
   "Annual FLA Return",
   "Downstream Investment Reporting",
   "Remittance Paperwork for Repatriation",
@@ -73,7 +74,7 @@ const calendar = [
   { when: "Before shares are issued", what: "Government approval, where the automatic route does not apply", how: "Application prepared and followed up" },
   { when: "Within 30 days of share allotment", what: "FC-GPR report of shares issued to the foreign investor", how: "Prepared with valuation and certificates, then filed" },
   { when: "Within 60 days of a share transfer", what: "FC-TRS report of the transfer", how: "Pricing checked and report filed" },
-  { when: "Monthly, early in the following month", what: "ECB return for any parent loan", how: "Prepared from the loan and bank records" },
+  { when: "Within 7 days of the end of a month with a loan transaction", what: "Form ECB 2 for any parent loan", how: "Prepared from the loan and bank records" },
   { when: "Before each remittance abroad", what: "Tax certificates and bank declarations", how: "Prepared for the bank and the accountant" },
   { when: "By 15 July each year", what: "Annual return on foreign liabilities and assets", how: "Built from audited accounts and filed" },
   { when: "Within 30 days of a downstream investment", what: "Downstream investment report", how: "Prepared and filed" },
@@ -93,7 +94,7 @@ const faqs = [
   { q: "What is the RBI FIRMS portal and which FEMA forms are filed on it?", a: "FIRMS (Foreign Investment Reporting and Management System) is the RBI's online portal for FEMA reporting. The Indian company first registers on FIRMS, then files each FEMA form there: Form FC-GPR within 30 days of issuing shares to a foreign investor, Form FC-TRS for share transfers, Form DI for downstream investments, and Form CN for convertible notes issued by startups. The AD bank checks each FEMA filing, with the board resolution and valuation report, before the RBI acknowledges it. AU Corporate handles the FIRMS registration and every form." },
   { q: "What is Form FC-TRS and when is it needed?", a: "Under FEMA, FC-TRS is the report filed when shares of an Indian subsidiary are transferred between a resident and a non-resident, in either direction. It must be filed within 60 days of the transfer or receipt of funds, and the price must meet the RBI pricing guidelines. AU Corporate checks both before filing." },
   { q: "What is the annual FLA return and who must file it?", a: "In India, the annual return on foreign liabilities and assets (FLA return) must be filed every year by 15 July by any Indian company that has received foreign investment or has made overseas investment. AU Corporate prepares it from your audited accounts and investment records, even if there was no new investment during the year." },
-  { q: "Can my parent company lend money to the Indian subsidiary?", a: "In India, a foreign parent can lend to its subsidiary as an external commercial borrowing, subject to RBI rules on the eligible lender, minimum maturity, interest rate ceilings and end use. AU Corporate checks eligibility, helps register the loan through your bank and files the monthly return that follows." },
+  { q: "Can my parent company lend money to the Indian subsidiary?", a: "In India, a foreign parent can lend to its subsidiary as an external commercial borrowing, subject to RBI rules rewritten in February 2026: usually an average life of at least three years, interest in line with the market and an allowed use. AU Corporate checks the terms, helps register the loan through your bank and files the returns that follow." },
   { q: "How can an Indian subsidiary send dividends, fees or royalties to its foreign parent?", a: "In India, a subsidiary can pay dividends, service fees, royalties and loan repayments to its parent through its authorised dealer bank, after withholding the right tax and giving the bank the required tax certificates. AU Corporate prepares the paperwork for each remittance so the bank can process it without delay." },
   { q: "How is the price of shares issued to a foreign investor decided?", a: "Under FEMA, shares of an unlisted company issued to a non-resident must be priced at or above the fair value, which is certified by an independent chartered accountant or an eligible valuer using an accepted method. AU Corporate arranges the valuation and uses it in the FC-GPR filing." },
   { q: "What is a downstream investment and does it need reporting?", a: "Under FEMA, a downstream investment is an investment by an Indian subsidiary that is owned or controlled by non-residents into another Indian company. It must follow the foreign investment rules and be reported to the RBI. AU Corporate checks the structure and prepares the report if your subsidiary invests in another Indian company." },
@@ -123,13 +124,14 @@ export default function FemaRbiCompliancePage() {
       {/* HERO */}
       <section className="bg-gradient-to-r from-[#081a42] to-[#0d2a5c] text-white py-14 md:py-16">
         <div className="max-w-6xl mx-auto px-4">
-          <div className="flex flex-col lg:flex-row gap-10 lg:items-center">
+          <div className="flex flex-col lg:flex-row gap-10 lg:items-start">
             <div className="flex-[1.4] min-w-0">
               <span className="text-sm font-semibold uppercase tracking-wider text-gold">Foreign Subsidiary in India</span>
               <h1 className="mb-5 mt-3 text-4xl font-bold md:text-5xl leading-tight">
                 FEMA and RBI Compliance for Your India Subsidiary
               </h1>
-              <p className="mb-6 text-xl leading-relaxed text-white/85 max-w-2xl">
+              <GuideAnswerBox title="Short answer">{quickAnswer.text}</GuideAnswerBox>
+              <p className="mb-6 text-lg leading-relaxed text-white/85 max-w-2xl">
                 FC-GPR, FC-TRS, the annual FLA return, ECB reporting for parent loans and repatriation of funds, handled by one team so every foreign investment filing reaches the RBI on time.
               </p>
               <div className="flex flex-wrap gap-3 mb-6">
@@ -160,18 +162,14 @@ export default function FemaRbiCompliancePage() {
       {/* QUICK ANSWER + INTRO */}
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4">
-          <div className="mb-14 rounded-r-xl border-l-4 border-gold bg-[#fffbe6] p-6 md:p-7">
-            <h2 className="text-xl font-bold text-gray-900 mb-3">{quickAnswer.heading}</h2>
-            <p className="text-gray-700 leading-relaxed mb-3">{quickAnswer.text}</p>
-            <p className="text-sm text-gray-600">
+          <p className="mb-10 text-sm text-gray-600">
               Written and reviewed by <AuthorLink className="font-semibold text-[#081a42] hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) &middot; Last reviewed: <time dateTime="2026-10-09">9 October 2026</time>
             </p>
-          </div>
           <div className="grid md:grid-cols-2 gap-10">
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">Foreign Investment Reporting, Without the Penalties</h2>
               <p className="text-gray-600 leading-relaxed mb-4">
-                FEMA reporting is separate from company law and tax filings, and a missed RBI deadline attracts late submission fees that grow with the delay. Many subsidiaries find this out only when a bank or an auditor asks for proof of a filing made years earlier.
+                FEMA reporting is separate from company law and tax filings, and a missed RBI deadline costs a Late Submission Fee of ₹7,500 plus 0.025% of the amount for each year of delay (₹7,500 flat for the FLA return and other returns that do not report a flow of money). Many subsidiaries find this out only when a bank or an auditor asks for proof of a filing made years earlier.
               </p>
               <p className="text-gray-600 leading-relaxed">
                 AU Corporate keeps a live record of every foreign investment in your subsidiary, prepares each report with the supporting certificates and files it through your authorised dealer bank. Your finance team abroad sees one clear calendar instead of a set of RBI forms. For how incoming equity is itself reported after incorporation, see our{" "}
@@ -313,6 +311,20 @@ export default function FemaRbiCompliancePage() {
               ))}
             </div>
           </div>
+          <p className="mt-6 text-gray-600 leading-relaxed">
+            Useful guides: <Link href="/fc-gpr-filing" className="text-blue-800 font-semibold hover:underline">FC-GPR deadline and late fee</Link>{" "}·{" "}<Link href="/share-capital-for-indian-subsidiary" className="text-blue-800 font-semibold hover:underline">share capital and funding</Link>{" "}·{" "}<Link href="/bank-account-for-indian-subsidiary" className="text-blue-800 font-semibold hover:underline">bank account for the subsidiary</Link>{" "}·{" "}<Link href="/fla-return-filing" className="text-blue-800 font-semibold hover:underline">FLA return, step by step</Link>{" "}·{" "}<Link href="/parent-company-loan-ecb-india" className="text-blue-800 font-semibold hover:underline">loan from the parent</Link>{" "}·{" "}<Link href="/fema-compounding-late-filing" className="text-blue-800 font-semibold hover:underline">late fee or compounding</Link>{" "}·{" "}<Link href="/acquire-indian-company" className="text-blue-800 font-semibold hover:underline">buying an Indian company</Link>
+          </p>
+        </div>
+      </section>
+
+      <section className="bg-white pb-4 pt-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <p className="text-gray-600 leading-relaxed mb-10">
+            Related: <Link href="/liaison-office-fema-rbi-compliance" className="text-blue-800 font-semibold hover:underline">FEMA and RBI compliance for a liaison office</Link>,{" "}
+            <Link href="/project-office-fema-rbi-compliance" className="text-blue-800 font-semibold hover:underline">FEMA and RBI compliance for a project office</Link>,{" "}
+            <Link href="/australia-to-india/esop" className="text-blue-800 font-semibold hover:underline">ESOPs for Indian Employees of an Australian Parent</Link>{" "}
+            and <Link href="/japan-to-india/esop" className="text-blue-800 font-semibold hover:underline">ESOPs for Indian Employees of a Japanese Parent</Link>.
+          </p>
         </div>
       </section>
 
@@ -408,9 +420,9 @@ export default function FemaRbiCompliancePage() {
             name: "FEMA and RBI Compliance",
             description:
               "Form FC-GPR, FC-TRS, ECB reporting, downstream investment reporting, repatriation of funds, FDI government route approval and the Annual FLA Return for Indian subsidiaries of foreign companies.",
-            provider: { "@type": "Organization", name: "AU Corporate", url: "https://www.theaucorp.com" },
+            provider: { "@id": "https://www.theaucorp.com/#organization" },
             url: "https://www.theaucorp.com/fema-rbi-compliance",
-            areaServed: "India",
+            areaServed: SERVICE_AREA,
             serviceType: "FEMA and RBI Regulatory Compliance for Indian Subsidiaries",
           }),
         }}

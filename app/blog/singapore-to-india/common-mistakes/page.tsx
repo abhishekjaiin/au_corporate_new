@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/singapore-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Singapore companies" },
   { id: "tax", label: "Tax and treaty" },
+  { id: "what-does-the-most-common-mistake-cost", label: "What does the most common mistake cost?" },
   { id: "money", label: "Money and FEMA" },
   { id: "people", label: "People and data" },
   { id: "plan", label: "A short prevention plan" },
@@ -49,7 +50,7 @@ export default function CommonMistakesPage() {
         headline="12 Common Mistakes Singapore Companies Make When Entering India, and How to Avoid Each"
         description="The twelve mistakes we see most often when a Singapore company sets up an Indian subsidiary: treaty assumptions, holdco substance, EPF for PRs, services PE, FEMA clocks, stamping, data transfers and year-end gaps."
         datePublished="2026-10-21"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-SG"
       />
@@ -65,17 +66,18 @@ export default function CommonMistakesPage() {
       <GuideHero
         eyebrow="Avoid: common mistakes"
         title="12 Common Mistakes Singapore Companies Make When Entering India, and How to Avoid Each"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           The mistakes that cost Singapore groups most in India are rarely about incorporation. They are
           assumptions carried over from Singapore: that gains are tax free, that a holding company without staff
           keeps its treaty benefit, that permanent residents share the citizen EPF exemption, or that
           Singapore&apos;s routine mark-up is accepted in India. This page lists twelve and the fix for each.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -114,6 +116,14 @@ export default function CommonMistakesPage() {
           <li><strong>Copying Singapore&apos;s routine-services mark-up into India.</strong> India wants its own benchmarking of the Indian entity. See <Link href="/singapore-to-india/transfer-pricing" className="text-blue-800 font-semibold hover:underline">transfer pricing</Link>.</li>
         </ol>
 
+        <h2 id="what-does-the-most-common-mistake-cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does the most common mistake cost?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The most common miss is a late FC-GPR. The Late Submission Fee is ₹7,500 plus 0.025% of the amount for each year of delay. FEMA contraventions that cannot be fixed that way go to compounding, and the penalty in law can reach three times the sum involved (section 13 of FEMA, 1999).
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          On a SGD 300,000 share issue reported two years late, the fee would be ₹7,500 plus about SGD 150. Diary the 30 days on the day the shares are allotted, not the day the money arrives.
+        </p>
+
         <h2 id="money" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Money and FEMA</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
           <li><strong>Missing the 60-day and 30-day clocks.</strong> Allot shares within 60 days of the money arriving and file Form FC-GPR within 30 days of allotment. See <Link href="/singapore-to-india/funding-and-fema" className="text-blue-800 font-semibold hover:underline">funding and FEMA</Link>.</li>
@@ -145,7 +155,7 @@ export default function CommonMistakesPage() {
         <p className="mb-8">Another common gap is the resident director. Every Indian company needs at least one director who stayed in India for 182 days or more in the financial year, and a Singapore-based board alone does not meet the rule.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -155,6 +165,7 @@ export default function CommonMistakesPage() {
           and the{" "}
           <a href="https://www.sal.org.sg/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Singapore Academy of Law (apostilles)</a>.
         </p>
+        <RuleSources ids={["fema-reporting", "social-security", "immigration", "foreign-investment", "fema"]} />
 
         <GuideServiceBox path="/singapore-to-india/common-mistakes" />
         <GuideCTA
@@ -163,12 +174,7 @@ export default function CommonMistakesPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/singapore-to-india/faq"
-          seeAllLabel="See all 143 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -192,7 +198,7 @@ export default function CommonMistakesPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Singapore
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
       </article>

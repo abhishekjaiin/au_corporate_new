@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/germany-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for German companies" },
   { id: "clause", label: "Choosing law and seat" },
+  { id: "can-a-german-court-judgment-be-enforced-directly-in-india", label: "Can a German court judgment be enforced directly in India?" },
   { id: "awards", label: "Enforcing an arbitral award in India" },
   { id: "judgments", label: "Court judgments: why arbitration travels better" },
   { id: "stamp", label: "Stamp duty and signing" },
@@ -50,7 +51,7 @@ export default function ContractsCourtsArbitrationPage() {
         headline="Contracts, Courts and Arbitration: Choosing Law and Seat, and Enforcing in India and Germany"
         description="How a German parent protects its Indian subsidiary contracts: choice of law, DIS and other arbitration, why German court judgments need a fresh suit in India, enforcing awards, stamping and the investment protection gap."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -66,11 +67,9 @@ export default function ContractsCourtsArbitrationPage() {
       <GuideHero
         eyebrow="Disputes: contracts and arbitration"
         title="Contracts, Courts and Arbitration: Choosing Law and Seat, and Enforcing in India and Germany"
-        updated="26 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A German parent can choose German law and a German-seated arbitration, for example under the DIS
           rules, for shareholder, services and licence agreements. An arbitral award from a New York Convention
           country can be enforced in India as a foreign award under Part II of the Arbitration and Conciliation
@@ -78,8 +77,11 @@ export default function ContractsCourtsArbitrationPage() {
           list of reciprocating territories, so the winner must bring a fresh suit in India within three years.
           Indian mandatory law, FEMA and stamp duty still apply, and there is no investment protection treaty
           today.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -139,6 +141,11 @@ export default function ContractsCourtsArbitrationPage() {
           </table>
         </div>
 
+        <h2 id="can-a-german-court-judgment-be-enforced-directly-in-india" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Can a German court judgment be enforced directly in India?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          No. Germany is not a notified reciprocating territory under section 44A of the Code of Civil Procedure, 1908, so the winner files a fresh suit in India on the judgment, within three years. An arbitral award made in a New York Convention country that India has notified is enforced directly under Part II of the Arbitration and Conciliation Act, 1996, which is why most contracts choose arbitration.
+        </p>
+
         <h2 id="awards" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Enforcing an arbitral award in India</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
           <li>Obtain the award and a certified copy of the arbitration agreement, with certified English translations if needed.</li>
@@ -189,7 +196,7 @@ export default function ContractsCourtsArbitrationPage() {
         <p className="text-gray-600 leading-relaxed mb-10">German groups that prefer a seat outside Germany and India often look at SIAC in Singapore or LCIA in London, as well as DIS or ICC rules. Indian courts enforce awards from any of these seats as foreign awards under the New York Convention.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -199,6 +206,7 @@ export default function ContractsCourtsArbitrationPage() {
           and the{" "}
           <a href="https://www.bundesbank.de/en" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Deutsche Bundesbank</a>.
         </p>
+        <RuleSources ids={["arbitration", "civil-procedure"]} />
 
         <GuideServiceBox path="/germany-to-india/contracts-courts-arbitration" />
         <GuideCTA
@@ -207,12 +215,7 @@ export default function ContractsCourtsArbitrationPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/germany-to-india/faq"
-          seeAllLabel="See all 146 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -236,7 +239,7 @@ export default function ContractsCourtsArbitrationPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and German
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and German
           rules change often; confirm current requirements before acting.
         </p>
       </article>

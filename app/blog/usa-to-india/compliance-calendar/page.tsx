@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/usa-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for US companies" },
   { id: "monthly", label: "Every month" },
+  { id: "what-does-a-late-roc-filing-cost", label: "What does a late ROC filing cost?" },
   { id: "quarterly", label: "Every quarter" },
   { id: "annual", label: "Every year" },
   { id: "event", label: "When something happens" },
@@ -41,6 +42,9 @@ const faqs = [
   { q: "What are the AGM requirements?", a: "The first AGM must be held within nine months of the first financial year-end and later ones within six months of each year-end. The AGM approves the audited accounts and other annual business. Shorter notice is possible with member consent." },
   { q: "What is the FLA return?", a: "The Annual Return on Foreign Liabilities and Assets is filed online with the RBI by 15 July each year by Indian companies that have received foreign investment or hold overseas assets. It reports the company's foreign investment holdings and related details." },
   { q: "What are the monthly due dates for GST, Withholding Tax, PF and ESI in India?", a: "For regular monthly filers, GSTR-1 is due by the 11th and GSTR-3B by the 20th of the following month, Withholding Tax is deposited by the 7th, and PF and ESI contributions are paid by the 15th." },
+  { q: "How is an Indian subsidiary taxed?", a: "As an Indian company, on its income at the corporate tax rates under the Income-tax Act, 2025 (previously the Income-tax Act, 1961), with surcharge and cess where applicable. The Act applies from 1 April 2026. The rate depends on the tax regime the company opts for." },
+  { q: "What is the effective tax rate for a subsidiary company in India?", a: "The effective tax rate for an Indian subsidiary under the concessional regime for domestic companies is about 25.17% (precisely 25.168%). The regime is in Section 200 of the Income-tax Act, 2025 (previously Section 115BAA of the Income-tax Act, 1961). It is the 22% tax rate plus a 10% surcharge on the tax and 4% health and education cess on tax plus surcharge. A company taking this regime cannot claim most deductions and incentives, and does not pay Minimum Alternate Tax." },
+  { q: "When does the subsidiary need to register for GST?", a: "An Indian subsidiary needs to register for GST when its aggregate turnover crosses ₹20 lakh for services (₹10 lakh in special category states), or earlier for certain supplies, or voluntarily (Section 22 of the CGST Act, 2017). Companies exporting services to a US parent often register early so they can claim input tax credit and refunds under the zero-rated export route." },
 ]
 
 const relatedCards = [
@@ -59,7 +63,7 @@ export default function ComplianceCalendarPage() {
         headline="Compliance Calendar for a US-Owned Indian Subsidiary: What Is Due and When"
         description="The recurring compliance of an Indian subsidiary: monthly, quarterly, annual and event-based filings under company, tax, GST, FEMA and labour law."
         datePublished="2026-10-07"
-        dateModified="2026-10-14"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
       />
 
@@ -74,18 +78,19 @@ export default function ComplianceCalendarPage() {
       <GuideHero
         eyebrow="Operate: compliance"
         title="Compliance Calendar for a US-Owned Indian Subsidiary: What Is Due and When"
-        updated="14 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           An Indian subsidiary has recurring compliance every month (GST, Withholding Tax, payroll dues), every
           quarter (Withholding Tax statements) and every year (financial statements, annual returns to the
           Registrar, income tax return, audit and the foreign liabilities and assets return), plus event-based
           filings. Dates are fixed by law and change; use this page as a map and confirm each date with your
           adviser.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -126,6 +131,14 @@ export default function ComplianceCalendarPage() {
           <li>Close the books and reconcile the bank account and intercompany balances.</li>
         </ul>
 
+        <h2 id="what-does-a-late-roc-filing-cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does a late ROC filing cost?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Form AOC-4 is due within 30 days of the AGM (section 137) and Form MGT-7 within 60 days (section 92). Late filing adds ₹100 per day for each form with no upper limit, and further penalties can follow. Director KYC (Form DIR-3 KYC) is now due once every three financial years, by 30 June.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          A form filed 60 days late therefore costs ₹6,000 on top of the normal fee. Most US groups close on 31 December, so ask for an interim Indian pack at that date and the audited accounts for 31 March later.
+        </p>
+
         <h2 id="quarterly" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Every quarter</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
           <li>File Withholding Tax statements: Form 138 for salaries (previously Form 24Q), Form 140 for resident payments (previously Form 26Q) and Form 144 for non-resident payments (previously Form 27Q).</li>
@@ -154,7 +167,7 @@ export default function ComplianceCalendarPage() {
                 ["Form 48 (previously Form 3CEB)", "31 October after the tax year", "Required for any international transaction, whatever its value; ₹1 lakh penalty for not filing"],
                 ["Tax audit report in Form 26 (previously Forms 3CA/3CB and 3CD)", "30 September after the tax year (31 October where Form 48 is required)", "If turnover exceeds ₹1 crore (₹10 crore where cash receipts and payments are each within 5%)"],
                 ["Foreign liabilities and assets return", "15 July", "Filed on the RBI portal"],
-                ["Director KYC", "Annually", "For each director"],
+                ["Director KYC", "Every three financial years, by 30 June", "For each director"],
                 ["Declarations by directors and Auditors", "Annually", "Under company law"],
               ].map((row, i) => (
                 <tr key={row[0]} className={i % 2 === 1 ? "bg-gray-50" : undefined}>
@@ -245,7 +258,7 @@ export default function ComplianceCalendarPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources:{" "}
           <a href="https://www.mca.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Corporate Affairs</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -253,6 +266,7 @@ export default function ComplianceCalendarPage() {
           and the{" "}
           <a href="https://www.gst.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">GST portal</a>.
         </p>
+        <RuleSources ids={["companies", "fema-reporting", "cgst", "social-security", "foreign-investment"]} />
 
         <GuideServiceBox path="/usa-to-india/compliance-calendar" />
         <GuideCTA
@@ -261,12 +275,7 @@ export default function ComplianceCalendarPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 320 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -291,7 +300,7 @@ export default function ComplianceCalendarPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

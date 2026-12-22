@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -36,7 +36,7 @@ const faqs = [
   { q: "What does a professional resident director do?", a: "Joins the board in a non-executive role, signs the statutory documents the company needs and keeps director compliance current, while business decisions stay with the foreign parent." },
   { q: "Will the resident director control our Indian company?", a: "No. Authority is limited by the appointment letter and board resolutions; contracts, payments and strategy stay with the people the parent authorises." },
   { q: "Can we replace the professional resident director later?", a: "Yes. When the group appoints its own qualifying director, the professional director resigns and the change is filed with the Registrar within 30 days." },
-  { q: "How much do resident director services cost?", a: "AU Corporate offers the best pricing with better work support; the terms depend on the company's size, activity and compliance history, and the first consultation is free." },
+  { q: "How much do resident director services cost?", a: "We quote a fixed yearly fee in writing; the terms depend on the company's size, activity and compliance history, and the first consultation is free." },
   { q: "Is the resident director personally liable for the company?", a: "Directors can face liability under company, tax, labour and FEMA law, which is why the role comes with a written scope, an indemnity and insurance where available." },
   { q: "Does a resident director need a DIN?", a: "Yes. Every director needs a Director Identification Number and a digital signature certificate; our directors already have both." },
   { q: "What happens if a company has no resident director?", a: "It is in default of Section 149(3). It should appoint a qualifying director promptly and take advice on regularising the period of default." },
@@ -47,6 +47,8 @@ const relatedCards = [
   { title: "Secretarial and ROC compliance", desc: "Board meetings, registers and annual filings with the Registrar.", href: "/secretarial-roc-compliance" },
   { title: "Resident director for US companies", desc: "The 182-day test and who US groups appoint.", href: "/usa-to-india/resident-director" },
   { title: "Company registration for NRIs", desc: "How NRIs and foreign nationals set up an Indian company.", href: "/company-registration-in-india-for-nri" },
+  { title: "Registered office service", desc: "An address in India before you lease space.", href: "/registered-office-service-india" },
+  { title: "Nominee shareholder", desc: "Who can hold the second share.", href: "/nominee-shareholder-india" },
 ]
 
 export default function ResidentDirectorServicesIndiaPage() {
@@ -57,19 +59,21 @@ export default function ResidentDirectorServicesIndiaPage() {
         headline={"Resident Director Services in India: A Professional Resident Director for Your Indian Company"}
         description={"Resident director services in India for foreign-owned companies: the Section 149(3) rule, what a professional resident director does and does not do, liability, safeguards and how appointment works."}
         datePublished="2026-11-07"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en"
       />
 
       <Breadcrumb items={[{ label: "Resident Director Services" }]} />
 
-      <GuideHero eyebrow={"Service: resident director"} title={"Resident Director Services in India: A Professional Resident Director for Your Indian Company"} updated="13 November 2026" />
+      <GuideHero eyebrow={"Service: resident director"} title={"Resident Director Services in India: A Professional Resident Director for Your Indian Company"} updated="22 December 2026"
+        answer={
+          <>
+          Every Indian company must have at least one director who stayed in India for 182 days or more in the financial year (Section 149(3) of the Companies Act, 2013). Foreign parents without a suitable person in India use resident director services: a qualified professional joins the board to meet the rule, signs the statutory filings the company needs and keeps the director&apos;s own compliance current, while business decisions stay with the foreign parent. AU Corporate provides a professional resident director for its clients, with the role, authority and safeguards agreed in writing before appointment, and a free first consultation to agree the scope.
+          </>
+        }
+      />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Every Indian company must have at least one director who stayed in India for 182 days or more in the financial year (Section 149(3) of the Companies Act, 2013). Foreign parents without a suitable person in India use resident director services: a qualified professional joins the board to meet the rule, signs the statutory filings the company needs and keeps the director&apos;s own compliance current, while business decisions stay with the foreign parent. AU Corporate provides a professional resident director for its clients, with the role, authority and safeguards agreed in writing before appointment, and a free first consultation to agree the scope.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <h2 id="rule" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The resident director rule in Section 149(3)</h2>
@@ -175,7 +179,7 @@ export default function ResidentDirectorServicesIndiaPage() {
 
         <h2 id="cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What resident director services cost</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          AU Corporate offers resident director services at the best pricing, with better work support and a free first consultation to agree the scope. The terms depend mainly on the company&apos;s size and activity, its compliance history, and whether we also handle its accounting and secretarial work, which reduces the risk for the director. Government fees for the appointment filing are separate. Contact us with a short description of the Indian company to book a free consultation.
+          AU Corporate offers resident director services for a fixed yearly fee, with a free first consultation to agree the scope. The terms depend mainly on the company&apos;s size and activity, its compliance history, and whether we also handle its accounting and secretarial work, which reduces the risk for the director. Government fees for the appointment filing are separate. Contact us with a short description of the Indian company to book a free consultation.
         </p>
         <p className="text-gray-600 leading-relaxed mb-4">
           See also <Link href="/india-subsidiary-registration" className="text-blue-800 font-semibold hover:underline">India subsidiary registration</Link>, <Link href="/secretarial-roc-compliance" className="text-blue-800 font-semibold hover:underline">secretarial and ROC compliance</Link> and country guides such as <Link href="/usa-to-india/resident-director" className="text-blue-800 font-semibold hover:underline">the resident director guide for US companies</Link> and <Link href="/japan-to-india/resident-director" className="text-blue-800 font-semibold hover:underline">for Japanese companies</Link>.
@@ -209,7 +213,7 @@ export default function ResidentDirectorServicesIndiaPage() {
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-8">
           <li>Attending board meetings, at least four a year with no more than 120 days between two meetings, usually by video conference.</li>
           <li>Signing the documents that need an Indian director&apos;s digital signature: the annual financial statements, the board report, the annual return and event-based forms such as changes in share capital or registered office.</li>
-          <li>Completing the annual director KYC (Form DIR-3 KYC) and disclosing interests in other companies at the first board meeting of each financial year.</li>
+          <li>Completing director KYC (Form DIR-3 KYC) once every three financial years, by 30 June, and disclosing interests in other companies at the first board meeting of each financial year.</li>
           <li>Reviewing the compliance calendar with our secretarial team so that filings are made on time, since late filings are recorded against every director.</li>
           <li>Acting as a point of contact for the Registrar of Companies and the statutory auditor when an Indian director&apos;s signature or confirmation is needed.</li>
         </ul>
@@ -247,7 +251,7 @@ export default function ResidentDirectorServicesIndiaPage() {
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate helps</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          AU Corporate is a pan-India firm of Chartered Accountants and Company Secretaries, serving foreign companies since 2016. We handle the Indian side end to end, with the best pricing, better work support and a free first consultation.
+          AU Corporate is a pan-India firm of Chartered Accountants and Company Secretaries, serving foreign companies since 2016. We handle the Indian side end to end, with a fixed written fee and a free first consultation.
         </p>
         <GuideCTA title={"Need a Resident Director for Your Indian Company?"} description={"Tell us about your company and when you need the director in place, and we will confirm the scope, safeguards in a free consultation."} />
 
@@ -260,6 +264,7 @@ export default function ResidentDirectorServicesIndiaPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["companies"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs (India)", href: "https://www.mca.gov.in/" },
@@ -268,7 +273,7 @@ export default function ResidentDirectorServicesIndiaPage() {
         />
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
         </p>
       </article>
 

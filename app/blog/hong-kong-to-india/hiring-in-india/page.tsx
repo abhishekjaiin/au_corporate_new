@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -32,7 +32,7 @@ const faqs = [
   { q: "Is provident fund mandatory?", a: "For covered establishments, yes. Check the thresholds and apply for registration early." },
   { q: "Who deducts income tax on salary?", a: "The employer, under Section 392 of the Income-tax Act, 2025, depositing by the 7th of the following month." },
   { q: "Can I include a non-compete clause?", a: "A post-employment non-compete is generally not enforceable in India, so use confidentiality and carefully drafted non-solicitation terms." },
-  { q: "Have the labour codes taken effect?", a: "They were reported to be in force from 21 November 2025. Confirm the rules and state notifications that apply to you." },
+  { q: "Have the labour codes taken effect?", a: "They came into force on 21 November 2025. The final central rules were notified in May 2026; state rules differ, so check the state where your staff work." },
   { q: "Do I need a sexual harassment committee?", a: "Employers with 10 or more employees must form an Internal Committee under the POSH Act." },
   { q: "How does this differ from Hong Kong?", a: "Provident fund, termination, leave and wage-payment rules differ. Use Indian counsel for the handbook and contracts." },
   { q: "Can the Indian payroll be outsourced?", a: "Yes. Many {a}-owned companies outsource payroll processing, statutory filings and payslips to an Indian firm, while HR decisions stay in-house." },
@@ -51,10 +51,10 @@ export default function HiringInIndiaPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Hiring Staff in India as a Hong Kong-Owned Company: Employment Contracts, Provident Fund, ESI, Gratuity and Labour Codes"
+        headline="Hiring Staff in India as a Hong Kong-Owned Company"
         description="How a Hong Kong-owned Indian subsidiary hires locally: offer and employment contracts, payroll taxes, provident fund, ESI, gratuity, labour codes, shops and establishments law, notice periods, POSH and differences from Hong Kong practice."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -69,21 +69,22 @@ export default function HiringInIndiaPage() {
 
       <GuideHero
         eyebrow="People: hiring"
-        title="Hiring Staff in India as a Hong Kong-Owned Company: Employment Contracts, Provident Fund, ESI, Gratuity and Labour Codes"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Hiring Staff in India as a Hong Kong-Owned Company"
+        updated="22 December 2026"
+        answer={
+          <>
           An Indian subsidiary hires staff under Indian law on a written appointment letter. Payroll brings
           income tax deduction under Section 392, provident fund and ESI where thresholds are met, gratuity
           after the qualifying service, professional tax in some states and compliance with the labour codes,
-          which were reported to have come into force on 21 November 2025. Hong Kong employers should expect
+          which came into force on 21 November 2025. Hong Kong employers should expect
           differences from home practice: notice and termination rules, statutory benefits, wage payment dates,
           leave and sexual harassment compliance. Use a written contract with confidentiality and intellectual
           property clauses and keep an employee handbook.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -104,7 +105,7 @@ export default function HiringInIndiaPage() {
                 ["Provident fund", "EPF registration for covered establishments; employer and employee contributions; return by the 15th"],
                 ["ESI", "Employees below the wage ceiling; contributions by the 15th"],
                 ["Gratuity", "Payable after the qualifying service period; fixed-term employees may qualify earlier under the codes"],
-                ["Labour codes", "Wages, Social Security, Industrial Relations, Occupational Safety codes reported in force from 21 November 2025; confirm rules in your state"],
+                ["Labour codes", "Wages, Social Security, Industrial Relations, Occupational Safety codes in force since 21 November 2025; confirm rules in your state"],
                 ["Shops and establishments", "State registration, working hours, leave, holidays"],
                 ["POSH", "Internal committee for sexual harassment complaints for 10 or more employees"],
               ].map(([k, v]) => (
@@ -210,7 +211,7 @@ export default function HiringInIndiaPage() {
         <p className="text-gray-700 mb-4">Keep the agreed mapping in writing with the Hong Kong finance team.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -220,6 +221,7 @@ export default function HiringInIndiaPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["social-security", "wages", "immigration"]} />
 
         <GuideServiceBox path="/hong-kong-to-india/hiring-in-india" />
         <GuideCTA
@@ -228,12 +230,7 @@ export default function HiringInIndiaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/hong-kong-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -256,7 +253,7 @@ export default function HiringInIndiaPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
       </article>

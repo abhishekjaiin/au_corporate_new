@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -47,10 +47,10 @@ export default function SingaporeHoldcoForIndiaPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Using a Singapore Holding Company for Indian Investments: What the Treaty Gives, and What Substance Is Needed to Keep It"
+        headline="Using a Singapore Holding Company for Indian Investments"
         description="How a Singapore holdco is used to own Indian subsidiaries: treaty positions on dividends and gains, grandfathering, Article 24A limitation of benefits, principal purpose test, POEM, GAAR and indirect transfer risk."
         datePublished="2026-10-21"
-        dateModified="2026-10-21"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-SG"
       />
@@ -65,20 +65,21 @@ export default function SingaporeHoldcoForIndiaPage() {
 
       <GuideHero
         eyebrow="Holding: the Singapore holdco"
-        title="Using a Singapore Holding Company for Indian Investments: What the Treaty Gives, and What Substance Is Needed to Keep It"
-        updated="21 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Using a Singapore Holding Company for Indian Investments"
+        updated="22 December 2026"
+        answer={
+          <>
           A Singapore holding company is a common way to own Indian subsidiaries because Singapore has no
           capital gains tax, exempts dividends it pays, and has a tax treaty with India that caps withholding
           and, for older holdings, protects gains. Since 1 April 2017 that protection has narrowed: gains on
           shares bought on or after that date are taxable in India, and the shell company test and principal
           purpose test can deny benefits to a holding company with little substance. A Singapore holdco still
           works when it has real management, real spend and a commercial reason.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -203,7 +204,7 @@ export default function SingaporeHoldcoForIndiaPage() {
         <p className="text-gray-600 leading-relaxed mb-10">The India-Singapore DTAA includes a limitation of benefits (LOB clause): a Singapore company with no real business, including one that spends below the expenditure threshold in Singapore, can be denied treaty benefits. Substance in Singapore, such as staff, office and decision-making, is what protects the treaty position.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -213,6 +214,7 @@ export default function SingaporeHoldcoForIndiaPage() {
           and the{" "}
           <a href="https://www.sal.org.sg/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Singapore Academy of Law (apostilles)</a>.
         </p>
+        <RuleSources ids={["arbitration", "foreign-investment"]} />
 
         <GuideServiceBox path="/singapore-to-india/singapore-holdco-for-india" />
         <GuideCTA
@@ -221,12 +223,7 @@ export default function SingaporeHoldcoForIndiaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/singapore-to-india/faq"
-          seeAllLabel="See all 143 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -250,7 +247,7 @@ export default function SingaporeHoldcoForIndiaPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 21 October 2026. General information only, not legal or tax advice. Indian and Singapore
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
       </article>

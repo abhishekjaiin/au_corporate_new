@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -13,13 +13,14 @@ import { GuideArticleSchema } from "@/components/guide/GuideArticleSchema"
 const PAGE_URL = "https://www.theaucorp.com/cost-of-setting-up-a-subsidiary-in-india"
 
 const toc = [
+  { id: "first-year", label: "First-year cost at a glance" },
   { id: "one-time", label: "One-time set-up costs" },
   { id: "home-costs", label: "Costs in your own country" },
   { id: "capital", label: "Share capital: an investment, not a cost" },
   { id: "annual", label: "Annual running costs after incorporation" },
   { id: "hidden", label: "Costs foreign parents often forget" },
   { id: "compare-quotes", label: "How to compare quotes" },
-  { id: "first-year", label: "A first-year budget template" },
+  { id: "budget-template", label: "A first-year budget template" },
   { id: "save", label: "Ways to keep the set-up efficient" },
   { id: "registration-fee", label: "Indian subsidiary registration fee: what our package covers" },
   { id: "fee-questions", label: "Questions to ask before you accept a quote" },
@@ -28,12 +29,12 @@ const toc = [
 ]
 
 const faqs = [
-  { q: "How much does it cost to set up a subsidiary in India?", a: "It depends on the share capital, the state, the documents needed in your own country and the services you choose. AU Corporate offers the best pricing with better work support, and the first consultation is free." },
+  { q: "How much does it cost to set up a subsidiary in India?", a: "USD 750 to 1,000 with AU Corporate, including Indian government fees and stamp duty for share capital up to ₹10 lakh. Higher capital, or a state with higher stamp duty, is quoted before work starts." },
   { q: "What is the minimum capital for a subsidiary in India?", a: "There is no legal minimum; fund 12 to 18 months of expected costs." },
   { q: "Are government fees included in AU Corporate's fee?", a: "Yes, for share capital up to ₹10 lakh in the standard package; larger capital or some states cost more." },
   { q: "Does the fee include FC-GPR?", a: "Yes. The share issue to the parent, share certificates and the FC-GPR filing are included." },
   { q: "What is not included?", a: "Notary and apostille fees in your country, courier costs, and compliance after incorporation." },
-  { q: "What does annual compliance cost?", a: "It depends on the company's size and transactions; AU Corporate offers the best pricing with better work support and a free first consultation." },
+  { q: "What does annual compliance cost?", a: "Accounting starts at USD 240 a month, or USD 2,880 a year. Audit, tax, transfer pricing, Registrar and RBI filings are quoted on top, because they depend on the company's size and transactions. You get the yearly total in writing before work starts." },
   { q: "Is share capital a cost?", a: "No. It is the company's own money, used to pay its expenses." },
   { q: "Why do quotes for incorporation vary so much?", a: "Mainly because some exclude government fees, FC-GPR or the share issue; compare like with like." },
 ]
@@ -43,6 +44,8 @@ const relatedCards = [
   { title: "India subsidiary registration", desc: "What the incorporation service covers.", href: "/india-subsidiary-registration" },
   { title: "Cost guide for US companies", desc: "A detailed budget template for US parents.", href: "/usa-to-india/cost-of-setting-up-a-subsidiary-in-india-from-the-us" },
   { title: "Resident director services", desc: "If you have no one in India to act as director.", href: "/resident-director-services-india" },
+  { title: "Annual running cost", desc: "What each year costs after setup.", href: "/annual-cost-of-running-a-subsidiary-in-india" },
+  { title: "Share capital", desc: "How much to start with and how to send it.", href: "/share-capital-for-indian-subsidiary" },
 ]
 
 export default function CostOfSettingUpASubsidiaryInIndiaPage() {
@@ -51,21 +54,47 @@ export default function CostOfSettingUpASubsidiaryInIndiaPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline={"Cost of Setting Up a Subsidiary in India: One-Time Fees, Annual Running Costs and a Budget Template"}
-        description={"AU Corporate offers the best pricing with better work support, and the first consultation is free."}
+        description={"What it costs to set up a subsidiary in India in 2026: the fixed incorporation fee, what it includes, costs in your own country and yearly running costs."}
         datePublished="2026-11-07"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en"
       />
 
       <Breadcrumb items={[{ label: "Cost of Setting Up a Subsidiary" }]} />
 
-      <GuideHero eyebrow={"Cost and pricing"} title={"Cost of Setting Up a Subsidiary in India: One-Time Fees, Annual Running Costs and a Budget Template"} updated="13 November 2026" />
+      <GuideHero eyebrow={"Cost and pricing"} title={"Cost of Setting Up a Subsidiary in India: One-Time Fees, Annual Running Costs and a Budget Template"} updated="22 December 2026"
+        answer={
+          <>Setting up a subsidiary in India costs USD 750 to 1,000 with AU Corporate. That includes our work, Indian government fees and stamp duty for share capital up to ₹10 lakh, digital signatures, PAN, TAN, the share issue and Form FC-GPR. You pay separately for notary, apostille and courier in your own country. After that, accounting starts at USD 240 a month.
+          </>
+        }
+      />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">The cost of setting up a subsidiary in India has three parts: Indian government fees and stamp duty, which rise with the authorised share capital and vary by state; professional fees for incorporation, the share issue and FC-GPR; and costs outside India, such as notary, apostille and courier charges in your own country. After incorporation, budget for annual running costs: accounting, audit, tax and GST filings, payroll, FEMA and Registrar filings, plus rent and salaries. The share capital you invest is not a cost; it funds the company&apos;s own expenses. AU Corporate offers the best pricing with better work support, and the first consultation is free.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
+
+        <h2 id="first-year" className="text-2xl font-bold text-gray-900 mt-12 mb-4">First-year cost at a glance</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full border-collapse border border-gray-300 text-sm">
+            <thead className="bg-[#081a42] text-white"><tr><th scope="col" className="border border-gray-300 p-3 text-left">Item</th><th scope="col" className="border border-gray-300 p-3 text-left">Amount</th><th scope="col" className="border border-gray-300 p-3 text-left">When</th></tr></thead>
+            <tbody>
+              {[
+                ["Incorporation, all-inclusive", "USD 750 to 1,000", "Once"],
+                ["Accounting", "From USD 240 a month (USD 2,880 a year)", "Monthly"],
+                ["Statutory audit", "Quoted in writing; depends on turnover and transactions", "Once a year"],
+                ["Tax return, tax audit and transfer pricing report", "Quoted in writing; depends on transactions with the parent", "Once a year"],
+                ["Registrar filings, board meetings and the FLA return", "Quoted in writing as a yearly fee", "Once a year"],
+                ["Resident director or registered office", "Quoted in writing, only if you need one", "Yearly"],
+                ["Notary, apostille and courier", "Paid locally in your own country", "Before filing"],
+              ].map(([item, amount, when]) => (
+                <tr key={item} className="even:bg-gray-50">
+                  <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">{item}</th>
+                  <td className="border border-gray-300 p-3">{amount}</td>
+                  <td className="border border-gray-300 p-3">{when}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
 
         <h2 id="one-time" className="text-2xl font-bold text-gray-900 mt-12 mb-4">One-time set-up costs</h2>
         <div className="overflow-x-auto mb-6">
@@ -85,6 +114,9 @@ export default function CostOfSettingUpASubsidiaryInIndiaPage() {
         </div>
         <p className="text-gray-600 leading-relaxed mb-4">
           The single biggest variable in the government cost is the authorised share capital, because filing fees and stamp duty rise with it in many states. Starting with ₹10 lakh and increasing later is common, although each increase has its own filing and stamp duty.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The MCA charges no SPICe+ filing fee for authorised capital up to ₹15 lakh. Our package covers capital up to ₹10 lakh because state stamp duty still applies and rises with capital.
         </p>
 
         <h2 id="home-costs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Costs in your own country</h2>
@@ -127,7 +159,7 @@ export default function CostOfSettingUpASubsidiaryInIndiaPage() {
           </table>
         </div>
         <p className="text-gray-600 leading-relaxed mb-4">
-          AU Corporate offers ongoing compliance as a package covering the areas you need, at the best pricing with better work support, after a free consultation about your company&apos;s size and transactions. The audit itself is performed by an independent audit firm.
+          For each cost line with sample budgets, see <Link href="/annual-cost-of-running-a-subsidiary-in-india" className="text-blue-800 font-semibold hover:underline">the annual cost of running a subsidiary</Link>. AU Corporate offers ongoing compliance as a package covering the areas you need, for a fixed monthly fee, after a free consultation about your company&apos;s size and transactions. The audit itself is performed by an independent audit firm.
         </p>
 
         <h2 id="hidden" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Costs foreign parents often forget</h2>
@@ -151,7 +183,7 @@ export default function CostOfSettingUpASubsidiaryInIndiaPage() {
         <p className="text-gray-600 leading-relaxed mb-4">
           A low incorporation fee that excludes FEMA filings or the share issue often costs more once those are added. For timing, see <Link href="/how-long-to-set-up-a-subsidiary-in-india" className="text-blue-800 font-semibold hover:underline">how long it takes to set up a subsidiary</Link>.
         </p>
-        <h2 id="first-year" className="text-2xl font-bold text-gray-900 mt-12 mb-4">A first-year budget template</h2>
+        <h2 id="budget-template" className="text-2xl font-bold text-gray-900 mt-12 mb-4">A first-year budget template</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
           Use these headings to build a first-year budget for the Indian company, then ask us to check it against your plan:
         </p>
@@ -193,9 +225,9 @@ export default function CostOfSettingUpASubsidiaryInIndiaPage() {
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate helps</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          AU Corporate is a pan-India firm of Chartered Accountants and Company Secretaries, serving foreign companies since 2016. We handle the Indian side end to end, with the best pricing, better work support and a free first consultation.
+          AU Corporate is a pan-India firm of Chartered Accountants and Company Secretaries, serving foreign companies since 2016. We handle the Indian side end to end, with a fixed written fee and a free first consultation.
         </p>
-        <GuideCTA title={"Get the Best Pricing for Your Indian Subsidiary"} description={"Tell us your share capital, state and what the company will do, and we will recommend the right package in a free consultation."} />
+        <GuideCTA title={"Get a Fixed Written Fee for Your Indian Subsidiary"} description={"Tell us your share capital, state and what the company will do, and we will recommend the right package in a free consultation."} />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
         <GuideFaqList faqs={faqs} />
@@ -206,6 +238,7 @@ export default function CostOfSettingUpASubsidiaryInIndiaPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["fema-reporting", "apostille", "foreign-investment", "companies", "cgst"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs (India)", href: "https://www.mca.gov.in/" },
@@ -214,11 +247,11 @@ export default function CostOfSettingUpASubsidiaryInIndiaPage() {
         />
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
         </p>
       </article>
 
-      <GuideLeadForm title={"Get the Best Pricing for Your Indian Subsidiary"} description={"Tell us your share capital, state and what the company will do, and we will recommend the right package in a free consultation."} />
+      <GuideLeadForm title={"Get a Fixed Written Fee for Your Indian Subsidiary"} description={"Tell us your share capital, state and what the company will do, and we will recommend the right package in a free consultation."} />
     </main>
   )
 }

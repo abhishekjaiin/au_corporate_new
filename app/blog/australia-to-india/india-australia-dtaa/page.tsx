@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -59,6 +59,7 @@ const faqs = [
   { q: "Is there a limitation on benefits clause in the India-Australia treaty?", a: "No separate clause. Instead the principal purpose test from the Multilateral Instrument, which both countries have signed, denies a treaty benefit where obtaining it was one of the principal purposes of an arrangement, unless granting it is in line with the purpose of the DTAA." },
   { q: "Can either country end the India-Australia DTAA?", a: "Yes. The DTAA has no end date, but either country can end it by written notice given on or before 30 June in any calendar year, effective from 1 July (Australia) or 1 April (India) of the following year." },
   { q: "Is Australian GST or Indian GST covered by the India-Australia DTAA?", a: "No. Article 2 covers income taxes only. Indian GST, Australian GST and stamp duty follow domestic law." },
+  { q: "Are fees for technical services taxed in India under the treaty?", a: "Under Article 12, fees for services that make technical knowledge, experience, skill, know-how or processes available to the payer are taxed at up to 15% in India. Other service fees are business profits, taxable in India only if the Australian parent has a permanent establishment there. The facts of each service decide which applies." },
 ]
 
 const relatedCards = [
@@ -77,7 +78,7 @@ export default function IndiaAustraliaDtaaPage() {
         headline="The India-Australia DTAA, Article by Article, for Australian Companies"
         description="The India-Australia double taxation avoidance agreement (DTAA) explained article by article, with India as the source state and Australia as the residence state: tax rates table, permanent establishment, business profits, dividends, interest, royalties, capital gains, employees, relief, MAP and how to claim treaty benefits."
         datePublished="2026-10-15"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={HUB_URL}
         inLanguage="en-AU"
       />
@@ -93,19 +94,20 @@ export default function IndiaAustraliaDtaaPage() {
       <GuideHero
         eyebrow="Tax: the India-Australia DTAA"
         title="The India-Australia DTAA, Article by Article, for Australian Companies"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           The India-Australia DTAA (signed 25 July 1991, amended by the 2011 Protocol) gives India, as the
           source state, the right to tax dividends and interest at up to 15%, royalties and technical fees at up
           to 15% (10% for equipment), and business profits only if the Australian company has a permanent
           establishment in India. Australia, as the residence state, taxes the same income and gives relief by
           credit or exemption. To claim the DTAA, the Australian company needs an ATO certificate of residency
           and Form 41, and it must pass the principal purpose test.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -528,7 +530,7 @@ export default function IndiaAustraliaDtaaPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -537,6 +539,7 @@ export default function IndiaAustraliaDtaaPage() {
           and{" "}
           <a href="https://www.dfat.gov.au/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Department of Foreign Affairs and Trade</a>.
         </p>
+        <RuleSources ids={["cgst", "branch-liaison-project"]} />
 
         <GuideServiceBox path="/australia-to-india/india-australia-dtaa" />
         <GuideCTA
@@ -545,7 +548,7 @@ export default function IndiaAustraliaDtaaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList faqs={faqs} seeAllHref="/australia-to-india/faq" seeAllCount={266} />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -569,7 +572,7 @@ export default function IndiaAustraliaDtaaPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Australian
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Australian
           rules change often; confirm current requirements before acting.
         </p>
       </article>

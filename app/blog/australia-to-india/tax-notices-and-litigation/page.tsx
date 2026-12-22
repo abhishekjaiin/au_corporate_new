@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -55,7 +55,7 @@ export default function TaxNoticesAndLitigationPage() {
         headline="Tax Notices and Disputes in India: What Australian Companies Should Do"
         description="What an Australian-owned Indian subsidiary should do on receiving an income tax, GST or transfer pricing notice: first steps, DRP, ITAT, treaty MAP and APAs."
         datePublished="2026-10-15"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-AU"
       />
@@ -71,14 +71,15 @@ export default function TaxNoticesAndLitigationPage() {
       <GuideHero
         eyebrow="Defend: notices and litigation"
         title="Tax Notices and Disputes in India: What Australian Companies Should Do"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          Indian tax notices often allow only 7 to 30 days for a reply, so an Australian-owned subsidiary should agree in advance who in Australia approves a response. Most notices are routine mismatches or queries on payments to Australia. Transfer pricing adjustments that cause double tax can be taken to the Mutual Agreement Procedure under Article 25 of the India-Australia treaty, where the ATO and the Indian authority negotiate.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Indian tax notices often allow only 7 to 30 days for a reply, so an Australian-owned subsidiary should agree in advance who in Australia approves a response. Most notices are routine mismatches or queries on payments to Australia. Transfer pricing adjustments that cause double tax can be taken to the Mutual Agreement Procedure under Article 25 of the India-Australia treaty, where the ATO and the Indian authority negotiate.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -194,12 +195,7 @@ export default function TaxNoticesAndLitigationPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/australia-to-india/faq"
-          seeAllLabel="See all Australian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Australian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -207,6 +203,7 @@ export default function TaxNoticesAndLitigationPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["cgst"]} />
         <GuideSources
           sources={[
             { label: "Income Tax Department", href: "https://www.incometax.gov.in" },
@@ -222,7 +219,7 @@ export default function TaxNoticesAndLitigationPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

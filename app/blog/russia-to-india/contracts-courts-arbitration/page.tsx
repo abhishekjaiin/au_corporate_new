@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/russia-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Russian companies" },
   { id: "draft", label: "Drafting the contract" },
+  { id: "can-a-russian-court-judgment-be-enforced-directly-in-india", label: "Can a Russian court judgment be enforced directly in India?" },
   { id: "arb", label: "Arbitration" },
   { id: "courts", label: "Court judgments" },
   { id: "sanctions", label: "Sanctions and institutions" },
@@ -49,10 +50,10 @@ export default function ContractsCourtsArbitrationPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Contracts and Dispute Resolution for Russian Companies in India: Governing Law, Arbitration Seats, Enforcing Awards and Court Judgments"
+        headline="Contracts and Dispute Resolution for Russian Companies in India"
         description="How to draft and enforce contracts between a Russian company and Indian counterparties: governing law, arbitration seat and institution, enforcing awards under the New York Convention, the position on court judgments, Russian courts' jurisdiction over sanctions disputes, stamp duty and interim relief."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-RU"
       />
@@ -67,12 +68,10 @@ export default function ContractsCourtsArbitrationPage() {
 
       <GuideHero
         eyebrow="Disputes: contracts and enforcement"
-        title="Contracts and Dispute Resolution for Russian Companies in India: Governing Law, Arbitration Seats, Enforcing Awards and Court Judgments"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Contracts and Dispute Resolution for Russian Companies in India"
+        updated="22 December 2026"
+        answer={
+          <>
           Disputes between Russian and Indian parties are best placed in arbitration. Both countries are parties
           to the New York Convention, so an award from a convention seat should be enforceable in each, subject
           to the limited grounds for refusal and to the reciprocity notification India has made for the seat
@@ -81,8 +80,11 @@ export default function ContractsCourtsArbitrationPage() {
           India, and Russian courts recognise foreign judgments only on treaty or reciprocity grounds. Russian
           law also gives Russian courts jurisdiction over many disputes involving sanctions and may restrain
           foreign proceedings, which affects clause design. Draft carefully and pay stamp duty.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -125,6 +127,11 @@ export default function ContractsCourtsArbitrationPage() {
           <li>Include confidentiality, intellectual property and data protection terms. See <Link href="/russia-to-india/data-protection-152fz-dpdp" className="text-blue-800 font-semibold hover:underline">data protection</Link>.</li>
           <li>Add termination, notice and force majeure terms, and say who bears stamp duty.</li>
         </ul>
+
+        <h2 id="can-a-russian-court-judgment-be-enforced-directly-in-india" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Can a Russian court judgment be enforced directly in India?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          No. Russia is not a notified reciprocating territory under section 44A of the Code of Civil Procedure, 1908, so the winner files a fresh suit in India on the judgment, within three years. An arbitral award made in a New York Convention country that India has notified is enforced directly under Part II of the Arbitration and Conciliation Act, 1996, which is why most contracts choose arbitration.
+        </p>
 
         <h2 id="arb" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Arbitration</h2>
         <div className="overflow-x-auto mb-8">
@@ -199,7 +206,7 @@ export default function ContractsCourtsArbitrationPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -209,6 +216,7 @@ export default function ContractsCourtsArbitrationPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["arbitration", "civil-procedure", "apostille", "fema-reporting"]} />
 
         <GuideServiceBox path="/russia-to-india/contracts-courts-arbitration" />
         <GuideCTA
@@ -217,12 +225,7 @@ export default function ContractsCourtsArbitrationPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/russia-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -245,7 +248,7 @@ export default function ContractsCourtsArbitrationPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Russian
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Russian
           rules change often; confirm current requirements before acting.
         </p>
       </article>

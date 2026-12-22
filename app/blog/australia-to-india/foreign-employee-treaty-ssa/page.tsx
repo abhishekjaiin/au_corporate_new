@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -63,7 +63,7 @@ export default function ForeignEmployeeTreatySsaPage() {
         headline="Treaty and Social Security for Australian Employees in India: Article 15 and the Social Security Agreement"
         description="How the India-Australia DTAA (Article 15) and the India-Australia Social Security Agreement apply to Australian employees working in India: the 183-day rule, Indian tax residency, certificates of coverage, provident fund and superannuation."
         datePublished="2026-10-15"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={HUB_URL}
         inLanguage="en-AU"
       />
@@ -79,19 +79,20 @@ export default function ForeignEmployeeTreatySsaPage() {
       <GuideHero
         eyebrow="People: treaties for employees"
         title="Treaty and Social Security for Australian Employees in India: Article 15 and the Social Security Agreement"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Two treaties decide how an Australian employee in India is taxed and which pension scheme applies.
           Article 15 of the India-Australia DTAA can exempt Indian tax on a short visit of up to 183 days in the
           Indian tax year if an Australian employer pays and no Indian entity bears the cost. The
           India-Australia Social Security Agreement, in force since 1 January 2016, lets the ATO issue a
           certificate of coverage for assignments of up to five years, so the employee stays in Australian
           superannuation and out of Indian provident fund.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -302,7 +303,7 @@ export default function ForeignEmployeeTreatySsaPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -311,6 +312,7 @@ export default function ForeignEmployeeTreatySsaPage() {
           and{" "}
           <a href="https://www.dfat.gov.au/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Department of Foreign Affairs and Trade</a>.
         </p>
+        <RuleSources ids={["social-security", "immigration"]} />
 
         <GuideServiceBox path="/australia-to-india/foreign-employee-treaty-ssa" />
         <GuideCTA
@@ -319,7 +321,7 @@ export default function ForeignEmployeeTreatySsaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList faqs={faqs} seeAllHref="/australia-to-india/faq" seeAllCount={266} />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -344,7 +346,7 @@ export default function ForeignEmployeeTreatySsaPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Australian
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Australian
           rules change often; confirm current requirements before acting.
         </p>
       </article>

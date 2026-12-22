@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -69,7 +69,6 @@ const seriesCards = [
   { title: "Restructuring and exit", desc: "Sale, merger or closure, and Subdivision 768-G.", href: "/australia-to-india/restructuring-and-exit" },
   { title: "Global VAT", desc: "GST and VAT for Australian digital sellers.", href: "/australia-to-india/global-vat" },
   { title: "Common mistakes", desc: "Thirteen traps for Australian parents.", href: "/australia-to-india/common-mistakes" },
-  { title: "Australia FAQs", desc: "Answers from first planning to exit.", href: "/australia-to-india/faq" },
 ]
 
 const faqs = [
@@ -85,6 +84,8 @@ const faqs = [
   { q: "Can an Australian court judgment be enforced in India?", a: "Not directly, because Australia is not a reciprocating territory under Section 44A, so arbitration is the usual choice." },
   { q: "What does the subsidiary file every year?", a: "An audit, AOC-4 and MGT-7, the income tax return with Form 48 where required, GST and TDS returns, payroll filings and the FLA return by 15 July." },
   { q: "Can the subsidiary be sold later?", a: "Yes; India generally taxes the gain, and Subdivision 768-G may reduce the Australian gain on an active foreign company." },
+  { q: "What does it cost to set up a subsidiary in India?", a: "USD 750 to 1,000 with AU Corporate, including Indian government fees and stamp duty for share capital up to ₹10 lakh. Notary, apostille and courier charges in Australia are extra, and monthly accounting starts at USD 240." },
+  { q: "How long does it take to set up an Indian subsidiary from Australia?", a: "Incorporation takes 4 to 6 weeks from the day we hold your complete, apostilled documents: 7 to 15 working days for the MCA stage, and the rest to open the bank account. Allow 1 to 3 weeks before that to sign and apostille the documents." },
 ]
 
 export default function AustraliaToIndiaHubPage() {
@@ -95,7 +96,7 @@ export default function AustraliaToIndiaHubPage() {
         headline="Set Up a Subsidiary in India from Australia"
         description="How Australian companies set up a subsidiary in India: structure, FDI rules, incorporation steps, RBI/FEMA filings, the India-Australia tax treaty and compliance. By a Chartered Accountant."
         datePublished="2026-10-15"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en-AU"
       />
 
@@ -109,18 +110,19 @@ export default function AustraliaToIndiaHubPage() {
         eyebrow="India Entry Services for Australian Companies"
         title="Set Up a Subsidiary in India from Australia"
         dek="We incorporate the Indian subsidiary of your Australian company and run its FEMA/RBI filings, tax and compliance. Structure, documents, timelines and costs are set out below."
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="The short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           An Australian company usually sets up in India through a private limited subsidiary on the Automatic
           Route, with no prior approval needed in most sectors. Documents are apostilled once, federally, by
           DFAT; the company is incorporated online in about 4 to 6 weeks; and the parent&apos;s capital is
           reported to the RBI within 30 days of allotment. The two practical differences from home are the 31
           March Indian year and the need for a director who lives in India.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -229,7 +231,7 @@ export default function AustraliaToIndiaHubPage() {
         <div className="flex flex-wrap gap-4 items-center justify-between bg-[#fffbe6] border border-gold-dark rounded-xl p-5 mb-10">
           <div>
             <strong className="block text-gray-900">Get a costing for your plan</strong>
-            <p className="text-sm text-gray-600 mt-0.5">Tell us what you plan to set up: you get the best pricing, better work support and a free first consultation.</p>
+            <p className="text-sm text-gray-600 mt-0.5">Tell us what you plan to set up: you get a structure, a timeline and a fixed written fee, and the first consultation is free.</p>
           </div>
           <InquiryTrigger className="inline-block rounded-lg bg-gold px-5 py-2.5 text-sm font-bold text-[#081a42] hover:bg-gold-dark transition-colors whitespace-nowrap">
             Discuss your costing with our team
@@ -519,8 +521,16 @@ export default function AustraliaToIndiaHubPage() {
             </tbody>
           </table>
         </div>
-        <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
+          Also written for Australian companies: <Link href="/australia-to-india/contracts-and-arbitration" className="text-blue-800 font-semibold hover:underline">Contracts and Arbitration in India for Australian Companies</Link>,{" "}
+          <Link href="/australia-to-india/esop" className="text-blue-800 font-semibold hover:underline">ESOPs for Indian Employees of an Australian Parent</Link>,{" "}
+          <Link href="/australia-to-india/gcc-for-australian-companies" className="text-blue-800 font-semibold hover:underline">Setting Up a Global Capability Centre in India for an Australian Group</Link>,{" "}
+          <Link href="/australia-to-india/global-vat" className="text-blue-800 font-semibold hover:underline">Global VAT and GST for Australian Companies</Link>{" "}
+          and <Link href="/australia-to-india/india-australia-ecta" className="text-blue-800 font-semibold hover:underline">The India-Australia ECTA Explained for Australian Companies</Link>.
+        </p>
+
+        <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources:{" "}
           <a href="https://www.mca.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Corporate Affairs</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -532,6 +542,7 @@ export default function AustraliaToIndiaHubPage() {
           and{" "}
           <a href="https://www.dfat.gov.au/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">DFAT</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "fema-reporting", "apostille", "cgst", "arbitration"]} />
 
         <GuideServiceBox path="/australia-to-india" />
         <GuideCTA
@@ -540,7 +551,7 @@ export default function AustraliaToIndiaHubPage() {
         />
 
         <h2 id="faq" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList faqs={faqs} seeAllHref="/australia-to-india/faq" seeAllCount={266} />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources and how this page is maintained</h2>
         <GuideSources
@@ -558,7 +569,7 @@ export default function AustraliaToIndiaHubPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

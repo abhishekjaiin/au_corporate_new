@@ -1,3 +1,4 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
@@ -57,7 +58,6 @@ const seriesCards = [
   { title: "Selling, restructuring or closing", desc: "Options, FEMA pricing and Chinese approvals.", href: "/china-to-india/exit-and-restructuring" },
   { title: "12 common mistakes", desc: "And the fix for each.", href: "/china-to-india/common-mistakes" },
   { title: "Sectors, procurement and trade rules", desc: "Government contracts, app blocks and customs duties.", href: "/china-to-india/restricted-sectors-procurement-and-trade" },
-  { title: "147 FAQs on setting up an India subsidiary", desc: "From pre-incorporation to closure.", href: "/china-to-india/faq" },
 ]
 
 const faqs = [
@@ -75,6 +75,7 @@ const faqs = [
   { q: "Can a Hong Kong or Singapore arbitral award be enforced in India?", a: "A foreign award from a notified New York Convention territory can be enforced in India under Part II of the Arbitration and Conciliation Act, 1996, on narrow grounds. Awards made in China, Hong Kong and Macao are covered by a 19 March 2012 notification." },
   { q: "How do I fund an Indian subsidiary from China?", a: "Remit equity from the parent's own account after the Press Note 3 approval and the Chinese SAFE registration, then allot shares within 60 days and file FC-GPR within 30 days of allotment." },
   { q: "How is a dividend from India taxed on its way to a Chinese parent?", a: "India withholds at 10% under the treaty on receipt of the Chinese tax residence certificate and Form 41. China generally taxes the receipt with credit for Indian tax, subject to Chinese rules." },
+  { q: "Does AU Corporate have a partner firm in China?", a: "Yes. UniproAsia, an independent firm based in Hong Kong, supports business activity and sourcing in Mainland China. We handle the Indian approval, incorporation and yearly compliance, and the two teams work to one timetable." },
 ]
 
 export default function ChinaToIndiaHubPage() {
@@ -85,7 +86,7 @@ export default function ChinaToIndiaHubPage() {
         headline="Set Up a Subsidiary in India from China"
         description="How Chinese companies set up a subsidiary in India: Press Note 3 approval, structure, incorporation, FEMA filings, the India-China tax treaty, documents, staff and compliance. By a Chartered Accountant."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en-CN"
       />
 
@@ -99,11 +100,9 @@ export default function ChinaToIndiaHubPage() {
         eyebrow="India Entry Services for Chinese Companies"
         title="Set Up a Subsidiary in India from China"
         dek="We handle Press Note 3 approval, incorporation, FEMA/RBI filings, the India-China treaty and document legalisation for Chinese companies entering India. Every step is set out below."
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="The short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A Chinese company can set up an Indian subsidiary, but not through the Automatic Route. Under Press
           Note 3 (2020), an investor from a country that shares a land border with India needs the Government of
           India&apos;s prior approval in every sector, and the 2026 amendments, which let passive land-border
@@ -113,8 +112,11 @@ export default function ChinaToIndiaHubPage() {
           between China and India), digital signatures and director IDs, one SPICe+ filing, a bank account, and
           capital remitted from China and reported to the RBI. The 1994 tax treaty caps Indian withholding at
           10% on dividends, interest, royalties and technical fees. There is no social security agreement.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -449,7 +451,7 @@ export default function ChinaToIndiaHubPage() {
           <strong>Setup fee (all-inclusive):</strong> AU Corporate&apos;s fee for setting up the subsidiary is USD
           750 to USD 1,000 for share capital up to ₹10 lakh (about CNY 70,000 at an indicative ₹14.30 per yuan,
           July 2026 rate). The costing depends on your plan, and it does not include the Press Note 3 approval
-          work, which depends on the sector and structure. You get the best pricing, better work support and a free first consultation.
+          work, which depends on the sector and structure. You get a fixed written fee, and the first consultation is free.
         </p>
 
         <div className="flex flex-wrap gap-4 items-center justify-between bg-[#fffbe6] border border-gold-dark rounded-xl p-5 mb-10">
@@ -543,7 +545,7 @@ export default function ChinaToIndiaHubPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -553,6 +555,7 @@ export default function ChinaToIndiaHubPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "social-security", "immigration", "fema-reporting", "arbitration"]} />
 
         <GuideServiceBox path="/china-to-india" />
         <GuideCTA
@@ -561,12 +564,7 @@ export default function ChinaToIndiaHubPage() {
         />
 
         <h2 id="faq" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/china-to-india/faq"
-          seeAllLabel="See all 147 questions"
-          seeAllDescription="Plain answers from pre-incorporation to closure, including Press Note 3, the treaty, documents, staff, data and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources and how this page is maintained</h2>
         <GuideSources
@@ -583,7 +581,7 @@ export default function ChinaToIndiaHubPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Chinese
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Chinese
           rules change often; confirm current requirements before acting.
         </p>
       </article>

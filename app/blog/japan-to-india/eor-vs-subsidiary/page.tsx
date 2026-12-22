@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -62,7 +62,7 @@ export default function EorVsSubsidiaryPage() {
         headline="Employer of Record vs. Subsidiary in India for Japanese Companies: When to Use Each"
         description="Compare an Employer of Record with your own Indian subsidiary: speed, control, compliance, tax presence and when to convert. A guide for Japanese companies."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -78,14 +78,15 @@ export default function EorVsSubsidiaryPage() {
       <GuideHero
         eyebrow="Launch: EOR or entity"
         title="Employer of Record vs. Subsidiary in India for Japanese Companies: When to Use Each"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          An employer of record lets a Japanese company hire a small team in India quickly without its own entity: the EOR employs the staff and the Japanese company pays a monthly fee. It suits pilots and the first few hires. Once the team grows, the work becomes core, or chuzaiin are posted to manage it, a subsidiary is usually cheaper, gives the group direct control and avoids permanent establishment questions.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          An employer of record lets a Japanese company hire a small team in India quickly without its own entity: the EOR employs the staff and the Japanese company pays a monthly fee. It suits pilots and the first few hires. Once the team grows, the work becomes core, or chuzaiin are posted to manage it, a subsidiary is usually cheaper, gives the group direct control and avoids permanent establishment questions.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -262,12 +263,7 @@ export default function EorVsSubsidiaryPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all Japanese FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Japanese parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -275,6 +271,7 @@ export default function EorVsSubsidiaryPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["social-security", "companies", "immigration"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Labour and Employment", href: "https://labour.gov.in" },
@@ -290,7 +287,7 @@ export default function EorVsSubsidiaryPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/spain-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Spanish companies" },
   { id: "law", label: "Governing law and jurisdiction" },
+  { id: "can-a-spanish-court-judgment-be-enforced-directly-in-india", label: "Can a Spanish court judgment be enforced directly in India?" },
   { id: "arb", label: "Arbitration clauses that work" },
   { id: "enforce", label: "Enforcing an award or a judgment in India" },
   { id: "interim", label: "Interim relief and delay" },
@@ -41,7 +42,7 @@ const faqs = [
 
 const relatedCards = [
   { title: "Personal Data Between Spain and India: GDPR Transfer Rules, Standard Contractual Clauses, the DPDP Act and Rules, Employee Data and Penalties", desc: "How a Spanish group lawfully moves employee and customer data to and from India: the GDPR transfer regime and the lack of an EU adequacy decision for India, standard contractual clauses and transfer assessments, the Spanish AEPD and LOPDGDD, and the DPDP Act duties that start in May 2027.", href: "/spain-to-india/data-protection-gdpr-dpdp" },
-  { title: "EU-India Free Trade Agreement for Spanish Companies: Status After the January 2026 Conclusion, Services and Investment, Rules of Origin and How to Plan Before It Is in Force", desc: "The EU-India trade agreement as it affects a Spanish company exporting to or investing in India: the 27 January 2026 conclusion, the signature and ratification steps reported for December 2026 and early 2027, what it is expected to cover, the separate investment protection agreement, and a planning checklist.", href: "/spain-to-india/eu-india-fta-and-spanish-exporters" },
+  { title: "EU-India Free Trade Agreement for Spanish Companies: Status After the January 2026 Conclusion, Services and Investment, Rules of Origin and How to Plan Before It Is in Force", desc: "The EU-India trade agreement as it affects a Spanish company exporting to or investing in India: the 27 January 2026 conclusion, the signature on 16 December 2026, the ratification steps still to come, what it is expected to cover, the separate investment protection agreement, and a planning checklist.", href: "/spain-to-india/eu-india-fta-and-spanish-exporters" },
   { title: "Exiting an Indian Subsidiary: Sale of Shares, Buyback, Voluntary Liquidation, Strike-Off and Merger, with the 10% Treaty Rule, FEMA Pricing and Spanish Declarations", desc: "How a Spanish parent can sell, wind up or restructure an Indian subsidiary: the tax on share gains under the India-Spain treaty, FEMA pricing, buyback and capital reduction, liquidation and strike-off, mergers and conversions, repatriating the proceeds and the Spanish filings that close the loop.", href: "/spain-to-india/exit-and-restructuring" },
   { title: "Which Structure Should a Spanish Company Use in India? Private Limited, LLP, Branch, Liaison Office, Project Office or Joint Venture, with Sector Notes", desc: "Compare the ways a Spanish group can enter India: a wholly owned private limited company, a joint venture, a limited liability partnership, a branch, a liaison office or a project office. Includes the RBI net worth tests, tax differences and notes for renewables, auto components, ceramics, retail and infrastructure.", href: "/spain-to-india/structure-options" },
 ]
@@ -51,10 +52,10 @@ export default function ContractsCourtsArbitrationPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Contracts and Disputes in India for Spanish Companies: Governing Law, Arbitration Seat, the New York Convention, Enforcing Spanish Judgments and Investment Protection"
+        headline="Contracts and Disputes in India for Spanish Companies"
         description="How to draft and enforce contracts with Indian counterparties from Spain: governing law, the choice of arbitration seat (Madrid, Singapore, London or Paris), enforcement of awards under the New York Convention, why Spanish court judgments are hard to enforce in India, interim relief, mediation, stamping and the status of investment treaty protection."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-ES"
       />
@@ -69,12 +70,10 @@ export default function ContractsCourtsArbitrationPage() {
 
       <GuideHero
         eyebrow="Disputes: contracts and arbitration"
-        title="Contracts and Disputes in India for Spanish Companies: Governing Law, Arbitration Seat, the New York Convention, Enforcing Spanish Judgments and Investment Protection"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Contracts and Disputes in India for Spanish Companies"
+        updated="22 December 2026"
+        answer={
+          <>
           For contracts with Indian parties, arbitration is usually more reliable than going to court, because
           an arbitral award can be enforced in India under the New York Convention, while a Spanish court
           judgment is unlikely to be enforced directly because Spain is not, to our knowledge, a reciprocating
@@ -85,8 +84,11 @@ export default function ContractsCourtsArbitrationPage() {
           practice needs a clear scope, payment terms that fit exchange control, and a plan for the first
           dispute before it arises. Investment treaty protection is uncertain, because India terminated many
           bilateral investment treaties; confirm the status of the India-Spain treaty.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -129,6 +131,11 @@ export default function ContractsCourtsArbitrationPage() {
           law is common in cross-border finance. Whatever you choose, make sure that the dispute resolution
           clause matches: an Indian-law contract with an exclusive Spanish court clause invites a fight over
           enforcement.
+        </p>
+
+        <h2 id="can-a-spanish-court-judgment-be-enforced-directly-in-india" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Can a Spanish court judgment be enforced directly in India?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          No. Spain is not a notified reciprocating territory under section 44A of the Code of Civil Procedure, 1908, so the winner files a fresh suit in India on the judgment, within three years. An arbitral award made in a New York Convention country that India has notified is enforced directly under Part II of the Arbitration and Conciliation Act, 1996, which is why most contracts choose arbitration.
         </p>
 
         <h2 id="arb" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Arbitration clauses that work</h2>
@@ -219,7 +226,7 @@ export default function ContractsCourtsArbitrationPage() {
         </ol>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -229,6 +236,7 @@ export default function ContractsCourtsArbitrationPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["arbitration", "civil-procedure", "dpdp", "branch-liaison-project"]} />
 
         <GuideServiceBox path="/spain-to-india/contracts-courts-arbitration" />
         <GuideCTA
@@ -237,12 +245,7 @@ export default function ContractsCourtsArbitrationPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/spain-to-india/faq"
-          seeAllLabel="See all 179 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -265,7 +268,7 @@ export default function ContractsCourtsArbitrationPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and Spanish
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Spanish
           rules change often; confirm current requirements before acting.
         </p>
       </article>

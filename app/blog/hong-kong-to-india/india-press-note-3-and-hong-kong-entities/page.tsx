@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -48,10 +48,10 @@ export default function IndiaPressNote3AndHongKongEntitiesPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Press Note 3 for Hong Kong Companies: Approval for Hong Kong-Registered Investors and What the 2026 Easing Does Not Change"
+        headline="Press Note 3 for Hong Kong Companies"
         description="How India's Press Note 3 applies to a Hong Kong parent: the March 2026 government statement that Hong Kong-registered firms still need prior approval, the 10% passive-ownership easing for other investors, the approval route, and planning for regional headquarters."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -66,12 +66,10 @@ export default function IndiaPressNote3AndHongKongEntitiesPage() {
 
       <GuideHero
         eyebrow="Approval: Press Note 3"
-        title="Press Note 3 for Hong Kong Companies: Approval for Hong Kong-Registered Investors and What the 2026 Easing Does Not Change"
-        updated="26 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Press Note 3 for Hong Kong Companies"
+        updated="22 December 2026"
+        answer={
+          <>
           Hong Kong is a Special Administrative Region of China, and India has treated Hong Kong together with
           China for Press Note 3 (2020). When the Cabinet approved the 2026 easing on 10 March 2026, a DPIIT
           official was reported to have said that firms registered in China and Hong Kong still need prior
@@ -79,8 +77,11 @@ export default function IndiaPressNote3AndHongKongEntitiesPage() {
           non-land-border countries. A Hong Kong-incorporated company that invests in India should therefore
           plan on the government route, whoever owns it, and take written Indian advice before assuming
           otherwise.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -196,7 +197,7 @@ export default function IndiaPressNote3AndHongKongEntitiesPage() {
         <p className="text-gray-600 leading-relaxed mb-10">Approval normally involves security review, including MHA clearance from the Ministry of Home Affairs, so Hong Kong entities with mainland Chinese ownership should allow for a longer approval timeline.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -206,6 +207,7 @@ export default function IndiaPressNote3AndHongKongEntitiesPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "fema"]} />
 
         <GuideServiceBox path="/hong-kong-to-india/india-press-note-3-and-hong-kong-entities" />
         <GuideCTA
@@ -214,12 +216,7 @@ export default function IndiaPressNote3AndHongKongEntitiesPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/hong-kong-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -242,7 +239,7 @@ export default function IndiaPressNote3AndHongKongEntitiesPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
       </article>

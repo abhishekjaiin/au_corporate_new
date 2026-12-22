@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -31,7 +31,7 @@ const toc = [
 const faqs = [
   { q: "What is Form FC-GPR?", a: "The report an Indian company files with the RBI after issuing shares to a foreign investor, within 30 days of the allotment, through the FIRMS portal." },
   { q: "Is there a minimum capital?", a: "No statutory minimum applies to a private limited company. The amount depends on your plan and the bank's expectations." },
-  { q: "Can the parent lend money instead?", a: "Yes, under the ECB framework, which sets conditions on the lender, maturity, interest and use of funds." },
+  { q: "Can the parent lend money instead?", a: "Yes, under the ECB framework, which sets a minimum term, market-level interest and allowed uses." },
   { q: "What if shares are not allotted within 60 days?", a: "The money must be refunded to the investor within the prescribed period, unless approval to retain it is obtained." },
   { q: "What is Form FC-GPR and when is it due?", a: "Form FC-GPR is the report an Indian company files with the RBI after issuing shares to a foreign investor. It must be filed within 30 days of the share allotment through the RBI's FIRMS portal, with supporting valuation and Company Secretary certificates. Late filing attracts a Late Submission Fee or compounding." },
   { q: "How much capital should the US parent put in?", a: "A US parent should put in enough capital to cover the first year's expenses and set-up costs, with room for growth. Too little strains working capital, and funding mostly by loan can raise transfer pricing and interest-cost issues. The amount should be sized against the business plan." },
@@ -41,6 +41,12 @@ const faqs = [
   { q: "What are the steps to incorporate an Indian subsidiary?", a: "Incorporating an Indian subsidiary takes eight steps: confirm FDI eligibility, prepare apostilled US documents, obtain digital signatures, file SPICe+ with the MCA, open the bank account, transfer the funds for share capital, allot shares and report to the RBI, then begin operations." },
   { q: "What is the Late Submission Fee for FC-GPR?", a: "The Late Submission Fee for a late FC-GPR is ₹7,500 plus 0.025% of the amount involved for each year of delay, and the facility is available for up to three years from the due date. Cases outside this route need compounding with the RBI under FEMA." },
   { q: "What are the FEMA deadlines for share capital received from a US parent?", a: "A US parent's investment should be reported on the FIRMS portal within 30 days of receipt, shares must be allotted within 60 days of receipt or the money refunded within a further 15 days, and Form FC-GPR is filed within 30 days of allotment. Share transfers between a resident and a non-resident are reported in Form FC-TRS within 60 days." },
+  { q: "Can the parent lend money instead of investing equity?", a: "A US parent can lend money to its Indian subsidiary instead of investing equity through an external commercial borrowing (ECB). Under the February 2026 rules an ECB usually needs an average life of three years, market-level interest and an allowed use, and must be registered with the RBI through the bank. Interest payments attract Withholding Tax and transfer pricing scrutiny." },
+  { q: "What are CCPS and CCDs, and why use them?", a: "Compulsorily convertible preference shares and debentures must convert into equity, so they are treated as equity under FDI rules. They suit staged funding or investor rights, but the conversion price or formula must be fixed upfront and comply with pricing rules." },
+  { q: "How do we increase the share capital of the subsidiary?", a: "The share capital of an Indian subsidiary is increased by raising the authorized capital if needed (with stamp duty), passing board and shareholder resolutions, obtaining the valuation, receiving the funds, allotting the shares, filing the return of allotment with the Registrar, and reporting to the RBI through FC-GPR within 30 days of allotment under the FEMA (Non-debt Instruments) Rules, 2019." },
+  { q: "Can an existing loan be converted into equity?", a: "Conversion of an external commercial borrowing into equity is permitted subject to FEMA conditions on pricing, eligibility and reporting. The conversion has tax and valuation consequences, so plan the terms before you convert." },
+  { q: "Can we buy back shares or reduce capital to return funds?", a: "A subsidiary can return funds to its parent by buyback or capital reduction. A buyback under Section 68 of the Companies Act, 2013 is limited by size, timing and solvency conditions, and a capital reduction under Section 66 normally needs Tribunal approval. Tax rules for buybacks have changed recently, so the tax cost for the parent should be checked before choosing between dividends, buyback and capital reduction." },
+  { q: "What is the FLA return?", a: "The Annual Return on Foreign Liabilities and Assets is filed online with the RBI by 15 July each year by Indian companies that have received foreign investment or hold overseas assets. It reports the company's foreign investment holdings and related details." },
 ]
 
 const relatedCards = [
@@ -59,7 +65,7 @@ export default function FundingFemaFcGprPage() {
         headline="Funding the Indian Subsidiary of a US Company: FEMA Rules, Share Allotment and Form FC-GPR"
         description="How a US parent invests in an Indian subsidiary: equity, CCPS, ECB, the 60-day allotment rule, pricing, and RBI reporting through Form FC-GPR on FIRMS."
         datePublished="2026-10-07"
-        dateModified="2026-10-14"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
       />
 
@@ -74,17 +80,18 @@ export default function FundingFemaFcGprPage() {
       <GuideHero
         eyebrow="Fund: capital infusion"
         title="Funding the Indian Subsidiary of a US Company: FEMA Rules, Share Allotment and Form FC-GPR"
-        updated="14 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A US parent funds its Indian subsidiary mainly by subscribing to equity shares, or by compulsorily
           convertible instruments or an external commercial borrowing. Shares must be allotted within 60 days of
           receiving the funds, priced at no less than fair value, and reported to the RBI through Form FC-GPR
           within 30 days of allotment.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -101,7 +108,7 @@ export default function FundingFemaFcGprPage() {
             <tbody>
               {[
                 ["Common instruments", "Equity shares, compulsorily convertible preference shares (CCPS), compulsorily convertible debentures (CCD)"],
-                ["Loans", "External commercial borrowing (ECB) with conditions on lender, maturity, cost and end use"],
+                ["Loans", "External commercial borrowing (ECB) with conditions on maturity, cost and end use"],
                 ["Allotment deadline", "Within 60 days of receiving the funds"],
                 ["Pricing", "Not below fair value, certified by a Chartered Accountant or SEBI-registered merchant banker; the valuation certificate should not be more than 90 days old"],
                 ["Deadlines", "Allot shares within 60 days of receiving the funds (otherwise refund within a further 15 days); report the advance receipt on the FIRMS portal within 30 days of receipt; file FC-GPR within 30 days of allotment"],
@@ -143,7 +150,7 @@ export default function FundingFemaFcGprPage() {
               {[
                 ["Equity shares", "Standard funding of a wholly owned subsidiary", "Simplest to report; no repayment obligation"],
                 ["CCPS or CCD", "Staged funding or investor rights", "Must convert into equity; conversion price or formula fixed upfront"],
-                ["External commercial borrowing (ECB)", "Loan from the parent", "Eligible lender, minimum maturity, interest ceiling and end-use conditions; registered with the RBI; interest attracts Withholding Tax and transfer pricing review"],
+                ["External commercial borrowing (ECB)", "Loan from the parent", "Three-year minimum average maturity in most cases, market-level interest and end-use conditions; registered with the RBI; interest attracts Withholding Tax and transfer pricing review"],
               ].map((row, i) => (
                 <tr key={row[0]} className={i % 2 === 1 ? "bg-gray-50" : undefined}>
                   <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">{row[0]}</th>
@@ -197,7 +204,7 @@ export default function FundingFemaFcGprPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources:{" "}
           <a href="https://www.mca.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Corporate Affairs</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -205,6 +212,7 @@ export default function FundingFemaFcGprPage() {
           and the{" "}
           <a href="https://www.gst.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">GST portal</a>.
         </p>
+        <RuleSources ids={["fema-reporting", "foreign-investment", "ecb", "late-fee", "fema"]} />
 
         <GuideServiceBox path="/usa-to-india/funding-fema-fc-gpr" />
         <GuideCTA
@@ -213,12 +221,7 @@ export default function FundingFemaFcGprPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all 320 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -242,7 +245,7 @@ export default function FundingFemaFcGprPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

@@ -63,7 +63,7 @@ export function Breadcrumb({ items }: { items: BreadcrumbItem[] }) {
 
   return (
     <>
-      <nav aria-label="Breadcrumb" className="text-sm py-3">
+      <nav aria-label="Breadcrumb" className="mx-auto max-w-6xl px-4 py-3 text-sm">
         <ol className="flex flex-wrap items-center gap-1.5 text-gray-500">
           {withHome.map((item, i) => (
             <li key={`${item.label}-${i}`} className="flex items-center gap-1.5">

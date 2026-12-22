@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/australia-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Australian companies" },
   { id: "table", label: "Four options for an Australian company" },
+  { id: "which-registration-does-each-structure-need", label: "Which registration does each structure need?" },
   { id: "tax-lens", label: "The Australian tax lens" },
   { id: "liabilities", label: "Liability and control" },
   { id: "when-other", label: "When a branch or liaison office still makes sense" },
@@ -46,6 +47,7 @@ const faqs = [
   { q: "Can an Australian company convert a branch into an Indian company later?", a: "Yes, by moving the business into a new Indian company and closing the branch through the AD bank, with tax and stamp duty planning." },
   { q: "Which option is easiest to close later?", a: "A liaison office closes through the AD bank once its approval ends; a company that never traded can be struck off; a trading company or branch takes longer." },
   { q: "Can a liaison office sign contracts in India?", a: "No. It cannot earn income, sign sales contracts or invoice Indian customers." },
+  { q: "Can a joint venture partner be bought out?", a: "Yes, at no less than fair value under FEMA, reported in Form FC-TRS." },
 ]
 
 const relatedCards = [
@@ -64,7 +66,7 @@ export default function SubsidiaryVsBranchVsLiaisonOfficeVsLlpPage() {
         headline="Subsidiary vs. Branch vs. Liaison Office vs. LLP: Which Is Right for an Australian Company in India?"
         description="Compare the four ways an Australian company can enter India: wholly owned subsidiary, branch office, liaison office and LLP. Activities, approvals, tax and control."
         datePublished="2026-10-15"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-AU"
       />
@@ -80,14 +82,15 @@ export default function SubsidiaryVsBranchVsLiaisonOfficeVsLlpPage() {
       <GuideHero
         eyebrow="Enter: choose your structure"
         title="Subsidiary vs. Branch vs. Liaison Office vs. LLP: Which Is Right for an Australian Company in India?"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          Most Australian companies use a private limited subsidiary in India. A branch keeps the Indian business inside the Australian company, and its profits may be non-assessable in Australia under section 23AH, but it needs RBI approval, is taxed in India at the foreign company rate and exposes the parent to Indian liabilities. Dividends from a subsidiary can be non-assessable non-exempt income under section 768-5. A liaison office is only for representation, and LLPs are uncommon.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Most Australian companies use a private limited subsidiary in India. A branch keeps the Indian business inside the Australian company, and its profits may be non-assessable in Australia under section 23AH, but it needs RBI approval, is taxed in India at the foreign company rate and exposes the parent to Indian liabilities. Dividends from a subsidiary can be non-assessable non-exempt income under section 768-5. A liaison office is only for representation, and LLPs are uncommon.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -170,6 +173,14 @@ export default function SubsidiaryVsBranchVsLiaisonOfficeVsLlpPage() {
             </tbody>
           </table>
         </div>
+        <h2 id="which-registration-does-each-structure-need" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Which registration does each structure need?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A subsidiary is a new Indian company incorporated under the Companies Act, 2013. A branch, liaison or project office is the Australian company itself: it applies in Form FNC under the FEMA (Establishment in India of a Branch Office, Liaison Office, Project Office or any other Place of Business) Regulations, 2016, then files Form FC-1 with the Registrar within 30 days under section 380. An LLP needs a sector with 100% automatic-route investment.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For example, a Pty Ltd that only wants to meet customers can use a liaison office. One that will hire engineers or invoice Indian customers normally needs the subsidiary.
+        </p>
+
         <h2 id="tax-lens" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The Australian tax lens</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           Both a branch and a subsidiary can keep active Indian profits out of Australian tax, through section 23AH for branch profits and section 768-5 for dividends from a 10% or greater holding. The difference is on the Indian side: a branch pays the higher foreign company rate and cannot easily be sold separately, while a subsidiary pays the domestic company rate and can be sold, merged or used for a joint venture later.
@@ -270,12 +281,7 @@ export default function SubsidiaryVsBranchVsLiaisonOfficeVsLlpPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/australia-to-india/faq"
-          seeAllLabel="See all Australian FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Australian parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -283,6 +289,7 @@ export default function SubsidiaryVsBranchVsLiaisonOfficeVsLlpPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["branch-liaison-project", "apostille", "companies", "foreign-investment"]} />
         <GuideSources
           sources={[
             { label: "DPIIT: Consolidated FDI Policy", href: "https://dpiit.gov.in" },
@@ -298,7 +305,7 @@ export default function SubsidiaryVsBranchVsLiaisonOfficeVsLlpPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

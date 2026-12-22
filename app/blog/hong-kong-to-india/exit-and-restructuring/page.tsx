@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -34,6 +34,7 @@ const faqs = [
   { q: "Can I do a buy-back?", a: "Yes, within Companies Act limits. The tax treatment has changed in recent budgets, so confirm the current rule." },
   { q: "How long does voluntary liquidation take?", a: "Usually several months, depending on tax clearances and the creditor process." },
   { q: "Can I strike off an operating company?", a: "Strike-off is for dormant companies without liabilities and is not a substitute for a proper liquidation." },
+  { q: "Can I close the Indian subsidiary later?", a: "Yes, by strike-off for a dormant company or voluntary liquidation for one with assets, after clearing tax, employee and RBI matters. A Hong Kong buyer of the shares would itself need Press Note 3 approval." },
 ]
 
 const relatedCards = [
@@ -48,10 +49,10 @@ export default function ExitAndRestructuringPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Exiting an Indian Subsidiary from Hong Kong: Share Sale, Buy-Back, Merger, Voluntary Liquidation and Tax on the Exit"
+        headline="Exiting an Indian Subsidiary from Hong Kong"
         description="How a Hong Kong parent exits or restructures an Indian business: sale of shares, FEMA pricing, FC-TRS, capital gains tax, buy-back, merger, voluntary liquidation, strike-off and the treaty position."
         datePublished="2026-10-26"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-HK"
       />
@@ -66,12 +67,10 @@ export default function ExitAndRestructuringPage() {
 
       <GuideHero
         eyebrow="Exit: sale and closure"
-        title="Exiting an Indian Subsidiary from Hong Kong: Share Sale, Buy-Back, Merger, Voluntary Liquidation and Tax on the Exit"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Exiting an Indian Subsidiary from Hong Kong"
+        updated="22 December 2026"
+        answer={
+          <>
           A Hong Kong parent can exit by selling the Indian shares, by a buy-back, by a merger, or by closing
           the company through voluntary liquidation or strike-off. Gains on Indian shares are taxed in India
           under the treaty, and Hong Kong generally does not tax capital gains, so the Indian tax is the main
@@ -79,8 +78,11 @@ export default function ExitAndRestructuringPage() {
           purchase from a non-resident cannot be above fair value, and a sale to a non-resident cannot be below
           it. Report the transfer on Form FC-TRS within 60 days and obtain tax clearances before the money
           leaves.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -198,7 +200,7 @@ export default function ExitAndRestructuringPage() {
         <p className="text-gray-700 mb-4">Keep the share register, FEMA filings and tax assessments complete, because every exit route starts with a review of these records.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -208,6 +210,7 @@ export default function ExitAndRestructuringPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "fema-reporting", "social-security"]} />
 
         <GuideServiceBox path="/hong-kong-to-india/exit-and-restructuring" />
         <GuideCTA
@@ -216,12 +219,7 @@ export default function ExitAndRestructuringPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/hong-kong-to-india/faq"
-          seeAllLabel="See all 157 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -244,7 +242,7 @@ export default function ExitAndRestructuringPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Hong Kong
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Hong Kong
           rules change often; confirm current requirements before acting.
         </p>
       </article>

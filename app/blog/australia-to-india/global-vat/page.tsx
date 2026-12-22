@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -44,6 +44,9 @@ const relatedCards = [
   { title: "Incorporation Process for an Australian-Owned Indian Subsidiary, Step by Step", desc: "The eight steps to incorporate a wholly owned subsidiary in India from Australia: forms, order of steps, typical 4 to 6 week timeline and first 90 days.", href: "/australia-to-india/incorporation-process" },
   { title: "Compliance Calendar for an Indian Subsidiary: What Is Due and When", desc: "The recurring compliance of an Indian subsidiary: monthly, quarterly, annual and event-based filings under company, tax, GST, FEMA and labour law.", href: "/australia-to-india/compliance-calendar" },
   { title: "Thirteen Mistakes Australian Companies Make When Setting Up in India, and How to Avoid Them", desc: "The 13 most common and costly mistakes Australian companies make when setting up an Indian subsidiary, and how to avoid each. Includes a pre-filing checklist.", href: "/australia-to-india/common-mistakes" },
+  { title: "VAT and GST for AI and SaaS: all countries compared", desc: "Rates, limits and return dates for 16 places and the EU.", href: "/global-vat-gst-registration-ai-saas" },
+  { title: "EU VAT and OSS", desc: "One registration for 27 countries.", href: "/eu-vat-oss-registration-non-eu-saas" },
+  { title: "Singapore GST", desc: "The two tests for overseas sellers.", href: "/singapore-gst-registration-overseas-vendor" },
 ]
 
 export default function GlobalVatPage() {
@@ -54,7 +57,7 @@ export default function GlobalVatPage() {
         headline="Global VAT and GST for Australian Companies: Registration, Filing and Compliance"
         description="How VAT and GST work for Australian companies selling digital services and goods into Europe, the UK, New Zealand, India and beyond: registration, B2B and B2C rules and compliance."
         datePublished="2026-10-15"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={HUB_URL}
         inLanguage="en-AU"
       />
@@ -70,18 +73,19 @@ export default function GlobalVatPage() {
       <GuideHero
         eyebrow="Beyond India: VAT and GST"
         title="Global VAT and GST for Australian Companies: Registration, Filing and Compliance"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           VAT and GST are charged in the country where the customer is, not where you are. Australian companies
           that sell to customers in the EU, the UK, New Zealand, India or other VAT or GST countries may have to
           register, charge local tax, file returns and keep records, even without an office there. Exports are
           generally GST-free in Australia, but that does not remove the foreign obligation. The rules differ for
           business and consumer customers, and for digital services and physical goods.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -212,7 +216,7 @@ export default function GlobalVatPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources:{" "}
           <a href="https://www.mca.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Corporate Affairs</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -220,6 +224,7 @@ export default function GlobalVatPage() {
           and the{" "}
           <a href="https://www.gst.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">GST portal</a>.
         </p>
+        <RuleSources ids={["cgst", "igst"]} />
 
         <GuideServiceBox path="/australia-to-india/global-vat" />
         <GuideCTA
@@ -228,7 +233,7 @@ export default function GlobalVatPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList faqs={faqs} seeAllHref="/australia-to-india/faq" seeAllCount={266} />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -253,7 +258,7 @@ export default function GlobalVatPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Australian
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Australian
           rules change often; confirm current requirements before acting.
         </p>
       </article>

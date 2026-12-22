@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -48,7 +48,7 @@ export default function RelocateUkStaffPage() {
         headline="Sending a UK Employee to India: Visa Choice, FRRO Registration, Housing and the Practical Checklist"
         description="How to move a UK employee to India: employment visa or short-stay visa, CETA intra-corporate transfers, FRRO registration, housing, banking, family and the day-count controls."
         datePublished="2026-10-19"
-        dateModified="2026-10-19"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-GB"
       />
@@ -64,18 +64,19 @@ export default function RelocateUkStaffPage() {
       <GuideHero
         eyebrow="People: relocation"
         title="Sending a UK Employee to India: Visa Choice, FRRO Registration, Housing and the Practical Checklist"
-        updated="19 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A UK employee who will work for the Indian subsidiary generally needs an employment visa, and a person
           on a long stay registers with the Foreigners Regional Registration Office (FRRO). Short business trips
           use a business visa. CETA now provides defined routes for intra-corporate transferees, but you should
           still plan the tax and social security position before the move, because visa choice does not decide
           either.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -182,7 +183,7 @@ export default function RelocateUkStaffPage() {
         <p className="text-gray-600 leading-relaxed mb-10">Indian tax residency is decided mainly by days present in India in the tax year: 182 days or more makes the employee resident. A UK secondee who becomes resident in both countries applies the treaty tie-breaker, and payroll in both countries should know the expected travel pattern.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -192,6 +193,7 @@ export default function RelocateUkStaffPage() {
           and the{" "}
           <a href="https://www.gov.uk/get-document-legalised" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">UK legalisation service for apostilles</a>.
         </p>
+        <RuleSources ids={["immigration", "social-security"]} />
 
         <GuideServiceBox path="/uk-to-india/relocate-uk-staff" />
         <GuideCTA
@@ -200,12 +202,7 @@ export default function RelocateUkStaffPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/uk-to-india/faq"
-          seeAllLabel="See all 122 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -229,7 +226,7 @@ export default function RelocateUkStaffPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 19 October 2026. General information only, not legal or tax advice. Indian and UK rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and UK rules
           change often; confirm current requirements before acting.
         </p>
       </article>

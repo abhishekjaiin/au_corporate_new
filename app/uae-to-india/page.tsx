@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -52,7 +52,7 @@ const faqs = [
   { q: "Does CEPA change company formation rules?", a: "No. CEPA covers trade in goods and services; company formation, FEMA and tax rules are unchanged." },
   { q: "Is there a social security agreement between India and the UAE?", a: "No. Foreign employees on Indian payroll contribute to Indian provident fund as international workers." },
   { q: "Can a UAE resident be the resident director?", a: "Only if they stayed in India for 182 days or more in the financial year." },
-  { q: "What does it cost?", a: "AU Corporate offers the best pricing with better work support, and the first consultation is free." },
+  { q: "What does it cost?", a: "AU Corporate gives you a fixed fee in writing before work starts, and the first consultation is free." },
   { q: "Can a free zone company in Dubai own shares in an Indian company?", a: "Generally yes, subject to its own free zone rules; Indian banks will ask for its registry documents, share register and ownership chart to the individuals at the top." },
   { q: "Which Indian city suits a Gulf trading business?", a: "Often Mumbai, Ahmedabad, Kochi or Chennai, for port access and shipping links to the Gulf." },
 ]
@@ -62,6 +62,8 @@ const relatedCards = [
   { title: "India subsidiary registration", desc: "Our incorporation service.", href: "/india-subsidiary-registration" },
   { title: "Resident director services", desc: "A professional resident director for your Indian company.", href: "/resident-director-services-india" },
   { title: "Cost of setting up a subsidiary", desc: "One-time fees and annual costs.", href: "/cost-of-setting-up-a-subsidiary-in-india" },
+  { title: "UAE documents and attestation", desc: "The chain, step by step.", href: "/uae-to-india/documents" },
+  { title: "India-UAE tax treaty", desc: "Rates, residency certificate and substance.", href: "/uae-to-india/india-uae-dtaa" },
 ]
 
 export default function UaeToIndiaPage() {
@@ -72,7 +74,7 @@ export default function UaeToIndiaPage() {
         headline={"How to Set Up a Company in India from Dubai and the UAE: The 2026 Guide for UAE Businesses and Founders"}
         description={"How UAE companies, free zone entities and UAE-based founders set up a company in India: structure, FDI route, documents, the India-UAE tax treaty and CEPA, banking in dirhams and rupees, compliance and cost."}
         datePublished="2026-11-07"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en-AE"
       />
 
@@ -82,14 +84,15 @@ export default function UaeToIndiaPage() {
         eyebrow="India Entry Services for UAE Businesses"
         title="Set Up a Company in India from Dubai and the UAE"
         dek="We incorporate Indian companies for UAE businesses, free zone entities and NRI founders, and run their FEMA/RBI filings, tax and compliance, including the India-UAE treaty and CEPA."
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          A UAE company, including a mainland or free zone entity in Dubai or Abu Dhabi, usually sets up in India through a private limited company owned up to 100% on the Automatic Route, with no prior approval in most sectors. UAE-based Indian founders who are NRIs can also invest personally, on a repatriation or non-repatriation basis. The parent&apos;s documents are attested in the UAE and authenticated for India, the company is incorporated online in about 4 to 6 weeks, and the capital is reported to the RBI within 30 days of allotting shares. Dividends to the UAE are taxed in India at the rate set by the India-UAE tax treaty, the India-UAE CEPA has cut tariffs on most trade since 1 May 2022, and every Indian company needs a director who lives in India.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          A UAE company, including a mainland or free zone entity in Dubai or Abu Dhabi, usually sets up in India through a private limited company owned up to 100% on the Automatic Route, with no prior approval in most sectors. UAE-based Indian founders who are NRIs can also invest personally, on a repatriation or non-repatriation basis. The parent&apos;s documents are attested in the UAE and authenticated for India, the company is incorporated online in about 4 to 6 weeks, and the capital is reported to the RBI within 30 days of allotting shares. Dividends to the UAE are taxed in India at the rate set by the India-UAE tax treaty, the India-UAE CEPA has cut tariffs on most trade since 1 May 2022, and every Indian company needs a director who lives in India.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <h2 id="snapshot" className="text-2xl font-bold text-gray-900 mt-12 mb-4">UAE to India in one table</h2>
@@ -162,7 +165,7 @@ export default function UaeToIndiaPage() {
           <li>Documents in Arabic need a certified English translation.</li>
         </ul>
         <p className="text-gray-600 leading-relaxed mb-4">
-          UAE documents are notarised and attested in the UAE and then authenticated for use in India, by apostille or by legalisation depending on the current route for the document. We confirm the exact sequence for each document before you start, because the rules for UAE documents have changed in recent years and differ between mainland and free zone authorities.
+          The UAE is not a member of the Apostille Convention, so an apostille is not available. UAE documents are notarised, attested by the UAE Ministry of Foreign Affairs and then authenticated by the Indian Embassy in Abu Dhabi or the Consulate General in Dubai. The first step differs between mainland and free zone companies. See <Link href="/uae-to-india/documents" className="text-blue-800 font-semibold hover:underline">UAE documents and attestation, step by step</Link>.
         </p>
 
         <h2 id="steps" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Incorporation step by step</h2>
@@ -197,7 +200,7 @@ export default function UaeToIndiaPage() {
               <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Interest on a parent loan</th><td className="border border-gray-300 p-3">Reduced treaty rate for qualifying lenders</td><td className="border border-gray-300 p-3">External commercial borrowing rules apply</td></tr>
               <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Royalty</th><td className="border border-gray-300 p-3">Treaty rate on royalties</td><td className="border border-gray-300 p-3">Licence agreement and arm&apos;s length price</td></tr>
               <tr className="bg-gray-50"><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Service fees</th><td className="border border-gray-300 p-3">Depends on whether the treaty treats them as royalties or business profits</td><td className="border border-gray-300 p-3">Analyse each type of payment</td></tr>
-              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share buy-back</th><td className="border border-gray-300 p-3">Taxed as a dividend for the shareholder since 1 October 2024</td><td className="border border-gray-300 p-3">No longer cheaper than a dividend</td></tr>
+              <tr><th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Share buy-back</th><td className="border border-gray-300 p-3">Taxed as a capital gain for the shareholder since 1 April 2026. An additional promoter tax applies where the parent is a promoter, generally from a 10% holding. (From 1 October 2024 to 31 March 2026 the proceeds were taxed as a dividend.)</td><td className="border border-gray-300 p-3">Compare capital gains tax plus promoter tax with the dividend rate under the treaty before choosing</td></tr>
             </tbody>
           </table>
         </div>
@@ -214,6 +217,10 @@ export default function UaeToIndiaPage() {
           <li><strong>Transfer pricing:</strong> transactions between the Indian company and UAE group companies must be priced at arm&apos;s length and documented in India, with Form 48 filed each year; the UAE also has transfer pricing rules under its corporate tax law.</li>
           <li><strong>Substance:</strong> a UAE holding company used for India should have real management and activity in the UAE, both for treaty access and for its own UAE tax position.</li>
         </ul>
+
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Rates, forms and a worked example are in <Link href="/uae-to-india/india-uae-dtaa" className="text-blue-800 font-semibold hover:underline">the India-UAE tax treaty guide</Link>.
+        </p>
 
         <h2 id="cepa" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The India-UAE CEPA: what it changes</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
@@ -245,7 +252,7 @@ export default function UaeToIndiaPage() {
         </p>
 
         <h2 id="cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Cost and timeline</h2>
-        <p className="text-gray-600 leading-relaxed mb-4">AU Corporate offers the best pricing with better work support, and the first consultation is free. Incorporation takes about 4 to 6 weeks from complete documents. Ongoing compliance is available as a package tailored to your company. See <Link href="/cost-of-setting-up-a-subsidiary-in-india" className="text-blue-800 font-semibold hover:underline">the cost of setting up a subsidiary in India</Link>.
+        <p className="text-gray-600 leading-relaxed mb-4">AU Corporate gives you a fixed fee in writing before work starts, and the first consultation is free. Incorporation takes about 4 to 6 weeks from complete documents. Ongoing compliance is available as a package tailored to your company. See <Link href="/cost-of-setting-up-a-subsidiary-in-india" className="text-blue-800 font-semibold hover:underline">the cost of setting up a subsidiary in India</Link>.
         </p>
 
         <h2 id="mistakes" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Common mistakes UAE investors make</h2>
@@ -344,7 +351,7 @@ export default function UaeToIndiaPage() {
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate helps</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          AU Corporate is a pan-India firm of Chartered Accountants and Company Secretaries, serving foreign companies since 2016. We handle the Indian side end to end, with the best pricing, better work support and a free first consultation.
+          AU Corporate is a pan-India firm of Chartered Accountants and Company Secretaries, serving foreign companies since 2016. We handle the Indian side end to end, with a fixed written fee and a free first consultation.
         </p>
         <GuideCTA title={"Setting Up in India from the UAE?"} description={"Tell us about the UAE parent or your own NRI status and what the Indian company will do, and we will recommend the route in a free consultation."} />
 
@@ -357,6 +364,7 @@ export default function UaeToIndiaPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["foreign-investment", "fema-reporting", "companies", "social-security", "immigration"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs (India)", href: "https://www.mca.gov.in/" },
@@ -368,7 +376,7 @@ export default function UaeToIndiaPage() {
         />
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
         </p>
       </article>
 

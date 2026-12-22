@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/uk-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for UK companies" },
   { id: "monthly", label: "Recurring monthly and quarterly filings" },
+  { id: "what-does-a-late-roc-filing-cost", label: "What does a late ROC filing cost?" },
   { id: "annual", label: "Annual filings across the Indian year" },
   { id: "uk-dates", label: "The UK parent's dates beside them" },
   { id: "event", label: "Event-based filings" },
@@ -32,6 +33,9 @@ const faqs = [
   { q: "When is advance tax due in India?", a: "On 15 June, 15 September, 15 December and 15 March, in instalments." },
   { q: "What is the deadline for TDS payment in India?", a: "By the 7th of the following month. Quarterly TDS returns follow on 31 July, 31 October, 31 January and 31 May." },
   { q: "Does the Indian audit date affect the UK parent's filing deadline?", a: "Indirectly. The UK parent needs the Indian audited accounts to consolidate and to finalise its Companies House accounts, which are due 9 months after the year end for a private company." },
+  { q: "What corporate tax rate does an Indian subsidiary pay?", a: "Under the concessional regime without incentives, a domestic company pays 22% plus surcharge and cess, about 25.17%. Other regimes and rates apply to specific cases." },
+  { q: "Must the Indian subsidiary register for GST?", a: "Registration is required above turnover thresholds and in some other cases, such as interstate supplies and reverse-charge liabilities. Services exported to the UK parent can be zero-rated where the conditions are met." },
+  { q: "Does an Indian subsidiary need an audit?", a: "Yes. Every company must have its accounts audited by a Chartered Accountant firm each year, regardless of size, and appoint the Auditor within 30 days of incorporation." },
 ]
 
 const relatedCards = [
@@ -49,7 +53,7 @@ export default function ComplianceCalendarPage() {
         headline="The Compliance Calendar for a UK-Owned Indian Subsidiary, Month by Month, with the UK Parent's Dates Beside It"
         description="A month-by-month compliance calendar for an Indian subsidiary: GST, TDS, provident fund, advance tax, AGM, ROC and RBI filings, mapped against the UK parent's Companies House and HMRC dates."
         datePublished="2026-10-19"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-GB"
       />
@@ -65,17 +69,18 @@ export default function ComplianceCalendarPage() {
       <GuideHero
         eyebrow="Compliance: calendar"
         title="The Compliance Calendar for a UK-Owned Indian Subsidiary, Month by Month, with the UK Parent's Dates Beside It"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           An Indian subsidiary has recurring monthly filings (TDS on the 7th, GST on the 11th and 20th,
           provident fund and ESI by the 15th), quarterly advance tax, and annual ROC, tax and RBI filings, all
           on a year that ends on 31 March. Because most UK groups also close on 31 March, the Indian audit, the
           UK consolidation and the UK Companies House and corporation tax dates can be planned as one timetable.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -139,6 +144,14 @@ export default function ComplianceCalendarPage() {
           </table>
         </div>
 
+        <h2 id="what-does-a-late-roc-filing-cost" className="text-2xl font-bold text-gray-900 mt-12 mb-4">What does a late ROC filing cost?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Form AOC-4 is due within 30 days of the AGM (section 137) and Form MGT-7 within 60 days (section 92). Late filing adds ₹100 per day for each form with no upper limit, and further penalties can follow. Director KYC (Form DIR-3 KYC) is now due once every three financial years, by 30 June.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          A form filed 60 days late therefore costs ₹6,000 on top of the normal fee. If the UK group also closes on 31 March, both audits fall in the same months, so agree the Indian audit dates early.
+        </p>
+
         <h2 id="annual" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Annual filings across the Indian year</h2>
         <div className="overflow-x-auto mb-6">
           <table className="w-full border-collapse border border-gray-300 text-sm">
@@ -155,7 +168,7 @@ export default function ComplianceCalendarPage() {
                 ["May", "TDS return for Q4; finalise audit preparation", "Feeds UK group year-end"],
                 ["June", "First advance tax instalment (15 June); return of deposits (30 June) where applicable", ""],
                 ["July", "Foreign Liabilities and Assets (FLA) return by 15 July; TDS return for Q1", "Reports the UK parent's investment to the RBI"],
-                ["August to September", "Statutory audit signed; AGM by 30 September; directors' KYC (30 September); tax audit report by the due date", "UK consolidation needs the audited numbers"],
+                ["August to September", "Statutory audit signed; AGM by 30 September; tax audit report by the due date", "UK consolidation needs the audited numbers"],
                 ["October", "File AOC-4 and MGT-7 after the AGM; income tax return (31 October for most companies; later for transfer pricing cases), with Form 48 before it", "Transfer pricing report must match the UK agreements"],
                 ["November to December", "Second and third advance tax; Form 48 where due; half-yearly MSME reporting as applicable", ""],
                 ["January to March", "Advance tax by 15 March; staff provident fund and gratuity reviews; board approval of next year's budget and intercompany pricing", "Year-end price true-ups"],
@@ -208,7 +221,7 @@ export default function ComplianceCalendarPage() {
           <li>Allotment of shares: Form FC-GPR within 30 days, return of allotment with the Registrar.</li>
           <li>Change of director, registered office or auditor: file the relevant ROC forms within the prescribed days.</li>
           <li>New hire above the thresholds: provident fund and ESI registration; professional tax enrolment.</li>
-          <li>New loan from the parent: ECB registration and monthly reporting.</li>
+          <li>New loan from the parent: ECB registration, and Form ECB 2 for each month with a transaction.</li>
           <li>Payments to the UK parent: Forms 145 and 146 before remittance.</li>
         </ul>
 
@@ -241,7 +254,7 @@ export default function ComplianceCalendarPage() {
 
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -251,6 +264,7 @@ export default function ComplianceCalendarPage() {
           and the{" "}
           <a href="https://www.gov.uk/get-document-legalised" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">UK legalisation service for apostilles</a>.
         </p>
+        <RuleSources ids={["social-security", "fema-reporting", "cgst", "companies", "foreign-investment"]} />
 
         <GuideServiceBox path="/uk-to-india/compliance-calendar" />
         <GuideCTA
@@ -259,12 +273,7 @@ export default function ComplianceCalendarPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/uk-to-india/faq"
-          seeAllLabel="See all 122 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -289,7 +298,7 @@ export default function ComplianceCalendarPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and UK rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and UK rules
           change often; confirm current requirements before acting.
         </p>
       </article>

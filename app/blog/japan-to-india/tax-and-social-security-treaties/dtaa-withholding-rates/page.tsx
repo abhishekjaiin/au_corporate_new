@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -36,6 +36,9 @@ const faqs = [
   { q: "Which Indian section governs the deduction?", a: "Section 393 of the Income-tax Act, 2025 (previously Section 195 of the 1961 Act)." },
   { q: "Which forms accompany the remittance?", a: "Form 145 (previously Form 15CA) and, where required, a Chartered Accountant's Form 146 (previously Form 15CB)." },
   { q: "Are capital gains covered by the rate caps?", a: "No. The treaty has no rate cap for capital gains, and gains on shares of an Indian company are taxable in India." },
+  { q: "Are treaty rates caps or fixed rates?", a: "Caps. The rate applied is the lower of the treaty and domestic rate." },
+  { q: "What is the treaty rate on dividends to a Japanese parent?", a: "10%." },
+  { q: "What is the Indian domestic rate on these payments?", a: "Generally 20% before surcharge and cess, so the 10% treaty rate is usually lower." },
 ]
 
 const relatedCards = [
@@ -53,7 +56,7 @@ export default function DtaaWithholdingRatesPage() {
         headline="India-Japan DTAA Withholding Tax Rates: Dividends, Interest, Royalties and Fees for Technical Services"
         description="Treaty rates for payments from India to Japan: 10% on dividends, interest, royalties and fees for technical services, against 20% domestic rates."
         datePublished="2026-10-20"
-        dateModified="2026-10-20"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -70,17 +73,18 @@ export default function DtaaWithholdingRatesPage() {
       <GuideHero
         eyebrow="Treaties: withholding rates"
         title="India-Japan DTAA Withholding Tax Rates: Dividends, Interest, Royalties and Fees for Technical Services"
-        updated="20 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Under the India-Japan treaty, Indian Withholding Tax on payments to a Japanese resident is capped at
           10% on dividends, interest, royalties and fees for technical services. The domestic Indian rate on
           these payments is generally 20% before surcharge and cess, so the treaty rate is usually lower. The
           cap applies only if you hold the right documents and meet the conditions of each article.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -217,7 +221,7 @@ export default function DtaaWithholdingRatesPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rates can be verified at the primary sources: the{" "}
           <a href="https://www.incometax.gov.in" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department</a>{" "}
           and its{" "}
@@ -225,6 +229,7 @@ export default function DtaaWithholdingRatesPage() {
           and Japan&apos;s{" "}
           <a href="https://www.nta.go.jp/english/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">National Tax Agency</a>.
         </p>
+        <RuleSources ids={["ecb"]} />
 
         <GuideServiceBox path="/japan-to-india/tax-and-social-security-treaties/dtaa-withholding-rates" />
         <GuideCTA
@@ -233,12 +238,7 @@ export default function DtaaWithholdingRatesPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/tax-and-social-security-treaties/faq"
-          seeAllLabel="Treaty and social security FAQs"
-          seeAllDescription="50 plain answers on the India-Japan tax treaty, withholding rates, expat tax and the social security agreement."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -262,7 +262,7 @@ export default function DtaaWithholdingRatesPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 20 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

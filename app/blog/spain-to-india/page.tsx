@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -59,7 +59,6 @@ const seriesCards = [
   { title: "EU-India trade agreement", desc: "Status, scope and how to plan before it is in force.", href: "/spain-to-india/eu-india-fta-and-spanish-exporters" },
   { title: "Relocating Spanish staff", desc: "Visa, FRRO registration, tax residence and family.", href: "/spain-to-india/relocate-spanish-staff" },
   { title: "Exit and restructuring", desc: "Share sale, buyback, liquidation and merger.", href: "/spain-to-india/exit-and-restructuring" },
-  { title: "179 FAQs on setting up an India subsidiary", desc: "From pre-incorporation to closure.", href: "/spain-to-india/faq" },
 ]
 
 const faqs = [
@@ -76,7 +75,7 @@ const faqs = [
   { q: "Should I choose arbitration or court for an Indian contract?", a: "Arbitration is usually more reliable, because awards are enforceable under the New York Convention while foreign court judgments are hard to enforce." },
   { q: "How should a Spanish parent fund an Indian subsidiary?", a: "Usually with equity shares under the Automatic Route, issued at or above fair value, with the money sent through an authorised dealer bank." },
   { q: "How can a Spanish parent take money out of an Indian subsidiary?", a: "Through dividends, service fees, royalties, loan interest and repayment, or a buyback or capital reduction. Each has a different tax and documentation profile." },
-  { q: "Has the EU-India trade agreement been concluded?", a: "Negotiations were concluded on 27 January 2026 at the 16th India-EU Summit, according to reports. Signature and ratification are still to come." },
+  { q: "Has the EU-India trade agreement been concluded?", a: "Negotiations were concluded on 27 January 2026 at the 16th India-EU Summit, according to reports. The agreement was signed on 16 December 2026. European Parliament consent and Indian ratification are still to come." },
 ]
 
 export default function SpainToIndiaHubPage() {
@@ -87,7 +86,7 @@ export default function SpainToIndiaHubPage() {
         headline="Set Up a Subsidiary in India from Spain"
         description="How Spanish companies set up a subsidiary in India: FDI route, structure, incorporation, FEMA filings, the India-Spain tax treaty, Spanish declarations, staff, data and compliance. By a Chartered Accountant."
         datePublished="2026-11-02"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en-ES"
       />
 
@@ -102,11 +101,9 @@ export default function SpainToIndiaHubPage() {
         eyebrow="India Entry Services for Spanish Companies"
         title="Set Up a Subsidiary in India from Spain"
         dek="We incorporate the Indian subsidiary of your Spanish company and run its FEMA/RBI filings, tax and compliance, including the India-Spain treaty, the apostille and sworn translation."
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="The short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A Spanish company can set up an Indian subsidiary under India&apos;s normal foreign investment rules.
           Spain has no land border with India, so Press Note 3 (2020) does not apply by nationality, and most
           sectors allow 100% ownership under the Automatic Route, with approval needed only in sectors or above
@@ -116,8 +113,11 @@ export default function SpainToIndiaHubPage() {
           Registro de Inversiones Exteriores within a month. The India-Spain tax treaty caps withholding at 15%
           on dividends and interest and 10% on royalties and technical fees. Plan on two to three months to a
           company that can bill.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -201,9 +201,9 @@ export default function SpainToIndiaHubPage() {
         </p>
 
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
-          <li><strong>The EU-India trade agreement.</strong> Negotiations were concluded on 27 January 2026. According to a September 2026 law firm briefing, signature is expected in December 2026 and entry into force in early 2027, after European Parliament consent and Indian ratification. It is reported to cover goods, services and the temporary movement of professionals, with investment protection negotiated separately. Plan on current rules and treat the agreement as upside. See <Link href="/spain-to-india/eu-india-fta-and-spanish-exporters" className="text-blue-800 font-semibold hover:underline">EU-India trade agreement</Link>.</li>
+          <li><strong>The EU-India trade agreement.</strong> Negotiations were concluded on 27 January 2026. It was signed on 16 December 2026. Entry into force is expected in 2027, after European Parliament consent and Indian ratification. It is reported to cover goods, services and the temporary movement of professionals, with investment protection negotiated separately. Plan on current rules and treat the agreement as upside. See <Link href="/spain-to-india/eu-india-fta-and-spanish-exporters" className="text-blue-800 font-semibold hover:underline">EU-India trade agreement</Link>.</li>
           <li><strong>The Income-tax Act, 2025.</strong> It replaced the 1961 Act from 1 April 2026. Withholding on payments to non-residents now sits in Section 393 and salary tax in Section 392, and several forms were renamed: Form 41 replaces Form 10F, and Forms 145 and 146 replace Forms 15CA and 15CB. The treaty rates are unchanged.</li>
-          <li><strong>The labour codes.</strong> India&apos;s four labour codes were reported in force from 21 November 2025, with rules and state implementation following. They change wage definitions, fixed-term employment and social security coverage. See <Link href="/spain-to-india/hiring-in-india" className="text-blue-800 font-semibold hover:underline">Hiring in India</Link>.</li>
+          <li><strong>The labour codes.</strong> India&apos;s four labour codes came into force on 21 November 2025, with rules and state implementation following. They change wage definitions, fixed-term employment and social security coverage. See <Link href="/spain-to-india/hiring-in-india" className="text-blue-800 font-semibold hover:underline">Hiring in India</Link>.</li>
           <li><strong>Data protection.</strong> The Digital Personal Data Protection Rules were notified on 13 November 2025, and the main duties start on 13 May 2027, with penalties of up to INR 250 crore. A Spanish group already working under the GDPR has a head start, but the two regimes differ. See <Link href="/spain-to-india/data-protection-gdpr-dpdp" className="text-blue-800 font-semibold hover:underline">GDPR and the DPDP Act</Link>.</li>
           <li><strong>The treaty notification on royalties and technical fees.</strong> A notification in March 2024 gave effect to a 10% rate under the most-favoured-nation clause, applying from assessment year 2024-25. A Spanish group that is still deducting at a higher rate should review its files. See <Link href="/spain-to-india/india-spain-dtaa" className="text-blue-800 font-semibold hover:underline">India-Spain tax treaty, article by article</Link>.</li>
         </ul>
@@ -296,7 +296,7 @@ export default function SpainToIndiaHubPage() {
           authorised dealer bank, the Indian bank issues an inward remittance certificate, and the company
           allots shares at or above fair value within 60 days. At incorporation the face value is usually the
           fair value. For a later round a valuation by a Chartered Accountant or merchant banker is needed.
-          Loans are possible under the external commercial borrowing framework, with limits on the lender, the
+          Loans are possible under the external commercial borrowing framework, with rules on the
           cost, the minimum maturity and the use of the money, and interest bears 15% withholding tax under the
           treaty. Convertible preference shares and debentures count as equity only if they are fully and
           mandatorily convertible.
@@ -428,7 +428,7 @@ export default function SpainToIndiaHubPage() {
           above. After the 31 March year end, the Foreign Liabilities and Assets return is due by 15 July, the
           annual general meeting by 30 September, the financial statements within 30 days and the annual return
           within 60 days of the meeting, and the tax return by 31 October (30 November where transfer pricing
-          applies). Each director completes an annual KYC by 30 September.
+          applies). Each director completes a KYC filing once every three financial years, by 30 June.
         </p>
 
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -444,7 +444,7 @@ export default function SpainToIndiaHubPage() {
         <p className="text-gray-600 leading-relaxed mb-4">
           A Spanish company can hire through its Indian subsidiary or through an employer of record. The
           subsidiary is the employer, deducts tax under Section 392, contributes to provident fund and, for
-          lower wage levels, to state insurance, and follows the four labour codes reported in force from 21
+          lower wage levels, to state insurance, and follows the four labour codes in force since 21
           November 2025. Notice, probation, bonus, working hours and termination rules differ from Spain&apos;s,
           and a post-employment non-compete is narrowly enforced in India. The guide{" "}
           <Link href="/spain-to-india/hiring-in-india" className="text-blue-800 font-semibold hover:underline">Hiring in India</Link>{" "}
@@ -487,7 +487,7 @@ export default function SpainToIndiaHubPage() {
         <div className="flex flex-wrap gap-4 items-center justify-between bg-[#fffbe6] border border-gold-dark rounded-xl p-5 mb-10">
           <div>
             <strong className="block text-gray-900">Get a costing for your plan</strong>
-            <p className="text-sm text-gray-600 mt-0.5">Tell us what you plan to set up: you get the best pricing, better work support and a free first consultation.</p>
+            <p className="text-sm text-gray-600 mt-0.5">Tell us what you plan to set up: you get a structure, a timeline and a fixed written fee, and the first consultation is free.</p>
           </div>
           <InquiryTrigger className="inline-block rounded-lg bg-gold px-5 py-2.5 text-sm font-bold text-[#081a42] hover:bg-gold-dark transition-colors whitespace-nowrap">
             Discuss your costing with our team
@@ -510,7 +510,7 @@ export default function SpainToIndiaHubPage() {
           <li><strong>Missing the 60-day and 30-day deadlines.</strong> Shares must be allotted within 60 days of receiving the money and FC-GPR filed within 30 days of allotment.</li>
           <li><strong>Deducting at the wrong rate.</strong> Without the residency certificate and Form 41 on the payment date, the Indian payer must deduct at the domestic rate. Treaty relief cannot be added afterwards without a slow refund claim.</li>
           <li><strong>Paying fees without evidence.</strong> Management fees with no contract, time records or deliverables are disallowed, and the Spanish parent still suffered the tax.</li>
-          <li><strong>Forgetting the Spanish declaration.</strong> The D-5A is due within one month and the D-8 within seven months of the Indian year end; both should agree with the Indian filings.</li>
+          <li><strong>Forgetting the Spanish declaration.</strong> The D-5A is due within one month and the D-8 within seven months of the Indian year end; both should agree with the Indian filings. See <Link href="/spain-to-india/common-mistakes" className="text-blue-800 font-semibold hover:underline">eleven common mistakes and their fixes</Link>.</li>
           <li><strong>A nominee Resident Director.</strong> A director who signs but takes no part in decisions is a risk to the director, the company and the group. Choose a real role.</li>
           <li><strong>Planning the exit last.</strong> The 10% share-gain rule, the pricing rule and the structure chosen at entry decide which exit routes are open. See <Link href="/spain-to-india/exit-and-restructuring" className="text-blue-800 font-semibold hover:underline">Exit and restructuring</Link>.</li>
         </ol>
@@ -565,8 +565,8 @@ export default function SpainToIndiaHubPage() {
           Opening the Indian bank account is the least predictable step of the project. Indian banks apply
           know-your-customer checks to the company, to each director and to the beneficial owners of the Spanish
           parent, and they ask for the source of the funds, the purpose of the account and evidence of the
-          registered office. Some banks ask a director to attend in person or to verify identity at a branch or
-          through a video call. The authorised dealer bank must also be able to receive euros and issue the
+          registered office. Some banks ask a director to attend in person. Video checks work only from inside
+          India, so directors in Spain send certified copies instead. See{" "}<Link href="/bank-account-for-indian-subsidiary" className="text-blue-800 font-semibold hover:underline">opening the bank account</Link>. The authorised dealer bank must also be able to receive euros and issue the
           inward remittance certificate that supports FC-GPR.
         </p>
 
@@ -649,7 +649,7 @@ export default function SpainToIndiaHubPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -659,6 +659,7 @@ export default function SpainToIndiaHubPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "social-security", "arbitration", "apostille", "fema-reporting"]} />
 
         <GuideServiceBox path="/spain-to-india" />
         <GuideCTA
@@ -667,12 +668,7 @@ export default function SpainToIndiaHubPage() {
         />
 
         <h2 id="faq" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/spain-to-india/faq"
-          seeAllLabel="See all 179 questions"
-          seeAllDescription="Plain answers from pre-incorporation to closure, including the FDI route, the treaty, documents, staff, data and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources and how this page is maintained</h2>
         <GuideSources
@@ -688,7 +684,7 @@ export default function SpainToIndiaHubPage() {
         />
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Spanish
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Spanish
           rules change often; confirm current requirements before acting.
         </p>
       </article>

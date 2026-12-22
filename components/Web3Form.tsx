@@ -20,12 +20,64 @@ export function leadSubject(kind: string, need?: string) {
   return need ? `New ${kind}: ${need}` : `New ${kind} from theaucorp.com`
 }
 
-const inputClass =
+export const inputClass =
   "w-full rounded-lg border border-[#d6dce6] bg-white px-4 py-3 text-sm text-gray-900 shadow-sm transition placeholder:text-gray-400 focus:border-[#0E1B4D] focus:outline-none focus:ring-2 focus:ring-[#FFD21F]/40"
 const labelClass = "mb-1.5 block text-sm font-semibold text-[#243047]"
 const optionalClass = "font-normal text-gray-500"
 
-type Submitted = { name: string; email: string; need: string }
+export type Submitted = { name: string; email: string; need: string }
+
+/** Thank-you panel with the next steps, shared by the long and short forms. */
+export function LeadSuccess({ submitted, compact = false }: { submitted: Submitted; compact?: boolean }) {
+  const firstName = submitted.name.split(" ")[0]
+  const booking = `${BOOKING_URL}?name=${encodeURIComponent(submitted.name)}&email=${encodeURIComponent(submitted.email)}`
+  const whatsappText = `Hi AU Corporate, I'm ${submitted.name}. I just sent an enquiry on your website${submitted.need ? ` about: ${submitted.need}` : ""}.`
+  const whatsapp = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappText)}`
+  return (
+    <div className="rounded-xl border border-gray-200 bg-white p-6 text-left" role="status">
+      <div className="flex items-center gap-3">
+        <CheckCircle2 className="h-8 w-8 shrink-0 text-green-600" aria-hidden="true" />
+        <p className="text-lg font-semibold text-[#081a42]">Thanks{firstName ? `, ${firstName}` : ""}. We&apos;ve got your enquiry.</p>
+      </div>
+      <p className="mt-3 text-sm text-gray-600">
+        A Chartered Accountant on our team will reply within 24 hours. Want to move faster? Pick a time now.
+      </p>
+      <div className="mt-4 space-y-2.5">
+        <a
+          href={booking}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#FFD21F] px-4 py-3 text-sm font-bold text-[#0E1B4D] transition hover:bg-[#F2B705]"
+        >
+          <CalendarCheck className="h-4 w-4" aria-hidden="true" />
+          Book your free 30-minute call
+        </a>
+        <a
+          href={whatsapp}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex w-full items-center justify-center gap-2 rounded-lg border border-[#0E1B4D] px-4 py-3 text-sm font-semibold text-[#0E1B4D] transition hover:bg-[#f5f7fb]"
+        >
+          <MessageCircle className="h-4 w-4" aria-hidden="true" />
+          Continue on WhatsApp
+        </a>
+      </div>
+      {!compact && (
+        <ol className="mt-5 space-y-1.5 border-t border-gray-100 pt-4 text-sm text-gray-600">
+          <li>
+            <strong className="text-[#081a42]">1.</strong> We review your enquiry and reply by email within 24 hours.
+          </li>
+          <li>
+            <strong className="text-[#081a42]">2.</strong> On a short call, we map the right structure, steps and timeline for you.
+          </li>
+          <li>
+            <strong className="text-[#081a42]">3.</strong> You get a fixed written quote before any work starts.
+          </li>
+        </ol>
+      )}
+    </div>
+  )
+}
 
 export function Web3Form({ compact = false }: { compact?: boolean } = {}) {
   const uid = useId()
@@ -85,56 +137,7 @@ export function Web3Form({ compact = false }: { compact?: boolean } = {}) {
     }
   }
 
-  if (status === "success" && submitted) {
-    const firstName = submitted.name.split(" ")[0]
-    const booking = `${BOOKING_URL}?name=${encodeURIComponent(submitted.name)}&email=${encodeURIComponent(submitted.email)}`
-    const whatsappText = `Hi AU Corporate, I'm ${submitted.name}. I just sent an enquiry on your website${submitted.need ? ` about: ${submitted.need}` : ""}.`
-    const whatsapp = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappText)}`
-    return (
-      <div className="rounded-xl border border-gray-200 bg-white p-6 text-left" role="status">
-        <div className="flex items-center gap-3">
-          <CheckCircle2 className="h-8 w-8 shrink-0 text-green-600" aria-hidden="true" />
-          <p className="text-lg font-semibold text-[#081a42]">Thanks{firstName ? `, ${firstName}` : ""}. We&apos;ve got your enquiry.</p>
-        </div>
-        <p className="mt-3 text-sm text-gray-600">
-          A Chartered Accountant on our team will reply within 24 hours. Want to move faster? Pick a time now.
-        </p>
-        <div className="mt-4 space-y-2.5">
-          <a
-            href={booking}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#FFD21F] px-4 py-3 text-sm font-bold text-[#0E1B4D] transition hover:bg-[#F2B705]"
-          >
-            <CalendarCheck className="h-4 w-4" aria-hidden="true" />
-            Book your free 30-minute call
-          </a>
-          <a
-            href={whatsapp}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex w-full items-center justify-center gap-2 rounded-lg border border-[#0E1B4D] px-4 py-3 text-sm font-semibold text-[#0E1B4D] transition hover:bg-[#f5f7fb]"
-          >
-            <MessageCircle className="h-4 w-4" aria-hidden="true" />
-            Continue on WhatsApp
-          </a>
-        </div>
-        {!compact && (
-          <ol className="mt-5 space-y-1.5 border-t border-gray-100 pt-4 text-sm text-gray-600">
-            <li>
-              <strong className="text-[#081a42]">1.</strong> We review your enquiry and reply by email within 24 hours.
-            </li>
-            <li>
-              <strong className="text-[#081a42]">2.</strong> On a short call, we map the right structure, steps and timeline for you.
-            </li>
-            <li>
-              <strong className="text-[#081a42]">3.</strong> You get a fixed written quote before any work starts.
-            </li>
-          </ol>
-        )}
-      </div>
-    )
-  }
+  if (status === "success" && submitted) return <LeadSuccess submitted={submitted} compact={compact} />
 
   return (
     // action/method let the form submit as plain HTML when JavaScript is off;

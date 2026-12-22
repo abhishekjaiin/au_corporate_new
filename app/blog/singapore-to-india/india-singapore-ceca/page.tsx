@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/singapore-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Singapore companies" },
   { id: "what-it-is", label: "What CECA is, and how it differs from the tax treaty" },
+  { id: "does-the-trade-agreement-change-how-a-company-is-set-up", label: "Does the trade agreement change how a company is set up?" },
   { id: "epf", label: "The one benefit most Singapore groups use: the EPF exemption" },
   { id: "investment", label: "Investment and services: how far it helps" },
   { id: "open", label: "What is open or unchanged" },
@@ -45,10 +46,10 @@ export default function IndiaSingaporeCecaPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="The India-Singapore CECA: What the 2005 Agreement Gives a Singapore Company Setting Up in India, and What It Leaves Alone"
+        headline="The India-Singapore CECA"
         description="What the India-Singapore Comprehensive Economic Cooperation Agreement (CECA) means for a Singapore company with an Indian subsidiary: investment, services, people, the EPF exemption and the open review."
         datePublished="2026-10-21"
-        dateModified="2026-10-21"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-SG"
       />
@@ -63,20 +64,21 @@ export default function IndiaSingaporeCecaPage() {
 
       <GuideHero
         eyebrow="Trade: the India-Singapore CECA"
-        title="The India-Singapore CECA: What the 2005 Agreement Gives a Singapore Company Setting Up in India, and What It Leaves Alone"
-        updated="21 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="The India-Singapore CECA"
+        updated="22 December 2026"
+        answer={
+          <>
           The India-Singapore Comprehensive Economic Cooperation Agreement (CECA) has applied since 2005 and was
           India&apos;s first comprehensive agreement of its kind. It covers goods, services, investment and the
           movement of people, and it is the reason Singapore citizens working in India are exempt from
           India&apos;s Employees&apos; Provident Fund. It does not decide how an Indian subsidiary is formed,
           funded or taxed. The Companies Act, FEMA and FDI Policy, and the India-Singapore tax treaty still
           decide those, and the agreement&apos;s third review has been open since 2018.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -123,6 +125,11 @@ export default function IndiaSingaporeCecaPage() {
           part of the reason investors there treat India as a familiar market. That familiarity is a reason to
           check the specifics rather than assume them: most of the useful promises in CECA are sector-specific
           and come with conditions.
+        </p>
+
+        <h2 id="does-the-trade-agreement-change-how-a-company-is-set-up" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Does the trade agreement change how a company is set up?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          No. A trade agreement changes customs duty, services access and business travel. It does not change the Companies Act, FEMA reporting, sector caps for foreign investment or the tax treaty. To claim a lower duty, the goods must meet the rules of origin and travel with a valid certificate or declaration of origin.
         </p>
 
         <h2 id="epf" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The one benefit most Singapore groups use: the EPF exemption</h2>
@@ -183,7 +190,7 @@ export default function IndiaSingaporeCecaPage() {
         <p className="text-gray-600 leading-relaxed mb-10">For goods, the main benefit of CECA is a lower tariff on qualifying products, provided they meet the rules of origin and the importer holds the certificate of origin.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -193,6 +200,7 @@ export default function IndiaSingaporeCecaPage() {
           and the{" "}
           <a href="https://www.sal.org.sg/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Singapore Academy of Law (apostilles)</a>.
         </p>
+        <RuleSources ids={["social-security", "foreign-investment", "immigration", "arbitration", "companies"]} />
 
         <GuideServiceBox path="/singapore-to-india/india-singapore-ceca" />
         <GuideCTA
@@ -201,12 +209,7 @@ export default function IndiaSingaporeCecaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/singapore-to-india/faq"
-          seeAllLabel="See all 143 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -231,7 +234,7 @@ export default function IndiaSingaporeCecaPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 21 October 2026. General information only, not legal or tax advice. Indian and Singapore
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
       </article>

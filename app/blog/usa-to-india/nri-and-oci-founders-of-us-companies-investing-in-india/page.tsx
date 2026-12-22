@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/usa-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for US companies" },
   { id: "status", label: "Who is an NRI, an OCI and a resident" },
+  { id: "which-investment-route-applies-to-an-nri-founder", label: "Which investment route applies to an NRI founder?" },
   { id: "route", label: "Choosing how the money goes in" },
   { id: "tax", label: "Tax residency and the treaty" },
   { id: "director", label: "Directorship and the Resident Director rule" },
@@ -51,10 +52,10 @@ export default function NriAndOciFoundersOfUsCompaniesInvestingInIndiaPage() {
     <main className="min-h-screen bg-white">
       <GuideArticleSchema
         url={PAGE_URL}
-        headline="Indian-Origin Founders of US Companies Setting Up in India: NRI and OCI Rules, Repatriable and Non-Repatriable Investment, Resident Status, Dual Tax Residency and Directorship"
+        headline="Indian-Origin Founders of US Companies Setting Up in India"
         description="How the status of the founder changes the plan: how FEMA treats NRIs, OCI cardholders and US citizens of Indian origin, the repatriable and non-repatriable investment routes, whether a US company owned by NRIs is treated differently, resident status for tax, the treaty tie-breaker, directorship and a founder checklist."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-US"
       />
@@ -69,12 +70,10 @@ export default function NriAndOciFoundersOfUsCompaniesInvestingInIndiaPage() {
 
       <GuideHero
         eyebrow="Founders: NRI and OCI"
-        title="Indian-Origin Founders of US Companies Setting Up in India: NRI and OCI Rules, Repatriable and Non-Repatriable Investment, Resident Status, Dual Tax Residency and Directorship"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        title="Indian-Origin Founders of US Companies Setting Up in India"
+        updated="22 December 2026"
+        answer={
+          <>
           Many US companies with Indian operations are led by founders who were born in India or who hold
           Overseas Citizen of India cards. Their status affects the plan. For foreign exchange purposes, an NRI
           is an Indian citizen resident outside India, and an OCI cardholder is generally treated like an NRI
@@ -86,8 +85,11 @@ export default function NriAndOciFoundersOfUsCompaniesInvestingInIndiaPage() {
           India in a year, or meets the multi-year test, can become an Indian tax resident, and the India-US
           treaty decides which country keeps the primary right to tax if both claim. This page maps the
           questions and does not replace advice on your own status.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -153,6 +155,11 @@ export default function NriAndOciFoundersOfUsCompaniesInvestingInIndiaPage() {
           Citizenship, passport, OCI card, days of stay and purpose of stay all matter. Founders who have moved
           between countries should write down the dates of each move, because the answer for foreign exchange
           and the answer for tax can differ.
+        </p>
+
+        <h2 id="which-investment-route-applies-to-an-nri-founder" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Which investment route applies to an NRI founder?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          An NRI or OCI can invest on a non-repatriation basis under Schedule IV of the FEMA (Non-debt Instruments) Rules, 2019, which is treated as domestic investment, or on a repatriation basis as foreign investment. Investment made through a foreign company follows the foreign investment rules.
         </p>
 
         <h2 id="route" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Choosing how the money goes in</h2>
@@ -233,7 +240,7 @@ export default function NriAndOciFoundersOfUsCompaniesInvestingInIndiaPage() {
         </ol>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -243,6 +250,7 @@ export default function NriAndOciFoundersOfUsCompaniesInvestingInIndiaPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "fema-reporting"]} />
 
         <GuideServiceBox path="/usa-to-india/nri-and-oci-founders-of-us-companies-investing-in-india" />
         <GuideCTA
@@ -251,12 +259,7 @@ export default function NriAndOciFoundersOfUsCompaniesInvestingInIndiaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/faq"
-          seeAllLabel="See all the FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -279,7 +282,7 @@ export default function NriAndOciFoundersOfUsCompaniesInvestingInIndiaPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and US rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and US rules
           change often; confirm current requirements before acting.
         </p>
       </article>

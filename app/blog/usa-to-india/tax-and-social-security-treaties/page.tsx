@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -45,7 +45,6 @@ const faqs = [
   { q: "Where should a US company start?", a: "With the payments to the parent: obtain the Tax Residency Certificate and Form 41 before the first remittance. Then plan expat employment and social security." },
   { q: "Do these rules change often?", a: "Yes. Rates, forms and provident fund rules change, and the Income-tax Act, 2025 has renamed many sections and forms. Confirm current rules before acting." },
   { q: "Who prepares US filings such as Form 5471 or FICA reporting?", a: "Your US CPA. AU Corporate provides the Indian financial data and handles the Indian side." },
-  { q: "Are there more answers on this topic?", a: "Yes. See the dedicated treaty and social security FAQ page, which answers 50 questions." },
   { q: "Does an Employer of Record change the social security answer?", a: "It changes who the legal employer is, which affects both Indian provident fund and the US FICA analysis. Test it before choosing the model." },
 ]
 
@@ -64,7 +63,7 @@ export default function TaxAndSocialSecurityTreatiesPage() {
         headline="India-US Tax Treaty and Social Security for US Companies and Expats"
         description="The India-US tax treaty (DTAA) and social security for US expats: treaty rates, residency, EPF, FICA and the missing totalization agreement."
         datePublished="2026-10-14"
-        dateModified="2026-10-14"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
       />
 
@@ -79,18 +78,19 @@ export default function TaxAndSocialSecurityTreatiesPage() {
       <GuideHero
         eyebrow="Treaties: tax and social security"
         title="Tax and Social Security Treaties Between India and the US for US Companies and Expats"
-        updated="14 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           India and the US have a tax treaty (DTAA) that can cut Withholding Tax on dividends, interest,
           royalties and fees paid to a US parent and relieve double tax on expats. They do not, as far as we
           know, have a social security (totalization) agreement, so a US expat in India can owe contributions to
           both countries. Plan the two separately: the treaty is a claim you file; social security is a
           structure you choose.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -157,10 +157,6 @@ export default function TaxAndSocialSecurityTreatiesPage() {
                 <tr>
                   <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Does US Social Security tax still apply to an American in India?</th>
                   <td className="border border-gray-300 p-3"><Link href="/usa-to-india/tax-and-social-security-treaties/us-social-security-for-americans-in-india" className="text-blue-800 font-semibold hover:underline">US Social Security (FICA) for Americans in India</Link></td>
-                </tr>
-                <tr className="bg-gray-50">
-                  <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Where are the quick answers?</th>
-                  <td className="border border-gray-300 p-3"><Link href="/usa-to-india/tax-and-social-security-treaties/faq" className="text-blue-800 font-semibold hover:underline">Treaty and social security FAQs</Link></td>
                 </tr>
             </tbody>
           </table>
@@ -229,7 +225,7 @@ export default function TaxAndSocialSecurityTreatiesPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources: the{" "}
           <a href="https://www.incometax.gov.in" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department</a>,
           the{" "}
@@ -239,6 +235,7 @@ export default function TaxAndSocialSecurityTreatiesPage() {
           and the{" "}
           <a href="https://www.epfindia.gov.in" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Employees&apos; Provident Fund Organisation</a>.
         </p>
+        <RuleSources ids={["treaty-usa", "social-security", "immigration"]} />
 
         <GuideServiceBox path="/usa-to-india/tax-and-social-security-treaties" />
         <GuideCTA
@@ -247,12 +244,7 @@ export default function TaxAndSocialSecurityTreatiesPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/tax-and-social-security-treaties/faq"
-          seeAllLabel="Treaty and social security FAQs"
-          seeAllDescription="50 plain answers on the India-US tax treaty, withholding rates, expat tax and social security."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -277,7 +269,7 @@ export default function TaxAndSocialSecurityTreatiesPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

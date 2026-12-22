@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/spain-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Spanish companies" },
   { id: "plan", label: "The schedule at a glance" },
+  { id: "how-long-does-each-stage-take", label: "How long does each stage take?" },
   { id: "week", label: "A week-by-week plan" },
   { id: "delays", label: "What usually causes delay" },
   { id: "after", label: "After incorporation: the first year calendar" },
@@ -53,7 +54,7 @@ export default function HowLongItTakesToSetUpFromSpainPage() {
         headline="How Long Does It Take a Spanish Company to Set Up in India? A Week-by-Week Timeline from Board Decision to First Invoice"
         description="A realistic schedule for a Spanish parent: documents and apostille in Spain, name and incorporation in India, bank account, share capital and foreign investment filing, commencement of business, first audit and first returns. Shows what runs in parallel and what causes delay."
         datePublished="2026-11-02"
-        dateModified="2026-11-02"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-ES"
       />
@@ -69,11 +70,9 @@ export default function HowLongItTakesToSetUpFromSpainPage() {
       <GuideHero
         eyebrow="Timeline: planning"
         title="How Long Does It Take a Spanish Company to Set Up in India? A Week-by-Week Timeline from Board Decision to First Invoice"
-        updated="2 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           From a board decision to a company that can bill customers usually takes about two to three months,
           and most of that time is spent outside the incorporation form. Documents and apostille in Spain take
           two to four weeks. Incorporation in India takes two to three weeks from a complete file. The bank
@@ -82,8 +81,11 @@ export default function HowLongItTakesToSetUpFromSpainPage() {
           within 60 days of receiving the money, and the company must file its declaration of commencement of
           business within 180 days of incorporation. The fastest plan runs the Spanish paperwork, the Indian
           name and director steps and the bank discussions in parallel from the first week.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -149,6 +151,11 @@ export default function HowLongItTakesToSetUpFromSpainPage() {
             </tbody>
           </table>
         </div>
+
+        <h2 id="how-long-does-each-stage-take" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How long does each stage take?</h2>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          Allow 1 to 3 weeks to sign, notarise and apostille the parent&apos;s documents. From complete documents, allow 4 to 6 weeks: 7 to 15 working days for the MCA stage, and the rest to open the bank account.
+        </p>
 
         <h2 id="week" className="text-2xl font-bold text-gray-900 mt-12 mb-4">A week-by-week plan</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-10">
@@ -220,7 +227,7 @@ export default function HowLongItTakesToSetUpFromSpainPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -230,6 +237,7 @@ export default function HowLongItTakesToSetUpFromSpainPage() {
           and the{" "}
           <a href="https://www.mea.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of External Affairs (India)</a>.
         </p>
+        <RuleSources ids={["fema-reporting", "apostille", "foreign-investment", "companies"]} />
 
         <GuideServiceBox path="/spain-to-india/how-long-it-takes-to-set-up-from-spain" />
         <GuideCTA
@@ -238,12 +246,7 @@ export default function HowLongItTakesToSetUpFromSpainPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/spain-to-india/faq"
-          seeAllLabel="See all 179 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -266,7 +269,7 @@ export default function HowLongItTakesToSetUpFromSpainPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 2 November 2026. General information only, not legal or tax advice. Indian and Spanish
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Spanish
           rules change often; confirm current requirements before acting.
         </p>
       </article>

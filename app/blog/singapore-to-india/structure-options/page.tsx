@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -18,6 +18,7 @@ const PARENT_URL = "https://www.theaucorp.com/singapore-to-india"
 const toc = [
   { id: "country-specific", label: "What's different for Singapore companies" },
   { id: "compare", label: "The options side by side" },
+  { id: "which-registration-does-each-structure-need", label: "Which registration does each structure need?" },
   { id: "choose", label: "Choosing by business model" },
   { id: "private-limited", label: "Why a private limited company is the default" },
   { id: "branch-lo", label: "Branch and liaison office: when they make sense" },
@@ -33,6 +34,9 @@ const faqs = [
   { q: "Can a Singapore company use an Indian LLP?", a: "Yes, where the sector allows 100% FDI under the Automatic Route without performance-linked conditions. The tax treatment in Singapore needs separate review." },
   { q: "When should a Singapore company consider GIFT City?", a: "When the business is financial services, fund management, fintech or related, and serves non-resident clients or other IFSC units. It is not a substitute for an onshore subsidiary for general trading." },
   { q: "Can a Singapore parent use an Employer of Record to start?", a: "Yes, for a first few hires. The EOR is the legal employer, so control is limited, and your staff in India can still create a permanent establishment if they conclude contracts." },
+  { q: "Which sectors restrict foreign investment in India?", a: "Some sectors have caps or need approval, such as defence, insurance, multi-brand retail, some media, and certain financial and telecom activities. Check the current FDI Policy for your activity." },
+  { q: "Can a Singapore company own 100% of an Indian subsidiary?", a: "Yes, in most sectors. India allows 100% foreign ownership under the Automatic Route for most activities. A few sectors have caps, conditions or need approval, and an owner in a country that shares a land border with India can trigger extra approval under Press Note 3, so check both before committing." },
+  { q: "What is the Automatic Route?", a: "The route under the FDI Policy that lets a foreign investor invest in a permitted sector without government approval, subject to reporting to the RBI." },
 ]
 
 const relatedCards = [
@@ -51,7 +55,7 @@ export default function StructureOptionsPage() {
         headline="Which Structure Should a Singapore Company Use in India? Subsidiary, Branch, Liaison Office, LLP, GIFT City or Employer of Record"
         description="A decision guide for Singapore companies: wholly owned subsidiary, branch, liaison office, LLP, GIFT City IFSC unit and EOR, with eligibility tests, tax results and a choice by business model."
         datePublished="2026-10-21"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-SG"
       />
@@ -67,19 +71,20 @@ export default function StructureOptionsPage() {
       <GuideHero
         eyebrow="Setup: choose the structure"
         title="Which Structure Should a Singapore Company Use in India? Subsidiary, Branch, Liaison Office, LLP, GIFT City or Employer of Record"
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Most Singapore companies enter India through a wholly owned private limited company, because it limits
           liability, can hire and invoice freely and is taxed at domestic corporate rates. A branch or liaison
           office needs RBI approval and a track record, a limited liability partnership suits some professional
           or investment cases, a GIFT City unit suits financial firms serving non-residents, and an Employer of
           Record fits a first hire. The right answer depends on whether you sell in India, deliver from India,
           or manage money from India.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -142,6 +147,14 @@ export default function StructureOptionsPage() {
             </tbody>
           </table>
         </div>
+
+        <h2 id="which-registration-does-each-structure-need" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Which registration does each structure need?</h2>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A subsidiary is a new Indian company incorporated under the Companies Act, 2013. A branch, liaison or project office is the Singapore company itself: it applies in Form FNC under the FEMA (Establishment in India of a Branch Office, Liaison Office, Project Office or any other Place of Business) Regulations, 2016, then files Form FC-1 with the Registrar within 30 days under section 380. An LLP needs a sector with 100% automatic-route investment.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-10">
+          For example, a Pte. Ltd. that only wants to meet customers can use a liaison office. One that will hire engineers or invoice Indian customers normally needs the subsidiary.
+        </p>
 
         <h2 id="choose" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Choosing by business model</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
@@ -212,7 +225,7 @@ export default function StructureOptionsPage() {
         <p className="text-gray-700 mb-4">Two further points often decide the question. If Indian staff are to receive share options, a private limited company makes this much easier than a branch or liaison office. And if the Indian business may later raise outside investment, be sold or be merged into another group company, a company is the only structure that allows it without first being converted. Singapore groups that expect either outcome generally choose a company from the outset, even when the first year&apos;s activity is modest.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -222,6 +235,7 @@ export default function StructureOptionsPage() {
           and the{" "}
           <a href="https://www.sal.org.sg/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Singapore Academy of Law (apostilles)</a>.
         </p>
+        <RuleSources ids={["branch-liaison-project", "foreign-investment", "fema-reporting", "cgst", "apostille"]} />
 
         <GuideServiceBox path="/singapore-to-india/structure-options" />
         <GuideCTA
@@ -230,12 +244,7 @@ export default function StructureOptionsPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/singapore-to-india/faq"
-          seeAllLabel="See all 143 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -259,7 +268,7 @@ export default function StructureOptionsPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and Singapore
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and Singapore
           rules change often; confirm current requirements before acting.
         </p>
       </article>

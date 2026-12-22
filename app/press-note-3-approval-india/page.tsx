@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -51,6 +51,8 @@ const relatedCards = [
   { title: "Hong Kong to India", desc: "Our services and resources for Hong Kong companies.", href: "/hong-kong-to-india" },
   { title: "FEMA compounding case study", desc: "Regularising a Chinese-owned company's FEMA position.", href: "/case-studies/china-subsidiary-fema-compounding" },
   { title: "FEMA and RBI compliance", desc: "FC-GPR and FLA filings.", href: "/fema-rbi-compliance" },
+  { title: "Joint venture company", desc: "Approvals and control in a joint venture.", href: "/joint-venture-company-in-india" },
+  { title: "Taiwan to India", desc: "How the land-border question affects Taiwanese owners.", href: "/taiwan-to-india" },
 ]
 
 export default function PressNote3ApprovalIndiaPage() {
@@ -59,21 +61,23 @@ export default function PressNote3ApprovalIndiaPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline={"Press Note 3 Approval in India: Government Approval for Investors from China, Hong Kong and Other Land-Border Countries"}
-        description={"Who needs Press Note 3 approval to invest in India, the March 2026 easing, documents, the approval process, timelines, director clearance and filings after approval."}
+        description={"Who needs Press Note 3 approval to invest in India, what the 2026 easing changed, documents, steps, timelines and filings after approval."}
         datePublished="2026-11-07"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en"
       />
 
       <Breadcrumb items={[{ label: "Press Note 3 Approval" }]} />
 
-      <GuideHero eyebrow={"Service: Press Note 3 approval"} title={"Press Note 3 Approval in India: Government Approval for Investors from China, Hong Kong and Other Land-Border Countries"} updated="13 November 2026" />
+      <GuideHero eyebrow={"Service: Press Note 3 approval"} title={"Press Note 3 Approval in India"} updated="22 December 2026"
+        answer={
+          <>
+          Press Note 3 (2020) requires prior Government of India approval for any investment in an Indian company by an entity of a country that shares a land border with India, or where the beneficial owner of the investment is situated in or a citizen of such a country. In practice it applies mainly to investors from China and Hong Kong, in every sector, including sectors otherwise on the Automatic Route. Amendments approved by the Cabinet on 10 March 2026 let a non-land-border investor with up to 10% passive, non-controlling land-border beneficial ownership use the Automatic Route with reporting, but an investor incorporated in China still needs approval. The application is filed on the government&apos;s portal, reviewed by the relevant ministry with security clearance, and usually takes months. Approval must be in place before incorporation or funding.
+          </>
+        }
+      />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Press Note 3 (2020) requires prior Government of India approval for any investment in an Indian company by an entity of a country that shares a land border with India, or where the beneficial owner of the investment is situated in or a citizen of such a country. In practice it applies mainly to investors from China and Hong Kong, in every sector, including sectors otherwise on the Automatic Route. Amendments approved by the Cabinet on 10 March 2026 let a non-land-border investor with up to 10% passive, non-controlling land-border beneficial ownership use the Automatic Route with reporting, but an investor incorporated in China still needs approval. The application is filed on the government&apos;s portal, reviewed by the relevant ministry with security clearance, and usually takes months. Approval must be in place before incorporation or funding.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <h2 id="who" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Who needs Press Note 3 approval</h2>
@@ -225,7 +229,7 @@ export default function PressNote3ApprovalIndiaPage() {
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate helps</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          AU Corporate prepares the Press Note 3 application, assembles the ownership and beneficial-owner evidence, files it on the government&apos;s portal, responds to queries from the ministries and, once approval is granted, incorporates or funds the Indian company and files the FEMA reports. We offer the best pricing with better work support, and the first consultation is free.
+          AU Corporate prepares the Press Note 3 application, assembles the ownership and beneficial-owner evidence, files it on the government&apos;s portal, responds to queries from the ministries and, once approval is granted, incorporates or funds the Indian company and files the FEMA reports. You get a fixed fee in writing before work starts, and the first consultation is free.
         </p>
         <GuideCTA title={"Need Press Note 3 Approval?"} description={"Tell us about the investor, its ownership and the Indian plan, and we will assess the approval route in a free consultation."} />
 
@@ -238,6 +242,7 @@ export default function PressNote3ApprovalIndiaPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["foreign-investment", "fema-reporting", "fema", "immigration", "branch-liaison-project"]} />
         <GuideSources
           sources={[
             { label: "DPIIT: FDI Policy and press notes", href: "https://dpiit.gov.in/" },
@@ -247,7 +252,7 @@ export default function PressNote3ApprovalIndiaPage() {
         />
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change often; confirm current requirements before acting.
         </p>
       </article>
 

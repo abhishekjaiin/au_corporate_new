@@ -1,3 +1,4 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
@@ -59,7 +60,6 @@ const seriesCards = [
   { title: "Relocating UK staff", desc: "Visas, FRRO, housing and day-count controls.", href: "/uk-to-india/relocate-uk-staff" },
   { title: "Selling, restructuring or closing", desc: "Options, tax and the UK exemption.", href: "/uk-to-india/exit-and-restructuring" },
   { title: "13 common mistakes", desc: "And the fix for each.", href: "/uk-to-india/common-mistakes" },
-  { title: "122 FAQs on setting up an India subsidiary", desc: "From pre-incorporation to closure.", href: "/uk-to-india/faq" },
 ]
 
 const faqs = [
@@ -85,7 +85,7 @@ export default function UkToIndiaHubPage() {
         headline="Set Up a Subsidiary in India from the UK"
         description="How UK companies set up a subsidiary in India: structure, FDI rules, incorporation, FEMA filings, the India-UK tax treaty, CETA, staff and compliance. By a Chartered Accountant."
         datePublished="2026-10-19"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         inLanguage="en-GB"
       />
 
@@ -99,18 +99,19 @@ export default function UkToIndiaHubPage() {
         eyebrow="India Entry Services for UK Companies"
         title="Set Up a Subsidiary in India from the UK"
         dek="We incorporate the Indian subsidiary of your UK company and run its FEMA/RBI filings, tax and compliance, including the India-UK treaty and CETA."
-        updated="13 November 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="The short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A UK company can own up to 100% of an Indian subsidiary in most sectors. The usual route is a private
           limited company: UK documents notarised and apostilled, digital signatures and director IDs, one
           SPICe+ filing, a bank account, share capital remitted from the UK and reported to the RBI. It takes 4
           to 6 weeks to incorporate. Since 15 July 2026 the India-UK trade agreement and social security
           convention make staffing easier, and the 1993 tax treaty caps Indian withholding at 10% on dividends.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="text-gray-600 leading-relaxed mb-10">
@@ -410,7 +411,7 @@ export default function UkToIndiaHubPage() {
         <p className="text-gray-600 leading-relaxed mb-4">
           <strong>Setup fee (all-inclusive):</strong> AU Corporate&apos;s fee for setting up the subsidiary is USD
           750 to USD 1,000 for share capital up to ₹10 lakh (about £7,900 at an indicative ₹126.9 per pound in
-          mid-October 2026). The costing depends on your plan. You get the best pricing, better work support and a free first consultation.
+          mid-October 2026). The costing depends on your plan. You get a fixed written fee, and the first consultation is free.
         </p>
 
         <div className="flex flex-wrap gap-4 items-center justify-between bg-[#fffbe6] border border-gold-dark rounded-xl p-5 mb-10">
@@ -553,7 +554,7 @@ export default function UkToIndiaHubPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -563,6 +564,7 @@ export default function UkToIndiaHubPage() {
           and the{" "}
           <a href="https://www.gov.uk/get-document-legalised" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">UK legalisation service for apostilles</a>.
         </p>
+        <RuleSources ids={["foreign-investment", "fema-reporting", "companies", "social-security", "arbitration"]} />
 
         <GuideServiceBox path="/uk-to-india" />
         <GuideCTA
@@ -571,12 +573,7 @@ export default function UkToIndiaHubPage() {
         />
 
         <h2 id="faq" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/uk-to-india/faq"
-          seeAllLabel="See all 122 questions"
-          seeAllDescription="Plain answers from pre-incorporation to closure, including the treaty, CETA, staff, data and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources and how this page is maintained</h2>
         <GuideSources
@@ -593,7 +590,7 @@ export default function UkToIndiaHubPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian and UK rules
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and UK rules
           change often; confirm current requirements before acting.
         </p>
       </article>

@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -42,6 +42,10 @@ const faqs = [
   { q: "What does CTC mean?", a: "Cost to company: the employer's total annual cost, including employer provident fund, gratuity provision and benefits." },
   { q: "When are salaries paid in India?", a: "Generally by the 7th of the following month under the labour codes, or earlier under the contract." },
   { q: "Are seniority-based increases common in India?", a: "Less than in Japan. Indian increases are usually annual and performance-linked, and the market moves quickly for skilled staff." },
+  { q: "Can the Japanese parent approve budgets and senior hires?", a: "Yes, if those matters are reserved for the shareholder or the board in the articles or a board-approved policy." },
+  { q: "When can the subsidiary hire its first employee?", a: "Once it is incorporated and has a bank account and payroll set up, usually within weeks of incorporation." },
+  { q: "Do Indian employees need written contracts?", a: "Yes. A written appointment letter or contract with pay, hours, leave and notice is expected under the labour codes." },
+  { q: "Can payroll be run from Japan?", a: "Indian payroll must apply Indian tax, provident fund and ESI rules, so it is normally run in India with reporting to Japan." },
 ]
 
 const relatedCards = [
@@ -60,7 +64,7 @@ export default function HiringAndPayrollPage() {
         headline="Hiring and Payroll in India for Japanese Companies: Contracts, PF, ESI and Gratuity"
         description="How Japanese companies hire in India: employment contracts, provident fund, ESI, gratuity, professional tax, payroll steps and India's labour codes."
         datePublished="2026-10-20"
-        dateModified="2026-11-13"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-JP"
       />
@@ -76,14 +80,15 @@ export default function HiringAndPayrollPage() {
       <GuideHero
         eyebrow="Launch: people and payroll"
         title="Hiring and Payroll in India for Japanese Companies: Contracts, PF, ESI and Gratuity"
-        updated="13 November 2026"
+        updated="22 December 2026"
+        answer={
+          <>
+          Hiring in India means Indian contracts, Indian payroll and Indian statutory benefits, whatever the group&apos;s practice in Japan. Every employee needs a written contract; payroll deducts tax and pays provident fund, and ESI where wages are low enough; gratuity becomes payable after five years; and the four labour codes now set the rules on wages and working conditions. Japanese seniority pay and lifetime employment do not carry over.
+          </>
+        }
       />
 
       <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
-          Hiring in India means Indian contracts, Indian payroll and Indian statutory benefits, whatever the group&apos;s practice in Japan. Every employee needs a written contract; payroll deducts tax and pays provident fund, and ESI where wages are low enough; gratuity becomes payable after five years; and the four labour codes now set the rules on wages and working conditions. Japanese seniority pay and lifetime employment do not carry over.
-        </GuideAnswerBox>
-
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -103,7 +108,7 @@ export default function HiringAndPayrollPage() {
                 ["ESI", "For employees earning up to ₹21,000 a month"],
                 ["Gratuity", "Payable after five years of continuous service (one year for fixed-term staff under the labour codes)"],
                 ["Tax on salary", "Deducted by the employer each month and deposited by the 7th of the next month"],
-                ["Labour codes", "Four codes on wages, industrial relations, social security and working conditions, reported in force from 21 November 2025"],
+                ["Labour codes", "Four codes on wages, industrial relations, social security and working conditions, in force since 21 November 2025"],
                 ["Wage definition", "Wages should be at least 50% of total remuneration, which affects provident fund and gratuity"],
               ].map(([k, v]) => (
                 <tr key={k} className="odd:bg-secondary/30">
@@ -238,12 +243,7 @@ export default function HiringAndPayrollPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/japan-to-india/faq"
-          seeAllLabel="See all Japanese FAQs"
-          seeAllDescription="Answers on incorporation, FEMA, tax, hiring and exit for Japanese parents."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -251,6 +251,7 @@ export default function HiringAndPayrollPage() {
         </div>
 
         <h2 id="sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Sources</h2>
+        <RuleSources ids={["social-security", "wages"]} />
         <GuideSources
           sources={[
             { label: "Ministry of Labour and Employment", href: "https://labour.gov.in" },
@@ -266,7 +267,7 @@ export default function HiringAndPayrollPage() {
         </p>
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 13 November 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

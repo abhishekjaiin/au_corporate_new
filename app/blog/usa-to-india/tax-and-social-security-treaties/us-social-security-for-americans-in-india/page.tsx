@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -34,6 +34,13 @@ const faqs = [
   { q: "Can Social Security be paid to someone living in India?", a: "Generally yes, subject to SSA rules. Check with the SSA." },
   { q: "Does the move to Indian payroll end US coverage?", a: "It can, because FICA generally applies only to American employers unless an agreement exists. It also triggers Indian provident fund rules, so test both." },
   { q: "Who prepares the US side?", a: "Your US CPA. AU Corporate handles the Indian side and coordinates." },
+  { q: "What does a totalization agreement do?", a: "It stops double social security contributions for the same work and combines coverage periods for benefits." },
+  { q: "Can a US expat get an Indian certificate of coverage?", a: "Not from a US-India agreement, because none is in force." },
+  { q: "Does the tax treaty cover social security?", a: "No. Article 2 excludes social security taxes." },
+  { q: "Who should decide the structure?", a: "Your HR, finance and tax teams together, with Indian and US advisers, before the assignment begins." },
+  { q: "Is there a US-India totalization agreement?", a: "We are not aware of one in force as of October 2026. Check the Social Security Administration's list." },
+  { q: "Does a US citizen working for a US employer in India pay FICA?", a: "Generally yes, as FICA applies to US citizens and residents working abroad for an American employer." },
+  { q: "Does an American employed by an Indian subsidiary pay FICA?", a: "Generally no, unless the parent has a Section 3121(l) agreement covering the subsidiary." },
 ]
 
 const relatedCards = [
@@ -51,7 +58,7 @@ export default function UsSocialSecurityForAmericansInIndiaPage() {
         headline="US Social Security and FICA for Americans Working in India: Who Pays and When"
         description="When Social Security and Medicare tax apply to Americans working in India: US employer, Indian subsidiary, Section 3121(l) agreements and self-employment."
         datePublished="2026-10-14"
-        dateModified="2026-10-14"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
       />
 
@@ -67,17 +74,18 @@ export default function UsSocialSecurityForAmericansInIndiaPage() {
       <GuideHero
         eyebrow="Treaties: US Social Security"
         title="US Social Security and FICA for Americans Working in India: Who Pays and When"
-        updated="14 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A US citizen working in India for a US employer generally keeps paying US Social Security and Medicare
           tax (FICA). If the person works for an Indian subsidiary, FICA generally does not apply unless the US
           parent has a Section 3121(l) agreement with the Treasury. Self-employed US citizens abroad generally
           keep paying self-employment tax. Confirm every case with a US CPA.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -198,7 +206,7 @@ export default function UsSocialSecurityForAmericansInIndiaPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources: the{" "}
           <a href="https://www.ssa.gov/international/coc-docs/3121-l.html" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">US Social Security Administration&apos;s page on Section 3121(l) agreements</a>,
           the{" "}
@@ -206,6 +214,7 @@ export default function UsSocialSecurityForAmericansInIndiaPage() {
           and the{" "}
           <a href="https://www.epfindia.gov.in" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Employees&apos; Provident Fund Organisation</a>.
         </p>
+        <RuleSources ids={["treaty-usa", "social-security"]} />
 
         <GuideServiceBox path="/usa-to-india/tax-and-social-security-treaties/us-social-security-for-americans-in-india" />
         <GuideCTA
@@ -214,12 +223,7 @@ export default function UsSocialSecurityForAmericansInIndiaPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/tax-and-social-security-treaties/faq"
-          seeAllLabel="Treaty and social security FAQs"
-          seeAllDescription="50 plain answers on the India-US tax treaty, withholding rates, expat tax and social security."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -243,7 +247,7 @@ export default function UsSocialSecurityForAmericansInIndiaPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>

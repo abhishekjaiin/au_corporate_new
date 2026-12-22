@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -50,7 +50,7 @@ export default function RelocateGermanStaffPage() {
         headline="Relocating German Staff to India: Employment Visa, Indian Tax, Certificate of Coverage and PE Risk"
         description="What a German company must plan when sending staff to India: employment visa rules, FRRO registration, 183-day tax test, Section 392 salary tax, the Social Security Agreement, secondment contracts and PE risk."
         datePublished="2026-10-26"
-        dateModified="2026-10-26"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
         inLanguage="en-DE"
       />
@@ -66,19 +66,20 @@ export default function RelocateGermanStaffPage() {
       <GuideHero
         eyebrow="People: relocation"
         title="Relocating German Staff to India: Employment Visa, Indian Tax, Certificate of Coverage and PE Risk"
-        updated="26 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           Sending a German employee to India triggers four separate questions: immigration (employment visa and
           registration), personal income tax (the 183-day test and who pays), social security (stay in the
           German system under the agreement or join the Indian provident fund) and corporate tax (whether the
           secondment creates a permanent establishment). Settle all four before the person travels. A German
           employee who works on the Indian company&apos;s payroll and under its control is normally an employee
           of the Indian entity for Indian tax.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -187,7 +188,7 @@ export default function RelocateGermanStaffPage() {
         <p className="text-gray-600 leading-relaxed mb-10">Indian tax residency for a German secondee depends mainly on days in India: 182 days or more in the tax year makes the person resident. If Germany also treats the person as resident, the treaty tie-breaker applies.</p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Check the rules at the primary sources:{" "}
           <a href="https://www.incometax.gov.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Income Tax Department (India)</a>,{" "}
           <a href="https://www.rbi.org.in/" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Reserve Bank of India</a>,{" "}
@@ -197,6 +198,7 @@ export default function RelocateGermanStaffPage() {
           and the{" "}
           <a href="https://www.bundesbank.de/en" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Deutsche Bundesbank</a>.
         </p>
+        <RuleSources ids={["immigration", "social-security"]} />
 
         <GuideServiceBox path="/germany-to-india/relocate-german-staff" />
         <GuideCTA
@@ -205,12 +207,7 @@ export default function RelocateGermanStaffPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/germany-to-india/faq"
-          seeAllLabel="See all 146 FAQs"
-          seeAllDescription="Plain answers on incorporation, FEMA, tax, hiring and exit."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -234,7 +231,7 @@ export default function RelocateGermanStaffPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 26 October 2026. General information only, not legal or tax advice. Indian and German
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian and German
           rules change often; confirm current requirements before acting.
         </p>
       </article>

@@ -1,3 +1,6 @@
+import { RuleSources } from "@/components/guide/RuleSources"
+import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
+import { SERVICE_AREA } from "@/lib/guides/guide-services"
 import Link from "@/components/SiteLink"
 import { InquiryTrigger } from "@/components/InquiryTrigger"
 import { Check } from "lucide-react"
@@ -15,7 +18,6 @@ const heroFacts = [
 ]
 
 const quickAnswer = {
-  heading: "Secretarial and ROC Compliance for an Indian Subsidiary: The Short Answer",
   text: "Every Indian private limited company must hold board meetings and an annual general meeting, keep statutory registers, and file annual financial statements and an annual return with the Registrar of Companies (ROC) under the Companies Act, 2013. AU Corporate, a pan-India firm of Company Secretaries, Chartered Accountants and lawyers serving foreign parents since 2016, runs all of this at reasonable fees, including resident director and registered office support. It also handles shifting of the registered office, replies to MCA and ROC notices under Section 206, mergers, and the closure or winding up of an Indian subsidiary.",
 }
 
@@ -98,7 +100,7 @@ const afterLinks = [
 const faqs = [
   { q: "What is secretarial and ROC compliance for an Indian subsidiary?", a: "In India, secretarial compliance means holding board and shareholder meetings, keeping statutory registers and filing annual forms with the Registrar of Companies (ROC) under the Companies Act, 2013. AU Corporate, through its Company Secretaries, runs all of this for Indian subsidiaries of foreign companies on a set calendar." },
   { q: "How much does secretarial and ROC compliance cost in India?", a: "AU Corporate charges reasonable fees for this service, in US dollars, and confirms a clear written quote before work begins, so there are no surprises. The fee depends on the size of your subsidiary, the volume of work and whether past filings need to be reviewed. Government fees and third-party fees are separate." },
-  { q: "What are the annual filings an Indian private limited company must make with the ROC?", a: "In India, a private limited company must file its financial statements within 30 days of the AGM and its annual return within 60 days of the AGM, along with director KYC, auditor appointment and other forms. AU Corporate prepares and files each of these every year." },
+  { q: "What are the annual filings an Indian private limited company must make with the ROC?", a: "In India, a private limited company must file its financial statements within 30 days of the AGM and its annual return within 60 days of the AGM, along with auditor appointment and other forms. Director KYC (Form DIR-3 KYC) is due once every three financial years, by 30 June. AU Corporate prepares and files each of these on time." },
   { q: "How many board meetings must an Indian subsidiary hold each year?", a: "In India, a private limited company must hold at least four board meetings a year, with no more than 120 days between two meetings, though small companies and one person companies have relaxations. AU Corporate schedules the meetings, prepares the notices and minutes and keeps the records." },
   { q: "When must an Indian subsidiary hold its annual general meeting?", a: "In India, an Indian subsidiary must hold its first AGM within nine months of its first year end and later AGMs within six months of the financial year end, which is normally by 30 September. AU Corporate prepares the notice, the adoption of accounts and the minutes." },
   { q: "What happens if an Indian subsidiary misses a ROC filing?", a: "In India, a late ROC filing attracts additional fees for every day of delay, and continued default can lead to penalties on the company and its directors and, in serious cases, disqualification of directors. AU Corporate reviews missed filings, files them and tells you the cost before we proceed." },
@@ -143,13 +145,14 @@ export default function SecretarialRocCompliancePage() {
       {/* HERO */}
       <section className="bg-gradient-to-r from-[#081a42] to-[#0d2a5c] text-white py-14 md:py-16">
         <div className="max-w-6xl mx-auto px-4">
-          <div className="flex flex-col lg:flex-row gap-10 lg:items-center">
+          <div className="flex flex-col lg:flex-row gap-10 lg:items-start">
             <div className="flex-[1.4] min-w-0">
               <span className="text-sm font-semibold uppercase tracking-wider text-gold">Foreign Subsidiary in India</span>
               <h1 className="mb-5 mt-3 text-4xl font-bold md:text-5xl leading-tight">
                 Secretarial and ROC Compliance for Your India Subsidiary
               </h1>
-              <p className="mb-6 text-xl leading-relaxed text-white/85 max-w-2xl">
+              <GuideAnswerBox title="Short answer">{quickAnswer.text}</GuideAnswerBox>
+              <p className="mb-6 text-lg leading-relaxed text-white/85 max-w-2xl">
                 Board meetings, AGM, annual ROC filings, director KYC, statutory registers, and resident director and registered office support, run by Company Secretaries on a set calendar.
               </p>
               <div className="flex flex-wrap gap-3 mb-6">
@@ -180,13 +183,9 @@ export default function SecretarialRocCompliancePage() {
       {/* QUICK ANSWER + INTRO */}
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4">
-          <div className="mb-14 rounded-r-xl border-l-4 border-gold bg-[#fffbe6] p-6 md:p-7">
-            <h2 className="text-xl font-bold text-gray-900 mb-3">{quickAnswer.heading}</h2>
-            <p className="text-gray-700 leading-relaxed mb-3">{quickAnswer.text}</p>
-            <p className="text-sm text-gray-600">
+          <p className="mb-10 text-sm text-gray-600">
               Written and reviewed by <AuthorLink className="font-semibold text-[#081a42] hover:underline" />, Chartered Accountant (All India Rank 44; ICAI Membership No. 544646) &middot; Last reviewed: <time dateTime="2026-10-09">9 October 2026</time>
             </p>
-          </div>
           <div className="grid md:grid-cols-2 gap-10">
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">Company Law Compliance, Handled from India</h2>
@@ -288,7 +287,7 @@ export default function SecretarialRocCompliancePage() {
       <section className="py-20 bg-secondary/30">
         <div className="max-w-5xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-gray-900 mb-4">The Yearly Secretarial and ROC Calendar</h2>
-          <p className="text-gray-600 leading-relaxed mb-8">The main annual company law filings are the financial statements in Form AOC-4, the annual return in Form MGT-7 (MGT-7A for small companies) and each director&apos;s DIR-3 KYC. Event-based filings, such as director changes or share allotments, are added as they happen.</p>
+          <p className="text-gray-600 leading-relaxed mb-8">The main annual company law filings are the financial statements in Form AOC-4 and the annual return in Form MGT-7 (MGT-7A for small companies). Each director also files DIR-3 KYC once every three financial years, by 30 June. Event-based filings, such as director changes or share allotments, are added as they happen.</p>
           <p className="text-gray-600 leading-relaxed mb-8">What is due, and when, for an Indian private company. We track every date for you.</p>
           <div className="overflow-x-auto bg-white border border-gray-200 rounded-lg">
             <table className="w-full text-sm">
@@ -330,6 +329,9 @@ export default function SecretarialRocCompliancePage() {
               ))}
             </div>
           </div>
+          <p className="mt-6 text-gray-600 leading-relaxed">
+            Useful guides: <Link href="/registered-office-service-india" className="text-blue-800 font-semibold hover:underline">registered office service</Link>{" "}·{" "}<Link href="/nominee-shareholder-india" className="text-blue-800 font-semibold hover:underline">nominee shareholder forms</Link>{" "}·{" "}<Link href="/how-to-close-an-indian-subsidiary" className="text-blue-800 font-semibold hover:underline">closing a subsidiary</Link>{" "}·{" "}<Link href="/switch-compliance-provider-india" className="text-blue-800 font-semibold hover:underline">changing your compliance firm</Link>{" "}·{" "}<Link href="/demat-shares-indian-subsidiary" className="text-blue-800 font-semibold hover:underline">demat of shares</Link>{" "}·{" "}<Link href="/merger-of-indian-group-companies" className="text-blue-800 font-semibold hover:underline">merging group companies</Link>{" "}·{" "}<Link href="/trademark-registration-india" className="text-blue-800 font-semibold hover:underline">trademark registration</Link>
+          </p>
         </div>
       </section>
 
@@ -415,6 +417,12 @@ export default function SecretarialRocCompliancePage() {
         </div>
       </section>
 
+      <section className="bg-white py-12">
+        <div className="max-w-5xl mx-auto px-4">
+          <RuleSources heading="Sources" ids={["companies", "foreign-investment", "cgst", "insolvency", "fema-reporting"]} />
+        </div>
+      </section>
+
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -425,9 +433,9 @@ export default function SecretarialRocCompliancePage() {
             name: "Secretarial and ROC Compliance",
             description:
               "Board meetings, AGM, annual ROC filings, director KYC, statutory registers, registered office shifting, replies to MCA/ROC notices under Section 206, mergers and winding up for Indian subsidiaries of foreign companies.",
-            provider: { "@type": "Organization", name: "AU Corporate", url: "https://www.theaucorp.com" },
+            provider: { "@id": "https://www.theaucorp.com/#organization" },
             url: "https://www.theaucorp.com/secretarial-roc-compliance",
-            areaServed: "India",
+            areaServed: SERVICE_AREA,
             serviceType: "Secretarial and ROC Compliance for Indian Subsidiaries",
           }),
         }}

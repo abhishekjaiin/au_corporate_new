@@ -1,7 +1,7 @@
+import { RuleSources } from "@/components/guide/RuleSources"
 import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideHero } from "@/components/guide/GuideHero"
-import { GuideAnswerBox } from "@/components/guide/GuideAnswerBox"
 import { GuideTOC } from "@/components/guide/GuideTOC"
 import { GuideFaqList } from "@/components/guide/GuideFaqList"
 import { GuideRelatedCards } from "@/components/guide/GuideRelatedCards"
@@ -35,6 +35,11 @@ const faqs = [
   { q: "Does an Employer of Record avoid this?", a: "No. The EOR becomes the covered employer, and the same provident fund rules apply to the worker." },
   { q: "What is the EPF Scheme, 2026?", a: "The current provident fund scheme, which took effect on 1 July 2026 per law-firm commentary, and retains provisions for international workers." },
   { q: "What if we have not been contributing?", a: "Take advice quickly. Arrears, interest and damages can apply, and there are routes to regularize." },
+  { q: "What did the High Courts decide on this?", a: "The Karnataka High Court struck the provisions down in 2024. The Delhi High Court upheld them on 4 November 2025. We are not aware of a final Supreme Court ruling." },
+  { q: "Does an American in India have to contribute to Indian provident fund?", a: "Generally yes as an international worker of a covered establishment, unless an exclusion applies." },
+  { q: "Can an international worker withdraw EPF when leaving India?", a: "Generally not. Withdrawal is tied to retirement or permanent total incapacity, subject to current rules." },
+  { q: "What is the Employees' Provident Funds Scheme, 2026?", a: "The current provident fund scheme, reported to have taken effect on 1 July 2026, with a framework for international workers." },
+  { q: "Does an Employer of Record avoid Indian provident fund?", a: "No. The EOR is the employer and the provident fund rules apply to the worker." },
 ]
 
 const relatedCards = [
@@ -52,7 +57,7 @@ export default function EpfInternationalWorkersPage() {
         headline="EPF for International Workers in India: What US Expats and Their Employers Must Know"
         description="How Indian provident fund applies to foreign nationals: international worker rules, no wage ceiling, withdrawal, court rulings and the 2026 EPF Scheme."
         datePublished="2026-10-14"
-        dateModified="2026-10-14"
+        dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
       />
 
@@ -68,17 +73,18 @@ export default function EpfInternationalWorkersPage() {
       <GuideHero
         eyebrow="Treaties: Indian provident fund"
         title="EPF for International Workers in India: What US Expats and Their Employers Must Know"
-        updated="14 October 2026"
-      />
-
-      <article className="max-w-4xl mx-auto px-4 py-14">
-        <GuideAnswerBox title="Short answer">
+        updated="22 December 2026"
+        answer={
+          <>
           A US citizen working in India for a covered establishment is generally an international worker under
           the Employees&apos; Provident Fund rules. The employer and employee contribute on the full salary,
           with no wage ceiling, unless the person is an excluded employee under a social security agreement.
           Courts have disagreed on the rule, so treat it as a live compliance risk and take advice.
-        </GuideAnswerBox>
+          </>
+        }
+      />
 
+      <article className="max-w-4xl mx-auto px-4 py-14">
         <GuideTOC items={toc} />
 
         <p className="mb-8">
@@ -210,12 +216,13 @@ export default function EpfInternationalWorkersPage() {
         </p>
 
         <h2 id="official-sources" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Official sources</h2>
-        <p className="text-gray-600 leading-relaxed mb-10">
+        <p className="text-gray-600 leading-relaxed mb-4">
           Rules on this page can be verified at the primary sources: the{" "}
           <a href="https://www.epfindia.gov.in" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Employees&apos; Provident Fund Organisation</a>{" "}
           and the{" "}
           <a href="https://labour.gov.in" rel="noopener" target="_blank" className="text-blue-800 font-semibold hover:underline">Ministry of Labour and Employment</a>.
         </p>
+        <RuleSources ids={["treaty-usa", "social-security", "immigration"]} />
 
         <GuideServiceBox path="/usa-to-india/tax-and-social-security-treaties/epf-international-workers" />
         <GuideCTA
@@ -224,12 +231,7 @@ export default function EpfInternationalWorkersPage() {
         />
 
         <h2 id="faqs" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Frequently asked questions</h2>
-        <GuideFaqList
-          faqs={faqs}
-          seeAllHref="/usa-to-india/tax-and-social-security-treaties/faq"
-          seeAllLabel="Treaty and social security FAQs"
-          seeAllDescription="50 plain answers on the India-US tax treaty, withholding rates, expat tax and social security."
-        />
+        <GuideFaqList faqs={faqs} />
 
         <h2 id="related" className="text-2xl font-bold text-gray-900 mt-12 mb-6">Related Services and Resources</h2>
         <div className="mb-10">
@@ -253,7 +255,7 @@ export default function EpfInternationalWorkersPage() {
 
 
         <p className="text-sm text-gray-500 mt-6">
-          Last updated 14 October 2026. General information only, not legal or tax advice. Indian rules change
+          Last updated 22 December 2026. General information only, not legal or tax advice. Indian rules change
           often; confirm current requirements before acting.
         </p>
       </article>
