@@ -42,7 +42,7 @@ export function LocaleNavbar({ locale }: { locale: Locale }) {
             <Image src="/logo.png" alt="AU Corporate" width={42} height={42} priority sizes="42px" />
             <span className="flex flex-col leading-tight">
               <span translate="no" className="text-lg font-bold text-gold-dark sm:text-2xl">AU Corporate</span>
-              <span className="text-[9px] uppercase tracking-[0.2em] text-[#081a42] sm:text-[10px]">Growing Together</span>
+              <span translate="no" className="text-[9px] uppercase tracking-[0.2em] text-[#081a42] sm:text-[10px]">Growing Together</span>
             </span>
           </Link>
 

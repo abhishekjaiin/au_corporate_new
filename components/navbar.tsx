@@ -162,11 +162,11 @@ export function Navbar() {
     <header className="fixed inset-x-0 top-0 z-50 border-b bg-white">
       <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Primary navigation">
         <div className="flex h-16 items-center justify-between sm:h-20">
-          <Link href="/" className="flex items-center gap-2" onClick={handleLogoClick}>
+          <Link href="/" className="flex shrink-0 items-center gap-2" onClick={handleLogoClick}>
             <Image src="/logo.png" alt="AU Corporate" width={42} height={42} priority sizes="42px" />
             <div className="flex flex-col leading-tight">
               <span translate="no" className="text-lg font-bold text-gold-dark sm:text-2xl">AU Corporate</span>
-              <span className="text-[9px] uppercase tracking-[0.2em] text-[#081a42] sm:text-[10px]">Growing Together</span>
+              <span translate="no" className="text-[9px] uppercase tracking-[0.2em] text-[#081a42] sm:text-[10px]">Growing Together</span>
             </div>
           </Link>
 
@@ -180,7 +180,7 @@ export function Navbar() {
               <button
                 type="button"
                 onClick={() => setActiveMenu(activeMenu === "dbi" ? null : "dbi")}
-                className="flex items-center gap-1 px-3 py-2 text-sm text-gray-700 hover:text-black"
+                className="flex items-center gap-1 whitespace-nowrap px-3 py-2 text-sm text-gray-700 hover:text-black"
                 aria-haspopup="true"
                 aria-expanded={activeMenu === "dbi"}
               >
@@ -193,14 +193,15 @@ export function Navbar() {
                   onMouseEnter={cancelClose}
                   onMouseLeave={scheduleClose}
                 >
-                  <div className="overflow-hidden rounded-2xl border bg-white shadow-2xl">
+                  <div className="max-h-[calc(100dvh-6rem)] overflow-y-auto overflow-x-hidden rounded-2xl border bg-white shadow-2xl">
+                    {/* Labels may wrap: browser translation makes them longer than the English ones. */}
                     <div className="grid grid-cols-[auto_auto_auto_auto] justify-between p-6">
                       {dbiColumns.map((col, i) => (
-                        <div key={col.heading} className={i > 0 ? "border-l pl-4 xl:pl-6" : ""}>
-                          <h3 className="mb-3 whitespace-nowrap text-sm font-semibold text-[#081a42]">{col.heading}</h3>
+                        <div key={col.heading} className={`min-w-0 [overflow-wrap:break-word] ${i > 0 ? "border-l pl-4 xl:pl-6" : ""}`}>
+                          <h3 className="mb-3 text-sm font-semibold text-[#081a42]">{col.heading}</h3>
                           <div className={col.grid ? "grid grid-flow-col grid-rows-[repeat(11,auto)] gap-x-4 xl:gap-x-7" : ""}>
                             {col.items.map((item) => (
-                              <Link key={item.label} href={item.href} className="block h-8 whitespace-nowrap text-[13px] leading-8 text-gray-700 hover:text-gold-dark xl:text-sm">
+                              <Link key={item.label} href={item.href} className="block py-1.5 text-[13px] leading-5 text-gray-700 hover:text-gold-dark xl:text-sm">
                                 {item.label}
                               </Link>
                             ))}
@@ -210,7 +211,7 @@ export function Navbar() {
                     </div>
                     <Link
                       href="/free-consultation"
-                      className="flex items-center justify-between px-6 py-3.5 text-sm transition-colors hover:opacity-90"
+                      className="flex items-center justify-between gap-6 px-6 py-3.5 text-sm transition-colors hover:opacity-90"
                       style={{ backgroundColor: "#081a42" }}
                     >
                       <span className="text-white">
@@ -235,7 +236,7 @@ export function Navbar() {
               <button
                 type="button"
                 onClick={() => setActiveMenu(activeMenu === "insights" ? null : "insights")}
-                className="flex items-center gap-1 px-3 py-2 text-sm text-gray-700 hover:text-black"
+                className="flex items-center gap-1 whitespace-nowrap px-3 py-2 text-sm text-gray-700 hover:text-black"
                 aria-haspopup="true"
                 aria-expanded={activeMenu === "insights"}
               >
@@ -261,7 +262,7 @@ export function Navbar() {
 
             {/* FEEDS: plain <a>, because /feeds is served by Unveilr through a
                 rewrite (next.config.mjs), so it needs a full page load. */}
-            <a href="/feeds" className="flex items-center px-3 py-2 text-sm text-gray-700 hover:text-black">
+            <a href="/feeds" className="flex items-center whitespace-nowrap px-3 py-2 text-sm text-gray-700 hover:text-black">
               Feeds
             </a>
 
@@ -274,7 +275,7 @@ export function Navbar() {
               <button
                 type="button"
                 onClick={() => setActiveMenu(activeMenu === "about" ? null : "about")}
-                className="flex items-center gap-1 px-3 py-2 text-sm text-gray-700 hover:text-black"
+                className="flex items-center gap-1 whitespace-nowrap px-3 py-2 text-sm text-gray-700 hover:text-black"
                 aria-haspopup="true"
                 aria-expanded={activeMenu === "about"}
               >
