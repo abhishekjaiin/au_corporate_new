@@ -142,15 +142,15 @@ const featuredGuides = [
 
 /* COMPANY REGISTRATION */
 const registrationPages = [
-  { title: "Company registration in India", text: "Five company types, seven steps, fees and timeline.", href: "/company-registration-in-india" },
-  { title: "Company incorporation process", text: "Every SPICe+ form in order, and why filings are sent back.", href: "/company-incorporation-in-india" },
-  { title: "Company registration consultants", text: "What we do, what we charge and 10 questions to ask anyone.", href: "/company-registration-consultants-india" },
-  { title: "Private limited company", text: "The usual choice for foreign owners and growing teams.", href: "/private-limited-company-registration" },
-  { title: "Foreign company registration", text: "Form an Indian company, or register your own with Form FC-1.", href: "/foreign-company-registration-in-india" },
-  { title: "LLP registration", text: "Tax, filings and the rules for foreign partners.", href: "/llp-registration-in-india" },
-  { title: "Company name check", text: "How to choose a name that is not rejected.", href: "/company-name-registration-india" },
-  { title: "Business setup in India", text: "GST, importer code and licences for the first 90 days.", href: "/business-setup-in-india" },
-  { title: "India entry strategy", text: "Six decisions to make before you register.", href: "/india-entry-strategy" },
+  { title: "Company registration in India", href: "/company-registration-in-india" },
+  { title: "Company incorporation process", href: "/company-incorporation-in-india" },
+  { title: "Company registration consultants", href: "/company-registration-consultants-india" },
+  { title: "Private limited company", href: "/private-limited-company-registration" },
+  { title: "Foreign company registration", href: "/foreign-company-registration-in-india" },
+  { title: "LLP registration", href: "/llp-registration-in-india" },
+  { title: "Company name check", href: "/company-name-registration-india" },
+  { title: "Business setup in India", href: "/business-setup-in-india" },
+  { title: "India entry strategy", href: "/india-entry-strategy" },
 ]
 
 /* STRUCTURE COMPARISON */
@@ -528,14 +528,12 @@ export default function HomePage() {
       <section className="bg-white pt-4">
         <div className="mx-auto max-w-6xl px-4">
           <h2 className="font-heading text-3xl font-bold text-[#0E1B4D]">Company Registration in India</h2>
-          <p className="mt-3 max-w-3xl text-base leading-7 text-gray-600">
-            Start with what you want to do. Each page gives the steps, the documents and the cost.
-          </p>
-          <ul className="mt-8 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-5 flex flex-wrap gap-2.5">
             {registrationPages.map((p) => (
-              <li key={p.href} className="border-t border-gray-200 py-4">
-                <Link href={p.href} className="font-semibold text-blue-800 hover:underline">{p.title}</Link>
-                <p className="mt-1 text-sm leading-6 text-gray-600">{p.text}</p>
+              <li key={p.href}>
+                <Link href={p.href} className="block rounded-full border border-gray-300 px-4 py-2 text-sm font-medium text-blue-800 hover:border-blue-800 hover:bg-blue-50">
+                  {p.title}
+                </Link>
               </li>
             ))}
           </ul>
