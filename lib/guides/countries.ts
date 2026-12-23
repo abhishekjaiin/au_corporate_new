@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import type { Locale } from "@/lib/i18n/locale"
 
 /**
  * Registry of the country-entry guide clusters under /<country>-to-india.
@@ -428,6 +429,48 @@ export function guideUrl(country: GuideCountryKey, topic: GuideTopic): string | 
   return `${SITE}${c.basePath}${slug ? `/${slug}` : ""}`
 }
 
+/** German (/de/germany-to-india), Spanish (/es/spain-to-india) and Japanese (/ja/japan-to-india) versions of a guide topic. */
+const TRANSLATED: Partial<Record<GuideTopic, Partial<Record<Locale, string>>>> = {
+  hub: { de: "/de/germany-to-india", es: "/es/spain-to-india", ja: "/ja/japan-to-india" },
+  "incorporation-process": { de: "/de/germany-to-india/incorporation-steps", es: "/es/spain-to-india/incorporation-steps", ja: "/ja/japan-to-india/incorporation-process" },
+  "documents-and-apostille": { de: "/de/germany-to-india/documents-handelsregister-apostille", es: "/es/spain-to-india/documents-apostille-and-sworn-translation", ja: "/ja/japan-to-india/documents-and-apostille" },
+  "compliance-calendar": { de: "/de/germany-to-india/compliance-calendar", es: "/es/spain-to-india/compliance-calendar", ja: "/ja/japan-to-india/compliance-calendar" },
+  "setup-cost": { es: "/es/spain-to-india/cost-of-setting-up-a-subsidiary-in-india-from-spain" },
+  "india-dtaa": { es: "/es/spain-to-india/india-spain-dtaa", ja: "/ja/japan-to-india/tax-and-social-security-treaties/india-japan-dtaa-guide" },
+}
+
+/** Every language and country version of a topic. The same list goes on all of them, as Google requires. */
+function topicLanguages(topic: GuideTopic): Record<string, string> {
+  const languages: Record<string, string> = {}
+  for (const key of Object.keys(GUIDE_COUNTRIES) as GuideCountryKey[]) {
+    const url = guideUrl(key, topic)
+    if (url) languages[GUIDE_COUNTRIES[key].locale] = url
+  }
+  for (const [locale, path] of Object.entries(TRANSLATED[topic] ?? {})) languages[locale] = `${SITE}${path}`
+  return languages
+}
+
+/** `alternates` metadata for a translated guide page. */
+export function translatedAlternates(locale: Locale, topic: GuideTopic): Metadata["alternates"] {
+  const path = TRANSLATED[topic]?.[locale]
+  if (!path) throw new Error(`Topic "${topic}" has no ${locale} page`)
+  const languages = topicLanguages(topic)
+  languages["x-default"] = guideUrl("usa", topic) ?? `${SITE}${path}`
+  return { canonical: `${SITE}${path}`, languages }
+}
+
+const COST_LANGUAGES = {
+  en: `${SITE}/cost-of-setting-up-a-subsidiary-in-india`,
+  de: `${SITE}/de/cost-of-setting-up-a-subsidiary-in-india`,
+  ja: `${SITE}/ja/cost-of-setting-up-a-subsidiary-in-india`,
+  "x-default": `${SITE}/cost-of-setting-up-a-subsidiary-in-india`,
+}
+
+/** `alternates` metadata for the general cost page and its translations. */
+export function costAlternates(locale: "en" | "de" | "ja"): Metadata["alternates"] {
+  return { canonical: COST_LANGUAGES[locale], languages: COST_LANGUAGES }
+}
+
 /**
  * `alternates` metadata for a guide page: its canonical URL plus hreflang
  * links to every registered country's version of the same topic (including
@@ -437,11 +480,7 @@ export function guideUrl(country: GuideCountryKey, topic: GuideTopic): string | 
 export function guideAlternates(country: GuideCountryKey, topic: GuideTopic): Metadata["alternates"] {
   const canonical = guideUrl(country, topic)
   if (!canonical) throw new Error(`Guide topic "${topic}" is not registered for ${country}`)
-  const languages: Record<string, string> = {}
-  for (const key of Object.keys(GUIDE_COUNTRIES) as GuideCountryKey[]) {
-    const url = guideUrl(key, topic)
-    if (url) languages[GUIDE_COUNTRIES[key].locale] = url
-  }
+  const languages = topicLanguages(topic)
   if (Object.keys(languages).length < 2) return { canonical }
   // Searchers outside every registered country (India included) get the
   // USA version, the most complete cluster, or this page if the USA has none.

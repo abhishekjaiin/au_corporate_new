@@ -36,7 +36,7 @@ const toc = [
 
 const faqs = [
   { q: "How long does incorporation take from Germany?", a: "About 4 to 6 weeks from the day the German documents are ready." },
-  { q: "Which authority apostilles German documents?", a: "The Landgericht for the notary's district, or the Landgericht of the register court for Handelsregister extracts." },
+  { q: "Do German documents need an apostille for India?", a: "No, they need legalisation. The Apostille Convention is not in force between Germany and India. Papers go to a notary, the Landgericht and then the Indian embassy or consulate." },
   { q: "Do German documents need translation?", a: "Yes, sworn English translations." },
   { q: "Which German documents are needed?", a: "A current Handelsregister extract, the articles and a resolution approving the investment." },
   { q: "Does a German investor need Indian government approval?", a: "Not in most sectors; Press Note 3 does not apply." },
@@ -57,7 +57,7 @@ const faqs = [
   { q: "When must the Indian subsidiary file INC-20A?", a: "Within 180 days of incorporation, confirming that the subscribers have paid for their shares." },
   { q: "Can the German parent be the only shareholder of the Indian company?", a: "A private limited company needs at least two shareholders, so a wholly owned subsidiary uses a nominee or a group company as the second, holding one share." },
   { q: "What is the fee for setting up an Indian subsidiary?", a: "AU Corporate's fee is USD 750 to USD 1,000, all-inclusive, for share capital up to ₹10 lakh (₹10 lakh is about €9,400 at an indicative ₹106.3 per euro on 23 October 2026). The costing depends on your plan." },
-  { q: "Does a German company need to send anyone to India to set up a subsidiary?", a: "No. The filing is online. Directors need Digital Signature Certificates and identity documents that are notarised and apostilled. India is three and a half to four and a half hours ahead of Germany, depending on daylight saving, so calls need planning but are easy." },
+  { q: "Does a German company need to send anyone to India to set up a subsidiary?", a: "No. The filing is online. Directors need Digital Signature Certificates and identity documents that are notarised and attested. India is three and a half to four and a half hours ahead of Germany, depending on daylight saving, so calls need planning but are easy." },
   { q: "Do German directors need to visit India to incorporate the subsidiary?", a: "No. The filing is online. Directors need digital signatures and notarised identity documents, and the time difference is only three and a half to four and a half hours." },
   { q: "What is SPICe+?", a: "The integrated online incorporation form of the Ministry of Corporate Affairs, which can also apply for PAN, TAN and other registrations together." },
   { q: "Does the capital have to come from the parent's own bank account?", a: "Yes. Remit from the account of the foreign investor through the banking channel. A payment from a third party can cause the bank to reject the receipt for FEMA purposes." },
@@ -65,7 +65,7 @@ const faqs = [
 ]
 
 const relatedCards = [
-  { title: "Documents and Apostille from Germany", desc: "The Landgericht process.", href: "/germany-to-india/documents-handelsregister-apostille" },
+  { title: "Documents and Legalisation from Germany", desc: "Notary, Landgericht and Indian mission.", href: "/germany-to-india/documents-handelsregister-apostille" },
   { title: "Structure Options", desc: "Choosing the entity.", href: "/germany-to-india/structure-options" },
   { title: "Funding and FEMA", desc: "Capital and reporting.", href: "/germany-to-india/funding-and-fema" },
   { title: "Compliance Calendar", desc: "What follows setup.", href: "/germany-to-india/compliance-calendar" },
@@ -98,7 +98,7 @@ export default function IncorporationStepsPage() {
         updated="22 December 2026"
         answer={
           <>
-          A German GmbH or AG can incorporate its Indian subsidiary in about 4 to 6 weeks from the day its documents are ready. Germany has no single apostille office, so each document goes to the right Landgericht after notarisation, and every document needs a sworn English translation. The Indian side, digital signatures and the SPICe+ filing, can be prepared in parallel and usually takes 7 to 15 working days once the papers arrive.
+          A German GmbH or AG can incorporate its Indian subsidiary in about 4 to 6 weeks from the day its documents are ready. A German apostille is not enough for India, so each document goes to a notary, the Landgericht and then the Indian embassy or consulate, and every document needs a sworn English translation. The Indian side, digital signatures and the SPICe+ filing, can be prepared in parallel and usually takes 7 to 15 working days once the papers arrive.
           </>
         }
       />
@@ -120,7 +120,7 @@ export default function IncorporationStepsPage() {
             <tbody>
               {[
                 ["German documents", "Current Handelsregister extract, Gesellschaftsvertrag or Satzung, shareholder or management resolution"],
-                ["Apostille", "Landgericht of the notary's district; Landgericht of the register court for Handelsregister extracts"],
+                ["Legalisation", "Landgericht, then the Indian embassy or consulate. The Apostille Convention is not in force between Germany and India"],
                 ["Translation", "Sworn (beeidigte) English translation"],
                 ["Indian filing", "SPICe+, with DINs, PAN and TAN"],
                 ["Timeline", "About 4 to 6 weeks from documents ready"],
@@ -157,8 +157,8 @@ export default function IncorporationStepsPage() {
                 <td className="border border-gray-300 p-3">Checked for name and signatory details</td>
               </tr>
               <tr>
-                <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Notary and apostille</th>
-                <td className="border border-gray-300 p-3">German notary and the competent Landgericht</td>
+                <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Notary and legalisation</th>
+                <td className="border border-gray-300 p-3">German notary, the Landgericht and the Indian mission</td>
                 <td className="border border-gray-300 p-3">Checklist of which document goes where</td>
               </tr>
               <tr className="bg-gray-50">
@@ -192,7 +192,7 @@ export default function IncorporationStepsPage() {
           <li>Order a fresh Handelsregister extract; Indian authorities expect recent documents.</li>
           <li>Pass the resolution approving the Indian company, the capital and the authorised signatory.</li>
           <li>Have private documents notarised.</li>
-          <li>Send each document to the competent Landgericht for the apostille.</li>
+          <li>Send each document to the competent Landgericht, then to the Indian embassy or consulate for attestation.</li>
           <li>Commission sworn English translations and keep the translator&apos;s certificate with each original.</li>
         </ol>
         <h2 id="indian-steps" className="text-2xl font-bold text-gray-900 mt-12 mb-4">The Indian steps</h2>
@@ -238,12 +238,12 @@ export default function IncorporationStepsPage() {
           <li>Shareholder or management board resolution approving the Indian company.</li>
           <li>Notarisation of the resolution and of the directors&apos; passports and address proofs.</li>
           <li>A current Handelsregister extract from the register court.</li>
-          <li>Apostille from the competent Landgericht for each notarised document.</li>
+          <li>Attestation by the competent Landgericht and then the Indian mission for each notarised document.</li>
           <li>Sworn English translation of every German document, with the translation also covered where required.</li>
           <li>Courier of originals to India and scans for the digital signatures.</li>
         </ol>
         <p className="text-gray-600 leading-relaxed mb-4">
-          Getting this order right is the single biggest factor in staying within 4 to 6 weeks. A document apostilled before translation, or a Handelsregister extract that is no longer current, is the usual cause of delay.
+          Getting this order right is the single biggest factor in staying within 4 to 6 weeks. A document with only an apostille, or a Handelsregister extract that is no longer current, is the usual cause of delay.
         </p>
 
         <h2 id="de-name" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Name approval and objects</h2>
@@ -257,25 +257,25 @@ export default function IncorporationStepsPage() {
         </p>
         <h2 id="de-office" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Digital signatures and DINs for German directors</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          Each director needs a digital signature certificate, issued against the apostilled passport and address proof, and a Director Identification Number. For up to three directors the DIN is allotted through SPICe+ itself; a director added later applies separately. German directors sign all Indian filings digitally, so there is no need to travel to India for the incorporation.
+          Each director needs a digital signature certificate, issued against the attested passport and address proof, and a Director Identification Number. For up to three directors the DIN is allotted through SPICe+ itself; a director added later applies separately. German directors sign all Indian filings digitally, so there is no need to travel to India for the incorporation.
         </p>
         <p className="text-gray-600 leading-relaxed mb-4">
           Keep the spelling of each name identical across the passport, the Handelsregister extract and the Indian forms, including umlauts written out (for example ue for ü), or the filing will be queried.
         </p>
         <h2 id="de-timeline" className="text-2xl font-bold text-gray-900 mt-12 mb-4">A realistic timeline</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          Allow one to two weeks in Germany for the resolution, notary, Landgericht apostille and sworn translations, a few days for courier, one to two weeks in India for digital signatures, name approval and the SPICe+ filing, and a further one to two weeks for the bank account. Four to six weeks in total is realistic when the documents are right the first time.
+          Allow two to three weeks in Germany for the resolution, notary, Landgericht, Indian mission and sworn translations, a few days for courier, one to two weeks in India for digital signatures, name approval and the SPICe+ filing, and a further one to two weeks for the bank account. Four to six weeks from a ready document set is realistic when the documents are right the first time.
         </p>
 
 
         <h2 id="de-lead-times" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Lead times to plan for in Germany</h2>
-        <p className="text-gray-700 mb-4">Allow time for the Handelsregister extract, the notarisation of the shareholder resolution and the apostille from the Landgericht. Holiday periods in August and late December slow each step, so start the German paperwork early if you want the Indian company incorporated before the year end.</p>
-        <p className="text-gray-700 mb-4">A practical tip is to have the German documents checked in India in draft form before they are signed. Names must appear exactly as in the passports, the registered address of the German parent must match the Handelsregister extract and the shareholder resolution must name the nominee shareholder and the authorised signatory for the Indian filings. Correcting a draft takes a day, while correcting a notarised and apostilled document means repeating the notary appointment and the Landgericht step. German parents that follow this order usually complete their side of the incorporation within two to three weeks.</p>
+        <p className="text-gray-700 mb-4">Allow time for the Handelsregister extract, the notarisation of the shareholder resolution and attestation by the Landgericht and the Indian mission. Holiday periods in August and late December slow each step, so start the German paperwork early if you want the Indian company incorporated before the year end.</p>
+        <p className="text-gray-700 mb-4">A practical tip is to have the German documents checked in India in draft form before they are signed. Names must appear exactly as in the passports, the registered address of the German parent must match the Handelsregister extract and the shareholder resolution must name the nominee shareholder and the authorised signatory for the Indian filings. Correcting a draft takes a day, while correcting a notarised and attested document means repeating the notary, Landgericht and Indian mission steps. German parents that follow this order usually complete their side of the incorporation within two to three weeks.</p>
         <p className="text-gray-700 mb-4">Keep a second certified set for the Indian bank.</p>
 
         <h2 id="how-we-help" className="text-2xl font-bold text-gray-900 mt-12 mb-4">How AU Corporate handles this</h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          We send a Germany-specific checklist showing which Landgericht apostilles each document, prepare the Indian forms in parallel, file SPICe+ and complete the bank and RBI steps.
+          We send a Germany-specific checklist showing which Landgericht and Indian mission attest each document, prepare the Indian forms in parallel, file SPICe+ and complete the bank and RBI steps.
         </p>
         <p className="text-gray-600 leading-relaxed mb-10">
           Related services: <Link href="/india-subsidiary-registration" className="text-blue-800 font-semibold hover:underline">India subsidiary registration</Link> and <Link href="/fema-rbi-compliance" className="text-blue-800 font-semibold hover:underline">FEMA and RBI compliance</Link>.
@@ -300,7 +300,7 @@ export default function IncorporationStepsPage() {
         <GuideSources
           sources={[
             { label: "Ministry of Corporate Affairs", href: "https://www.mca.gov.in" },
-            { label: "Federal Foreign Office, Germany: apostille", href: "https://www.auswaertiges-amt.de/en" },
+            { label: "HCCH: objections to India's accession, including Germany", href: "https://www.hcch.net/en/instruments/conventions/status-table/notifications/?csid=929&disp=type" },
             { label: "Reserve Bank of India", href: "https://www.rbi.org.in" },
           ]}
         />

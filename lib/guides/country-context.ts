@@ -500,7 +500,7 @@ export const COUNTRY_CONTEXT: Record<GuideCountryKey, Partial<Record<GuideTopic,
   germany: {
     "incorporation-process": [
       "A German parent's core papers are a current Handelsregister extract, the articles of association (Gesellschaftsvertrag or Satzung) and a shareholder or management board resolution approving the Indian investment.",
-      "Private documents are notarised, apostilled by the competent Landgericht and then given a sworn English translation, so allow several working days on the German side before the Indian filing.",
+      "Private documents are notarised, attested by the Landgericht and the Indian mission, and given a sworn English translation, so allow several working days on the German side before the Indian filing.",
       "India is 3.5 hours ahead of Germany in summer and 4.5 hours in winter, so digital signature, bank KYC and filing calls fit a German morning.",
     ],
     "subsidiary-vs-branch-vs-liaison-office-vs-llp": [
@@ -509,8 +509,8 @@ export const COUNTRY_CONTEXT: Record<GuideCountryKey, Partial<Record<GuideTopic,
       "A subsidiary keeps Indian liabilities inside an Indian company and lets dividends reach Germany under the 95% participation exemption, which a branch's profits do not use in the same way.",
     ],
     "documents-and-apostille": [
-      "Germany has no single apostille office: the Landgericht for the notary's district apostilles notarised documents, and the Landgericht of the register court apostilles Handelsregister extracts.",
-      "German documents need a sworn (beeidigte) translation into English, and the translator's certificate should be kept with the apostilled original.",
+      "A German apostille is not enough for India: Germany objected to India's accession to the Apostille Convention. Papers go to a notary, the Landgericht and then the Indian embassy or consulate.",
+      "German documents need a sworn (beeidigte) translation into English, and the translator's certificate should be kept with the legalised original.",
       "Order the Handelsregister extract close to the filing date, because Indian authorities generally expect recent documents.",
     ],
     "funding-fema-fc-gpr": [
@@ -558,7 +558,7 @@ export const COUNTRY_CONTEXT: Record<GuideCountryKey, Partial<Record<GuideTopic,
     "common-mistakes": [
       "Moving work or HR systems to India without consulting the German works council.",
       "Starting a posting before the social security certificate of coverage is issued.",
-      "Missing the Landgericht apostille or the sworn translation, which sends documents back to Germany.",
+      "Missing the Landgericht and Indian mission attestation, or the sworn translation, which sends documents back to Germany.",
     ],
     "foreign-employee-treaty-ssa": [
       "The India-Germany Social Security Agreement, signed on 8 October 2008 and applied from 1 October 2009, lets a posted employee stay in German schemes for up to 48 months, extendable by 12 months.",
@@ -983,7 +983,7 @@ export const COUNTRY_PROFILE: Record<GuideCountryKey, [string, string][]> = {
     ["German tax on dividends", "95% exempt under Section 8b of the Corporation Tax Act for a corporation holding at least 10%"],
     ["Tax residency certificate", "Certificate of residence from the German tax office, with Form 41 (previously Form 10F)"],
     ["Social security agreement", "Applied from 1 October 2009: a certificate of coverage keeps posted staff in German schemes for up to 48 months, plus 12"],
-    ["Apostille", "The Landgericht for the notary's district, or of the register court for Handelsregister extracts; sworn translation needed"],
+    ["Legalisation", "Landgericht, then the Indian embassy or consulate; an apostille is not enough. Sworn translation needed"],
     ["Parent's financial year", "Usually 31 December, against India's 31 March"],
     ["Time difference", "India is 3.5 hours ahead of Germany in summer and 4.5 hours in winter"],
     ["Court judgments", "Germany is not a reciprocating territory under Section 44A CPC; arbitration awards are enforceable under the New York Convention"],

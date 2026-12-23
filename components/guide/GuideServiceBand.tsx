@@ -61,7 +61,7 @@ const SERVICES = [
 const STEPS = [
   { title: "Free consultation", desc: "A Chartered Accountant reviews your plan and recommends the structure." },
   { title: "Fixed written quote", desc: "You get the scope, timeline and fee in writing before any work starts." },
-  { title: "Documents from your country", desc: "We send a checklist so your documents are notarised and apostilled correctly the first time." },
+  { title: "Documents from your country", desc: "We send a checklist so your documents are notarised and authenticated correctly the first time." },
   { title: "Incorporation and bank account", desc: "We file, open the bank account, issue the shares and report to the RBI." },
   { title: "Ongoing compliance", desc: "We run accounting, tax, payroll and filings every month, on one calendar." },
 ]

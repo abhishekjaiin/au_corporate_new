@@ -1,8 +1,11 @@
 "use client"
 
 import { useEffect, useId, useState } from "react"
+import { usePathname } from "next/navigation"
 import { CalendarCheck, CheckCircle2, MessageCircle } from "lucide-react"
 import { getStoredAttribution } from "@/lib/attribution"
+import { localeFromPath } from "@/lib/i18n/locale"
+import { UI } from "@/lib/i18n/ui"
 import { markLeadSubmitted } from "@/lib/lead-popup"
 import { LEAD_NEEDS, LEAD_TIMELINES, countryFromPath, needFromPath, trackEvent } from "@/lib/lead-context"
 
@@ -29,6 +32,8 @@ export type Submitted = { name: string; email: string; need: string }
 
 /** Thank-you panel with the next steps, shared by the long and short forms. */
 export function LeadSuccess({ submitted, compact = false }: { submitted: Submitted; compact?: boolean }) {
+  const locale = localeFromPath(usePathname())
+  const t = locale ? UI[locale].form : null
   const firstName = submitted.name.split(" ")[0]
   const booking = `${BOOKING_URL}?name=${encodeURIComponent(submitted.name)}&email=${encodeURIComponent(submitted.email)}`
   const whatsappText = `Hi AU Corporate, I'm ${submitted.name}. I just sent an enquiry on your website${submitted.need ? ` about: ${submitted.need}` : ""}.`
@@ -37,10 +42,12 @@ export function LeadSuccess({ submitted, compact = false }: { submitted: Submitt
     <div className="rounded-xl border border-gray-200 bg-white p-6 text-left" role="status">
       <div className="flex items-center gap-3">
         <CheckCircle2 className="h-8 w-8 shrink-0 text-green-600" aria-hidden="true" />
-        <p className="text-lg font-semibold text-[#081a42]">Thanks{firstName ? `, ${firstName}` : ""}. We&apos;ve got your enquiry.</p>
+        <p className="text-lg font-semibold text-[#081a42]">
+          {t ? t.thanks : `Thanks${firstName ? `, ${firstName}` : ""}. We've got your enquiry.`}
+        </p>
       </div>
       <p className="mt-3 text-sm text-gray-600">
-        A Chartered Accountant on our team will reply within 24 hours. Want to move faster? Pick a time now.
+        {t ? t.thanksText : "A Chartered Accountant on our team will reply within 24 hours. Want to move faster? Pick a time now."}
       </p>
       <div className="mt-4 space-y-2.5">
         <a
@@ -50,7 +57,7 @@ export function LeadSuccess({ submitted, compact = false }: { submitted: Submitt
           className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#FFD21F] px-4 py-3 text-sm font-bold text-[#0E1B4D] transition hover:bg-[#F2B705]"
         >
           <CalendarCheck className="h-4 w-4" aria-hidden="true" />
-          Book your free 30-minute call
+          {t ? t.bookCall : "Book your free 30-minute call"}
         </a>
         <a
           href={whatsapp}
@@ -59,19 +66,19 @@ export function LeadSuccess({ submitted, compact = false }: { submitted: Submitt
           className="flex w-full items-center justify-center gap-2 rounded-lg border border-[#0E1B4D] px-4 py-3 text-sm font-semibold text-[#0E1B4D] transition hover:bg-[#f5f7fb]"
         >
           <MessageCircle className="h-4 w-4" aria-hidden="true" />
-          Continue on WhatsApp
+          {t ? t.whatsapp : "Continue on WhatsApp"}
         </a>
       </div>
       {!compact && (
         <ol className="mt-5 space-y-1.5 border-t border-gray-100 pt-4 text-sm text-gray-600">
           <li>
-            <strong className="text-[#081a42]">1.</strong> We review your enquiry and reply by email within 24 hours.
+            <strong className="text-[#081a42]">1.</strong> {t ? t.steps[0] : "We review your enquiry and reply by email within 24 hours."}
           </li>
           <li>
-            <strong className="text-[#081a42]">2.</strong> On a short call, we map the right structure, steps and timeline for you.
+            <strong className="text-[#081a42]">2.</strong> {t ? t.steps[1] : "On a short call, we map the right structure, steps and timeline for you."}
           </li>
           <li>
-            <strong className="text-[#081a42]">3.</strong> You get a fixed written quote before any work starts.
+            <strong className="text-[#081a42]">3.</strong> {t ? t.steps[2] : "You get a fixed written quote before any work starts."}
           </li>
         </ol>
       )}
@@ -81,6 +88,8 @@ export function LeadSuccess({ submitted, compact = false }: { submitted: Submitt
 
 export function Web3Form({ compact = false }: { compact?: boolean } = {}) {
   const uid = useId()
+  const locale = localeFromPath(usePathname())
+  const t = locale ? UI[locale].form : null
   const fid = (name: string) => `${uid}-${name}`
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle")
   const [need, setNeed] = useState("")
@@ -152,13 +161,13 @@ export function Web3Form({ compact = false }: { compact?: boolean } = {}) {
       <div className={compact ? "space-y-4" : "grid gap-4 sm:grid-cols-2"}>
         <div>
           <label htmlFor={fid("name")} className={labelClass}>
-            Your name*
+            {t ? t.name : "Your name*"}
           </label>
           <input id={fid("name")} type="text" name="name" required autoComplete="name" className={inputClass} />
         </div>
         <div>
           <label htmlFor={fid("email")} className={labelClass}>
-            Work email*
+            {t ? t.email : "Work email*"}
           </label>
           <input id={fid("email")} type="email" name="email" required autoComplete="email" className={inputClass} />
         </div>
@@ -166,7 +175,7 @@ export function Web3Form({ compact = false }: { compact?: boolean } = {}) {
 
       <div>
         <label htmlFor={fid("need")} className={labelClass}>
-          What do you need help with?*
+          {t ? t.need : "What do you need help with?*"}
         </label>
         <select
           id={fid("need")}
@@ -177,11 +186,11 @@ export function Web3Form({ compact = false }: { compact?: boolean } = {}) {
           className={inputClass}
         >
           <option value="" disabled>
-            Choose one
+            {t ? t.choose : "Choose one"}
           </option>
-          {LEAD_NEEDS.map((option) => (
+          {LEAD_NEEDS.map((option, i) => (
             <option key={option} value={option}>
-              {option}
+              {t ? t.needs[i] : option}
             </option>
           ))}
         </select>
@@ -190,7 +199,7 @@ export function Web3Form({ compact = false }: { compact?: boolean } = {}) {
       <div className={compact ? "space-y-4" : "grid gap-4 sm:grid-cols-2"}>
         <div>
           <label htmlFor={fid("country")} className={labelClass}>
-            Your country <span className={optionalClass}>(optional)</span>
+            {t ? t.country : "Your country"} <span className={optionalClass}>{t ? t.optional : "(optional)"}</span>
           </label>
           <input
             id={fid("country")}
@@ -198,16 +207,16 @@ export function Web3Form({ compact = false }: { compact?: boolean } = {}) {
             name="country"
             value={country}
             onChange={(e) => setCountry(e.target.value)}
-            placeholder="e.g. USA, Japan, Germany"
+            placeholder={t ? t.countryHint : "e.g. USA, Japan, Germany"}
             autoComplete="country-name"
             className={inputClass}
           />
         </div>
         <div>
           <label htmlFor={fid("phone")} className={labelClass}>
-            WhatsApp or phone <span className={optionalClass}>(optional)</span>
+            {t ? t.phone : "WhatsApp or phone"} <span className={optionalClass}>{t ? t.optional : "(optional)"}</span>
           </label>
-          <input id={fid("phone")} type="tel" name="phone" autoComplete="tel" placeholder="With country code" className={inputClass} />
+          <input id={fid("phone")} type="tel" name="phone" autoComplete="tel" placeholder={t ? t.phoneHint : "With country code"} className={inputClass} />
         </div>
       </div>
 
@@ -215,19 +224,19 @@ export function Web3Form({ compact = false }: { compact?: boolean } = {}) {
         <div className="grid gap-4 sm:grid-cols-2">
           <div>
             <label htmlFor={fid("company")} className={labelClass}>
-              Company <span className={optionalClass}>(optional)</span>
+              {t ? t.company : "Company"} <span className={optionalClass}>{t ? t.optional : "(optional)"}</span>
             </label>
             <input id={fid("company")} type="text" name="company" autoComplete="organization" className={inputClass} />
           </div>
           <div>
             <label htmlFor={fid("timeline")} className={labelClass}>
-              When do you want to start? <span className={optionalClass}>(optional)</span>
+              {t ? t.timeline : "When do you want to start?"} <span className={optionalClass}>{t ? t.optional : "(optional)"}</span>
             </label>
             <select id={fid("timeline")} name="timeline" defaultValue="" className={inputClass}>
-              <option value="">Choose one</option>
-              {LEAD_TIMELINES.map((option) => (
+              <option value="">{t ? t.choose : "Choose one"}</option>
+              {LEAD_TIMELINES.map((option, i) => (
                 <option key={option} value={option}>
-                  {option}
+                  {t ? t.timelines[i] : option}
                 </option>
               ))}
             </select>
@@ -237,20 +246,20 @@ export function Web3Form({ compact = false }: { compact?: boolean } = {}) {
 
       <div>
         <label htmlFor={fid("message")} className={labelClass}>
-          Anything else we should know? <span className={optionalClass}>(optional)</span>
+          {t ? t.message : "Anything else we should know?"} <span className={optionalClass}>{t ? t.optional : "(optional)"}</span>
         </label>
         <textarea
           id={fid("message")}
           name="message"
           rows={compact ? 2 : 3}
-          placeholder="Your sector, plans or questions"
+          placeholder={t ? t.messageHint : "Your sector, plans or questions"}
           className={inputClass}
         />
       </div>
 
       {status === "error" && (
         <p className="text-sm text-red-600" role="alert">
-          Something went wrong. Please try again, or email us at{" "}
+          {t ? t.error : "Something went wrong. Please try again, or email us at"}{" "}
           <a href="mailto:partner@theaucorp.com" className="font-semibold underline">
             partner@theaucorp.com
           </a>
@@ -263,14 +272,14 @@ export function Web3Form({ compact = false }: { compact?: boolean } = {}) {
         disabled={status === "submitting"}
         className="w-full rounded-lg bg-[#FFD21F] px-6 py-3.5 text-sm font-bold text-[#0E1B4D] shadow-sm transition hover:bg-[#F2B705] hover:shadow-md disabled:cursor-not-allowed disabled:opacity-60"
       >
-        {status === "submitting" ? "Sending…" : "Get free expert advice"}
+        {status === "submitting" ? (t ? t.sending : "Sending…") : t ? t.send : "Get free expert advice"}
       </button>
       <p className="text-center text-xs leading-relaxed text-gray-500">
-        A Chartered Accountant replies within 24 hours. No obligation, and we never share your details. See our{" "}
+        {t ? t.noteBefore : "A Chartered Accountant replies within 24 hours. No obligation, and we never share your details. See our"}{" "}
         <a href="/privacy" className="underline hover:text-gray-700">
-          privacy policy
+          {t ? t.privacy : "privacy policy"}
         </a>
-        .
+        {t ? t.noteAfter : "."}
       </p>
     </form>
   )

@@ -10,6 +10,7 @@ import { InquiryCard } from "@/components/InquiryCard"
 import { ComplianceCalendarCTA } from "@/components/ComplianceCalendarCTA"
 import { CaseStudyCard } from "@/components/case-study/CaseStudyCard"
 import { caseStudies } from "@/lib/case-studies"
+import { homeAlternates } from "@/lib/i18n/home-alternates"
 
 import {
   Calculator,
@@ -269,7 +270,7 @@ export const metadata: Metadata = {
   title: "Company Registration & Subsidiary Setup India | AU Corporate",
   description:
     "AU Corporate is a CA-led firm in New Delhi for company registration in India, subsidiary setup, FEMA, tax and payroll. Fixed fee from USD 750. Free first call.",
-  alternates: { canonical: "https://www.theaucorp.com/" },
+  alternates: homeAlternates("en"),
   twitter: { card: "summary_large_image",
     title: "Company Registration & Subsidiary Setup India | AU Corporate",
     description:

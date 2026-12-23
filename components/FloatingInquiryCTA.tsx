@@ -9,6 +9,8 @@ import { Web3Form } from "@/components/Web3Form"
 import { captureAttribution } from "@/lib/attribution"
 import { OPEN_INQUIRY_MODAL_EVENT } from "@/lib/inquiry-modal"
 import { trackEvent } from "@/lib/lead-context"
+import { localeFromPath } from "@/lib/i18n/locale"
+import { UI } from "@/lib/i18n/ui"
 import { POPUP_DELAY_SECONDS, isPopupPage, markPopupSeen, shouldAutoPopup } from "@/lib/lead-popup"
 
 export function FloatingInquiryCTA() {
@@ -16,6 +18,8 @@ export function FloatingInquiryCTA() {
   const [auto, setAuto] = useState(false)
   const [barDismissed, setBarDismissed] = useState(false)
   const pathname = usePathname()
+  const locale = localeFromPath(pathname)
+  const t = locale ? UI[locale] : null
 
   // The short form opens by itself once per page in a visit: after a delay on
   // desktop, and on phones only once the visitor has also scrolled halfway.
@@ -105,7 +109,7 @@ export function FloatingInquiryCTA() {
             rel="noopener noreferrer"
             className="flex h-11 flex-1 items-center justify-center rounded-lg bg-gold text-sm font-bold text-[#081a42]"
           >
-            Book a free call
+            {t ? t.callBar : "Book a free call"}
           </a>
           <a
             href="https://wa.me/919999010513"
@@ -118,7 +122,7 @@ export function FloatingInquiryCTA() {
           <button
             type="button"
             onClick={() => setBarDismissed(true)}
-            aria-label="Dismiss"
+            aria-label={t ? t.dismiss : "Dismiss"}
             className="flex h-11 w-9 shrink-0 items-center justify-center text-[#081a42]/70 hover:text-[#081a42]"
           >
             <X className="h-4 w-4" aria-hidden="true" />
@@ -136,30 +140,31 @@ export function FloatingInquiryCTA() {
           <div
             role="dialog"
             aria-modal="true"
-            aria-label="Enquiry form"
+            aria-label={t ? t.contact : "Enquiry form"}
+            lang={locale ?? undefined}
             onClick={(e) => e.stopPropagation()}
             className="relative max-h-[90vh] w-full max-w-md overflow-y-auto rounded-2xl bg-white p-6 shadow-2xl"
           >
             <button
               type="button"
               onClick={() => setOpen(false)}
-              aria-label="Close"
+              aria-label={t ? t.close : "Close"}
               className="absolute right-3 top-3 z-10 inline-flex h-7 w-7 items-center justify-center rounded-full bg-[#081a42]/5 text-[#081a42] hover:bg-[#081a42]/10"
             >
               <X className="h-4 w-4" aria-hidden="true" />
             </button>
             {auto ? (
               <>
-                <h3 className="mb-4 pr-8 text-xl font-bold text-[#081a42]">Contact Us Today</h3>
+                <h3 className="mb-4 pr-8 text-xl font-bold text-[#081a42]">{t ? t.popupTitle : "Contact Us Today"}</h3>
                 <ShortInquiryForm />
               </>
             ) : (
               <>
                 <h3 className="mb-1 text-xl font-bold text-[#081a42]">
-                  Talk to an Expert
+                  {t ? t.expertTitle : "Talk to an Expert"}
                 </h3>
                 <p className="mb-4 text-sm text-gray-600">
-                  Tell us what you&apos;re planning. A Chartered Accountant replies within 24 hours.
+                  {t ? t.expertText : "Tell us what you're planning. A Chartered Accountant replies within 24 hours."}
                 </p>
                 <Web3Form compact />
               </>

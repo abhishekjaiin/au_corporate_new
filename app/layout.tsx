@@ -4,6 +4,7 @@ import Script from "next/script"
 
 import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
+import { FooterByLocale, HeaderByLocale } from "@/components/i18n/LocaleChrome"
 import { PageTransition } from "@/components/PageTransition"
 import { FloatingInquiryCTA } from "@/components/FloatingInquiryCTA"
 import { StickyInquirySidebar } from "@/components/StickyInquirySidebar"
@@ -293,7 +294,9 @@ export default function RootLayout({
 
       {/* NAVBAR */}
       <div className="relative z-60">
-        <Navbar />
+        <HeaderByLocale>
+          <Navbar />
+        </HeaderByLocale>
       </div>
 
       {/* MAIN CONTENT */}
@@ -302,7 +305,9 @@ export default function RootLayout({
           <PageTransition>{children}</PageTransition>
         </main>
 
-        <Footer />
+        <FooterByLocale>
+          <Footer />
+        </FooterByLocale>
       </div>
 
       {/* SITEWIDE LEAD-GENERATION CTA — floating "Talk to an Expert" trigger (lg-2xl)

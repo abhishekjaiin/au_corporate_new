@@ -21,7 +21,7 @@ const toc = [
   { id: "form", label: "Choosing the legal form" },
   { id: "papers", label: "Handelsregister, notary and Landgericht" },
   { id: "euros", label: "Euros in, dividends back" },
-  { id: "treaties", label: "Treaty, social security and apostille" },
+  { id: "treaties", label: "Treaty, social security and legalisation" },
   { id: "german-rules", label: "German and EU rules that travel with you" },
   { id: "calendar", label: "Two financial years" },
   { id: "people", label: "Staff, secondees and the works-council gap" },
@@ -47,7 +47,7 @@ const toc = [
 const seriesCards = [
   { title: "Structure options", desc: "GmbH-owned subsidiary, branch, liaison office or JV.", href: "/germany-to-india/structure-options" },
   { title: "Incorporation steps", desc: "Who does what, in Germany and India.", href: "/germany-to-india/incorporation-steps" },
-  { title: "Documents and apostille", desc: "Handelsregister extract, notary, Landgericht, sworn translation.", href: "/germany-to-india/documents-handelsregister-apostille" },
+  { title: "Documents and legalisation", desc: "Handelsregister extract, notary, Landgericht, Indian mission.", href: "/germany-to-india/documents-handelsregister-apostille" },
   { title: "Funding and FEMA", desc: "Euro equity, ECB and KfW or DEG finance.", href: "/germany-to-india/funding-and-fema" },
   { title: "Repatriating profits to Germany", desc: "10% treaty rate and the Section 8b exemption.", href: "/germany-to-india/repatriating-profits" },
   { title: "Transfer pricing", desc: "Indian rules and German function transfers.", href: "/germany-to-india/transfer-pricing" },
@@ -68,8 +68,8 @@ const seriesCards = [
 
 const faqs = [
   { q: "Can a German GmbH or AG own all the shares of an Indian company?", a: "Yes, in most sectors under the Automatic Route. Press Note 3 does not apply to German investors, and a group company or nominee holds one share to meet the two-shareholder rule." },
-  { q: "How long does setup take from Germany?", a: "About 4 to 6 weeks from the day the notarised, apostilled and translated German documents are ready." },
-  { q: "Who apostilles German company documents?", a: "The Landgericht for the notary's district, or the Landgericht of the register court for Handelsregister extracts." },
+  { q: "How long does setup take from Germany?", a: "About 4 to 6 weeks from the day the notarised, legalised and translated German documents are ready." },
+  { q: "Is a German apostille accepted in India?", a: "Do not rely on it. The Apostille Convention is not in force between Germany and India. Use a notary, then the Landgericht, then the Indian embassy or consulate." },
   { q: "What is the Indian tax on dividends to Germany?", a: "A flat 10% under the India-Germany treaty; a German corporation holding at least 10% exempts 95% under Section 8b." },
   { q: "Are KfW or DEG loans taxed in India?", a: "Interest on them is reported as exempt under the treaty, which can make development-bank finance cheaper." },
   { q: "Do German secondees pay into the Indian provident fund?", a: "Not with a certificate of coverage under the India-Germany Social Security Agreement, for up to 48 months plus 12." },
@@ -79,8 +79,8 @@ const faqs = [
   { q: "Can personal data move from Germany to India?", a: "Yes, under standard contractual clauses or binding corporate rules with a transfer impact assessment, as India has no GDPR adequacy decision." },
   { q: "What does AU Corporate charge to incorporate?", a: "An all-inclusive USD 750 to USD 1,000 for share capital up to ₹10 lakh, covering Indian government fees and our professional work." },
   { q: "Is the India-EU trade agreement in force?", a: "It was signed on 16 December 2026 but is not yet in force." },
-  { q: "What does it cost to set up a subsidiary in India?", a: "USD 750 to 1,000 with AU Corporate, including Indian government fees and stamp duty for share capital up to ₹10 lakh. Notary, apostille and courier charges in Germany are extra, and monthly accounting starts at USD 240." },
-  { q: "How long does it take to set up an Indian subsidiary from Germany?", a: "Incorporation takes 4 to 6 weeks from the day we hold your complete, apostilled documents: 7 to 15 working days for the MCA stage, and the rest to open the bank account. Allow 1 to 3 weeks before that to sign and apostille the documents." },
+  { q: "What does it cost to set up a subsidiary in India?", a: "USD 750 to 1,000 with AU Corporate, including Indian government fees and stamp duty for share capital up to ₹10 lakh. Notary, legalisation and courier charges in Germany are extra, and monthly accounting starts at USD 240." },
+  { q: "How long does it take to set up an Indian subsidiary from Germany?", a: "Incorporation takes 4 to 6 weeks from the day we hold your complete, legalised documents: 7 to 15 working days for the MCA stage, and the rest to open the bank account. Allow 1 to 3 weeks before that to sign and legalise the documents." },
 ]
 
 export default function GermanyToIndiaHubPage() {
@@ -110,7 +110,7 @@ export default function GermanyToIndiaHubPage() {
           <>
           German companies usually enter India through a private limited subsidiary owned by the GmbH or AG.
           Press Note 3 does not apply to Germany, so most sectors need no prior approval. Documents are
-          notarised, apostilled by the competent Landgericht and given sworn translations; the company is
+          notarised, attested by the Landgericht and the Indian mission, and translated; the company is
           incorporated in about 4 to 6 weeks; and dividends return to Germany at a flat 10% treaty rate, 95%
           exempt under Section 8b for a qualifying holding.
           </>
@@ -147,7 +147,7 @@ export default function GermanyToIndiaHubPage() {
               </tr>
               <tr>
                 <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Documents</th>
-                <td className="border border-gray-300 p-3">Handelsregister extract, articles, resolution; notary, Landgericht apostille, sworn translation</td>
+                <td className="border border-gray-300 p-3">Handelsregister extract, articles, resolution; notary, Landgericht, Indian mission, sworn translation</td>
               </tr>
               <tr className="bg-gray-50">
                 <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Setup</th>
@@ -184,17 +184,17 @@ export default function GermanyToIndiaHubPage() {
         </p>
         <h2 id="papers" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Handelsregister, notary and Landgericht</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
-          Germany has no single apostille office. The Landgericht for the notary's district apostilles notarised documents, and the Landgericht of the register court apostilles Handelsregister extracts. Every document needs a sworn English translation, and the extract should be recent when filed. Our <Link href="/germany-to-india/incorporation-steps" className="text-blue-800 font-semibold hover:underline">incorporation steps</Link> and <Link href="/germany-to-india/documents-handelsregister-apostille" className="text-blue-800 font-semibold hover:underline">documents guide</Link> set out the order.
+          A German apostille is not enough for India, because Germany objected to India&apos;s accession to the Apostille Convention. Papers go to a notary, then the Landgericht, then the Indian embassy or consulate. Every document needs a sworn English translation, and the extract should be recent when filed. Our <Link href="/germany-to-india/incorporation-steps" className="text-blue-800 font-semibold hover:underline">incorporation steps</Link> and <Link href="/germany-to-india/documents-handelsregister-apostille" className="text-blue-800 font-semibold hover:underline">documents guide</Link> set out the order.
         </p>
         <h2 id="euros" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Euros in, dividends back</h2>
         <p className="text-gray-600 leading-relaxed mb-10">
           The parent remits euros, shares are allotted within 60 days and FC-GPR follows within 30 days. Loans from KfW or DEG, and Hermes-guaranteed loans, are reported as exempt from Indian tax on interest under the treaty. Profits return as dividends at 10%, largely exempt in Germany, or as fees and royalties at 10% with a German credit. See <Link href="/germany-to-india/funding-and-fema" className="text-blue-800 font-semibold hover:underline">funding and FEMA</Link> and <Link href="/germany-to-india/repatriating-profits" className="text-blue-800 font-semibold hover:underline">repatriating profits</Link>.
         </p>
-        <h2 id="treaties" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Treaty, social security and apostille</h2>
+        <h2 id="treaties" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Treaty, social security and legalisation</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
           <li><strong>Tax treaty:</strong> signed 19 June 1995, in force 26 October 1996; a flat 10% on dividends, interest, royalties and technical fees. <Link href="/germany-to-india/india-germany-dtaa" className="text-blue-800 font-semibold hover:underline">India-Germany DTAA</Link>.</li>
           <li><strong>Social security:</strong> the agreement applied from 1 October 2009 keeps posted staff in German schemes for up to 48 months plus 12. <Link href="/germany-to-india/german-employees-in-india-ssa" className="text-blue-800 font-semibold hover:underline">German employees in India</Link>.</li>
-          <li><strong>Apostille:</strong> Germany and India are both parties to the Apostille Convention.</li>
+          <li><strong>Apostille:</strong> not in force between Germany and India. Use legalisation by the Indian mission.</li>
         </ul>
         <h2 id="german-rules" className="text-2xl font-bold text-gray-900 mt-12 mb-4">German and EU rules that travel with you</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-10">
@@ -294,7 +294,7 @@ export default function GermanyToIndiaHubPage() {
         <h2 id="steps" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Business setup step by step, from Gesellschafterbeschluss to bank account</h2>
         <ol className="list-decimal pl-6 space-y-3 text-gray-700 mb-4">
           <li><strong>Resolution in Germany.</strong> The shareholders or the management board approve the Indian company, its share capital, the first directors and an authorised signatory.</li>
-          <li><strong>Notary, Landgericht and translation.</strong> The resolution, articles and a recent Handelsregister extract are notarised, apostilled by the competent Landgericht and given a sworn English translation.</li>
+          <li><strong>Notary, Landgericht and translation.</strong> The resolution, articles and a recent Handelsregister extract are notarised, attested by the competent Landgericht and the Indian mission, and given a sworn English translation.</li>
           <li><strong>Digital signatures and director identification.</strong> Each proposed director gets a digital signature certificate, and a Director Identification Number (DIN) is allotted through the incorporation filing itself for up to three directors.</li>
           <li><strong>Name and incorporation.</strong> The name is reserved and the company incorporated through the SPICe+ form on the Ministry of Corporate Affairs portal, which also issues PAN and TAN. This usually takes 7 to 15 working days once the papers arrive.</li>
           <li><strong>Bank account and capital.</strong> The company opens its account, the GmbH remits euros, shares are allotted within 60 days, and Form FC-GPR is filed with the RBI within 30 days of allotment.</li>
@@ -304,7 +304,7 @@ export default function GermanyToIndiaHubPage() {
           Landgericht, are in{" "}
           <Link href="/germany-to-india/incorporation-steps" className="text-blue-800 font-semibold hover:underline">incorporation steps</Link>{" "}
           and{" "}
-          <Link href="/germany-to-india/documents-handelsregister-apostille" className="text-blue-800 font-semibold hover:underline">documents, Handelsregister and apostille</Link>.
+          <Link href="/germany-to-india/documents-handelsregister-apostille" className="text-blue-800 font-semibold hover:underline">documents, Handelsregister and legalisation</Link>.
         </p>
 
         <h2 id="first-year" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Ongoing compliance in the first year</h2>
@@ -419,7 +419,7 @@ export default function GermanyToIndiaHubPage() {
         <h2 id="mistakes" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Six procedural mistakes German companies make</h2>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
           <li><strong>Choosing a branch without testing eligibility.</strong> It needs USD 100,000 net worth and a five-year profit record.</li>
-          <li><strong>Wrong apostille office, or no sworn translation.</strong> Each document goes to the competent Landgericht and needs a sworn English translation.</li>
+          <li><strong>Relying on an apostille, or no sworn translation.</strong> Each document goes to the Landgericht and then the Indian mission, and needs a sworn English translation.</li>
           <li><strong>Allotting shares after 60 days.</strong> Allot within 60 days of receiving the money, or refund it, and file FC-GPR within 30 days.</li>
           <li><strong>No resident director.</strong> One director must have stayed in India for at least 182 days in the year.</li>
           <li><strong>Dividends without treaty papers.</strong> Without the residency certificate and Form 41, tax is withheld at the higher rate.</li>

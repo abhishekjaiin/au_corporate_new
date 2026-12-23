@@ -17,4 +17,4 @@ export function canonicalPathname(pathname: string): string {
 }
 
 /** Sets <html lang> from the pathname without reading request headers. */
-export const HTML_LANG_SCRIPT = `(function(){var p=location.pathname.replace(/^\\/blog\\/(${COUNTRY})-to-india(?=\\/|$)/,"/$1-to-india");var s=(p.split("/").filter(Boolean)[0]||"");var m={"usa-to-india":"en-US","australia-to-india":"en-AU","uk-to-india":"en-GB","singapore-to-india":"en-SG","japan-to-india":"en-JP","germany-to-india":"en-DE","china-to-india":"en-CN","hong-kong-to-india":"en-HK","russia-to-india":"en-RU","spain-to-india":"en-ES"};document.documentElement.lang=m[s]||"en-IN";})();`
+export const HTML_LANG_SCRIPT = `(function(){var p=location.pathname.replace(/^\\/blog\\/(${COUNTRY})-to-india(?=\\/|$)/,"/$1-to-india");var s=(p.split("/").filter(Boolean)[0]||"");var m={"usa-to-india":"en-US","australia-to-india":"en-AU","uk-to-india":"en-GB","singapore-to-india":"en-SG","japan-to-india":"en-JP","germany-to-india":"en-DE","china-to-india":"en-CN","hong-kong-to-india":"en-HK","russia-to-india":"en-RU","spain-to-india":"en-ES","de":"de","es":"es","ja":"ja"};document.documentElement.lang=m[s]||"en-IN";})();`

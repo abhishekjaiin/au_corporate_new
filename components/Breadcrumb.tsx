@@ -3,6 +3,7 @@
 import Link from "@/components/SiteLink"
 import { usePathname } from "next/navigation"
 import { ChevronRight } from "lucide-react"
+import { TRANSLATIONS, localeFromPath } from "@/lib/i18n/locale"
 import { canonicalPathname } from "@/lib/seo/public-path"
 
 export type BreadcrumbItem = {
@@ -39,7 +40,8 @@ export function Breadcrumb({ items }: { items: BreadcrumbItem[] }) {
         ? (pathname === jurisdictionBase ? [] : [{ label: `${JURISDICTION_NAMES[jurisdiction]} to India`, href: jurisdictionBase }])
         : [item])
     : items
-  const withHome: BreadcrumbItem[] = [{ label: "AU Corporate", href: "/" }, ...currentItems]
+  const locale = localeFromPath(pathname)
+  const withHome: BreadcrumbItem[] = [{ label: "AU Corporate", href: locale ? `/${locale}` : "/" }, ...currentItems]
   const currentUrl = pathname === "/" ? "https://www.theaucorp.com/" : `https://www.theaucorp.com${pathname}`
 
   const schema = {
@@ -77,6 +79,13 @@ export function Breadcrumb({ items }: { items: BreadcrumbItem[] }) {
                   {item.label}
                 </span>
               )}
+            </li>
+          ))}
+          {TRANSLATIONS[pathname]?.map((v) => (
+            <li key={v.href} className="ml-3">
+              <Link href={v.href} lang={v.locale} hrefLang={v.locale} className="font-semibold text-blue-800 hover:underline">
+                {v.label}
+              </Link>
             </li>
           ))}
         </ol>

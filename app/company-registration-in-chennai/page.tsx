@@ -119,7 +119,7 @@ export default function CompanyRegistrationInChennaiPage() {
         <h2 id="steps" className="text-2xl font-bold text-gray-900 mt-12 mb-4">Steps and time</h2>
         <ol className="list-decimal pl-6 space-y-2 text-gray-700 mb-4">
           <li>Confirm the state and the address.</li>
-          <li>Apostille the parent&apos;s papers. For Japan, Korea and Germany add time for translation.</li>
+          <li>Apostille the parent&apos;s papers. Add time for translation from Japan and Korea. German papers need the Indian mission instead of an apostille, plus translation.</li>
           <li>File the name and SPICe+; receive the certificate, PAN and TAN.</li>
           <li>Open the bank account and send the capital.</li>
           <li>Get GST, the importer code and state labour registrations.</li>

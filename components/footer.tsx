@@ -333,6 +333,9 @@ export function Footer() {
             </p>
           ))}
           <p>
+            <b>Languages:</b> <a href="/de" lang="de">Deutsch</a> <a href="/es" lang="es">Español</a> <a href="/ja" lang="ja">日本語</a>
+          </p>
+          <p>
             <b>Associates in India:</b> {ASSOCIATE_CITIES.map((c) => c.city).join(", ")}
           </p>
           <p>

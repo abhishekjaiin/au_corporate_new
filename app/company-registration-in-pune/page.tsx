@@ -139,7 +139,7 @@ export default function CompanyRegistrationInPunePage() {
         </div>
 
         <h2 id="groups" className="text-2xl font-bold text-gray-900 mt-12 mb-4">German, Japanese and other engineering groups</h2>
-        <p className="text-gray-600 leading-relaxed mb-4">German and Japanese companies are a large part of industrial Pune, so suppliers, interpreters and schools are used to them. The parent&apos;s papers still follow home rules. A German company needs a commercial register extract with an apostille; a Japanese one needs its registry certificate with a translation. Start with our guides for <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">Germany</Link>, <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">Japan</Link> and <Link href="/south-korea-to-india" className="text-blue-800 font-semibold hover:underline">South Korea</Link>.</p>
+        <p className="text-gray-600 leading-relaxed mb-4">German and Japanese companies are a large part of industrial Pune, so suppliers, interpreters and schools are used to them. The parent&apos;s papers still follow home rules. A German company needs a commercial register extract attested by the Indian mission in Germany; a Japanese one needs its registry certificate with a translation. Start with our guides for <Link href="/germany-to-india" className="text-blue-800 font-semibold hover:underline">Germany</Link>, <Link href="/japan-to-india" className="text-blue-800 font-semibold hover:underline">Japan</Link> and <Link href="/south-korea-to-india" className="text-blue-800 font-semibold hover:underline">South Korea</Link>.</p>
 
         <h3 className="text-xl font-semibold text-gray-900 mt-8 mb-3">A practical order</h3>
 

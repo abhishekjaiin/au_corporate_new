@@ -16,6 +16,8 @@ export const LEAD_NEEDS = [
 export const LEAD_TIMELINES = ["As soon as possible", "Within 1 to 3 months", "In 3 to 6 months", "Just researching for now"] as const
 
 const COUNTRY_BY_PREFIX: Record<string, string> = {
+  de: "Germany",
+  es: "Spain",
   "usa-to-india": "USA",
   "uk-to-india": "United Kingdom",
   "australia-to-india": "Australia",

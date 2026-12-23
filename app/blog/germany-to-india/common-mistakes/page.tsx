@@ -27,7 +27,7 @@ const toc = [
 
 const faqs = [
   { q: "What is the most common mistake German companies make in India?", a: "Missing FEMA timelines: allotting shares more than 60 days after receipt of funds or filing FC-GPR more than 30 days after allotment." },
-  { q: "Do German documents need an apostille for India?", a: "Public documents generally need an apostille from the competent German authority, usually the Landgericht for court and register documents, plus a sworn translation where the document is not in English." },
+  { q: "Do German documents need an apostille for India?", a: "No, they need legalisation. The Apostille Convention is not in force between Germany and India. Papers go to a notary, the Landgericht and then the Indian embassy or consulate, plus a sworn translation where they are not in English." },
   { q: "What do I need before the first dividend is paid?", a: "A German certificate of residence, Form 41, and any no-PE declaration the payer requires." },
   { q: "Can seconded engineers work on a business visa?", a: "A business visa is for meetings and talks, not productive work. Choose the visa category that matches the real work." },
   { q: "Why do intercompany charges attract disputes?", a: "Because there is no contract, no proof of service or no benchmark. Fix these before the first invoice." },
@@ -36,7 +36,7 @@ const faqs = [
 
 const relatedCards = [
   { title: "Which Structure Should a German Company Use in India? Subsidiary, Joint Venture, Project Office, Branch, LLP or Employer of Record", desc: "A decision guide for German companies: wholly owned subsidiary, joint venture with an Indian partner, project office, branch, liaison office, LLP and EOR, with tests, tax results, a GmbH & Co. KG warning and a choice by business model.", href: "/germany-to-india/structure-options" },
-  { title: "Documents a German Company Must Prepare to Set Up an Indian Subsidiary: Handelsregister, Notary, Apostille and Translation", desc: "The document checklist for a German parent forming an Indian subsidiary: Handelsregister extract, articles of association, shareholder resolution, certificate of representation by a notary, apostille from the Landgericht and English translation.", href: "/germany-to-india/documents-handelsregister-apostille" },
+  { title: "Documents a German Company Must Prepare to Set Up an Indian Subsidiary: Handelsregister, Notary, Legalisation and Translation", desc: "The document checklist for a German parent forming an Indian subsidiary: Handelsregister extract, articles of association, shareholder resolution, certificate of representation by a notary, legalisation by the Landgericht and Indian mission, and English translation.", href: "/germany-to-india/documents-handelsregister-apostille" },
   { title: "Compliance Calendar: Indian Deadlines and the German Filings They Feed", desc: "A month-by-month compliance calendar for an Indian subsidiary of a German parent: TDS, GST, PF and ESI, advance tax, AGM, AOC-4, MGT-7, FLA return and the German-side reports.", href: "/germany-to-india/compliance-calendar" },
   { title: "Exit and Restructuring: Share Sale, Buyback, Liquidation and Closing a Subsidiary Owned by a German Parent", desc: "How a German parent exits an Indian subsidiary: share sale and FEMA pricing, capital gains and the treaty, buyback, voluntary liquidation, strike off, German effect and employee rules.", href: "/germany-to-india/exit-and-restructuring" },
 ]
@@ -47,7 +47,7 @@ export default function CommonMistakesPage() {
       <GuideArticleSchema
         url={PAGE_URL}
         headline="Common Mistakes German Companies Make in India and How to Avoid Them"
-        description="The most frequent mistakes German companies make when setting up in India: late FEMA filings, missing forms for treaty relief, works council surprises, apostille errors, PE creation and transfer pricing gaps."
+        description="The most frequent mistakes German companies make when setting up in India: late FEMA filings, missing forms for treaty relief, works council surprises, document errors, PE creation and transfer pricing gaps."
         datePublished="2026-10-26"
         dateModified="2026-12-22"
         isPartOfUrl={PARENT_URL}
@@ -69,7 +69,7 @@ export default function CommonMistakesPage() {
         answer={
           <>
           Most problems for German companies in India are procedural, not strategic: shares allotted late, a
-          form missing when the dividend is paid, a document apostilled but not translated, a secondment that
+          form missing when the dividend is paid, a document with an apostille instead of legalisation, a secondment that
           creates a permanent establishment, or an intercompany charge with no contract. The list below groups
           the common ones by area, with the fix for each.
           </>
@@ -94,7 +94,7 @@ export default function CommonMistakesPage() {
               {[
                 ["FEMA", "Late allotment (60 days) or late FC-GPR (30 days after allotment); missed FLA return"],
                 ["Treaty relief", "No residence certificate or Form 41 on file before the first dividend"],
-                ["Documents", "German documents not apostilled by the right authority, or no sworn translation"],
+                ["Documents", "German documents with only an apostille, or no sworn translation"],
                 ["Transfer pricing", "No intercompany agreements; Form 48 forgotten"],
                 ["Employees", "Misjudging gratuity, provident fund and the labour codes"],
                 ["PE", "Seconded staff concluding contracts; long project presence"],
@@ -127,8 +127,8 @@ export default function CommonMistakesPage() {
                 </tr>
                 <tr className="bg-gray-50">
                   <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">Documents</th>
-                  <td className="border border-gray-300 p-3">Using an apostille from the wrong office or skipping the sworn translation</td>
-                  <td className="border border-gray-300 p-3">Obtain the apostille from the competent Landgericht and a sworn translation. See <Link href="/germany-to-india/documents-handelsregister-apostille" className="text-blue-800 font-semibold hover:underline">documents and apostille</Link></td>
+                  <td className="border border-gray-300 p-3">Relying on an apostille or skipping the sworn translation</td>
+                  <td className="border border-gray-300 p-3">Have papers attested by the Landgericht and then the Indian embassy or consulate, with a sworn translation. See <Link href="/germany-to-india/documents-handelsregister-apostille" className="text-blue-800 font-semibold hover:underline">documents and legalisation</Link></td>
                 </tr>
                 <tr>
                   <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">FEMA</th>

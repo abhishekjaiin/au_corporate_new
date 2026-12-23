@@ -2,6 +2,7 @@ import Link from "@/components/SiteLink"
 import { Breadcrumb } from "@/components/Breadcrumb"
 import { GuideArticleSchema } from "@/components/guide/GuideArticleSchema"
 import { GuideLeadForm } from "@/components/guide/GuideLeadForm"
+import { UI } from "@/lib/i18n/ui"
 
 const PAGE_URL = "https://www.theaucorp.com/ja/japan-alliance"
 const TITLE = "日本橋国際会計事務所との業務提携に関するお知らせ"
@@ -90,6 +91,9 @@ export default function JaJapanAlliancePage() {
             <Link href="/partners/nihon-bashi" className={A}>業務提携の詳細（英語）</Link>
           </li>
           <li>
+            <Link href="/ja/japan-to-india" className={A}>インド進出ガイド（日本語）</Link>
+          </li>
+          <li>
             <Link href="/japan-to-india" className={A}>日本からのインド進出ガイド（英語）</Link>
           </li>
           <li>
@@ -109,7 +113,9 @@ export default function JaJapanAlliancePage() {
 
       <GuideLeadForm
         title="インド進出のご相談（英語・日本語）"
-        description="Tell us about your plans in English, or ask for Japanese-language support through Nihon-bashi International Accounting Firm. The first consultation is free."
+        description="ご計画をお聞かせください。日本語での対応をご希望の場合は、日本橋国際会計事務所と連携してご対応します。初回のご相談は無料です。"
+        eyebrow={UI.ja.leadEyebrow}
+        points={UI.ja.leadPoints}
       />
     </main>
   )

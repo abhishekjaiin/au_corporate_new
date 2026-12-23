@@ -128,7 +128,7 @@ const faqs = [
   { q: "Should we open a liaison office, branch office or project office?", a: "Choose a liaison office to represent the parent without earning income, a branch office to carry on the parent's business, and a project office to execute one awarded contract. AU Corporate compares them for your business." },
   { q: "Can a liaison office be converted into a branch office?", a: "Not automatically. A parent that wants to carry on business should apply for a branch office or a subsidiary, and close or convert the liaison office with approvals. AU Corporate plans the transition so the tax position stays clean." },
   { q: "How much does liaison office registration cost in India?", a: "AU Corporate gives a fixed written quote before work starts. The fee depends on the route (AD bank or RBI), the parent's country and the number of documents. Government fees, notary and apostille charges and courier costs are separate." },
-  { q: "Can AU Corporate set up a liaison office for a company from my country?", a: "AU Corporate sets up liaison offices for foreign companies from more than 10 countries, including the USA, UK, Singapore, Australia, Germany, Japan and China. We prepare a document checklist for your country so that notarisation and apostille are right the first time." },
+  { q: "Can AU Corporate set up a liaison office for a company from my country?", a: "AU Corporate sets up liaison offices for foreign companies from more than 10 countries, including the USA, UK, Singapore, Australia, Germany, Japan and China. We prepare a document checklist for your country so that notarisation and apostille or legalisation are right the first time." },
 ]
 
 const faqsCol1 = faqs.slice(0, Math.ceil(faqs.length / 2))
