@@ -301,57 +301,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ================= COMPANY REGISTRATION ================= */}
-      <section className="bg-white px-4 py-12 sm:px-6 sm:py-16">
-        <div className="mx-auto max-w-6xl">
-          <h2 className="font-heading text-2xl font-bold text-[#0E1B4D] sm:text-3xl">Company Registration in India</h2>
-          <p className="mt-3 max-w-3xl text-base leading-7 text-gray-600">
-            Start with what you want to do. Each page gives the steps, the documents and the cost.
-          </p>
-          <ul className="mt-8 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
-            {registrationPages.map((p) => (
-              <li key={p.href} className="border-t border-gray-200 py-4">
-                <Link href={p.href} className="font-semibold text-blue-800 hover:underline">{p.title}</Link>
-                <p className="mt-1 text-sm leading-6 text-gray-600">{p.text}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      {/* ================= STRUCTURE TABLE ================= */}
-      <section className="bg-white pt-16">
-        <div className="mx-auto max-w-6xl px-4">
-          <h2 className="font-heading text-3xl font-bold text-[#0E1B4D]">Which Structure Fits Your Company?</h2>
-          <p className="mb-6 mt-3 max-w-3xl text-gray-600">
-            Most foreign companies that will hire staff or earn revenue in India choose a subsidiary. The three office types suit narrower uses.
-          </p>
-          <div className="overflow-x-auto">
-            <table className="w-full min-w-[640px] border-collapse border border-gray-300 text-sm">
-              <thead className="bg-[#0E1B4D] text-white">
-                <tr>
-                  {["Structure", "Can it earn income in India?", "Approval", "Best for"].map((h) => (
-                    <th key={h} scope="col" className="border border-gray-300 p-3 text-left">{h}</th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {structures.map((s) => (
-                  <tr key={s.href} className="odd:bg-white even:bg-gray-50">
-                    <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">
-                      <Link href={s.href} className="text-blue-800 hover:underline">{s.name}</Link>
-                    </th>
-                    <td className="border border-gray-300 p-3">{s.income}</td>
-                    <td className="border border-gray-300 p-3">{s.approval}</td>
-                    <td className="border border-gray-300 p-3">{s.best}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </section>
-
       {/* ================= SUBSIDIARY LIFECYCLE ================= */}
       <section className="bg-white py-20">
         <div className="mx-auto max-w-6xl px-4">
@@ -571,6 +520,57 @@ export default function HomePage() {
             <Link href="/about" className="text-sm font-semibold text-blue hover:underline">
               Know more about us →
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* ================= COMPANY REGISTRATION ================= */}
+      <section className="bg-white pt-4">
+        <div className="mx-auto max-w-6xl px-4">
+          <h2 className="font-heading text-3xl font-bold text-[#0E1B4D]">Company Registration in India</h2>
+          <p className="mt-3 max-w-3xl text-base leading-7 text-gray-600">
+            Start with what you want to do. Each page gives the steps, the documents and the cost.
+          </p>
+          <ul className="mt-8 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
+            {registrationPages.map((p) => (
+              <li key={p.href} className="border-t border-gray-200 py-4">
+                <Link href={p.href} className="font-semibold text-blue-800 hover:underline">{p.title}</Link>
+                <p className="mt-1 text-sm leading-6 text-gray-600">{p.text}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* ================= STRUCTURE TABLE ================= */}
+      <section className="bg-white pt-16">
+        <div className="mx-auto max-w-6xl px-4">
+          <h2 className="font-heading text-3xl font-bold text-[#0E1B4D]">Which Structure Fits Your Company?</h2>
+          <p className="mb-6 mt-3 max-w-3xl text-gray-600">
+            Most foreign companies that will hire staff or earn revenue in India choose a subsidiary. The three office types suit narrower uses.
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[640px] border-collapse border border-gray-300 text-sm">
+              <thead className="bg-[#0E1B4D] text-white">
+                <tr>
+                  {["Structure", "Can it earn income in India?", "Approval", "Best for"].map((h) => (
+                    <th key={h} scope="col" className="border border-gray-300 p-3 text-left">{h}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {structures.map((s) => (
+                  <tr key={s.href} className="odd:bg-white even:bg-gray-50">
+                    <th scope="row" className="border border-gray-300 p-3 text-left font-semibold">
+                      <Link href={s.href} className="text-blue-800 hover:underline">{s.name}</Link>
+                    </th>
+                    <td className="border border-gray-300 p-3">{s.income}</td>
+                    <td className="border border-gray-300 p-3">{s.approval}</td>
+                    <td className="border border-gray-300 p-3">{s.best}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
         </div>
       </section>
